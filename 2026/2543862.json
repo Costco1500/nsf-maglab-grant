@@ -1,0 +1,110 @@
+{
+ "awd_id": "2543862",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Dynamics by Design: Bifurcation Engineering for Sensors and Structures",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7032922949",
+ "po_email": "atalkach@nsf.gov",
+ "po_sign_block_name": "Alena Talkachova",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2031-04-30",
+ "tot_intn_awd_amt": 649684.0,
+ "awd_amount": 649684.0,
+ "awd_min_amd_letter_date": "2026-03-16",
+ "awd_max_amd_letter_date": "2026-03-16",
+ "awd_abstract_narration": "Sensors with high resolution and detection capabilities have the potential to transform applications in many facets of Americans' lives, including enabling new cancer screenings, earthquake early warnings, and expanding the lifetime of next-generation aircraft. Advances in these areas can be enabled by nonlinear dynamic behavior\u2014sharp state transitions, threshold sensitivity, and multi-stable response that exceed what linear designs can achieve. While decades of research have produced deep understanding of these phenomena, the corresponding design question remains open: given a desired nonlinear response, how should a system be configured to produce it? This Faculty Early Career Development Program (CAREER) grant supports research answering this question by establishing mathematical and computational foundations for bifurcation engineering\u2014the systematic design of the qualitative transitions governing when systems switch equilibrium states, lose stability, or exhibit the sharp responses central to precision measurement and control. By converting nonlinear device development from a specialist craft into a transferable methodology and providing open-source tools, this research advances the national health, prosperity, and welfare by accelerating innovations in environmental monitoring, medical diagnostics, and infrastructure resilience. Integrated with these research activities, this grant supports educational initiatives engaging K-12 students and the general public through science center and library exhibits, enriching undergraduate and graduate curricula with nonlinear design methods, and broadening participation in STEM through layered mentorship spanning multiple educational levels.\r\n\r\nAlthough powerful tools exist for characterizing nonlinear dynamical systems, they have not yet been extended to the inverse problem of designing systems that achieve specified response characteristics. Doing so requires overcoming interrelated challenges: responses depend sensitively on parameters, undergo qualitative changes at critical parameter values, and involve multiple coexisting solutions whose selection depends on history. This research develops a unified framework for inverse design via bifurcation engineering, organized around three thrusts. The first formulates mathematical representations treating bifurcation locations, types, and stability properties, as well as overall response curve shape, as explicit design objectives within continuation-based optimization. The second extends sensitivity analysis to solution families defined implicitly as curves and surfaces in parameter space, enabling efficient gradient-based tailoring of dynamic response to engineering specifications. The third develops shape-aware metrics based on differentiable time-series alignment and graph neural networks for quantifying response similarity when exact point-by-point matching is neither achievable nor physically meaningful. Contributions will be validated through numerical implementation and experimental demonstration of optimization and system identification tasks on microelectromechanical resonator systems and aeroelastic structures. The resulting open-source tools and design principles apply broadly to energy harvesting, neuromorphic computing, and any engineered system whose performance depends on nonlinear dynamic behavior.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Nikhil",
+   "pi_last_name": "Bajaj",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Nikhil Bajaj",
+   "pi_email_addr": "nbajaj@pitt.edu",
+   "nsf_id": "000802161",
+   "pi_start_date": "2026-03-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Pittsburgh",
+  "inst_street_address": "4200 FIFTH AVENUE",
+  "inst_street_address_2": "",
+  "inst_city_name": "PITTSBURGH",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "4126247400",
+  "inst_zip_code": "152600001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "12",
+  "st_cong_dist_code": "PA12",
+  "org_lgl_bus_name": "UNIVERSITY OF PITTSBURGH - OF THE COMMONWEALTH SYSTEM OF HIGHER EDUCATION",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "MKAGLD59JRL1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Pittsburgh",
+  "perf_str_addr": "4200 FIFTH AVENUE",
+  "perf_city_name": "PITTSBURGH",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "152600001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "12",
+  "perf_st_cong_dist": "PA12",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "756900",
+   "pgm_ele_name": "Dynamics, Control and System D"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "030E",
+   "pgm_ref_txt": "CONTROL SYSTEMS"
+  },
+  {
+   "pgm_ref_code": "034E",
+   "pgm_ref_txt": "Dynamical systems"
+  },
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 649684.0
+  }
+ ],
+ "por": null
+}

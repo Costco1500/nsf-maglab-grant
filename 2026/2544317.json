@@ -1,0 +1,118 @@
+{
+ "awd_id": "2544317",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: A Networked 4D Architecture and Systems Foundation for Spatial Intelligence",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032924624",
+ "po_email": "amatta@nsf.gov",
+ "po_sign_block_name": "Abraham Matta",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2031-04-30",
+ "tot_intn_awd_amt": 622506.0,
+ "awd_amount": 361484.0,
+ "awd_min_amd_letter_date": "2026-04-21",
+ "awd_max_amd_letter_date": "2026-04-21",
+ "awd_abstract_narration": "Spatial intelligence enables computing systems to perceive and interact with the physical world. Emerging spatial intelligence technologies such as smart glasses and extended reality systems are beginning to bring digital information directly into everyday physical spaces over the consumer Internet, helping people perform complex tasks in education, healthcare, manufacturing, and logistics more efficiently. Strategic adoption of these technologies could yield billions of dollars in savings. However, today\u2019s Internet is designed primarily for 2D images and video rather than for rich, dynamic 3D, i.e., 4D spatial information. As a result, current systems struggle to efficiently send 4D spatial data on the Internet, limiting the reliability and scalability of these technologies. This research will enable smart glasses to understand and communicate 4D environments in real time, making immersive technologies more practical, accessible, and reliable. The project also expands educational opportunities by introducing students to spatial computing through hands-on experiments, open-source tools, and outreach programs that engage learners from high school through graduate school. The project contributes to workforce development and strengthens national leadership in emerging computing technologies by building accessible platforms and training the next generation of engineers and researchers.\r\n \r\nThis award develops a systems and networking foundation for spatial intelligence by advancing methods for representing, transmitting, and programming 4D spatial data in resource-constrained devices such as smart glasses. The research introduces a hybrid spatial representation that combines structured-mesh geometry with Gaussian-splat-based appearance models to enable real-time spatial perception, rendering, and analytics such as localization and tracking. Building on this representation, the project develops compression and streaming techniques that exploit temporal redundancy in dynamic meshes and allocate network bandwidth efficiently between geometry and texture components. These techniques include 4D mesh compression methods, predictive bitrate control models, and adaptive streaming strategies that jointly optimize visual fidelity and network performance. The project further investigates networked spatial systems through an open hardware and software platform for experimental smart glasses. The platform exposes tunable components across the sensing, networking, and computational layers, enabling researchers and developers to study cross-layer trade-offs among latency, energy consumption, and visual quality. The resulting system will support reproducible research in networked spatial computing and provide new tools for evaluating real-time perception, streaming, and multi-user spatial applications. Additionally, the award will lead to educational activities, including the development of hands-on courses and virtual laboratory environments that use spatial computing systems to illustrate complex systems concepts. The research outcomes will allow students to observe and interact with abstract computing processes in real time, creating new opportunities for experiential learning in networking and distributed systems.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Mallesham",
+   "pi_last_name": "Dasari",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Mallesham Dasari",
+   "pi_email_addr": "m.dasari@northeastern.edu",
+   "nsf_id": "000965072",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Northeastern University",
+  "inst_street_address": "360 HUNTINGTON AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "BOSTON",
+  "inst_state_code": "MA",
+  "inst_state_name": "Massachusetts",
+  "inst_phone_num": "6173735600",
+  "inst_zip_code": "021155005",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "MA07",
+  "org_lgl_bus_name": "NORTHEASTERN UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "HLTMVS2JZBS6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Northeastern University",
+  "perf_str_addr": "360 HUNTINGTON AVE",
+  "perf_city_name": "BOSTON",
+  "perf_st_code": "MA",
+  "perf_st_name": "Massachusetts",
+  "perf_zip_code": "021155005",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "MA07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "736300",
+   "pgm_ele_name": "Networking Technology and Syst"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 361484.0
+  }
+ ],
+ "por": null
+}

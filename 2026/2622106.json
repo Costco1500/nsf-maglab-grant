@@ -1,0 +1,93 @@
+{
+ "awd_id": "2622106",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "Searching for New Physics in the Lab and the Sky",
+ "cfda_num": "47.049",
+ "org_code": "03010000",
+ "po_phone": "7032925314",
+ "po_email": "kdienes@nsf.gov",
+ "po_sign_block_name": "Keith Dienes",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2026-08-31",
+ "tot_intn_awd_amt": 225000.0,
+ "awd_amount": 70650.0,
+ "awd_min_amd_letter_date": "2026-03-23",
+ "awd_max_amd_letter_date": "2026-03-23",
+ "awd_abstract_narration": "This award funds the research activities of Professor Ken Van Tilburg at New York University.\r\n \r\nThe current set of physical laws --- as encapsulated within the Standard Models of Particle Physics and Cosmology --- provide an exquisitely accurate and precise description of all known phenomena in nature. However, several puzzles still remain. The most tangible shortcoming is that the microscopic nature of dark matter, a mostly inert component comprising most of the matter density of the Galaxy and the Universe, is unknown, despite the troves of evidence for its existence through its gravitational influence.  In his research, Professor Van Tilburg aims to develop observational probes of dark-matter structures smaller than ever detected before, using methods based on the gravitational deflection of starlight caused by small and otherwise invisible clumps of dark matter. Using X-ray satellites and terrestrial dark matter experiments, he will also aim to detect weakly-interacting low-mass particles, a motivated class of dark-matter candidates which are produced in the cores of stars.  Research in this area advances the national interest by seeking to answer one of the most fundamental questions in physics, namely that of understanding what particle(s) comprise the dark matter.    Professor Van Tilburg will also involve graduate students and a postdoc in his research, thereby training the next generation of junior scientists in this burgeoning new field at the intersection of particle physics and astrophysics. He will also visit local high schools to give public lectures about particle physics and cosmology and to educate students from underrepresented groups about pursuing scientific career paths.\r\n \r\nIn a first research avenue, Professor Van Tilburg and his group will conduct a suite of analyses of time-domain, astrometric, weak gravitational lensing on public astronomical data sets, to search for entirely non-luminous dark matter structures lighter than 100 million solar masses. In particular, he aims to develop a data analysis pipeline to search for transient astrometric deflections in Gaia time-series data from ultra-compact dark-matter structures as well as from astrophysical compact remnants and black holes. He also seeks to analyze the correlated shifts in celestial proper motions and accelerations of background sources induced via gravitational lensing by more extended dark-matter structures. A (non-)detection of such small-scale structures would provide crucial new constraints on the microphysics of dark matter, as well as the primordial seeds of structure formation on small scales. In a second research avenue, Professor Van Tilburg will study a recently introduced phenomenon, dubbed \"stellar basins\", wherein weakly-coupled particles can be emitted from the entire stellar volume onto bound orbits whose density accumulates over time. This effect is generic for any particle type and important if the particle has a rest-mass energy not too far removed from the temperature in the stellar interior. Van Tilburg conjectures that phenomena associated with stellar basins --- direct detection in the laboratory and indirect detection in telescope observations --- will form the leading probes of any particle in the mass range from a few eV to hundreds of keV. The objective of this research avenue is to work out this phenomenology in detail:  calculating all production mechanisms, performing computations for the observable signals, analyzing publicly available data, and interpreting the results in terms of the parameter space of the models.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "PHY",
+ "org_div_long_name": "Division Of Physics",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ken",
+   "pi_last_name": "Van Tilburg",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ken Van Tilburg",
+   "pi_email_addr": "kenvt@nyu.edu",
+   "nsf_id": "000845168",
+   "pi_start_date": "2026-03-23",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Stanford University",
+  "inst_street_address": "450 JANE STANFORD WAY",
+  "inst_street_address_2": "",
+  "inst_city_name": "STANFORD",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "6507232300",
+  "inst_zip_code": "943052004",
+  "inst_country_name": "United States",
+  "cong_dist_code": "16",
+  "st_cong_dist_code": "CA16",
+  "org_lgl_bus_name": "THE LELAND STANFORD JUNIOR UNIVERSITY",
+  "org_prnt_uei_num": "EHZJU5ZHP968",
+  "org_uei_num": "HJD6G4D6TJY5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Stanford University",
+  "perf_str_addr": "450 JANE STANFORD WAY",
+  "perf_city_name": "STANFORD",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "943052004",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "16",
+  "perf_st_cong_dist": "CA16",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "128600",
+   "pgm_ele_name": "Elem. Particle Physics/Theory"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 70650.0
+  }
+ ],
+ "por": null
+}

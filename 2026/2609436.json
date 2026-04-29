@@ -1,0 +1,122 @@
+{
+ "awd_id": "2609436",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Unary Computing in Memory for Fast, Robust and Energy-Efficient Processing",
+ "cfda_num": "47.070",
+ "org_code": "05010000",
+ "po_phone": "7032927843",
+ "po_email": "sabasu@nsf.gov",
+ "po_sign_block_name": "Sankar Basu",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2029-02-28",
+ "tot_intn_awd_amt": 599996.0,
+ "awd_amount": 57370.0,
+ "awd_min_amd_letter_date": "2026-01-30",
+ "awd_max_amd_letter_date": "2026-01-30",
+ "awd_abstract_narration": "Transferring data between memory and processing units in conventional computing systems is expensive in terms of energy and latency. This data movement consumes significant energy and slows down the processing speed, particularly for data-driven applications such as machine learning workloads. In-memory computing (IMC) is a promising solution to address this issue by performing computations inside memory. However, IMC techniques using emerging memory technologies suffer from multiple key technical challenges that limit their applicability in today\u2019s computing systems. Significant error in the computations is likely with these IMC techniques. The processing latency also increases significantly with data-width; e.g., this is approximately an exponential increase for the multiplication operation. This project addresses the critical challenges with today\u2019s IMC techniques by exploiting a simple and uniform representation of data. Complex arithmetic operations on weighted binary data are transformed into simple bit-wise memory-friendly operations on uniform bit-streams. Successful completion of the project will accelerate and reduce the power and energy consumption of a wide range of applications from biomedicine (e.g., retinal implants), to security (e.g., miniaturized unmanned aerial vehicles), to smart sensors and machine learning (e.g., speech recognition). The team will share the project outcomes, including articles, simulators, and hardware and software toolkits, with the research community. The findings and technical outputs will be integrated into instructional materials for graduate, undergraduate, and K-12 classroom settings. The project activities will engage active participation of graduate and undergraduate students.\r\n\r\nThis project combines the complementary properties of two emerging technologies, IMC and unary computing (UC), to implement a high-performance, reliable, and energy-efficient data processing platform with high computational ability. The presented platform addresses the technical challenges of the IMC techniques using emerging memory technologies. It also addresses the latency and cost-efficiency of the existing UC designs with combinational CMOS logic. The technology explored in this project aims to improve the robustness of IMC operations to noise and variation by processing uniform bit-streams. The platform is highly parallel and effectively scales with the size of computations. It enables fast, accurate, and simple execution of a wide range of arithmetic operations entirely in memory. It enjoys independent bit-wise operations, avoiding long chains of operations, an important source of in-efficiency in today\u2019s IMC techniques. The target platform is general and can be used for various applications.\r\n\r\nThis project is jointly funded by the Software and Hardware Foundations (SHF) program in the Computing and Communication Foundations (CCF) division, and the Established Program to Stimulate Competitive Research (EPSCoR).\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "M Hassan",
+   "pi_last_name": "Najafi",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "M Hassan Najafi",
+   "pi_email_addr": "najafi@case.edu",
+   "nsf_id": "000790554",
+   "pi_start_date": "2026-01-30",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Case Western Reserve University",
+  "inst_street_address": "10900 EUCLID AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "CLEVELAND",
+  "inst_state_code": "OH",
+  "inst_state_name": "Ohio",
+  "inst_phone_num": "2163684510",
+  "inst_zip_code": "44106",
+  "inst_country_name": "United States",
+  "cong_dist_code": "11",
+  "st_cong_dist_code": "OH11",
+  "org_lgl_bus_name": "CASE WESTERN RESERVE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "HJMKEF7EJW69"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Case Western Reserve University",
+  "perf_str_addr": "10900 EUCLID AVE",
+  "perf_city_name": "CLEVELAND",
+  "perf_st_code": "OH",
+  "perf_st_name": "Ohio",
+  "perf_zip_code": "44106",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "11",
+  "perf_st_cong_dist": "OH11",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "779800",
+   "pgm_ele_name": "Software & Hardware Foundation"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7945",
+   "pgm_ref_txt": "DES AUTO FOR MICRO & NANO SYST"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002728DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002829DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002526DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2025,
+   "fund_oblg_amt": 57370.0
+  }
+ ],
+ "por": null
+}

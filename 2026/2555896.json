@@ -1,0 +1,93 @@
+{
+ "awd_id": "2555896",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Mathematical Analysis of the Effects of Rotation, Stratification, and Dissipation in Incompressible Fluid Flows",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032922948",
+ "po_email": "slevine@nsf.gov",
+ "po_sign_block_name": "Stacey Levine",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2026-08-31",
+ "tot_intn_awd_amt": 213000.0,
+ "awd_amount": 77531.0,
+ "awd_min_amd_letter_date": "2025-11-19",
+ "awd_max_amd_letter_date": "2025-11-19",
+ "awd_abstract_narration": "The rotation of the planet, the stratification of density, and the generation of friction all play important roles in the motion of geophysical fluids. These mechanisms are always present in our ocean and atmosphere, as well as that of other planets. They are collectively responsible for many well-known phenomena that we observe in nature, e.g., jet streams, zonal jets, the El Ni\u00f1o cycle, and Jupiter's Great Red Spot, to name only a few. These mechanisms typically serve to constrain the motion of the fluid in a very particular way. For instance, it is observed that in a rapidly rotating fluid in three-dimensions, particles that are aligned along a common vertical parallel to the axis of rotation move nearly in unison, thus rendering the overall motion of the flow to be essentially two-dimensional. Despite many experimental and computational efforts to understand the precise development of such phenomena, the mathematical justification for them, that is, from directly studying the equations of motion themselves, remains largely open. This project will systematically address such concerns in various geophysical settings. This project will also provide research and mentorship opportunities for students at the undergraduate and graduate levels, as well as postdoctoral scholars.\r\n\r\nAn overarching goal of this project is to understand various manifestations of finite-dimensionality and its interconnections with the mechanisms of dissipation, rotation, and stratification. The main approach will be through the study of the regularity and long-time behavior of solutions to the associated equations of motion that allow one to obtain precise quantitative relations between the parameters representing the strength of these various mechanisms with the smallest relevant length scales of the fluid flow. The main models of interest will be those that arise naturally in geophysics such as the rotating Navier-Stokes equations and the stably stratified Boussinesq equations. In order to properly quantify the effects carried by rotation and stratification, anisotropic dispersive estimates, and careful analyses of resonance structures inherent in such systems will be carried out. A novelty of this project is the interplay between physical space- and frequency space-based approaches. Although both approaches have seen success in studying the regularity of solutions, the frequency space-based approach is well-suited for quantifying the number of degrees of freedom, while the physical space-based approach is well-suited for exploiting information about the spatial analyticity radius. This project attempts to merge these two approaches in ways that allow one to jointly exploit the reductions in dimensionality in both physical-space and frequency-space that is observed in rotating or stratified fluid flows.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Aseel",
+   "pi_last_name": "Farhat",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Aseel Farhat",
+   "pi_email_addr": "af7py@virginia.edu",
+   "nsf_id": "000742827",
+   "pi_start_date": "2025-11-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Virginia Main Campus",
+  "inst_street_address": "1001 EMMET ST N",
+  "inst_street_address_2": "",
+  "inst_city_name": "CHARLOTTESVILLE",
+  "inst_state_code": "VA",
+  "inst_state_name": "Virginia",
+  "inst_phone_num": "4349244270",
+  "inst_zip_code": "229034833",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "VA05",
+  "org_lgl_bus_name": "RECTOR & VISITORS OF THE UNIVERSITY OF VIRGINIA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "JJG6HU8PA4S5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Virginia Main Campus",
+  "perf_str_addr": "1001 EMMET ST N",
+  "perf_city_name": "CHARLOTTESVILLE",
+  "perf_st_code": "VA",
+  "perf_st_name": "Virginia",
+  "perf_zip_code": "229034833",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "VA05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126600",
+   "pgm_ele_name": "APPLIED MATHEMATICS"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002223DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2022,
+   "fund_oblg_amt": 77531.0
+  }
+ ],
+ "por": null
+}

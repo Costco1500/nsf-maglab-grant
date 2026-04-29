@@ -1,0 +1,102 @@
+{
+ "awd_id": "2553979",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Evolutionary and functional genomics of Hawaiian Bidens: determining the genetic basis of phenotypic trait diversification in a rapid adaptive radiation",
+ "cfda_num": "47.074",
+ "org_code": "08010000",
+ "po_phone": "7032928543",
+ "po_email": "jburleig@nsf.gov",
+ "po_sign_block_name": "Gordon Burleigh",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-12-31",
+ "tot_intn_awd_amt": 474926.0,
+ "awd_amount": 361964.0,
+ "awd_min_amd_letter_date": "2026-01-12",
+ "awd_max_amd_letter_date": "2026-01-12",
+ "awd_abstract_narration": "Understanding what drives the evolution of new species is a central question in biology. Groups of species that have recently evolved provide a good system for trying to understand the genetic changes that led to establishment of new species. This research combines the fields of genomics, developmental biology, ecology, and physiology to examine a new lineage of flowering plants in Hawai\u02bbi in the genus Bidens (family Asteraceae). The project will generate new genome assemblies and experimentally identify the genetic and developmental changes responsible for leaf, fruit/seed, and flower evolution in this group of species. This project will also provide training in inter-disciplinary evolutionary concepts and approaches for undergraduates, graduate students, and postdoctoral researchers, including those from underrepresented groups; improving the scientific workforce in the United States by preparing them to strongly contribute to scientific research, education, and/or technological advancements. \r\n\r\nThis project will use newly developed genome sequencing methods to infer the broader evolutionary history of Polynesian Island Bidens, along with continental relatives. The updated understanding of how Bidens reached remote Pacific islands and diversified will provide the backbone for comparative evolutionary genomics of our six target species (three Hawaiian endemics and three continental). Comparing these genome sequences and differences in gene expression will allow us to identify the genetic changes that contribute to the unique ecological and morphological diversity of the Bidens adaptive radiation. Concurrent with the other objectives of the project, undergraduate students at UH M\u0101noa (a Native Hawaiian serving institution) will receive year-long internships in Hawai\u02bbi and short-term exchanges at Auburn (AU) and Wisconsin (UWM) via AHi-WiRE; Auburn-Hawai\u02bbi-Wisconsin-Research Exchange to receive training in plant evolutionary genomics.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "DEB",
+ "org_div_long_name": "Division Of Environmental Biology",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Daniel",
+   "pi_last_name": "Jones",
+   "pi_mid_init": "S",
+   "pi_sufx_name": "",
+   "pi_full_name": "Daniel S Jones",
+   "pi_email_addr": "dsj2@clemson.edu",
+   "nsf_id": "000789413",
+   "pi_start_date": "2026-01-12",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Clemson University",
+  "inst_street_address": "201 SIKES HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "CLEMSON",
+  "inst_state_code": "SC",
+  "inst_state_name": "South Carolina",
+  "inst_phone_num": "8646562424",
+  "inst_zip_code": "296340001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "SC03",
+  "org_lgl_bus_name": "CLEMSON UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "H2BMNX7DSKU8"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Clemson University",
+  "perf_str_addr": "230 Kappa Street",
+  "perf_city_name": "CLEMSON",
+  "perf_st_code": "SC",
+  "perf_st_name": "South Carolina",
+  "perf_zip_code": "296340001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "SC03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "111800",
+   "pgm_ele_name": "PLANT FUNGAL & MICROB DEV MECH"
+  },
+  {
+   "pgm_ele_code": "108000",
+   "pgm_ele_name": "Evolution of Develp Mechanism"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 361964.0
+  }
+ ],
+ "por": null
+}

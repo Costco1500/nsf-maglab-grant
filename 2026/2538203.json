@@ -1,0 +1,93 @@
+{
+ "awd_id": "2538203",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Understanding How Tiny Particles Move Through Soil and Groundwater and What Controls Their Transport",
+ "cfda_num": "47.050",
+ "org_code": "06030000",
+ "po_phone": "7032922425",
+ "po_email": "jlawrenc@nsf.gov",
+ "po_sign_block_name": "Justin Lawrence",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2029-04-30",
+ "tot_intn_awd_amt": 430422.0,
+ "awd_amount": 430422.0,
+ "awd_min_amd_letter_date": "2026-04-16",
+ "awd_max_amd_letter_date": "2026-04-16",
+ "awd_abstract_narration": "Tiny particles such as microplastics, pathogens, and other contaminants are increasingly found in groundwater, raising concerns for drinking water quality and ecosystem health. Predicting how these particles move underground remains a major scientific challenge because existing models do not accurately represent how particles behave in natural soils. This project seeks to improve understanding of how very small particles travel through soil and groundwater, which is essential for protecting water resources and improving cleanup strategies. The research will also support education, workforce development, and public awareness. By improving the ability to predict how contaminants spread, this project advances the national interest in safeguarding water quality, public health, and environmental sustainability.\r\n\r\nThis project investigates how nanoscale surface features and repeated particle\u2013surface interactions control particle attachment and transport in porous media. The research integrates laboratory experiments, surface characterization, and modeling to quantify how particles attach after multiple encounters with sediment grains. A new predictive framework will be developed that incorporates nanoscale attraction and interception history into transport models. The work combines theory, simulations, and machine learning to improve prediction of particle retention and mobility across scales.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "EAR",
+ "org_div_long_name": "Division Of Earth Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Diogo",
+   "pi_last_name": "Bolster",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Diogo Bolster",
+   "pi_email_addr": "dbolster@nd.edu",
+   "nsf_id": "000552378",
+   "pi_start_date": "2026-04-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Notre Dame",
+  "inst_street_address": "940 GRACE HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "NOTRE DAME",
+  "inst_state_code": "IN",
+  "inst_state_name": "Indiana",
+  "inst_phone_num": "5746317432",
+  "inst_zip_code": "465565708",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "IN02",
+  "org_lgl_bus_name": "UNIVERSITY OF NOTRE DAME DU LAC",
+  "org_prnt_uei_num": "FPU6XGFXMBE9",
+  "org_uei_num": "FPU6XGFXMBE9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Notre Dame",
+  "perf_str_addr": "940 GRACE HALL",
+  "perf_city_name": "NOTRE DAME",
+  "perf_st_code": "IN",
+  "perf_st_name": "Indiana",
+  "perf_zip_code": "465565708",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "IN02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "333Y00",
+   "pgm_ele_name": "WaLCZ-Water, Land, & Crit Zone"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 430422.0
+  }
+ ],
+ "por": null
+}

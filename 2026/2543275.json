@@ -1,0 +1,126 @@
+{
+ "awd_id": "2543275",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Equivalence Principle Test with Ytterbium Atom Interferometry",
+ "cfda_num": "47.049",
+ "org_code": "03010000",
+ "po_phone": "7032924687",
+ "po_email": "jdwillia@nsf.gov",
+ "po_sign_block_name": "Jeremiah D. Williams",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2031-01-31",
+ "tot_intn_awd_amt": 749769.0,
+ "awd_amount": 431961.0,
+ "awd_min_amd_letter_date": "2026-01-23",
+ "awd_max_amd_letter_date": "2026-01-23",
+ "awd_abstract_narration": "The equivalence principle (EP) states that all massive objects fall at the same rate in a given gravitational field.  This idea can be tested by measuring the difference in acceleration of two freely falling objects.  Since the EP is the foundation of general relativity, our most precise theory of gravity, EP tests probe the relationship between gravity and the other fundamental forces.  In addition, EP tests are sensitive to the existence of new particles that could comprise \u201cdark matter,\u201d the matter of unknown composition that has been observed in astronomical data but has not yet been detected in the laboratory.  In this project, the PI and team will perform an EP test by measuring the difference in acceleration between two atomic isotopes in an ultracold atom cloud.  The positions of the atoms as they fall will be read out with high precision.  The experiment will use recent advances in quantum science to reach a higher accuracy than previous EP tests, providing the most stringent searches for new gravitational physics, new long-range forces, and leading dark-matter candidates.  In addition, this program will provide opportunities for students to learn the experimental techniques of modern quantum science and will support a summer school on quantum sensing and precision measurement.\r\n\r\nTo carry out this measurement, the research team will produce an ultracold atom cloud containing two isotopes of ytterbium, an alkaline-earth-like atom.  The ytterbium atoms will be optically launched into an atomic fountain, where they will interact with a sequence of laser pulses to measure their accelerations as they freely fall.  The laser system will be designed to enable hundreds of atom-light interactions, greatly increasing acceleration sensitivity, while avoiding atom loss and unwanted forces from the light pulses themselves.  The team will characterize and control systematic effects from many sources, including gravity gradients, magnetic fields, black-body radiation, and the rotation of the Earth.  After characterizing systematic effects, the results of the differential acceleration measurement will be analyzed to discover or set constraints on new gravitational physics and dark matter candidates.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "PHY",
+ "org_div_long_name": "Division Of Physics",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Chris",
+   "pi_last_name": "Overstreet",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Chris Overstreet",
+   "pi_email_addr": "c.overstreet@jhu.edu",
+   "nsf_id": "000985670",
+   "pi_start_date": "2026-01-23",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Johns Hopkins University",
+  "inst_street_address": "3400 N CHARLES ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "BALTIMORE",
+  "inst_state_code": "MD",
+  "inst_state_name": "Maryland",
+  "inst_phone_num": "4439971898",
+  "inst_zip_code": "212182608",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "MD07",
+  "org_lgl_bus_name": "THE JOHNS HOPKINS UNIVERSITY",
+  "org_prnt_uei_num": "GS4PNKTRNKL3",
+  "org_uei_num": "FTMTDMBR29C7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Johns Hopkins University",
+  "perf_str_addr": "3400 N CHARLES ST",
+  "perf_city_name": "BALTIMORE",
+  "perf_st_code": "MD",
+  "perf_st_name": "Maryland",
+  "perf_zip_code": "212182608",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "MD07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "164300",
+   "pgm_ele_name": "Particle Astrophysics/Cosmic P"
+  },
+  {
+   "pgm_ele_code": "124100",
+   "pgm_ele_name": "AMO Experiment/Atomic, Molecul"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "1289",
+   "pgm_ref_txt": "PRECISION MEASUREMENTS"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 431961.0
+  }
+ ],
+ "por": null
+}

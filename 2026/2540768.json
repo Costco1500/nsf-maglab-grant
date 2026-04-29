@@ -1,0 +1,130 @@
+{
+ "awd_id": "2540768",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Redesigning Engagement Infrastructure On Social Media For Well-Being",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032928832",
+ "po_email": "dcosley@nsf.gov",
+ "po_sign_block_name": "Dan Cosley",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 725000.0,
+ "awd_amount": 432014.0,
+ "awd_min_amd_letter_date": "2026-04-19",
+ "awd_max_amd_letter_date": "2026-04-19",
+ "awd_abstract_narration": "Social media is often blamed for making mental well-being worse for adults. We have a general understanding of how platform design and use patterns can cause these problems. However, there is still much to learn about the mechanisms by which social media use affects well-being and what people and platforms can do to make things better. This project addresses these challenges by developing better models of how people use and respond to social media content, along with new AI-driven technologies that improve platform design and the algorithms that choose what, when, and how to show content to users. These new models and technologies will be guided by a wide range of studies of social media use that will enable early detection of possible harm to well-being. These detection models will be integrated into tools that help people think about the benefits and risks of using social media, as well as design. Finally, this project will create new designs for social media that reduce harms to well-being. To increase real-world impact, the research team will also engage in a multi-part public engagement effort to share the scientific results of the work with industry, policymakers, and the general public. \r\n\r\nThis project develops new scientific knowledge, methods, and design interventions to understand and create more beneficial social media \"engagement infrastructure\" -- the interface and algorithmic features of social media platforms that help shape people's behavior and well-being. The research team will first conduct several studies to empirically characterize and precisely measure the engagement infrastructure that induces harmful use, developing a validated typology of the most problematic elements and mechanisms of action. These insights will be used to create and evaluate multimodal AI models for inferring when harmful use is occurring. Finally, the research team will design new interventions that interrupt and displace harmful use, either through platform-level changes or, for individual use, through overlay tools that change the engagement infrastructure. This approach will enable the decomposition of the precise mechanisms that mediate negative well-being outcomes, advancing human-computer interaction, social computing, and applied AI research. The project's outreach and education plan includes bi-directional interdisciplinary workshops at a number of venues to bridge research gaps, academic-industry collaborations for networking and knowledge transfer, public engagement through Minnesota State Fair exhibits and science communication partnerships, and curriculum development to train software engineers on responsible and ethical design.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Stevie",
+   "pi_last_name": "Chancellor",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Stevie Chancellor",
+   "pi_email_addr": "steviec@umn.edu",
+   "nsf_id": "000843837",
+   "pi_start_date": "2026-04-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Minnesota-Twin Cities",
+  "inst_street_address": "2221 UNIVERSITY AVE SE STE 100",
+  "inst_street_address_2": "",
+  "inst_city_name": "MINNEAPOLIS",
+  "inst_state_code": "MN",
+  "inst_state_name": "Minnesota",
+  "inst_phone_num": "6126245599",
+  "inst_zip_code": "554143074",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "MN05",
+  "org_lgl_bus_name": "REGENTS OF THE UNIVERSITY OF MINNESOTA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "KABJZBBJ4B54"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Regents of the University of Minnesota",
+  "perf_str_addr": "100 Union St SE",
+  "perf_city_name": "MINNEAPOLIS",
+  "perf_st_code": "MN",
+  "perf_st_name": "Minnesota",
+  "perf_zip_code": "554550153",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "MN05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "736700",
+   "pgm_ele_name": "HCC-Human-Centered Computing"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7367",
+   "pgm_ref_txt": "Cyber-Human Systems"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 432014.0
+  }
+ ],
+ "por": null
+}

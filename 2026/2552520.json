@@ -1,0 +1,130 @@
+{
+ "awd_id": "2552520",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "NNA Research: Collaborative Research: Arctic, Climate, and Earthquakes (ACE): Seismic Resilience and Adaptation of Arctic Infrastructure and Social Systems amid Changing Climate",
+ "cfda_num": "47.050",
+ "org_code": "06010000",
+ "po_phone": "7032924725",
+ "po_email": "jwynn@nsf.gov",
+ "po_sign_block_name": "Jonathan G Wynn",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-12-31",
+ "tot_intn_awd_amt": 550000.0,
+ "awd_amount": 539096.0,
+ "awd_min_amd_letter_date": "2025-12-03",
+ "awd_max_amd_letter_date": "2025-12-03",
+ "awd_abstract_narration": "Navigating the New Arctic (NNA) is one of NSF's 10 Big Ideas. NNA projects address convergence scientific challenges in the rapidly changing Arctic. This Arctic research is needed to inform the economy, security and resilience of the Nation, the larger region, and the globe. NNA empowers new research partnerships from local to international scales, diversifies the next generation of Arctic researchers, enhances efforts in formal and informal education, and integrates the co-production of knowledge where appropriate. This award fulfills part of that aim by addressing interactions among social systems, natural environment, and built environment in the following NNA focus areas: Arctic Residents, Education, and Resilient Infrastructure.\r\n\r\nThe state of Alaska and many other areas of the Arctic are seismically active, experiencing thousands of earthquakes with different magnitudes every year. Given the vulnerability of the Artic to earthquakes and the accelerating environmental and social changes, it is critical to evaluate the resiliency of the region\u2019s infrastructure to seismic events in the context of the natural environment, built environment, and social systems and understand how these changes interact and impact the region\u2019s preparedness and response to earthquakes. The overarching goals of this NNA Collaborative Research project are to: 1) Improve the fundamental understanding of the impact of Arctic changes on the region\u2019s preparedness and response to future earthquakes through seismic monitoring/modeling, community engagement, and targeted investigations of the interactions between the relevant components of the natural environment, built environment, and social systems; and 2) Enhance the seismic resilience of Arctic communities by providing them with the necessary training and tools to manage future earthquake-related disasters including planning, preparedness, mitigation, and recovery. The project research and education activities will include targeted research studies, workshops, and workforce development including the training and mentoring of three graduate students at the University of New Hampshire, one graduate student and an undergraduate student at the University of Georgia, one graduate student at Pennsylvania State University, one graduate student at the University of Alaska Fairbanks, and one graduate student at the University of Virginia.\r\n\r\nThis NNA Collaborative Research project builds upon the results of a planning grant and a workshop with significant community input that identified six major community concerns and high priority research topics regarding the seismic challenges facing the new Arctic and the region\u2019s preparedness and resilience to manage future earthquake-related disasters. To address these challenges, the Principal Investigators (PIs) of this NNA Collaborative Research project propose to carry out a convergent research and education program structured around four strategic pillars and objectives. The specific objectives of the research include 1) Infrastructure seismic response assessment under climate-driven changes of the Arctic ground through the monitoring of key infrastructure systems in Alaska in combination with centrifuge physical modeling to simulate and evaluate the impact of permafrost thawing on soils and building/infrastructure foundations, 2) Co-development of equitable seismic resilience capacities for local communities through surveys, interviews, and participatory mapping workshops, 3) Seismic resilience modeling and assessment through systems dynamics modeling, review of seismic design/planning strategies, and climate adaptation planning at community and state levels, and 4) Outreach and education through ACE youth training camps, STEM research experience for Indigenous youth, and an international workshop on Arctic seismic resilience and adaptation. The successful completion of this project has the potential for transformative impact by seeding and catalyzing research that could lead to breakthroughs in fundamental science and engineering, informed by community participation and Indigenous knowledge, to address seismic challenges facing the new Arctic and improve the region\u2019s preparedness and response to future earthquake-related disasters.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "RISE",
+ "org_div_long_name": "Integrative and Collaborative Education and Research (ICER)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Guangqing",
+   "pi_last_name": "Chi",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Guangqing Chi",
+   "pi_email_addr": "chig@iu.edu",
+   "nsf_id": "000537874",
+   "pi_start_date": "2025-12-03",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Indiana University",
+  "inst_street_address": "107 S INDIANA AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "BLOOMINGTON",
+  "inst_state_code": "IN",
+  "inst_state_name": "Indiana",
+  "inst_phone_num": "3172783473",
+  "inst_zip_code": "474057000",
+  "inst_country_name": "United States",
+  "cong_dist_code": "09",
+  "st_cong_dist_code": "IN09",
+  "org_lgl_bus_name": "TRUSTEES OF INDIANA UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "YH86RTW2YVJ4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "",
+  "perf_str_addr": "",
+  "perf_city_name": "",
+  "perf_st_code": "",
+  "perf_st_name": "RI REQUIRED",
+  "perf_zip_code": "",
+  "perf_ctry_code": "",
+  "perf_cong_dist": "",
+  "perf_st_cong_dist": "",
+  "perf_ctry_name": "RI REQUIRED",
+  "perf_ctry_flag": "0"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "104Y00",
+   "pgm_ele_name": "NNA-Navigating the New Arctic"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "116E",
+   "pgm_ref_txt": "RESEARCH EXP FOR UNDERGRADS"
+  },
+  {
+   "pgm_ref_code": "072Z",
+   "pgm_ref_txt": "NNA-Navigating the New Arctic"
+  },
+  {
+   "pgm_ref_code": "9231",
+   "pgm_ref_txt": "SUPPL FOR UNDERGRAD RES ASSIST"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "9251",
+   "pgm_ref_txt": "REU SUPP-Res Exp for Ugrd Supp"
+  },
+  {
+   "pgm_ref_code": "5294",
+   "pgm_ref_txt": "USGCRP"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002223DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2022,
+   "fund_oblg_amt": 530096.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 9000.0
+  }
+ ],
+ "por": null
+}

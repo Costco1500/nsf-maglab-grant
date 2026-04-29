@@ -1,0 +1,106 @@
+{
+ "awd_id": "2542931",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Influence of Ammonia-Based Additives to Control Multiphase Detonation Performance",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032924736",
+ "po_email": "fcao@nsf.gov",
+ "po_sign_block_name": "Fangyu Cao",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 599927.0,
+ "awd_amount": 599927.0,
+ "awd_min_amd_letter_date": "2026-04-08",
+ "awd_max_amd_letter_date": "2026-04-08",
+ "awd_abstract_narration": "Renewable fuels for power generation and transportation can broaden the U.S. energy portfolio.  However, renewable fuels produce a relatively low amount of energy on a volumetric basis compared with traditional fossil fuels. Combustion is typically carried out using a subsonic process called deflagration. An alternative is detonation, which is a supersonic process.  The combustion efficiency of renewable fuels can be increased using detonation, especially with additives that enhance the process.  This CAREER project will conduct experiments to determine whether ammonia-based additives enhance detonation of renewable fuels.  The research team will use x-ray diagnostics to examine details of fuel atomization and subsequent detonation.  They will study how detonation is influenced by adding ammonia borane to the fuel to increase overall efficiency.  Results of the project will help establish how renewable fuels can contribute to U.S. energy self-sufficiency.  The team will collaborate with the U.S. Space and Rocket Center in Huntsville, AL to provide STEM education to rural K-12 communities and the public.  The team will also integrate interactive demonstrations into the University of Alabama in Huntsville laboratory curriculum.\r\n\r\nThis CAREER project will uncover underlying physics that are key to controlling multiphase detonation using additive-enriched renewable fuels to affect secondary atomization and vaporization.  Interactions of individual droplets and droplet ensembles with a traveling detonation will be investigated for renewable fuels (e.g., ethanol and methanol) with varying concentrations of soluble ammonia borane.  The study will evaluate whether secondary atomization and vaporization can be altered through the addition of ammonia borane to renewable fuels to enhance detonation performance.  Specific contributions include (1) quantifying rate-limiting timescales associated with multiphase detonations for both pure and additive-enriched renewable fuels to establish high-strength detonation control techniques; (2) characterizing droplet-detonation interactions to determine breakup topologies and the energy-release field; and (3) exploring droplet ensemble-detonation interactions to uncover the global impact of tailored secondary atomization and vaporization on the detonation propagation and structure.  Droplet breakup processes will be captured using high-speed x-ray imaging, while the detonation energy release field provided using high-speed chemiluminescence; simultaneous high-speed Schlieren will be used for visualization of the detonation wave structure.  Ultimately, the physical insight of the governing physics for multiphase detonations garnered from this research will enable the development of potential detonation control approaches using renewable fuels.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "John",
+   "pi_last_name": "Bennewitz",
+   "pi_mid_init": "W",
+   "pi_sufx_name": "",
+   "pi_full_name": "John W Bennewitz",
+   "pi_email_addr": "john.bennewitz@uah.edu",
+   "nsf_id": "000919339",
+   "pi_start_date": "2026-04-08",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Alabama in Huntsville",
+  "inst_street_address": "301 SPARKMAN DR NW",
+  "inst_street_address_2": "",
+  "inst_city_name": "HUNTSVILLE",
+  "inst_state_code": "AL",
+  "inst_state_name": "Alabama",
+  "inst_phone_num": "2568242657",
+  "inst_zip_code": "358051911",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "AL05",
+  "org_lgl_bus_name": "THE UNIVERSITY OF ALABAMA IN HUNTSVILLE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "HB6KNGVNJRU1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Alabama in Huntsville",
+  "perf_str_addr": "301 SPARKMAN DR NW",
+  "perf_city_name": "HUNTSVILLE",
+  "perf_st_code": "AL",
+  "perf_st_name": "Alabama",
+  "perf_zip_code": "358051911",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "AL05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "140700",
+   "pgm_ele_name": "CFS-Combustion & Fire Systems"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "1407",
+   "pgm_ref_txt": "COMBUSTION, FIRE, & PLASMA SYS"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 599927.0
+  }
+ ],
+ "por": null
+}

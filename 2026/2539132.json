@@ -1,0 +1,126 @@
+{
+ "awd_id": "2539132",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Connecting Microscopic Rearrangements to Macroscopic Flow in Dynamic Covalent Networks",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032928719",
+ "po_email": "cober@nsf.gov",
+ "po_sign_block_name": "Christopher Ober",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2031-02-28",
+ "tot_intn_awd_amt": 650000.0,
+ "awd_amount": 390000.0,
+ "awd_min_amd_letter_date": "2025-12-22",
+ "awd_max_amd_letter_date": "2025-12-22",
+ "awd_abstract_narration": "Non-Technical Summary\r\nHigh-performance materials ranging from composites for structural and defense capabilities to biomaterials for biotechnology and agricultural applications rely on long-chain macromolecules \u2018stitched\u2019 together into networks. The resulting polymer networks show high mechanical strength but are typically challenging to process in energy and cost-efficient ways that prevents manufacturing and use. The incorporation of chemical linkages that can rearrange on the molecular level known as \u2018dynamic bonds\u2019 presents a strategy to impart processability when bond exchange is activated while preserving mechanical strength when suppressed. However, understanding of how microscopic chemistry translates to observed bulk behavior remains poorly understood. This CAREER work combines chemistry and characterization tools to enable dynamic networks with co-optimized processability and mechanical stability. This will be achieved by understanding how local molecular events define deformation behavior that is key to processing and manufacturing without compromising mechanical strength. The new materials and understanding developed in this project will broadly benefit the US by advancing national health, prosperity, and welfare by enabling to methods to make and deploy advanced materials. This research will further be combined with K-12 outreach and student training to prepare the next generation STEM workforce.\r\n\r\nTechnical Summary\r\nThis project will establish how mixtures of dynamic covalent bonds and topological entanglements can be harnessed to co-optimize viscosity and elasticity. New characterization methods and synthetic tools will be developed to understand the physics of network relaxation and the fundamental insight gained will subsequently be used to control chemical and physical interactions. Coupled rheological and spectroscopic measurements will be used to reveal the ways in which segmental motion and configurational constraints affect local bond exchange events. These measurements will inform the design of dynamic covalent bond pathways to decouple viscous relaxation and elastic mechanics. Finally, the effect of topological motifs including entanglements and defects on emergent viscoelasticity will be explored. The goal of this work is to provide measurements to definitively link microscopic exchange events, mesoscopic chain topology, and macroscopic properties. Importantly, such data could inform future AI/ML frameworks for the design of materials for advanced manufacturing, composites, and biomedicine. Additionally, this research will be integrated with a school mentorship program for fostering polymer science and building connections to motivate and support the STEM workforce.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Alexa",
+   "pi_last_name": "Kuenstler",
+   "pi_mid_init": "S",
+   "pi_sufx_name": "",
+   "pi_full_name": "Alexa S Kuenstler",
+   "pi_email_addr": "akuenstl@illinois.edu",
+   "nsf_id": "000924277",
+   "pi_start_date": "2025-12-22",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Illinois at Urbana-Champaign",
+  "inst_street_address": "506 S WRIGHT ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "URBANA",
+  "inst_state_code": "IL",
+  "inst_state_name": "Illinois",
+  "inst_phone_num": "2173332187",
+  "inst_zip_code": "618013620",
+  "inst_country_name": "United States",
+  "cong_dist_code": "13",
+  "st_cong_dist_code": "IL13",
+  "org_lgl_bus_name": "UNIVERSITY OF ILLINOIS",
+  "org_prnt_uei_num": "V2PHZ2CSCH63",
+  "org_uei_num": "Y8CWNJRCNN91"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Illinois at Urbana-Champaign",
+  "perf_str_addr": "506 S WRIGHT ST",
+  "perf_city_name": "URBANA",
+  "perf_st_code": "IL",
+  "perf_st_name": "Illinois",
+  "perf_zip_code": "618013620",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "13",
+  "perf_st_cong_dist": "IL13",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "177300",
+   "pgm_ele_name": "POLYMERS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7237",
+   "pgm_ref_txt": "NANO NON-SOLIC SCI & ENG AWD"
+  },
+  {
+   "pgm_ref_code": "7573",
+   "pgm_ref_txt": "BIO-RELATED MATERIALS RESEARCH"
+  },
+  {
+   "pgm_ref_code": "8614",
+   "pgm_ref_txt": "Nanomaterials"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 390000.0
+  }
+ ],
+ "por": null
+}

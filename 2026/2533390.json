@@ -1,0 +1,93 @@
+{
+ "awd_id": "2533390",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Wing-Tail Interactions in Near-Ground in Avian-Inspired Flight: An Experimental Approach",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927030",
+ "po_email": "rjoslin@nsf.gov",
+ "po_sign_block_name": "Ron Joslin",
+ "awd_eff_date": "2026-03-15",
+ "awd_exp_date": "2029-02-28",
+ "tot_intn_awd_amt": 400000.0,
+ "awd_amount": 400000.0,
+ "awd_min_amd_letter_date": "2026-03-26",
+ "awd_max_amd_letter_date": "2026-03-26",
+ "awd_abstract_narration": "Quadcopters are unmanned aerial vehicles (UAVs) with four rotors. The configuration of the rotors is fixed, which limits their agility.  Still, they dominate the UAV market.  Flapping-wing UAVs that mimic the flight dynamics of birds are quieter and more maneuverable. They are underutilized because of challenges in landing and takeoff that require rapid changes in angle of attack.  Birds have the required ability to perform rapid pitch-up motions during landing and takeoff while precisely sweeping their wings.  If small UAVS could operate like birds, they could prove helpful in disaster response, reconnaissance, or package delivery. Most research has focused on the main wings alone, ignoring interactions between wings and tail.  This project will conduct experiments to understand how interactions between wings and tails influence the forces and flow field during rapid starts and stops near the ground. By uncovering the physical principles that allow birds to maneuver effectively, the project will provide guidance for future designs of agile UAVs. The project will also support education and workforce development by integrating research findings into hands-on learning experiences and engaging graduate and undergraduate students. The project outcomes will improve low-altitude flight safety, enable more efficient near-ground operations, and support advanced manufacturing of UAVs and drones.\r\n\r\nThis project will investigate the interaction of the main wing and tail during bird flight. The unsteady forces and the flow field around 3D printed bird models will be measured to understand how they change near the ground during takeoff or landing. The study will focus on how rapid pitching of the wing and tail influences the formation and evolution of vortices. The instantaneous forces, such as lift and drag, will be measured by a force sensor.  The flow field will be measured using particle image velocimetry velocity measurements. The outcome of this project will reveal how different vortices formed during takeoff or landing govern force production during near-ground maneuvers, which will lead to improved mathematical models. The project will advance fundamental understandings of unsteady flows in complex, ground-adjacent conditions. Undergraduate and graduate students will be trained, and research findings will be integrated into coursework. Outreach activities will be conducted for high school students, where they will perform experiments with robotic bird wings.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Samik",
+   "pi_last_name": "Bhattacharya",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Samik Bhattacharya",
+   "pi_email_addr": "samik.bhattacharya@ucf.edu",
+   "nsf_id": "000722139",
+   "pi_start_date": "2026-03-26",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "The University of Central Florida Board of Trustees",
+  "inst_street_address": "4000 CENTRAL FLORIDA BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "ORLANDO",
+  "inst_state_code": "FL",
+  "inst_state_name": "Florida",
+  "inst_phone_num": "4078230387",
+  "inst_zip_code": "328168005",
+  "inst_country_name": "United States",
+  "cong_dist_code": "10",
+  "st_cong_dist_code": "FL10",
+  "org_lgl_bus_name": "THE UNIVERSITY OF CENTRAL FLORIDA BOARD OF TRUSTEES",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "RD7MXJV7DKT9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "The University of Central Florida Board of Trustees",
+  "perf_str_addr": "4000 CENTRAL FLORIDA BLVD",
+  "perf_city_name": "ORLANDO",
+  "perf_st_code": "FL",
+  "perf_st_name": "Florida",
+  "perf_zip_code": "328168005",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "10",
+  "perf_st_cong_dist": "FL10",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "144300",
+   "pgm_ele_name": "FD-Fluid Dynamics"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 400000.0
+  }
+ ],
+ "por": null
+}

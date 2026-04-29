@@ -1,0 +1,102 @@
+{
+ "awd_id": "2553868",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CRII: RI: Federated Meta-Learning for Cross-Network Crime Analytics in Interdependent Environments",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032924768",
+ "po_email": "jyang@nsf.gov",
+ "po_sign_block_name": "Jie Yang",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-05-31",
+ "tot_intn_awd_amt": 167500.0,
+ "awd_amount": 135843.0,
+ "awd_min_amd_letter_date": "2025-12-04",
+ "awd_max_amd_letter_date": "2025-12-04",
+ "awd_abstract_narration": "In today's interconnected digital landscape, where technology plays an increasingly crucial role in our lives, the realms of public safety and law enforcement have undergone a profound transformation. This digital convergence has opened new avenues for advanced analytics, providing valuable insights into various aspects of society, including a holistic understanding of crime dynamics. However, traditional crime analytics methods fall short in keeping up with the complexities of modern criminal activities. These methods are limited by their isolation and reliance on similar types of data and resources, making it difficult to adapt to our fast-moving, interconnected society. In response, our project presents a novel and comprehensive approach that transcends these barriers. By ensuring the protection of data and optimizing the efficiency of crime analytics processes, this project captures valuable information from diverse data sources, thereby facilitating a more robust understanding of crime patterns. The developed technologies from this research can be applied to many other fields such as healthcare, finance, and environmental monitoring. The project will integrate research with education and outreach to different groups including unrepresentative and minority students.\r\n\r\nThe focus of this project is to enhance AI-driven crime analytics through the development of a federated meta-learning framework. This framework will facilitate efficient, private, and secure model training using multi-modal data. The initial research thrust focuses on creating a novel data labeling and rebalancing algorithm to promote fair model training across interconnected nodes, thereby advancing fairness in AI systems, while the integration of meta-learning during local model training tailors a proactive approach to alleviating computational burdens on individual devices, promoting practical efficiency. Building upon these foundations, the second research thrust emphasizes the handling of multi-modal data, showcasing the project's capability to navigate complexities within interdependent networks and effectively integrate diverse data sources. Finally, the third research thrust tailors distributed differential privacy mechanisms and introduces an adversarial agent classification technique, underscoring the proposal's dedication towards robust and secure model training.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ahmed",
+   "pi_last_name": "Imteaj",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ahmed Imteaj",
+   "pi_email_addr": "aimteaj@fau.edu",
+   "nsf_id": "000947968",
+   "pi_start_date": "2025-12-04",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Florida Atlantic University",
+  "inst_street_address": "777 GLADES RD",
+  "inst_street_address_2": "",
+  "inst_city_name": "BOCA RATON",
+  "inst_state_code": "FL",
+  "inst_state_name": "Florida",
+  "inst_phone_num": "5612970777",
+  "inst_zip_code": "334316424",
+  "inst_country_name": "United States",
+  "cong_dist_code": "23",
+  "st_cong_dist_code": "FL23",
+  "org_lgl_bus_name": "FLORIDA ATLANTIC UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "Q266L2NDAVP1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Florida Atlantic University",
+  "perf_str_addr": "777 GLADES RD",
+  "perf_city_name": "BOCA RATON",
+  "perf_st_code": "FL",
+  "perf_st_name": "Florida",
+  "perf_zip_code": "334316424",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "23",
+  "perf_st_cong_dist": "FL23",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "749500",
+   "pgm_ele_name": "Robust Intelligence"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7495",
+   "pgm_ref_txt": "ROBUST INTELLIGENCE"
+  },
+  {
+   "pgm_ref_code": "8228",
+   "pgm_ref_txt": "CISE Resrch Initiatn Initiatve"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 135843.0
+  }
+ ],
+ "por": null
+}

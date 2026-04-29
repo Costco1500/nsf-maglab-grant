@@ -1,0 +1,122 @@
+{
+ "awd_id": "2544091",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Decoding Polymer-Drug Interactions with AI for Rational Carrier Design",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032924644",
+ "po_email": "dsavin@nsf.gov",
+ "po_sign_block_name": "Daniel Savin",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2031-04-30",
+ "tot_intn_awd_amt": 681682.0,
+ "awd_amount": 373802.0,
+ "awd_min_amd_letter_date": "2026-01-20",
+ "awd_max_amd_letter_date": "2026-01-20",
+ "awd_abstract_narration": "NON-TECHNICAL SUMMARY:\r\n\r\nMany promising new medicines fail to reach patients because they do not dissolve well in water, making it hard for the body to absorb them. This poor solubility affects over 90% of drugs in development, limiting treatment options, increasing costs, and often forcing researchers to abandon otherwise effective compounds. Polymeric micelles are tiny, self-assembled carriers made from long-chain molecules that offer a powerful way to encapsulate and deliver these hydrophobic drugs safely and efficiently. However, current designs often achieve only low drug loading, requiring excessive carrier material that limits treatment effectiveness and clinical outcomes. This CAREER project tackles this challenge using artificial intelligence (AI) and machine learning to decode the fundamental molecular interactions between polymers and drugs. By systematically evaluating key interaction forces such as \u03c0-\u03c0 stacking and hydrogen bonding, and integrating advanced quantum computational tools with precisely curated experimentation, the research establishes predictive principles for drug loading. These physics-based interaction energies and structures train machine learning models to predict drug loading and recommend improved carrier designs, linking quantum-level insight to data-driven prediction. This shifts drug carrier design from a tedious trial-and-error paradigm into rational, AI-guided engineering of high-loading carriers tailored to specific drugs, paving the way for a new generation of nanomedicine and more effective, affordable treatments. Broader impacts of this work include training students in AI-enabled materials and drug delivery, developing new undergraduate laboratory modules, and an elective course that integrates computation with formulation science, providing research experiences for K-12 and graduate students, and creating an educational game, \"Code-a-Cure,\" that introduces learners to nanomedicine design and modern AI-driven discovery.\r\n\r\nTECHNICAL SUMMARY:\r\n\r\nOver 90% of active pharmaceutical ingredients in development exhibit poor aqueous solubility, severely limiting bioavailability and creating a major bottleneck in drug formulation. Polymeric micelles can encapsulate hydrophobic drugs through non-covalent interactions, yet drug loading is low for most compounds because current design approaches lack a predictive, mechanistic understanding of specific polymer-drug forces. This CAREER project establishes molecular principles that govern polymer-drug affinity and converts them into physics-informed machine learning tools for rational, high-loading carrier design. The central hypothesis is that systematic quantification of \u03c0-\u03c0 interaction energetics and valency, hydrogen bonding strengths, and their interplay in mixed-functionality copolymers yields predictive descriptors of loading capacity and efficiency. Building upon this understanding, research is organized into three synergistic thrusts: (1) mapping \u03c0-\u03c0 interactions by systematically varying electronics and pendant density to capture non-linear valency effects; (2) evaluating hydrogen bond donor/acceptor strengths and valency; and (3) investigating synergistic or antagonistic effects in mixed functionality copolymers. Experimental characterization of loading is integrated with density functional theory (DFT) calculations into supervised machine learning models with uncertainty estimation and an active-learning loop that prioritizes the most informative polymer-drug experiments. A generative forward design search strategy further recommends polymer structures and compositions predicted to improve loading. This proposed work aims to broaden participation while highlighting the importance of biomaterials, nanomedicine, and polymer science through integrated educational initiatives such as the development of a \"Code-a-Cure\" educational game, new undergraduate laboratory modules, an elective course incorporating AI and drug delivery concepts, and outreach providing hands-on experiences for K-12 and undergraduate students.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Richard",
+   "pi_last_name": "d'Arcy",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Richard d'Arcy",
+   "pi_email_addr": "richard.darcy@asu.edu",
+   "nsf_id": "0000A1SPM",
+   "pi_start_date": "2026-01-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Arizona State University",
+  "inst_street_address": "1475 N SCOTTSDALE RD STE 200",
+  "inst_street_address_2": "",
+  "inst_city_name": "SCOTTSDALE",
+  "inst_state_code": "AZ",
+  "inst_state_name": "Arizona",
+  "inst_phone_num": "4809655479",
+  "inst_zip_code": "852573538",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "AZ01",
+  "org_lgl_bus_name": "ARIZONA STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NTLHJXM55KZ6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Arizona State University",
+  "perf_str_addr": "660 S MILL AVENUE STE 204",
+  "perf_city_name": "TEMPE",
+  "perf_st_code": "AZ",
+  "perf_st_name": "Arizona",
+  "perf_zip_code": "852813670",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "AZ04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "762300",
+   "pgm_ele_name": "BIOMATERIALS PROGRAM"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "095Z",
+   "pgm_ref_txt": "Materials AI"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7573",
+   "pgm_ref_txt": "BIO-RELATED MATERIALS RESEARCH"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 373802.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,110 @@
+{
+ "awd_id": "2543653",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Hybrid Continuous-Discrete Quantum State Generation and Measurement in Silicon Photonics",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032922967",
+ "po_email": "sekim@nsf.gov",
+ "po_sign_block_name": "Margaret Kim",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2031-04-30",
+ "tot_intn_awd_amt": 588285.0,
+ "awd_amount": 588285.0,
+ "awd_min_amd_letter_date": "2026-04-14",
+ "awd_max_amd_letter_date": "2026-04-14",
+ "awd_abstract_narration": "Nontechnical Description:\r\nOne of the central principles of quantum mechanics is wave-particle duality: quantum objects can behave both as particles and as waves. In photonic systems, this dual nature of light enables two fundamentally different ways of encoding quantum information. Information can be carried either by individual photons, corresponding to discrete quantum units, or by continuous optical fields that behave like waves. Both approaches are actively explored for the development of fault-tolerant quantum technologies, and each offers distinct advantages but also important limitations. This project explores a hybrid approach that combines these two representations using integrated silicon photonic circuits. The research will use atomic-scale defects in silicon, known as color centers, to control and prepare coherent states of light. These states behave as classical optical fields and are more robust to loss and imperfections than many fragile quantum states. By enabling new ways to generate and measure quantum states, this work could advance technologies for secure communication, precision sensing, and future quantum information systems.\r\nQuantum photonics is one of the few platforms that allows quantum phenomena to be observed at room temperature using compact chip-scale devices. The project will also develop the Quantum Photonics Education Toolkit, consisting of integrated photonic chips designed to demonstrate key quantum optics experiments. These devices will be used to train the next generation of quantum engineers and could be shared nationally as accessible educational tools for students entering the rapidly growing field of quantum technologies.\r\n\r\nTechnical Description:\r\nThis project investigates hybrid continuous-variable (CV) and discrete-variable (DV) quantum photonics in silicon. The objective is to determine when hybrid CV-DV circuits implemented in silicon photonics can outperform purely CV or DV approaches for generating and measuring quantum states. The research combines silicon color centers with integrated photonic circuits fabricated in a silicon photonics foundry to realize scalable spin\u2013photon interfaces and hybrid quantum optical states.\r\nThe project develops a layout-driven simulation framework, to enable co-design of quantum emitters, photonic circuits, and measurement systems. Using this framework, silicon quantum emitters will be integrated into slow-light photonic structures and characterized using hybrid balanced homodyne detection and photon-number-resolving measurements. These experiments will enable reconstruction of quantum optical states and benchmarking of single-photon fidelity. The project will also investigate remote entanglement protocols based on spin-coherent-state entanglement, enabling scalable generation of hybrid quantum correlations between localized spin qubits and propagating optical states. By combining foundry-scale fabrication, quantum emitter integration, and continuous-variable measurement techniques, the project aims to establish a scalable platform for hybrid quantum state generation and measurement in silicon photonics.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Walid",
+   "pi_last_name": "Redjem",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Walid Redjem",
+   "pi_email_addr": "wredjem@albany.edu",
+   "nsf_id": "000995992",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "SUNY at Albany",
+  "inst_street_address": "1400 WASHINGTON AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "ALBANY",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "5184374974",
+  "inst_zip_code": "122220100",
+  "inst_country_name": "United States",
+  "cong_dist_code": "20",
+  "st_cong_dist_code": "NY20",
+  "org_lgl_bus_name": "RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK, THE",
+  "org_prnt_uei_num": "GMZUKXFDJMA9",
+  "org_uei_num": "NHH3T1Z96H29"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University at Albany",
+  "perf_str_addr": "1400 WASHINGTON AVE",
+  "perf_city_name": "ALBANY",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "122220100",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "20",
+  "perf_st_cong_dist": "NY20",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "151700",
+   "pgm_ele_name": "EPMQD: Electronic, Photonic, M"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "053Z",
+   "pgm_ref_txt": "Quantum Leap Materials"
+  },
+  {
+   "pgm_ref_code": "057Z",
+   "pgm_ref_txt": "(QL) Quantum Leap"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 588285.0
+  }
+ ],
+ "por": null
+}

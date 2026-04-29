@@ -1,0 +1,146 @@
+{
+ "awd_id": "2546694",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CS2: Automatically Extracting High-Level Specifications from Large Scientific Codebases to Enhance Understandability and Correctness",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032927885",
+ "po_email": "abanerje@nsf.gov",
+ "po_sign_block_name": "Anindya Banerjee",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2030-04-30",
+ "tot_intn_awd_amt": 200000.0,
+ "awd_amount": 200000.0,
+ "awd_min_amd_letter_date": "2026-04-19",
+ "awd_max_amd_letter_date": "2026-04-19",
+ "awd_abstract_narration": "Large scientific codebases cost millions of dollars to develop and support the work of countless computational scientists worldwide, so verifying their correctness is just as crucial as ensuring the proper functioning of expensive physical equipment in a \"traditional\" laboratory setting. However, unlike physical equipment, these codebases are built incrementally over decades, often by hundreds or thousands of different contributors, which creates ample opportunities for the unintentional introduction of bugs or security vulnerabilities. The goal of this project is to extract high-level specifications from large scientific codebases that concisely summarize their core functionality and enable automated correctness validation. The project's novelties are new techniques for performing such specification extraction in a scalable way by leveraging large language models (LLMs) in concert with more traditional formal methods. The project's impacts are: (1) improving confidence in and understandability of large scientific codebases; and (2) reducing reliance on current labor-intensive approaches like code reviews and unit testing.\r\n\r\nConcretely, this project introduces an extraction pipeline yielding specifications that are both succinct and executable. Succinctness not only increases understandability but also reduces the potential for elusive bugs lurking in low-level implementation details, whereas executability facilitates machine-checkable validation of correctness through provably sound and complete concolic property testing. Together, these features support the seamless porting or refactoring of the codebase without the risk of inadvertently introducing new errors. The pipeline relies on a flexible neuro-symbolic approach built around LLMs, with layers of guardrails to maintain correctness despite their propensity to hallucinate subtly incorrect answers. The end result is a human-in-the-loop process in which scientists and developers can work together with LLMs to iteratively refine the extracted specifications while avoiding most of the heavy lifting.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Andrew",
+   "pi_last_name": "Crotty",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Andrew Crotty",
+   "pi_email_addr": "andrew.crotty@northwestern.edu",
+   "nsf_id": "000961376",
+   "pi_start_date": "2026-04-19",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Peter",
+   "pi_last_name": "Dinda",
+   "pi_mid_init": "A",
+   "pi_sufx_name": "",
+   "pi_full_name": "Peter A Dinda",
+   "pi_email_addr": "pdinda@northwestern.edu",
+   "nsf_id": "000341788",
+   "pi_start_date": "2026-04-19",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Anshu",
+   "pi_last_name": "Dubey",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Anshu Dubey",
+   "pi_email_addr": "adubey@anl.gov",
+   "nsf_id": "000349899",
+   "pi_start_date": "2026-04-19",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Christos",
+   "pi_last_name": "Dimoulas",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Christos Dimoulas",
+   "pi_email_addr": "chrdimo@northwestern.edu",
+   "nsf_id": "000755945",
+   "pi_start_date": "2026-04-19",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Akash",
+   "pi_last_name": "Dhruv",
+   "pi_mid_init": "V",
+   "pi_sufx_name": "",
+   "pi_full_name": "Akash V Dhruv",
+   "pi_email_addr": "adhruv@anl.gov",
+   "nsf_id": "0000A0PYC",
+   "pi_start_date": "2026-04-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Northwestern University at Chicago",
+  "inst_street_address": "633 CLARK ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "EVANSTON",
+  "inst_state_code": "IL",
+  "inst_state_name": "Illinois",
+  "inst_phone_num": "3125037955",
+  "inst_zip_code": "602080001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "09",
+  "st_cong_dist_code": "IL09",
+  "org_lgl_bus_name": "NORTHWESTERN UNIVERSITY",
+  "org_prnt_uei_num": "KG76WYENL5K1",
+  "org_uei_num": "KG76WYENL5K1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Northwestern University at Chicago",
+  "perf_str_addr": "633 CLARK ST",
+  "perf_city_name": "EVANSTON",
+  "perf_st_code": "IL",
+  "perf_st_name": "Illinois",
+  "perf_zip_code": "602080001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "09",
+  "perf_st_cong_dist": "IL09",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "307Y00",
+   "pgm_ele_name": "Correct SciComp Systems (CS2)"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 200000.0
+  }
+ ],
+ "por": null
+}

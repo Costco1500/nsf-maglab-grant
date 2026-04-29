@@ -1,0 +1,114 @@
+{
+ "awd_id": "2602595",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Elements: Enabling Particle and Nuclear Physics Discoveries with Neural Deconvolution",
+ "cfda_num": "47.049, 47.070",
+ "org_code": "05090000",
+ "po_phone": "7032927116",
+ "po_email": "sghafoor@nsf.gov",
+ "po_sign_block_name": "Sheikh Ghafoor",
+ "awd_eff_date": "2025-11-01",
+ "awd_exp_date": "2026-08-31",
+ "tot_intn_awd_amt": 366896.0,
+ "awd_amount": 198272.0,
+ "awd_min_amd_letter_date": "2025-11-21",
+ "awd_max_amd_letter_date": "2025-11-21",
+ "awd_abstract_narration": "Even though large physics experiments are able to detect complex properties of reaction rates, such foundational scientific quantities are always compressed due to limitations in statistical methods and exchange platforms.  The current paradigm introduces significant barriers for scientific discovery and data reusability. Comparisons between experiments with different compression schemes is challenging. Furthermore, the compression schemes necessarily throw out potentially useful information, which may be needed to explore interesting phenomena. This information loss likewise limits the long-term utility of archived data, which may be of scientific interest long after the experiment that generated it ends. Recent advancements in machine-learning methods initiated by the PIs and others solve these issues by enabling measurements directly in the un-compressed (or minimally compressed) data. However, there is currently no standard or platform for sharing such data, and therefore, no measurements of this kind with actual data have been published to date.  This project builds open source cyberinfrastructure for publishing and reusing un- or minimally compressed measurements for research and educational purposes.  These tools are widely applicable across physics domains and data from electron-proton collisions are used to test and benchmark the frameworks.  This project serves the national interest, as stated by NSF's mission, by promoting the progress of science. The publication of minimally processed data greatly extends the practical lifetime of experimental facilities, enabling high-quality scientific analyses well beyond the time a detector  is running and the researchers who collected the data. Many analyses are simply not possible with existing protocols where only limited numerical results are published alongside academic papers. Minimally compressed data can be studied without computationally expensive and often proprietary detector simulations, and are therefore of great interest for a first exposure to research by early career scientists in training.\r\n\r\n\r\nThis project builds upon recent advances by the PIs and others in the development of machine machine learning solutions to measurements of reaction rates in large physics experiments. Cyberinfrastructure is created for publishing and reusing measurements created by these machine learning algorithms. The project develops an exchange format for sharing machine learning-based measurements whose data representation is neural networks, unlike the tabular, often histogram, format of traditional measurements. This format is integrated with a software platform that enables these data to be readily findable, accessible, interoperable, and reusable (FAIR). This cyberinfrastructure is tested with a prototype science pipeline, starting from a first unbinned measurement as input into the platform and ending with an analysis that reinterprets it. In the process, practical software is developed and made available to other researchers to carry out unbinned measurements and to reuse published data.  These tools are integrated with widely-used frameworks in particle, nuclear, and astrophysics in order to accelerate their adaptation.  Such developments are also used to broaden participation in fundamental physics and applied machine learning for undergraduate researchers, including those who would not normally have access to large experimental and computing resources.  This is enabled in part by significantly reduced computational resources required to carry out forefront analysis since computationally expensive experimental tools including detector simulations are not needed. Undergraduate researchers are involved in the development and testing of the new\r\ninfrastructure.\r\n\r\nThis award by the Office of Advanced Cyberinfrastructure is jointly supported by the Physics at the Information Frontier program in the Division of Physics within the Directorate for Mathematical and Physical Sciences.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "OAC",
+ "org_div_long_name": "Office of Advanced Cyberinfrastructure (OAC)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Benjamin",
+   "pi_last_name": "Nachman",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Benjamin Nachman",
+   "pi_email_addr": "nachman@stanford.edu",
+   "nsf_id": "000868357",
+   "pi_start_date": "2025-11-21",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Stanford University",
+  "inst_street_address": "450 JANE STANFORD WAY",
+  "inst_street_address_2": "",
+  "inst_city_name": "STANFORD",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "6507232300",
+  "inst_zip_code": "943052004",
+  "inst_country_name": "United States",
+  "cong_dist_code": "16",
+  "st_cong_dist_code": "CA16",
+  "org_lgl_bus_name": "THE LELAND STANFORD JUNIOR UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "HJD6G4D6TJY5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Stanford University",
+  "perf_str_addr": "450 JANE STANFORD WAY",
+  "perf_city_name": "STANFORD",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "943052004",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "16",
+  "perf_st_cong_dist": "CA16",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "125300",
+   "pgm_ele_name": "OFFICE OF MULTIDISCIPLINARY AC"
+  },
+  {
+   "pgm_ele_code": "800400",
+   "pgm_ele_name": "Software Institutes"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "077Z",
+   "pgm_ref_txt": "CSSI-1: Cyberinfr for Sustained Scientif"
+  },
+  {
+   "pgm_ref_code": "7569",
+   "pgm_ref_txt": "CYBERINFRASTRUCTURE/SCIENCE"
+  },
+  {
+   "pgm_ref_code": "8004",
+   "pgm_ref_txt": "Software Institutes"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 198271.0
+  }
+ ],
+ "por": null
+}

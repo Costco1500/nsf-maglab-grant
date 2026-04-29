@@ -1,0 +1,93 @@
+{
+ "awd_id": "2553421",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "ERI: Engineering a Hybrid Wearable System to Study High-Risk Postures  and Low Back Pain-Related Disability",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927014",
+ "po_email": "szehnder@nsf.gov",
+ "po_sign_block_name": "Steve Zehnder",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2028-03-31",
+ "tot_intn_awd_amt": 200000.0,
+ "awd_amount": 200000.0,
+ "awd_min_amd_letter_date": "2026-03-13",
+ "awd_max_amd_letter_date": "2026-03-13",
+ "awd_abstract_narration": "Low back pain is the most common cause of disability worldwide and leads to missed workdays and high healthcare costs. It is often treated after pain begins, using methods like medication and surgery. These treatments do not relieve pain in all patients, and surgery can reduce mobility of the spine. Low back pain is especially common in jobs that require repeated bending, twisting, and lifting. Wearable devices that monitor posture can help researchers measure real-world movement patterns and identify risk factors linked to back pain and disability. However, current wearable devices can miss important high-risk postures, such as bending and twisting at the same time, and they often cannot tell whether someone is bending at the back versus using a safer strategy such as squatting. This Engineering Research Initiation (ERI) project will develop and test a lightweight, tape-based wearable device designed to capture these differences during real-world activities. The long-term goal is to reduce back pain-related disability by supporting safer work practices and better prevention strategies. The project could lead to new, easy-to-wear healthcare technologies for studying pain. The project will also train undergraduate and graduate students through hands-on \u201clearn by doing\u201d experiences in wearable device design, biomechanics testing, and research in local communities. Overall, this project will lead to new healthcare technologies and biomechanics knowledge that could help mitigate back pain.\r\n\r\nMeasuring the impacts of multi-plane postures on spinal loading during everyday activities is challenging. Current sensors cannot distinguish between low-body postures. Laboratory motion capture is too complex for studying spinal motion in real world settings. The goal of this project is to explore new spine-mounted wearable technologies to study the biomechanical drivers of low back pain during common tasks. The project will fuse inertial measurements units (IMUs) and resistive flex sensors into a comfortable system modeled after athletic tape. IMUs will estimate upper body orientation and thin flex sensors will measure changes in back curvature during movement. The device will combine the signals from both sensors to estimate forward bending, lateral bending, and twisting angles. Gold-standard motion capture data will be used to train a supervised machine learning model to map sensor outputs to ground truth angles and classify postures. The system will be validated in 30 adults performing a range of postures. A field pilot study will be conducted to evaluate all-day wear, usability, and device performance during real-world tasks. The pilot study will also explore the link between time spent in risky postures and self-reported back pain. This project will generate important datasets needed to connect real-world posture exposures to biomechanical loading and back pain.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Britta",
+   "pi_last_name": "Berg-Johansen",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Britta Berg-Johansen",
+   "pi_email_addr": "bbergjoh@calpoly.edu",
+   "nsf_id": "000974532",
+   "pi_start_date": "2026-03-13",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "California Polytechnic State University Foundation",
+  "inst_street_address": "1 GRAND AVE BLDG 15",
+  "inst_street_address_2": "",
+  "inst_city_name": "SAN LUIS OBISPO",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "8057562982",
+  "inst_zip_code": "934079000",
+  "inst_country_name": "United States",
+  "cong_dist_code": "24",
+  "st_cong_dist_code": "CA24",
+  "org_lgl_bus_name": "CAL POLY CORPORATION",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "MC4RJJM9XLT5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "California Polytechnic State University",
+  "perf_str_addr": "1 GRAND AVE",
+  "perf_city_name": "SAN LUIS OBISPO",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "934079000",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "24",
+  "perf_st_cong_dist": "CA24",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "164200",
+   "pgm_ele_name": "Special Initiatives"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 200000.0
+  }
+ ],
+ "por": null
+}

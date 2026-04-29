@@ -1,0 +1,106 @@
+{
+ "awd_id": "2521130",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "SaTC 2.0: RES: U.S.-Ireland R&D Partnership: Enhancing Resilience and Safety in Industrial Control Systems through Integrated IT and OT Modeling and Analysis",
+ "cfda_num": "47.070",
+ "org_code": "05050000",
+ "po_phone": "7032922981",
+ "po_email": "pregalia@nsf.gov",
+ "po_sign_block_name": "Phillip Regalia",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2029-02-28",
+ "tot_intn_awd_amt": 600000.0,
+ "awd_amount": 600000.0,
+ "awd_min_amd_letter_date": "2026-02-26",
+ "awd_max_amd_letter_date": "2026-02-26",
+ "awd_abstract_narration": "Modern industrial control systems are becoming increasingly interconnected through advances in digital communication, sensing, and automation. This connectivity brings substantial benefits for efficiency and reliability, but it also exposes critical infrastructure to sophisticated cyber and physical threats. Attacks on pipelines and power systems in recent years have demonstrated that a single breach in the information-technology layer can cascade rapidly into the operational-technology environment, disrupting essential services and endangering public safety. This project addresses this growing challenge by developing an integrated scientific framework for understanding how attacks propagate across these layers and by designing new methods that enable control systems to anticipate, withstand, and adapt to adverse events. Through collaboration and open educational activities, the project will help build a well-prepared workforce capable of advancing the security and resilience of future industrial systems.\r\n\r\nThe technical goal of the project is to create a unified modeling, analysis, and control framework for resilient operation of industrial control systems under adversarial uncertainty. The research integrates hybrid-systems modeling, formal verification, dynamic learning, and game-theoretic decision making to capture the coupled behavior of information-technology and operational-technology components, as well as their interplay with potential attackers. The work develops analytical tools to quantify system safety and performance, introduces predictive and adaptive control mechanisms that can learn and respond in real time, and evaluates these methods through experiments on a state-of-the-art microgrid testbed. The results are expected to establish scientific foundations for resilient control, advance computational tools for assessing operational safety, and produce software prototypes and benchmarks broadly useful to researchers, industry practitioners, and critical-infrastructure operators.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CNS",
+ "org_div_long_name": "Division Of Computer and Network Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Quanyan",
+   "pi_last_name": "Zhu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Quanyan Zhu",
+   "pi_email_addr": "quanyan.zhu@nyu.edu",
+   "nsf_id": "000658728",
+   "pi_start_date": "2026-02-26",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "New York University",
+  "inst_street_address": "70 WASHINGTON SQ S FL 11",
+  "inst_street_address_2": "",
+  "inst_city_name": "NEW YORK",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "2129982121",
+  "inst_zip_code": "10012",
+  "inst_country_name": "United States",
+  "cong_dist_code": "10",
+  "st_cong_dist_code": "NY10",
+  "org_lgl_bus_name": "NEW YORK UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NX9PXMKW5KW8"
+ },
+ "perf_inst": {
+  "perf_inst_name": "New York University",
+  "perf_str_addr": "70 WASHINGTON SQ S",
+  "perf_city_name": "NEW YORK",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "100121019",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "10",
+  "perf_st_cong_dist": "NY10",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "806000",
+   "pgm_ele_name": "Secure &Trustworthy Cyberspace"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "022Z",
+   "pgm_ref_txt": "International Partnerships"
+  },
+  {
+   "pgm_ref_code": "025Z",
+   "pgm_ref_txt": "SaTC: Secure and Trustworthy Cyberspace"
+  },
+  {
+   "pgm_ref_code": "127Z",
+   "pgm_ref_txt": "U.S.-Ireland-Northern Ireland R&D Collab"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 600000.0
+  }
+ ],
+ "por": null
+}

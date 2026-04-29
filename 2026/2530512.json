@@ -1,0 +1,102 @@
+{
+ "awd_id": "2530512",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Mechanism-Guided Discovery of Superior Corrosion Resistance in High-Entropy Alloys",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032922937",
+ "po_email": "jmadison@nsf.gov",
+ "po_sign_block_name": "Jonathan Madison",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2029-01-31",
+ "tot_intn_awd_amt": 486349.0,
+ "awd_amount": 486349.0,
+ "awd_min_amd_letter_date": "2026-03-24",
+ "awd_max_amd_letter_date": "2026-03-24",
+ "awd_abstract_narration": "NON-TECHNICAL SUMMARY\r\n\r\nThis research project is addressing a major challenge in designing advanced metal alloys that resist corrosion in harsh environments. High entropy alloys, which contain several elements in nearly equal amounts, show strong potential for corrosion resistance, but identifying the best compositions is difficult because the design space is extremely large. This project is developing a machine learning framework that integrates experimental measurements and physics-based descriptors to predict corrosion rates and identify why alloys fail. By learning from both laboratory data and computer simulations, this data-driven approach accelerates materials discovery far beyond traditional, slow, and expensive trial-and-error testing. The framework is also revealing the mechanisms that govern the formation and breakdown of protective surface films on alloy surfaces. This research is promoting the progress of science by generating new understanding of corrosion processes in complex alloys and by enabling the design of next-generation materials with improved durability. This project is advancing the national health, prosperity, and welfare by supporting the development of longer-lasting materials for critical sectors such as energy, transportation, marine, aerospace, and biomedical engineering, where corrosion causes costly failures. The project is also strengthening workforce development by training students in materials science, electrochemistry, machine learning and data science. Through outreach events for K\u201312 students, the project is inspiring future scientists and engineers and expanding participation in STEM fields. All data, models, and software created through this award are being shared openly, ensuring broad public benefit.\r\n\r\nTECHNICAL SUMMARY\r\n\r\nThis research project is developing an integrated experimental, computational, and machine learning framework to predict and understand corrosion behavior in high entropy alloys. The work focuses on quaternary alloy systems and is advancing a physics-informed machine learning model that combines electrochemical measurements, density functional theory calculations, and mechanistic descriptors. The project is identifying the material features that govern corrosion rates, passivation behavior, selective dissolution, and surface film stability in high entropy alloys. The technical objectives include: (1) developing a predictive model that provides corrosion rate estimates and uncertainty bounds for a broad set of alloy compositions; (2) refining model performance through active learning, where new experiments are guided by regions of high prediction uncertainty; (3) identifying controlling mechanisms by analyzing the descriptors selected by the machine learning model, then validating them through surface characterization and atomistic simulations; and (4) generalizing percolation-based passivation theory, originally developed for binary alloys, to multi-principal element systems. This generalized framework is revealing how the connectivity of elements that promote passivation influences the formation and repair of protective surface films across a wide compositional space. This work is generating new knowledge on the multiscale relationships among composition, electronic structure, surface reactivity, and corrosion resistance in concentrated alloys. The approach is producing a mechanism-guided pathway for alloy design that reduces reliance on empirical screening and lowers the cost and time required to discover corrosion-resistant materials. The research aligns with the mission of NSF by advancing fundamental scientific understanding and providing tools for rapid materials discovery. Broader impacts include an open-source machine learning toolkit, publicly available data resources, and training for students in interdisciplinary materials design. Project outcomes support national interests in infrastructure durability, energy efficiency, and materials reliability.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Wenjun",
+   "pi_last_name": "Cai",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Wenjun Cai",
+   "pi_email_addr": "caiw@vt.edu",
+   "nsf_id": "000629083",
+   "pi_start_date": "2026-03-24",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Virginia Polytechnic Institute and State University",
+  "inst_street_address": "300 TURNER ST NW",
+  "inst_street_address_2": "STE 4200",
+  "inst_city_name": "BLACKSBURG",
+  "inst_state_code": "VA",
+  "inst_state_name": "Virginia",
+  "inst_phone_num": "5402315281",
+  "inst_zip_code": "240603359",
+  "inst_country_name": "United States",
+  "cong_dist_code": "09",
+  "st_cong_dist_code": "VA09",
+  "org_lgl_bus_name": "VIRGINIA POLYTECHNIC INSTITUTE & STATE UNIVERSITY",
+  "org_prnt_uei_num": "M515A1DKXAN8",
+  "org_uei_num": "QDE5UHE5XD16"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Virginia Polytechnic Institute and State University",
+  "perf_str_addr": "300 TURNER ST NW",
+  "perf_city_name": "BLACKSBURG",
+  "perf_st_code": "VA",
+  "perf_st_name": "Virginia",
+  "perf_zip_code": "240603359",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "09",
+  "perf_st_cong_dist": "VA09",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "177100",
+   "pgm_ele_name": "METAL & METALLIC NANOSTRUCTURE"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "095Z",
+   "pgm_ref_txt": "Materials AI"
+  },
+  {
+   "pgm_ref_code": "7237",
+   "pgm_ref_txt": "NANO NON-SOLIC SCI & ENG AWD"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 486349.0
+  }
+ ],
+ "por": null
+}

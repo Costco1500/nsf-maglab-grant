@@ -1,0 +1,105 @@
+{
+ "awd_id": "2546361",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CS2: Verified Meshing",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032927885",
+ "po_email": "abanerje@nsf.gov",
+ "po_sign_block_name": "Anindya Banerjee",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2030-04-30",
+ "tot_intn_awd_amt": 601001.0,
+ "awd_amount": 601001.0,
+ "awd_min_amd_letter_date": "2026-04-19",
+ "awd_max_amd_letter_date": "2026-04-19",
+ "awd_abstract_narration": "Simulating physical systems, like how fluids flow or solids deform, is the backbone computational science and engineering.  But in order to simulate how a physical system evolves, we have to first describe its shape. This is the problem of mesh generation:  How does one take a geometric model of an engine, a lake, a building and decompose it into a mesh of triangles or tetrahedra?  Programs for mesh generation are difficult to develop.  They require precise and non-standard arithmetic to avoid catastrophic errors, and they rely on some of the most complicated data structures in Computer Science.  As a result, most programs for mesh generation are so difficult to change that they are now outdated relative to the capabilities of modern hardware.  In this project, the investigators are developing meshing algorithms alongside machine-checked proofs of their correctness.  The project\u2019s novelties are to develop proven correct meshing algorithms for the first time, and more generally to develop reusable methodologies for creating geometric software alongside its proof of correctness.  In particular, the investigators will re-implement the award winning \u201cTriangle\u201d library for Delaunay triangulation in the language Rocq, develop new, re-usable arithmetic predicates and new relational data structure methodologies for use in this and other correct-by-construction software projects.  Quite often, meshing dominates the cost and is the principal constraint on numerical accuracy of a simulation.  The project\u2019s impacts are to speed up simulations and improve their accuracy.  The migration of key geometric libraries and subroutines to a correct-by-construction methodology also helps with long-term maintenance of such critical software infrastructure.\r\n\r\nThe project work is organized in four interrelated tasks.  The first subsystem concerns the development of Rocq-verified, staged floating-point predicates in the style of Priest\u2019s big-float arithmetic, following Jonathan Shewchuk\u2019s original work.  In particular, the investigators will exploit SIMD vector hardware available on all commodity CPUs to realize speedups.  The second subsystem concerns the development of a Rocq-embedded relational data structure synthesis DSL, with application to mesh data structures embedded in Rocq.  The investigators anticipate that this component will be more broadly useful to the community of Rocq programmers.  The third task is to reimplement basic forms of Delaunay triangulation in a manner such that they can be swapped out for Triangle seamlessly.  The fourth task is to reimplement basic forms of Delaunay tetrahedralization in 3d.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Gilbert",
+   "pi_last_name": "Bernstein",
+   "pi_mid_init": "L",
+   "pi_sufx_name": "",
+   "pi_full_name": "Gilbert L Bernstein",
+   "pi_email_addr": "gilbo@cs.washington.edu",
+   "nsf_id": "000909223",
+   "pi_start_date": "2026-04-19",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Daniel",
+   "pi_last_name": "Shapero",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Daniel Shapero",
+   "pi_email_addr": "shapero@uw.edu",
+   "nsf_id": "000772586",
+   "pi_start_date": "2026-04-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Washington",
+  "inst_street_address": "4333 BROOKLYN AVE NE",
+  "inst_street_address_2": "",
+  "inst_city_name": "SEATTLE",
+  "inst_state_code": "WA",
+  "inst_state_name": "Washington",
+  "inst_phone_num": "2065434043",
+  "inst_zip_code": "981951016",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "WA07",
+  "org_lgl_bus_name": "UNIVERSITY OF WASHINGTON",
+  "org_prnt_uei_num": "EJ1MZKTX7GR7",
+  "org_uei_num": "HD1WMN6945W6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Washington",
+  "perf_str_addr": "4333 BROOKLYN AVE NE",
+  "perf_city_name": "SEATTLE",
+  "perf_st_code": "WA",
+  "perf_st_name": "Washington",
+  "perf_zip_code": "981951016",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "WA07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "307Y00",
+   "pgm_ele_name": "Correct SciComp Systems (CS2)"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 601001.0
+  }
+ ],
+ "por": null
+}

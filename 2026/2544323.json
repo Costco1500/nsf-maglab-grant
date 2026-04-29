@@ -1,0 +1,118 @@
+{
+ "awd_id": "2544323",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Co-Designing Compilers and Architectures For High-Performance And Scalable Fault-Tolerant Quantum Computing",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032927049",
+ "po_email": "ebehrman@nsf.gov",
+ "po_sign_block_name": "Elizabeth Behrman",
+ "awd_eff_date": "2026-09-15",
+ "awd_exp_date": "2031-08-31",
+ "tot_intn_awd_amt": 790087.0,
+ "awd_amount": 412008.0,
+ "awd_min_amd_letter_date": "2026-03-30",
+ "awd_max_amd_letter_date": "2026-03-30",
+ "awd_abstract_narration": "Quantum computers have the potential to accelerate important applications across critical domains, such as chemistry, physics, cryptanalysis, machine learning, drug discovery. By enabling us to solve these complex problems, quantum computers promise a transformative impact on our society. Today, quantum computers with hundreds to thousands of qubit devices are already available. However, despite remarkable progress in recent years, our ability to enter an era of quantum utility and advantage is severely hindered by the hardware's intrinsic vulnerability to errors. In reality, qubit devices do not retain information forever and quantum operations are inherently imperfect. These factors limit us from running most practical quantum algorithms because computational errors plague program outputs. This project aims to tackle this challenge by building quantum architectures and software methodologies that reduce the impact of errors through fault-tolerant program execution.\r\n\r\nThis project is organized into three thrusts. The first thrust focuses on building automated and optimized program compilation methods. The project will primarily build application-specific instructions, optimize resource overheads of fault-tolerant operations, and develop methods for optimized program execution on large quantum systems. The second thrust focuses on advancing qubit control architectures to tackle inefficiencies in real-time instruction scheduling, error correction, and handling of complex errors. The project will design techniques to handle non-uniform operational latencies at scheduling time, build optimized error correction frameworks to detect errors in real-time with a particular focus on resource-efficient quantum error correction codes, and develop hardware-software co-design techniques to handle non-trivial errors, such as hardware defects, qubit losses. The third thrust focuses on building educational materials and engaging in research and teaching activities to train undergraduate and graduate students so that they contribute to the domestic quantum workforce.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Poulami",
+   "pi_last_name": "Das",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Poulami Das",
+   "pi_email_addr": "poulami.das@utexas.edu",
+   "nsf_id": "000965480",
+   "pi_start_date": "2026-03-30",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Texas at Austin",
+  "inst_street_address": "110 INNER CAMPUS DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "AUSTIN",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "5124716424",
+  "inst_zip_code": "787121139",
+  "inst_country_name": "United States",
+  "cong_dist_code": "25",
+  "st_cong_dist_code": "TX25",
+  "org_lgl_bus_name": "UNIVERSITY OF TEXAS AT AUSTIN",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "V6AFQPN18437"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Texas at Austin",
+  "perf_str_addr": "110 INNER CAMPUS DR",
+  "perf_city_name": "AUSTIN",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "787121139",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "25",
+  "perf_st_cong_dist": "TX25",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "089Y00",
+   "pgm_ele_name": "FET-Fndtns of Emerging Tech"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7928",
+   "pgm_ref_txt": "QUANTUM COMPUTING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 412008.0
+  }
+ ],
+ "por": null
+}

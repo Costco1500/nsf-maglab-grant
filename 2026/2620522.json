@@ -1,0 +1,110 @@
+{
+ "awd_id": "2620522",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Horizons in Descriptive Set Theory",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032924885",
+ "po_email": "tbartosz@nsf.gov",
+ "po_sign_block_name": "Tomek Bartoszynski",
+ "awd_eff_date": "2026-09-01",
+ "awd_exp_date": "2027-08-31",
+ "tot_intn_awd_amt": 30400.0,
+ "awd_amount": 30400.0,
+ "awd_min_amd_letter_date": "2026-04-07",
+ "awd_max_amd_letter_date": "2026-04-07",
+ "awd_abstract_narration": "This award supports participants  of conference \"Horizons in Descriptive Set Theory\" that will take place at Cornell University from October 10-12, 2026.  Descriptive set theory is a branch of mathematics which develops tools for understanding and manipulating infinite sets, particularly in settings where other mathematical structure, such as algebra or geometry, is either not present or minimized.  These methods have nevertheless proved very fruitful in yielding new insight into other areas of mathematics such as algebra, geometry, dynamics, and probability.  The conference will provide opportunities for researchers to network, for fields outside of set theory to learn of new developments in descriptive set theory, and for set theorists to explore new opportunities for applications for their methods, as well to learn techniques from other fields of mathematics. \r\n\r\nDescriptive Set Theory has long been at the forefront of applications of set theory to other fields of mathematics.  This has been especially true of Ergodic Theory, Topological Dynamics, and Combinatorics.  Historically this interaction has been fruitful in both directions, with each field learning techniques from the other and with the applications of descriptive set theory to other fields shaping its own future directions.  The conference Horizons in Descriptive Set Theory will showcase the state of the art in applications of descriptive set theory with an eye for future directions in the field.  It with bring together senior leaders and rising stars working in descriptive set theory and in fields with which it interacts.  The conference will feature 16 invited speakers--7 of which have given invited talks at the International Congress of Mathematicians. The speakers include both people working primarily within Descriptive Set Theory, as well as those working in Ergodic Theory, Topological Dynamics and Combinatorics.  Topics covered include classical ergodic theory, orbit equivalence relations of group actions, the dynamics of automorphism groups of countable structures and other transformation groups, structural Ramsey theory, and constraint satisfaction problems.  Some of these connections are emerging, while others are well studied but remain fertile.  More information about the meeting can be found on the conference website https://math.cornell.edu/horizons-descriptive-set-theory .\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Justin",
+   "pi_last_name": "Moore",
+   "pi_mid_init": "T",
+   "pi_sufx_name": "",
+   "pi_full_name": "Justin T Moore",
+   "pi_email_addr": "justin@math.cornell.edu",
+   "nsf_id": "000274863",
+   "pi_start_date": "2026-04-07",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Slawomir",
+   "pi_last_name": "Solecki",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Slawomir Solecki",
+   "pi_email_addr": "ss3777@cornell.edu",
+   "nsf_id": "000488067",
+   "pi_start_date": "2026-04-07",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Cornell University",
+  "inst_street_address": "341 PINE TREE RD",
+  "inst_street_address_2": "",
+  "inst_city_name": "ITHACA",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "6072555014",
+  "inst_zip_code": "148502820",
+  "inst_country_name": "United States",
+  "cong_dist_code": "19",
+  "st_cong_dist_code": "NY19",
+  "org_lgl_bus_name": "CORNELL UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "G56PUALJ3KT5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Cornell University",
+  "perf_str_addr": "553 Malott Hall",
+  "perf_city_name": "ITHACA",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "148502820",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "19",
+  "perf_st_cong_dist": "NY19",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126800",
+   "pgm_ele_name": "FOUNDATIONS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 30400.0
+  }
+ ],
+ "por": null
+}

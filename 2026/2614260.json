@@ -1,0 +1,101 @@
+{
+ "awd_id": "2614260",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "Collaborative Research: GCR: Engineering, SocioEconomic and Environmental Convergence of Ocean Wave Energy Research for Remote Coastal Communities",
+ "cfda_num": "47.083",
+ "org_code": "01060400",
+ "po_phone": "7032927161",
+ "po_email": "reellis@nsf.gov",
+ "po_sign_block_name": "Rebecca Morss",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2029-08-31",
+ "tot_intn_awd_amt": 323174.0,
+ "awd_amount": 97440.0,
+ "awd_min_amd_letter_date": "2026-04-10",
+ "awd_max_amd_letter_date": "2026-04-10",
+ "awd_abstract_narration": "There are more than 50,000 islands in the world, accounting for 17% of the total land area and inhabited by 10% of the global population. The US accounts for 18,617 islands, where the cost of electricity such as in Alaskan and Pacific islands can be 4-8 times higher than the average in the US. The same is true for remote coastal communities, such as 200 miles of Outer Banks of North Carolina, 120 miles of Florida Keys, and many islands in the Great Lakes. For power utilities, these communities rely on imported fossil fuels or miles of umbilical cables, which are vulnerable to earthquakes, wildfires, hurricanes and storms. While the electricity supply is one of the challenges limiting socio-economic development of remote island and coastal communities, vast energy resources are available from ocean waves along the 95,471 miles of US coastline. The power density of ocean wave energy is over 10 times that of solar power and 5 times as much as wind power. Attempts to harvest this resource date back to 1799, when the first patent was issued. To date, about 250 concepts of wave energy converters (WECs) have been proposed, but none of these have achieved commercial success. There is not even a widely-accepted criterion by which to judge which WEC concept is most favorable. The objective of this project is to drive and achieve research convergence of ocean wave energy conversion for empowering remote coastal communities through transdisciplinary research across engineering, economics, environmental, and sociological dimensions. The team  expects to achieve convergence for powering remote communities within 4-5 years. In the longer term, wave energy can directly benefit a large proportion of the U.S. population without long-distance transmission, since over 53% of the U.S. population is concentrated within 50 miles of the shoreline. The project will provide significant potential to improve the economic development of under-served coastal communities by identifying a practical route to renewable electricity, thereby increasing their resilience to natural disasters, and empowering the local economy. It will also substantially benefit education from K-12 to graduate students in four universities with an emphasis on professional skills development.\r\n\r\nThis project will drive convergence of ocean wave energy research through community-engaged decision making, 3D techno-economic socio-environmental assessment, and transdisciplinary co-design methodology. The goal will be achieved in two phases. Phase I will develop the WEC convergence roadmap, screen and down-select 2-3 lead WEC design concepts. This will be achieved by creating 3D assessment metrics to systematically evaluate technological feasibility, economic viability, and socioenvironmental acceptability in the early foundational concept and design stage.  Phase II will investigate the leading design concepts through transdisciplinary co-design and optimization, and validate the convergence through community engagement and ocean tests. Inspired by the drug discovery process, the project will use a market-pull convergence procedure based on the needs of remote coastal communities to screen various WEC concepts from the beginning. This is in contrast to the prevailing approaches in wave energy research and development. The project includes a multidisciplinary team consisting of experts in engineering, environment, sustainability, social science and an external advisory board with community end users and OEM developers to implement a transdisciplinary, community-engaged approach to this research challenge.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "O/D",
+ "org_dir_long_name": "Office Of The Director",
+ "div_abbr": "OIA",
+ "org_div_long_name": "OIA-Office of Integrative Activities",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Eric",
+   "pi_last_name": "Wade",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Eric Wade",
+   "pi_email_addr": "eawade@ncsu.edu",
+   "nsf_id": "000873407",
+   "pi_start_date": "2026-04-10",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "North Carolina State University",
+  "inst_street_address": "2601 WOLF VILLAGE WAY",
+  "inst_street_address_2": "",
+  "inst_city_name": "RALEIGH",
+  "inst_state_code": "NC",
+  "inst_state_name": "North Carolina",
+  "inst_phone_num": "9195152444",
+  "inst_zip_code": "276950001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "NC02",
+  "org_lgl_bus_name": "NORTH CAROLINA STATE UNIVERSITY",
+  "org_prnt_uei_num": "U3NVH931QJJ3",
+  "org_uei_num": "U3NVH931QJJ3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "North Carolina State University",
+  "perf_str_addr": "2601 WOLF VILLAGE WAY",
+  "perf_city_name": "RALEIGH",
+  "perf_st_code": "NC",
+  "perf_st_name": "North Carolina",
+  "perf_zip_code": "276950001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "NC02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "062Y00",
+   "pgm_ele_name": "GCR-Growing Convergence Resear"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002829DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 97440.0
+  }
+ ],
+ "por": null
+}

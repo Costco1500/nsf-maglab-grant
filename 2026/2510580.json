@@ -1,0 +1,122 @@
+{
+ "awd_id": "2510580",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "MRI: Track #1: Development of a System for Ultra-Low Temperature Spectroscopy of Quantum Emitters in Solids and 2-Dimensional Materials",
+ "cfda_num": "47.041, 47.083",
+ "org_code": "07010000",
+ "po_phone": "7032922967",
+ "po_email": "sekim@nsf.gov",
+ "po_sign_block_name": "Margaret Kim",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 1393726.0,
+ "awd_amount": 1393726.0,
+ "awd_min_amd_letter_date": "2026-02-26",
+ "awd_max_amd_letter_date": "2026-02-26",
+ "awd_abstract_narration": "Non-technical description:\r\nQuantum science and engineering research has made tremendous progress over the past two decades, moving from simple demonstrations of single quantum bits in various platforms to proof-of-concept demonstrations of quantum technologies, including quantum computers. These technologies are also of great national importance because of their promise to provide secure communication (quantum networks), better sensors for medicine and navigation (quantum sensors), and hardware much more powerful than today\u2019s supercomputers for certain tasks (quantum computers and simulators). However, the discovery and development of suitable materials for such technologies has been one of the main bottlenecks in their scaling. We propose to develop an experimental setup for the study of new quantum materials. This will be a unique and interdisciplinary scientific tool that brings together multiple experimental techniques (cryogenics, optics, electronics) across science and engineering disciplines to achieve groundbreaking advances in quantum science and technology. This system will be used as a regional hub for quantum spectroscopy, and will provide training and mentorship for several generations of Ph.D. students, postdocs and undergraduates spanning multiple departments and institutions: Stanford Electrical Engineering, Materials Science, Applied Physics, and SLAC, as well San Jose State University and Santa Clara University.\r\n\r\nTechnical description:\r\nWe propose to develop a state-of-the-art experimental setup for the study of quantum materials including novel color center spin qubits and electro-optic materials, and the application of these material platforms toward scalable quantum technologies. The core of the instrument will be a state-of-the-art dilution refrigerator capable of achieving milli-kelvin base temperatures and with 3D vector magnetic fields of up to 1 Tesla. It will have a custom-made confocal microscope, coupled to tunable lasers and a high-resolution spectrometer, allowing for the study of quantum emitters over a broad range of frequencies. Advanced control electronics will enable sophisticated protocols, such as real-time feedforward and data-driven feedback, for exploring multi-qubit experiments with applications in quantum sensing, networking, and information processing. The unique proposed setup will ultimately enable the rapid discovery and comprehensive study of color center qubits and cryogenic electro-optic materials, which are essential building blocks for transducers and quantum interconnects, as well as the study of microwave and optical cavity QED systems. More broadly, this one-of-a-kind instrument will be set up as a shared facility, whose impact will extend beyond Stanford. The proximity to Silicon Valley will open the door for partnerships with industry, accelerating scaling, system integration, and real-world deployment. In addition, publications of the design of our instrument and detailed experimental protocols will accelerate the development of similar platforms in academic and national lab settings.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Jelena",
+   "pi_last_name": "Vuckovic",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jelena Vuckovic",
+   "pi_email_addr": "jela@stanford.edu",
+   "nsf_id": "000488758",
+   "pi_start_date": "2026-02-26",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Joonhee",
+   "pi_last_name": "Choi",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Joonhee Choi",
+   "pi_email_addr": "joonhee.choi@stanford.edu",
+   "nsf_id": "000941781",
+   "pi_start_date": "2026-02-26",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Stanford University",
+  "inst_street_address": "450 JANE STANFORD WAY",
+  "inst_street_address_2": "",
+  "inst_city_name": "STANFORD",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "6507232300",
+  "inst_zip_code": "943052004",
+  "inst_country_name": "United States",
+  "cong_dist_code": "16",
+  "st_cong_dist_code": "CA16",
+  "org_lgl_bus_name": "THE LELAND STANFORD JUNIOR UNIVERSITY",
+  "org_prnt_uei_num": "EHZJU5ZHP968",
+  "org_uei_num": "HJD6G4D6TJY5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Stanford University",
+  "perf_str_addr": "450 JANE STANFORD WAY",
+  "perf_city_name": "STANFORD",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "943052004",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "16",
+  "perf_st_cong_dist": "CA16",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "118900",
+   "pgm_ele_name": "Major Research Instrumentation"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "053Z",
+   "pgm_ref_txt": "Quantum Leap Materials"
+  },
+  {
+   "pgm_ref_code": "057Z",
+   "pgm_ref_txt": "(QL) Quantum Leap"
+  },
+  {
+   "pgm_ref_code": "1189",
+   "pgm_ref_txt": "MAJOR RESEARCH INSTRUMENTATION"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 1393726.0
+  }
+ ],
+ "por": null
+}

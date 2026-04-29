@@ -1,0 +1,98 @@
+{
+ "awd_id": "2516843",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Linking phenotypes and genomes to environmental maladaptation in two contrasting oak species",
+ "cfda_num": "47.074",
+ "org_code": "08090000",
+ "po_phone": "7032924740",
+ "po_email": "dkabbot@nsf.gov",
+ "po_sign_block_name": "Patrick Abbot",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2030-01-31",
+ "tot_intn_awd_amt": 367034.0,
+ "awd_amount": 367034.0,
+ "awd_min_amd_letter_date": "2026-01-29",
+ "awd_max_amd_letter_date": "2026-01-29",
+ "awd_abstract_narration": "Oaks dominate many ecosystems of California and the United States, making them crucial to biodiversity and economically valuable for timber products, such as lumber and furniture wood. Recent research has demonstrated that oaks are maladapted to current environmental conditions, being better adapted to cooler environments present 20,000 years ago. This unexpected maladaptation results in tree mortality, reduced growth, and increased susceptibility to pathogens. The project investigates the understudied concept of oak maladaptation by linking physiological traits, tree performance and fitness, and genomics. This project will investigate two widespread, ecologically important California tree oak species--Quercus lobata (valley oak) and Q. agrifolia (coast live oak)--which often grow together, but have different physiological responses to temperature and drought. Project goals are to understand how physiological traits determine tree growth, survival, and reproduction, whether these traits are genetically based, and how the underlying genetic gradients across the landscape can be used to predict which tree populations are most vulnerable and which are most resilient. Findings will both inform management strategies for oak restoration and conservation in areas where oaks have been removed by harvest or wildfire and also provide a case study for other forest tree species. The research will enhance the STEM workforce by educating students and postdoctoral scientists in cutting edge concepts and tools in integrative biology, ecology, evolution, and forestry.\r\n\r\nThis project is an integrative study of the mechanistic and fitness response of trees to their environments using the understudied but ubiquitous phenomenon of maladaptation. Trees are particularly vulnerable to maladaptation due to their long generation time and long life span that can result in individuals being out of sync with current environments. Through these two contrasting California oaks, the project will first identify the physiological traits associated with response to high temperatures and drought through greenhouse and field experiments. Second, the studies will see whether traits contribute to the survival and growth across a tree\u2019s life history of seedlings, saplings, and young adult trees, and determine how much key traits are genetically based. Third, a landscape genomic study will be conducted to identify geographic regions of maladaptation for each species based on genomic markers, and test whether these areas are the same as predicted to show maladaptation using empirical findings from physiological and fitness studies. This information can be used to identify seed sources for restoration and management of oak projects. This research will address the knowledge gap between selective processes and mechanisms affecting adaptation versus maladaptation. It will also demonstrate the innovative use of landscape genomics tools to detect maladaptation across a species range. By linking phenotypic mechanistic findings and relative fitness of trees with genomic information, this project will demonstrate how functional genomics can inform tree conservation.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "IOS",
+ "org_div_long_name": "Division Of Integrative Organismal Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Victoria",
+   "pi_last_name": "Sork",
+   "pi_mid_init": "L",
+   "pi_sufx_name": "",
+   "pi_full_name": "Victoria L Sork",
+   "pi_email_addr": "vlsork@ucla.edu",
+   "nsf_id": "000458868",
+   "pi_start_date": "2026-01-29",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Los Angeles",
+  "inst_street_address": "10889 WILSHIRE BLVD STE 700",
+  "inst_street_address_2": "",
+  "inst_city_name": "LOS ANGELES",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "3107940102",
+  "inst_zip_code": "900244200",
+  "inst_country_name": "United States",
+  "cong_dist_code": "36",
+  "st_cong_dist_code": "CA36",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA, LOS ANGELES",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "RN64EPNH8JC6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California-Los Angeles",
+  "perf_str_addr": "308 La Kretz Botany Building",
+  "perf_city_name": "Los Angeles",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "900244200",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "36",
+  "perf_st_cong_dist": "CA36",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "727500",
+   "pgm_ele_name": "Cross-BIO Activities"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 367034.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,110 @@
+{
+ "awd_id": "2612124",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Travel Grant for the 30th Annual International Conference on Research in Computational Molecular Biology (RECOMB 2026)",
+ "cfda_num": "47.070",
+ "org_code": "05010000",
+ "po_phone": "7032924748",
+ "po_email": "sgage@nsf.gov",
+ "po_sign_block_name": "Stephanie Gage",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2027-03-31",
+ "tot_intn_awd_amt": 20000.0,
+ "awd_amount": 20000.0,
+ "awd_min_amd_letter_date": "2026-04-14",
+ "awd_max_amd_letter_date": "2026-04-14",
+ "awd_abstract_narration": "The field of computational biology is essential for advancing national health, prosperity, and welfare by driving innovation in medicine, agriculture, and biotechnology. This project supports U.S.-based student participation in the 30th Annual International Conference on Research in Computational Molecular Biology (RECOMB 2026). By providing travel fellowships to graduate and undergraduate students, the award ensures that the next generation of scientists can engage with global experts and cutting-edge research. This initiative seeks to immerse students in cutting-edge work, strengthen their research skills, and expand their professional networks, thereby amplifying the impact of their future contributions to science and society.\r\n\r\nThe goal of this award is to facilitate the professional development of ten students specializing in computational biology through travel support to RECOMB 2026 in Thessaloniki, Greece. The conference scope encompasses the intersection of mathematical, statistical, and biological sciences, featuring peer-reviewed presentations on theoretical advances in molecular biology. Selection for the fellowships is based on a merit-based process that prioritizes student authors of accepted research papers and posters, ensuring high-quality scientific exchange. Participating students will engage in keynote sessions and research presentations, allowing for the dissemination of new computational methods across institutions. The project aims to accelerate the research trajectories of the recipients by providing direct exposure to the latest algorithmic developments and fostering professional networks with established investigators in the field.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Gurkan",
+   "pi_last_name": "Bebek",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Gurkan Bebek",
+   "pi_email_addr": "gurkan.bebek@case.edu",
+   "nsf_id": "000497354",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Case Western Reserve University",
+  "inst_street_address": "10900 EUCLID AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "CLEVELAND",
+  "inst_state_code": "OH",
+  "inst_state_name": "Ohio",
+  "inst_phone_num": "2163684510",
+  "inst_zip_code": "44106",
+  "inst_country_name": "United States",
+  "cong_dist_code": "11",
+  "st_cong_dist_code": "OH11",
+  "org_lgl_bus_name": "CASE WESTERN RESERVE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "HJMKEF7EJW69"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Case Western Reserve University",
+  "perf_str_addr": "10900 EUCLID AVE",
+  "perf_city_name": "CLEVELAND",
+  "perf_st_code": "OH",
+  "perf_st_name": "Ohio",
+  "perf_zip_code": "44106",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "11",
+  "perf_st_cong_dist": "OH11",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "089Y00",
+   "pgm_ele_name": "FET-Fndtns of Emerging Tech"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  },
+  {
+   "pgm_ref_code": "7931",
+   "pgm_ref_txt": "COMPUTATIONAL BIOLOGY"
+  },
+  {
+   "pgm_ref_code": "8038",
+   "pgm_ref_txt": "Biotechnology"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 20000.0
+  }
+ ],
+ "por": null
+}

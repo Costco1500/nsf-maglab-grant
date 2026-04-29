@@ -1,0 +1,110 @@
+{
+ "awd_id": "2618181",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "Collaborative Research: Studies of light-responsive novel metal and lanthanide-based nanocomposites: X-ray radiation enhancing and radioluminescence properties",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032924771",
+ "po_email": "bschwenz@nsf.gov",
+ "po_sign_block_name": "Birgit Schwenzer",
+ "awd_eff_date": "2025-12-01",
+ "awd_exp_date": "2027-03-31",
+ "tot_intn_awd_amt": 300000.0,
+ "awd_amount": 80603.0,
+ "awd_min_amd_letter_date": "2026-03-06",
+ "awd_max_amd_letter_date": "2026-03-06",
+ "awd_abstract_narration": "Non-Technical Summary\r\n\r\nMaterials at the nanoscale have evidenced a wide and remarkable set of properties that make them suitable for many applications.  The behavior of nanomaterials under various external stimuli, such as temperature, mechanical forces, pH, etc., has been widely investigated.  However, the interaction of nanomaterials with ionizing radiation, such as X-rays, remains largely unexplored.  Investigating potential phenomena and understanding the interaction mechanisms of ionizing radiation with matter at the nanoscale is an unknown question in materials chemistry and will generate valuable information to allow the use of such structures in nuclear science and technology for applications in medicine, power transducers, energy storage, radiation sensors, and actuators.  This collaborative research proposal will investigate a novel class of multicomponent nanomaterials responsive to both low and high energy X-rays.  This research will have a tremendous educational impact on the Mechanical and Nuclear Engineering program at Virginia Commonwealth University (VCU).  The new knowledge in materials and radiation chemistry, advanced nanomaterials synthesis, and manufacturing will be disseminated in the undergraduate and graduate courses.  The research proposed here will also be a significant boon for the nuclear science at James Madison University (JMU) and will include undergraduates in the interdisciplinary-research projects.  The diverse experience the students will gain while working on this interdisciplinary project will create a multitude of opportunities for those seeking careers in nuclear engineering, applied photon science, nanoscience, accelerator physics, or medical physics, as well as for those directly entering the workforce in nuclear industry or government.\r\n\r\nTechnical Summary\r\n\r\nThis research project will advance both the fundamental understanding of the underlying mechanism of radiation dose enhancement and the radioluminescence response upon the nanocomposites interacting with high-energy photons.  The work will build upon the theory of radiation interaction with matter and expand on the surface and interfacial effects in aqueous media that lead to the radiation enhancement phenomenon. This project focuses on three key areas: 1) Expand on the controlled synthesis of multicomponent nanomaterials to explore their mechanisms of interaction with ionizing radiation; 2) Investigate their radioluminescence and radiation enhancing properties; 3) Implement computational models based on Monte Carlo simulations to assess the contribution of the physical enhancement to the radiosensitization properties of the nanomaterials based on their chemical compositions and morphologies.  The experimental work will involve chemical, electrochemical, and spectroscopic techniques to quantify reactive species involved in the radiation enhancement and the materials' optical properties.  Computational work will be carried out using GEANT4 particle transport code to model the interaction of the X-rays with the studied nanostructures.  Ultimately, this research will establish correlations between the material structure and properties in the solid-state, specifically considering the effects of the X-ray parameters such as the energy spectrum of the X-ray beam and the rate at which the energy is delivered to the system have on the behavior of the materials systems.  Overall, the proposed experimental and computational tools will lead to an understanding of the structure-property relationships of the nanomaterials and will advance the synthesis, evaluation, and simulation of radiation enhancing and radioluminescent nanomaterials to enable their implementation in various fields. Overall, both the undergraduate and graduate students involved in this work will have the opportunity to get hands-on experience in an accelerator-based environment at the JMU's Madison Accelerator Laboratory while participating in cutting-edge interdisciplinary research both at VCU and JMU.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Jessika",
+   "pi_last_name": "Rojas",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jessika Rojas",
+   "pi_email_addr": "jvrojas@ksu.edu",
+   "nsf_id": "000693466",
+   "pi_start_date": "2026-03-06",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Kansas State University",
+  "inst_street_address": "1601 VATTIER STREET",
+  "inst_street_address_2": "103 FAIRCHILD HALL",
+  "inst_city_name": "MANHATTAN",
+  "inst_state_code": "KS",
+  "inst_state_name": "Kansas",
+  "inst_phone_num": "7855326804",
+  "inst_zip_code": "66506",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "KS01",
+  "org_lgl_bus_name": "KANSAS STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "CFMMM5JM7HJ9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Kansas State University",
+  "perf_str_addr": "1601 VATTIER STREET",
+  "perf_city_name": "MANHATTAN",
+  "perf_st_code": "KS",
+  "perf_st_name": "Kansas",
+  "perf_zip_code": "66506",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "KS01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "176200",
+   "pgm_ele_name": "SOLID STATE & MATERIALS CHEMIS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "089Z",
+   "pgm_ref_txt": "Materials Under Extreme Conditions"
+  },
+  {
+   "pgm_ref_code": "7234",
+   "pgm_ref_txt": "SENSORS NON-SOLICITATION RESEA"
+  },
+  {
+   "pgm_ref_code": "8396",
+   "pgm_ref_txt": "Clean Energy Technology"
+  },
+  {
+   "pgm_ref_code": "8608",
+   "pgm_ref_txt": "Nuclear Energy"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 80603.0
+  }
+ ],
+ "por": null
+}

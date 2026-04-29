@@ -1,0 +1,106 @@
+{
+ "awd_id": "2541976",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Dexterous Aerial Manipulation in the Wild via Physics-infused Intelligence",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7032922211",
+ "po_email": "sqidwai@nsf.gov",
+ "po_sign_block_name": "Siddiq Qidwai",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 617816.0,
+ "awd_amount": 617816.0,
+ "awd_min_amd_letter_date": "2026-04-20",
+ "awd_max_amd_letter_date": "2026-04-20",
+ "awd_abstract_narration": "This Faculty Early Career Development Program (CAREER) award will support research to advance dexterous manipulation by aerial robots in real-world environments to perform tasks, such as close-contact inspection of an inaccessible structure, toggling a switch at an elevated location, or mounting a sensor on a tall radio tower. Existing aerial manipulators can perform inspection, grasping, and assembly at height; however, these systems have been primarily explored in controlled lab settings and rarely operated in the open, especially for tasks that require delicate contact or high precision. Achieving high precision is challenging due to robot floatation in air, where the supporting base and manipulator arm dynamics are coupled and significantly influenced by wind disturbances, degraded perception or awareness, and strict limits on payload and applied forces. This research aims to develop new methods to enable precise aerial manipulation under these adverse circumstances while maintaining safety. The outcome will unlock applications that are currently impractical or unsafe, including infrastructure contact inspection and maintenance, precision agriculture, and scientific exploration in remote or hazardous environment. This project will also integrate education and outreach with research to train a future robotics workforce through immersive research-integrated learning modules, capstone projects on enhanced autonomy, and STEM outreach to inspire K-12 students.\r\n\r\nThis research will advance real-world dexterous aerial manipulation by developing a physics-infused intelligence framework that tightly integrates physical modeling, perception, planning, and control. The framework will enable aerial manipulators to achieve stable contact inspection under coupled contact\u2013aerodynamic disturbances, precise manipulation despite sensing and state-estimation errors, and safe load-bearing manipulation that requires application of force and torque. The project has three research thrusts: (1) Developing a complex dynamics model that captures the strong contact\u2013aerodynamic interactions through a unified representation to enable stable contact with desired force and motion during inspection; (2) Co-optimizing perception and control in an end-to-end differentiable framework with infused physics while accounting for sensing and estimation errors to improve precision; (3) Incorporating wrench space awareness into trajectory planning and control to ensure safe, accurate force application. These advances will be validated on real-world tasks with increasing complexity, including contact inspection, toggling a switch on a tall tower, and mounting sensors at height.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Junyi",
+   "pi_last_name": "Geng",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Junyi Geng",
+   "pi_email_addr": "jxg1052@psu.edu",
+   "nsf_id": "000906346",
+   "pi_start_date": "2026-04-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Pennsylvania State Univ University Park",
+  "inst_street_address": "201 OLD MAIN",
+  "inst_street_address_2": "",
+  "inst_city_name": "UNIVERSITY PARK",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "8148651372",
+  "inst_zip_code": "16802",
+  "inst_country_name": "United States",
+  "cong_dist_code": "15",
+  "st_cong_dist_code": "PA15",
+  "org_lgl_bus_name": "THE PENNSYLVANIA STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NPM2J7MSCF61"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Pennsylvania State Univ University Park",
+  "perf_str_addr": "201 OLD MAIN",
+  "perf_city_name": "UNIVERSITY PARK",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "168021503",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "15",
+  "perf_st_cong_dist": "PA15",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "144Y00",
+   "pgm_ele_name": "FRR-Foundationl Rsrch Robotics"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "6840",
+   "pgm_ref_txt": "ROBOTICS"
+  },
+  {
+   "pgm_ref_code": "9102",
+   "pgm_ref_txt": "WOMEN, MINORITY, DISABLED, NEC"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 617816.0
+  }
+ ],
+ "por": null
+}

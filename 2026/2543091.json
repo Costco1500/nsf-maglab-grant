@@ -1,0 +1,118 @@
+{
+ "awd_id": "2543091",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Frontiers of Low-Depth Quantum Advantage",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032927049",
+ "po_email": "ebehrman@nsf.gov",
+ "po_sign_block_name": "Elizabeth Behrman",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 810872.0,
+ "awd_amount": 468145.0,
+ "awd_min_amd_letter_date": "2026-03-31",
+ "awd_max_amd_letter_date": "2026-03-31",
+ "awd_abstract_narration": "Quantum computing is a promising new paradigm for computation that could radically change our understanding of scientific phenomena in fields from medicine to chemistry. An implicit assumption in this claim is that quantum computers are more powerful than the (classical) computers that we have today. Somewhat surprisingly, however, mathematically proving the superiority of quantum computers is a longstanding and challenging question. The quest to prove this \"quantum advantage\" is not only important from a scientific perspective, but also from an economic one, since building and maintaining quantum computers is both difficult and expensive. This project lays out an ambitious program to methodically strengthen the theoretical foundations of quantum advantage. Namely, the project will develop new techniques to give irrefutable mathematical evidence that there are certain tasks that admit highly parallel quantum algorithms that cannot be parallelized with classical computers. In addition, the project describes a variety of educational initiatives that expand access to quantum computing both at the university level and for researchers outside of academia seeking to understand the theoretical underpinnings of this research program.\r\n\r\nThe project addresses the following theoretical challenges: First, barriers in complexity theory have traditionally prevented claims of unconditional quantum advantage against arbitrary polynomial-time classical computation. Those barriers have not yet been reached in the low-depth setting, but to make progress, new lower bound techniques for models of low-depth classical circuits are required. Second, noise has always been a preeminent concern when scaling quantum experiments, preventing asymptotic quantum advantage in popular experiments such as random circuit sampling. In contrast, random constant-depth quantum circuits may still enjoy an asymptotic quantum advantage against constant-depth classical circuits in the presence of noise. This necessitates a more thorough understanding of the robustness of entanglement at these low depths. Finally, proofs of quantum advantage are often predicated on the structure of the underlying circuit topology. This project will develop concrete characterizations of the topologies that are amenable to these techniques.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Daniel",
+   "pi_last_name": "Grier",
+   "pi_mid_init": "T",
+   "pi_sufx_name": "",
+   "pi_full_name": "Daniel T Grier",
+   "pi_email_addr": "dgrier@ucsd.edu",
+   "nsf_id": "0000A4MPF",
+   "pi_start_date": "2026-03-31",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-San Diego",
+  "inst_street_address": "9500 GILMAN DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "LA JOLLA",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "8585344896",
+  "inst_zip_code": "920930021",
+  "inst_country_name": "United States",
+  "cong_dist_code": "50",
+  "st_cong_dist_code": "CA50",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA, SAN DIEGO",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "UYTTZT6G9DT1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California-San Diego",
+  "perf_str_addr": "9500 GILMAN DR",
+  "perf_city_name": "LA JOLLA",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "920930021",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "50",
+  "perf_st_cong_dist": "CA50",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "089Y00",
+   "pgm_ele_name": "FET-Fndtns of Emerging Tech"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7928",
+   "pgm_ref_txt": "QUANTUM COMPUTING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 468145.0
+  }
+ ],
+ "por": null
+}

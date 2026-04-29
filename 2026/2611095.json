@@ -1,0 +1,98 @@
+{
+ "awd_id": "2611095",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CS4NorthCal: Scaling an Evidence-based Model for Teacher Preparation and Support to Provide Equitable and Inclusive CS Education in California High Schools",
+ "cfda_num": "47.070",
+ "org_code": "05010000",
+ "po_phone": "7032925336",
+ "po_email": "ddasilva@nsf.gov",
+ "po_sign_block_name": "Dilma Da Silva",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2026-09-30",
+ "tot_intn_awd_amt": 1994917.0,
+ "awd_amount": 1141464.0,
+ "awd_min_amd_letter_date": "2025-12-31",
+ "awd_max_amd_letter_date": "2026-01-13",
+ "awd_abstract_narration": "The goal of CS4NorthCal is to scale up an effective, evidence-based model for preparation, PD, and ongoing support of high school CS teachers. CS4NorthCal will prepare and support high school teachers committed to CS education excellence throughout Northern California.  This project will increase rigorous and engaging CS course offerings to all high school students. The retention of students in high school CS courses will increase, and these students will gain in-demand skills that allow them to enter the CS workforce. The strategies identified and tested in this project for improving teacher preparation and support will be of broad interest, as school districts throughout the country are facing, or will face, the same problems, as they ramp up their own CS offerings. Over the course of this project, the RPP will serve 200 teachers and support 25,000+ high school students.\r\n\r\nSan Francisco State University, WestEd, and 20+ school districts will collaborate and launch CS4NorthCal to address the critical national need to broaden the availability of high-quality computer science (CS) education to all American students by creating a scalable and effective model for teacher preparation. The project has three main activities: (1) scaling a certification program for CS teacher preparation and professional development to increase the number of authorized high school CS teachers; (2) expanding Professional Learning Communities (PLCs) for newly certified high school CS teachers to provide continuous professional learning on CS curricula and effective pedagogical strategies; and (3) establishing and scaling a high school CS teacher mentorship program to offer ongoing, rigorous support to newly certified teachers to improve their retention and skills. The RPP has jointly developed research questions to investigate how best to design certification courses, PLCs, and teacher mentorship programs to prepare teachers of varying disciplinary and geographic backgrounds to teach high school CS:  Research questions include: (1) How can online certification courses be designed to effectively prepare teachers with CS content knowledge and skills? (2) How can certification courses and ongoing support be designed to address the needs and readiness levels of teachers with different disciplinary backgrounds? (3) How do teachers engage in ongoing support (e.g., PLCs, mentoring) focused on the continuing development of their content knowledge and teaching skills, particularly in emerging areas such as artificial intelligence for workforce readiness?  By focusing on building teacher capacity in high schools, this project creates new learning opportunities for all students, enabling them to pursue higher education and careers in high-demand STEM and AI-integrated fields.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Hao",
+   "pi_last_name": "Yue",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Hao Yue",
+   "pi_email_addr": "hyue11@ucsc.edu",
+   "nsf_id": "000729093",
+   "pi_start_date": "2025-12-31",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Santa Cruz",
+  "inst_street_address": "1156 HIGH ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "SANTA CRUZ",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "8314595278",
+  "inst_zip_code": "950641077",
+  "inst_country_name": "United States",
+  "cong_dist_code": "19",
+  "st_cong_dist_code": "CA19",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA SANTA CRUZ",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "VXUFPE4MCZH5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "",
+  "perf_str_addr": "",
+  "perf_city_name": "",
+  "perf_st_code": "",
+  "perf_st_name": "RI REQUIRED",
+  "perf_zip_code": "",
+  "perf_ctry_code": "",
+  "perf_cong_dist": "",
+  "perf_st_cong_dist": "",
+  "perf_ctry_name": "RI REQUIRED",
+  "perf_ctry_flag": "0"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "134Y00",
+   "pgm_ele_name": "CSforAll-Computer Sci for All"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "023Z",
+   "pgm_ref_txt": "Computer Science for All (CS for All)"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002223DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2022,
+   "fund_oblg_amt": 1141464.0
+  }
+ ],
+ "por": null
+}

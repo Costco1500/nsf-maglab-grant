@@ -1,0 +1,114 @@
+{
+ "awd_id": "2611680",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Heterogeneous Elastic Computing over the Cloud - from Theory to Practice",
+ "cfda_num": "47.070",
+ "org_code": "05010000",
+ "po_phone": "7032922981",
+ "po_email": "pregalia@nsf.gov",
+ "po_sign_block_name": "Phillip Regalia",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-01-31",
+ "tot_intn_awd_amt": 518609.0,
+ "awd_amount": 237218.0,
+ "awd_min_amd_letter_date": "2026-01-14",
+ "awd_max_amd_letter_date": "2026-01-14",
+ "awd_abstract_narration": "Modern cloud-services rely on virtual machines due to their high efficiency and flexibility. Alongside regular services, current new offerings from cloud-service providers allow exploiting under-utilized virtual machines at a fraction of the original cost. Such computing resources, however, are highly heterogeneous and elastic. Heterogeneity means that virtual machines can have different computational speeds and storage constraints. Elasticity means that these virtual machines can be preempted under short notice (on the order of minutes) if a high-priority job appears; on the other hand, new virtual machines may be available over time to compensate for any shortage of computing resources. Such behavior can result in computational failure or significantly increase computing time. In response to the challenges of both heterogeneity and elasticity in cloud systems, this project will formulate new heterogeneous elastic computing frameworks, aiming for optimal and implementable solutions. The results of this project can lead to sizable economic benefits. The project's educational activities are designed to integrate research into teaching, and include mentoring both graduate and undergraduate students, alongside outreach programs to undergraduate and K-12 students with the goal of fostering interest in transformational computing technologies. Another highlight of this project is the newly developed YouTube channel by the investigator.\r\n\r\nMotivated by practical measurements and constraints, this project formulates new heterogeneous elastic computing frameworks with both coded and uncoded storage placements. Then, it develops novel methodologies using combinatorial and information-theoretic tools to establish fundamental tradeoffs for such systems. Using these theoretical tools, the project designs low-complexity algorithms for real applications and evaluates them on Amazon Elastic Compute Cloud (Amazon EC2) in order to show significant gains of the proposed approaches compared to the state-of-the-art solutions. The project is structured around research topics: (1) heterogeneous coded storage elastic computing; (2) heterogeneous uncoded storage elastic computing; (3) secure uncoded storage elastic computing from user\u2019s perspective and (4) heterogeneous elastic computing: convert theory to practice.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Mingyue",
+   "pi_last_name": "Ji",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Mingyue Ji",
+   "pi_email_addr": "mingyueji@ufl.edu",
+   "nsf_id": "000727489",
+   "pi_start_date": "2026-01-14",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Florida",
+  "inst_street_address": "1523 UNION RD RM 207",
+  "inst_street_address_2": "",
+  "inst_city_name": "GAINESVILLE",
+  "inst_state_code": "FL",
+  "inst_state_name": "Florida",
+  "inst_phone_num": "3523923516",
+  "inst_zip_code": "326111941",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "FL03",
+  "org_lgl_bus_name": "UNIVERSITY OF FLORIDA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NNFQH1JAPEP3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Florida",
+  "perf_str_addr": "1523 UNION RD RM 207",
+  "perf_city_name": "GAINESVILLE",
+  "perf_st_code": "FL",
+  "perf_st_name": "Florida",
+  "perf_zip_code": "326111941",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "FL03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "779700",
+   "pgm_ele_name": "Comm & Information Foundations"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7937",
+   "pgm_ref_txt": "NETWORK CODING AND INFO THEORY"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002526DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 131703.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2025,
+   "fund_oblg_amt": 105515.0
+  }
+ ],
+ "por": null
+}

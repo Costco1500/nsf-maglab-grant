@@ -1,0 +1,102 @@
+{
+ "awd_id": "2531747",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "EPSCoR Research Fellows: NSF: Elucidating Li Ion Diffusion Through Solid-Electrolyte Interphases Using Enhanced Sampling Accelerated Machine Learning Molecular Dynamics Simulations",
+ "cfda_num": "47.083",
+ "org_code": "01060100",
+ "po_phone": "7032927916",
+ "po_email": "bjmccall@nsf.gov",
+ "po_sign_block_name": "Benjamin J. McCall",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2028-04-30",
+ "tot_intn_awd_amt": 291425.0,
+ "awd_amount": 291425.0,
+ "awd_min_amd_letter_date": "2026-04-10",
+ "awd_max_amd_letter_date": "2026-04-10",
+ "awd_abstract_narration": "This Research Infrastructure Improvement (RII) EPSCoR Research Fellows project provides a fellowship to an Assistant Professor and training for a graduate student at the University of Alabama. This work is conducted in collaboration with Dr. Christopher Mundy at the Pacific Northwest National Laboratory. Through the fellowship, the PI will aim to better understand how charged particles move inside batteries. This movement, known as ion diffusion, is one of the main factors that limits how quickly batteries can charge. By using advanced computer simulations powered by artificial intelligence, the research will explore what happens to ions at the atomic level as they pass through different parts of battery materials. By uncovering these details, the research could lead to improvements in how batteries are made, allowing them to charge faster and last longer. In addition to advancing battery technology, the project will help train the next generation of scientists in a field that's critical to the nation's energy future.\r\n\r\nThe scientific goal of the project is to understand the mechanism of ion diffusion through the cathode- (solid) electrolyte interfaces of batteries. The project will elucidate the effect of crystalline and amorphous layers at the interfaces on the diffusion of ions with/without presence of carbonates that can form during battery manufacturing. The project will leverage machine learning interatomic potentials that can accelerate first principles-based molecular dynamics simulations. The project will transfer knowledge about enhanced sampling molecular dynamics simulations, provide training opportunities to a graduate student, and allow collaborations for the PI in the field of atomistic simulations and battery materials research at Pacific Northwest National Laboratory. Alabama is currently experiencing a rapid growth in its battery industry. The new skills acquired will enable the PI to undertake future research projects at his home institution that are relevant to Alabama's economic development. This project is supported by the EPSCoR Research Infrastructure Improvement Program: EPSCoR Research Fellows, which supports early- and mid-career investigators in eligible jurisdictions to develop collaborations at the nation\u2019s private, government or academic research institutions.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "O/D",
+ "org_dir_long_name": "Office Of The Director",
+ "div_abbr": "OIA",
+ "org_div_long_name": "OIA-Office of Integrative Activities",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Tibor",
+   "pi_last_name": "Szilvasi",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Tibor Szilvasi",
+   "pi_email_addr": "tszilvasi@ua.edu",
+   "nsf_id": "000842441",
+   "pi_start_date": "2026-04-10",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Alabama Tuscaloosa",
+  "inst_street_address": "801 UNIVERSITY BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "TUSCALOOSA",
+  "inst_state_code": "AL",
+  "inst_state_name": "Alabama",
+  "inst_phone_num": "2053485152",
+  "inst_zip_code": "35401",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "AL07",
+  "org_lgl_bus_name": "UNIVERSITY OF ALABAMA",
+  "org_prnt_uei_num": "GRXEUMHZY2C3",
+  "org_uei_num": "RCNJEHZ83EV6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Pacific Northwest National Laboratory",
+  "perf_str_addr": "902 Battelle Boulevard",
+  "perf_city_name": "Richland",
+  "perf_st_code": "WA",
+  "perf_st_name": "Washington",
+  "perf_zip_code": "993541793",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "WA04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "196Y00",
+   "pgm_ele_name": "EPSCoR RII: EPSCoR Research Fe"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 291425.0
+  }
+ ],
+ "por": null
+}

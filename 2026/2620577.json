@@ -1,0 +1,114 @@
+{
+ "awd_id": "2620577",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: 2026 Centromere Biology Gordon Research Seminar",
+ "cfda_num": "47.074",
+ "org_code": "08070000",
+ "po_phone": "7032927323",
+ "po_email": "mhingora@nsf.gov",
+ "po_sign_block_name": "Manju Hingorani",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2027-04-30",
+ "tot_intn_awd_amt": 5000.0,
+ "awd_amount": 5000.0,
+ "awd_min_amd_letter_date": "2026-04-08",
+ "awd_max_amd_letter_date": "2026-04-08",
+ "awd_abstract_narration": "The sixth Gordon Research Conference (GRC) and Seminar (GRS) on Centromere Biology will be held in Waterville Valley, New Hampshire, July 26\u201331, 2026. This meeting will bring together researchers at all career stages, from graduate students to senior faculty, representing disciplines across genetics, epigenetics, genomics, biochemistry, biophysics, and cell biology, to advance understanding of centromere function and its essential role in chromosome segregation. Sessions will focus on the genetic, epigenetic, and structural mechanisms that specify and regulate centromere identity, with particular emphasis on how recent breakthroughs in long-read sequencing technologies, AI-driven computational tools, and advanced bioinformatics approaches have transformed the ability to resolve and interrogate these highly repetitive genomic regions, and deepen understanding of their functions. The engagement of senior scientists with junior researchers through talks, poster sessions, and dedicated mentorship activities remains a central priority of both the conference and seminar.\r\n\r\nThe science presented at the Centromere Biology GRC and GRS will cover a wide range of topics, including the genomic and epigenetic basis of centromere specification, kinetochore assembly and chromosome segregation machinery, pericentromeric chromatin structure, pericentric heterochromatin and sister chromatid cohesion, centromere evolution across eukaryotes, centromere regulation in the germline, and the behavior of centromeres during mitosis and meiosis. Sessions will further address the role of centromeric transcription and non-coding RNAs in regulating centromere function, an emerging area with important implications for genome stability. The conference will also highlight emerging biotechnological applications, including genome editing tools and human artificial chromosome technologies that leverage foundational knowledge of centromere function. The breadth of disciplines represented, from genetics and cell biology to biophysics, structural biology, and computational modeling, combined with ample structured and informal opportunities for interaction among all career stages, is expected to generate new ideas and open new avenues of research. Career development activities will further prepare trainees to communicate and apply their findings across academic, industry, and policy settings. Beyond advancing fundamental knowledge of centromeres and the protein complexes that assemble upon them, the science presented will increase understanding of the broader mechanisms of genome stability, with direct implications for cancer, reproductive biology, infertility, and developmental disorders arising from chromosome mis-segregation and aneuploidy. Training of graduate students and postdoctoral fellows at this meeting will expand the critical mass of future investigators equipped to address fundamental questions in chromosome biology.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "MCB",
+ "org_div_long_name": "Division of Molecular and Cellular Biosciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Karen",
+   "pi_last_name": "Miga",
+   "pi_mid_init": "H",
+   "pi_sufx_name": "",
+   "pi_full_name": "Karen H Miga",
+   "pi_email_addr": "khmiga@ucsc.edu",
+   "nsf_id": "0000A470K",
+   "pi_start_date": "2026-04-08",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Gordon Research Conferences",
+  "inst_street_address": "5586 POST RD UNIT 2",
+  "inst_street_address_2": "",
+  "inst_city_name": "EAST GREENWICH",
+  "inst_state_code": "RI",
+  "inst_state_name": "Rhode Island",
+  "inst_phone_num": "4017834011",
+  "inst_zip_code": "028183454",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "RI02",
+  "org_lgl_bus_name": "GORDON RESEARCH CONFERENCES",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "XL5ANMKWN557"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Gordon Research Conferences",
+  "perf_str_addr": "5586 POST RD UNIT 2",
+  "perf_city_name": "EAST GREENWICH",
+  "perf_st_code": "RI",
+  "perf_st_name": "Rhode Island",
+  "perf_zip_code": "028183454",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "RI02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "372Y00",
+   "pgm_ele_name": "Molecular Biosciences"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "7465",
+   "pgm_ref_txt": "NANOSCALE BIO CORE"
+  },
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  },
+  {
+   "pgm_ref_code": "8038",
+   "pgm_ref_txt": "Biotechnology"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 5000.0
+  }
+ ],
+ "por": null
+}

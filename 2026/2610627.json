@@ -1,0 +1,126 @@
+{
+ "awd_id": "2610627",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "EAGER: Breaking the walls down: Understanding the role of cell wall components in root growth regulation under water deficit conditions",
+ "cfda_num": "47.074",
+ "org_code": "08090000",
+ "po_phone": "7032927380",
+ "po_email": "kdickson@nsf.gov",
+ "po_sign_block_name": "Kathryn Dickson",
+ "awd_eff_date": "2025-11-01",
+ "awd_exp_date": "2026-07-31",
+ "tot_intn_awd_amt": 298954.0,
+ "awd_amount": 114723.0,
+ "awd_min_amd_letter_date": "2025-12-18",
+ "awd_max_amd_letter_date": "2025-12-18",
+ "awd_abstract_narration": "The overall goal of this project is to elucidate the changes in cell wall composition and cell wall mechanics that allow maize primary roots to maintain growth under water limited conditions. Limited water availability is a major environmental factor constraining plant development, in turn adversely affecting plant performance and crop yields. One of the prominent responses of plants to water limitation is the maintenance of root growth, enabling access to water from deeper soil profiles. Substantial changes in cell wall composition are implicated in root growth maintenance under water limitation. However, due to technical challenges, the molecular and physiological mechanisms involved in root growth maintenance under water limitation remain unknown. Such understanding is critical for improving crop productivity in normal and stressful environments and for sustainable bioenergy production. This research integrates biochemical and biomechanical information from sub-cellular to organ-level responses of root tissues to decipher the functional role of cell wall components in regulating root growth. Successful completion of these state-of-the-art studies will provide proof-of-concept for quantitative analyses of plant cell walls exhibiting different compositional and functional characteristics. This multi-disciplinary approach will enable the identification of design rules for the interactions of different components within the cell wall matrix and their impacts on plant growth and morphogenesis under normal and stressful environments. The fundamental knowledge and the technological advances developed through this project will ultimately enhance agricultural productivity under normal and stressful environments by allowing predictions about how plants, especially crop plants like maize, will respond to climate change. The project will provide interdisciplinary training and mentoring for a graduate student at the University of Central Florida, an Hispanic-Serving Institution, and at least two undergraduate researchers, contributing to workforce development.\r\n\r\nMaize primary and nodal roots preferentially maintain growth under water stress conditions, compared to shoot tissues that show growth inhibition. Within the primary root growth zone, the apical region completely maintains cell elongation and growth even under severe water stress, whereas the basal region shows reduced cell elongation and growth deceleration. These spatially differential responses are associated with changes in cell wall yielding properties and potentially changes in cell wall composition. The overall goal of this project is to elucidate the changes in cell wall composition and wall mechanics that enable primary roots to maintain growth under water stress conditions. The specific objectives are to first reveal the differential cell wall compositional changes occurring within the growth zone of maize primary roots grown under water limitation compared to well-watered primary roots, and subsequently to assess the mechano-chemical changes occurring in the cell walls of the growth zone of primary roots under water stress to correlate them with cell wall extensibility and root growth. Integration of cell wall compositional analyses with biochemical and biomechanical studies from sub-cellular to organ-level scales will enable deeper understanding of plant growth under normal and water limited conditions. This multi-scale approach will unveil how components interact within the cell wall matrix and how they impact cell expansion and plant growth under water stress conditions. In the long-term, knowledge from these studies will pave the way to selectively alter cell wall components to promote stress-responsive growth in plants and optimize them for sustainable food and energy production.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "IOS",
+ "org_div_long_name": "Division Of Integrative Organismal Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Priya",
+   "pi_last_name": "Voothuluru",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Priya Voothuluru",
+   "pi_email_addr": "voothulurup@missouri.edu",
+   "nsf_id": "000823771",
+   "pi_start_date": "2025-12-18",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Virginia Polytechnic Institute and State University",
+  "inst_street_address": "300 TURNER ST NW",
+  "inst_street_address_2": "STE 4200",
+  "inst_city_name": "BLACKSBURG",
+  "inst_state_code": "VA",
+  "inst_state_name": "Virginia",
+  "inst_phone_num": "5402315281",
+  "inst_zip_code": "240603359",
+  "inst_country_name": "United States",
+  "cong_dist_code": "09",
+  "st_cong_dist_code": "VA09",
+  "org_lgl_bus_name": "VIRGINIA POLYTECHNIC INSTITUTE & STATE UNIVERSITY",
+  "org_prnt_uei_num": "M515A1DKXAN8",
+  "org_uei_num": "QDE5UHE5XD16"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Virginia Polytechnic Institute and State University",
+  "perf_str_addr": "300 TURNER ST NW",
+  "perf_city_name": "BLACKSBURG",
+  "perf_st_code": "VA",
+  "perf_st_name": "Virginia",
+  "perf_zip_code": "240603359",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "09",
+  "perf_st_cong_dist": "VA09",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "765800",
+   "pgm_ele_name": "Physiol Mechs & Biomechanics"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1228",
+   "pgm_ref_txt": "MINORITY INVOLVEMENT -- BIO"
+  },
+  {
+   "pgm_ref_code": "2886",
+   "pgm_ref_txt": "MINORITY INSTITUTIONS PROGRAM"
+  },
+  {
+   "pgm_ref_code": "7916",
+   "pgm_ref_txt": "EAGER"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 38345.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 76378.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,126 @@
+{
+ "awd_id": "2621752",
+ "agcy_id": "NSF",
+ "tran_type": "CoopAgrmnt",
+ "awd_istr_txt": "Cooperative Agreement",
+ "awd_titl_txt": "Nuclear Physics from Multi-Messenger Mergers (NP3M)",
+ "cfda_num": "47.049",
+ "org_code": "03010000",
+ "po_phone": "7032928235",
+ "po_email": "bmihaila@nsf.gov",
+ "po_sign_block_name": "Bogdan Mihaila",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2027-08-31",
+ "tot_intn_awd_amt": 3250000.0,
+ "awd_amount": 878653.0,
+ "awd_min_amd_letter_date": "2026-03-20",
+ "awd_max_amd_letter_date": "2026-04-16",
+ "awd_abstract_narration": "The goal of the Nuclear Physics from Multi-Messenger Mergers (NP3M) Focus Research Hub is to create a national effort in nuclear physics and astrophysical simulations to systematically probe the properties of hot and dense strongly interacting matter with multi-messenger observations of neutron stars. Neutron star mergers probe the nature of matter at densities and temperatures far beyond those present in atomic nuclei. The NP3M Hub will form a new interdisciplinary collaboration across nuclear physics, astrophysics, and gravitational-wave physics to drive the coordinated advances in each of these sub-fields needed to interpret observations. The NP3M Hub will develop theoretical models of dense and hot matter to connect multi-messenger observations of neutron stars to the underlying merger dynamics by means of numerical simulations. Hub members will lead a coordinated effort to study the impact of theoretical uncertainties in the nuclear physics and the numerical modeling on the prediction of multi-messenger signals from merging neutron stars (end-to-end). They will lead a parallel effort to back propagate observational constraints to nuclear physics, connecting astronomical observations with laboratory results.\r\n\r\nThe Nuclear Physics of Multi-Messenger Mergers (NP3M) collaboration is comprised of researchers across the US and aims to understand how atomic nuclei and the interactions between neutrons and protons impact the merger of two neutron stars. The evolution of neutron stars, the compact stellar objects which are the final stage in the evolution of stars between about 8 and 20 times the mass of the sun, is controlled by nuclear physics. Some neutron stars in our universe are created in pairs, and these pairs of neutron stars eventually merge in a cataclysmic event which emits gravitational waves, neutrinos, and photons, creating either a more massive neutron star or a black hole. These mergers are the likely origin of a significant fraction of the atomic nuclei heavier than iron which are present on earth. This grant supports the training of early-career scientists who will work on different aspects of this problem. The NP3M hub will create pages and videos that discuss how any new discoveries in multi-messenger astronomy impact nuclear astrophysics. The hub will develop a curriculum on nuclear physics and multi-messenger astronomy for K-12 educators, and host two summer schools that will educate students in hub-related science.\r\n\r\nThis project advances the objectives of \"Windows on the Universe: the Era of Multi-Messenger Astrophysics\", one of the 10 Big Ideas for Future NSF Investments.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "PHY",
+ "org_div_long_name": "Division Of Physics",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Former Principal Investigator",
+   "pi_first_name": "William",
+   "pi_last_name": "Hix",
+   "pi_mid_init": "R",
+   "pi_sufx_name": "",
+   "pi_full_name": "William R Hix",
+   "pi_email_addr": "raph@utk.edu",
+   "nsf_id": "000229626",
+   "pi_start_date": "2026-03-20",
+   "pi_end_date": "2026-04-16"
+  },
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Claudia",
+   "pi_last_name": "Ratti",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Claudia Ratti",
+   "pi_email_addr": "cratti@Central.UH.EDU",
+   "nsf_id": "000683394",
+   "pi_start_date": "2026-04-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Houston",
+  "inst_street_address": "4300 MARTIN LUTHER KING BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "HOUSTON",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "7137435773",
+  "inst_zip_code": "77204",
+  "inst_country_name": "United States",
+  "cong_dist_code": "18",
+  "st_cong_dist_code": "TX18",
+  "org_lgl_bus_name": "UNIVERSITY OF HOUSTON SYSTEM",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "QKWEF8XLMTT3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Houston",
+  "perf_str_addr": "4300 MARTIN LUTHER KING BLVD",
+  "perf_city_name": "HOUSTON",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "77204",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "18",
+  "perf_st_cong_dist": "TX18",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "755300",
+   "pgm_ele_name": "PHYSICS AT THE INFO FRONTIER"
+  },
+  {
+   "pgm_ele_code": "128500",
+   "pgm_ele_name": "NUCLEAR THEORY"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "069Z",
+   "pgm_ref_txt": "Windows on the Universe (WoU)"
+  },
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "7483",
+   "pgm_ref_txt": "PHYSICS OF THE UNIVERSE"
+  },
+  {
+   "pgm_ref_code": "7569",
+   "pgm_ref_txt": "CYBERINFRASTRUCTURE/SCIENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002223DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2022,
+   "fund_oblg_amt": 878652.0
+  }
+ ],
+ "por": null
+}

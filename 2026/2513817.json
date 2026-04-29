@@ -1,0 +1,102 @@
+{
+ "awd_id": "2513817",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Elements: IonDB - A critically reviewed, open-access database of aqueous ion properties for engineering, chemistry, and geoscience research",
+ "cfda_num": "47.070",
+ "org_code": "05090000",
+ "po_phone": "7032928104",
+ "po_email": "shabagch@nsf.gov",
+ "po_sign_block_name": "Sharmistha Bagchi-Sen",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 575931.0,
+ "awd_amount": 575931.0,
+ "awd_min_amd_letter_date": "2026-04-06",
+ "awd_max_amd_letter_date": "2026-04-06",
+ "awd_abstract_narration": "Minerals dissolved in water are widespread in natural systems and industrial wastes. In addition to familiar examples like the sodium and chloride that make seawater salty, many valuable resources such as lithium, rare earth elements, or phosphorus are commonly encountered as charged particles (ions) dissolved in water. These resources are essential for manufacturing high-tech devices such as batteries, microchips, and computer screens. Therefore, technologies that can filter ions from water contribute to national security and public health, because they make it possible to recycle valuable substances from industrial waste, desalinate seawater to make drinking water, and remove hazardous pollutants from wastewater. To continue making filtration technologies more economical and effective, researchers need high quality information about the physical and chemical properties of ions, but this data is currently scattered throughout the literature and difficult for non-experts to interpret. This project will collect, critically review, and format ion property data to make it widely accessible to researchers and the public;.  It will create an ion database or \u201cIonDB\u201d that can be used, among other things, to train machine learning models, and an interactive public website that allows exploration and download of the data. This project will also contribute to workforce development by supporting career development pathways for professional Research Software Engineers, who play an increasingly important role in developing software that saves time for scientists and engineers and increases the quality and reproducibility of their work.\r\n\r\nAdvancing ion separation technology, and with it the physicochemical understanding of complex electrolytes such as continental brines, produced water from oil and gas exploration, and industrial wastes, requires a consistent, comprehensive, and machine-readable source of property data for ions and other dissolved aqueous species. This project will compile, review, and standardize data for key physicochemical properties (such as ionic and hydrated radius, diffusion coefficient, hydration energy, etc.) for many ions, and integrate that data into a robust, automated extract-transform-load processing pipeline that produces structured data and metadata in a .json format. This database will be disseminated via an existing open-source water chemistry library (pyEQL) which has been publicly available for more than 10 years and is used by numerous researchers in engineering and chemical sciences. In addition, the project will create an interactive website that includes descriptions of each property and makes it easy to explore and download the data without programming knowledge. The project team will encourage use of the database in broad scientific and engineering communities by conducting multiple training workshops, at least one of which will be recorded and made available for on-demand viewing.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "OAC",
+ "org_div_long_name": "Office of Advanced Cyberinfrastructure (OAC)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ryan",
+   "pi_last_name": "Kingsbury",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ryan Kingsbury",
+   "pi_email_addr": "kingsbury@princeton.edu",
+   "nsf_id": "000973202",
+   "pi_start_date": "2026-04-06",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Princeton University",
+  "inst_street_address": "1 NASSAU HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "PRINCETON",
+  "inst_state_code": "NJ",
+  "inst_state_name": "New Jersey",
+  "inst_phone_num": "6092583090",
+  "inst_zip_code": "085442001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "12",
+  "st_cong_dist_code": "NJ12",
+  "org_lgl_bus_name": "THE TRUSTEES OF PRINCETON UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NJ1YPQXQG7U5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Princeton University",
+  "perf_str_addr": "1 NASSAU HALL",
+  "perf_city_name": "PRINCETON",
+  "perf_st_code": "NJ",
+  "perf_st_name": "New Jersey",
+  "perf_zip_code": "085442001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "12",
+  "perf_st_cong_dist": "NJ12",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "800400",
+   "pgm_ele_name": "Software Institutes"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "8004",
+   "pgm_ref_txt": "Software Institutes"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 575931.0
+  }
+ ],
+ "por": null
+}

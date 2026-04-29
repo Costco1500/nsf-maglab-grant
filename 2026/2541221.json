@@ -1,0 +1,126 @@
+{
+ "awd_id": "2541221",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Understanding Local Stereochemistry of Anharmonic ns2 Lone Pairs in Heteroleptic Halides and Chalcohalides via Total Scattering",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032924771",
+ "po_email": "bschwenz@nsf.gov",
+ "po_sign_block_name": "Birgit Schwenzer",
+ "awd_eff_date": "2026-02-15",
+ "awd_exp_date": "2031-01-31",
+ "tot_intn_awd_amt": 796646.0,
+ "awd_amount": 478361.0,
+ "awd_min_amd_letter_date": "2026-02-11",
+ "awd_max_amd_letter_date": "2026-02-11",
+ "awd_abstract_narration": "Part 1: NON-TECHNICAL SUMMARY\r\nThe development of new semiconductors with outstanding properties is of critical importance to modern technology and energy security. With support from the Solid State and Materials Chemistry Program in NSF\u2019s Mathematical and Physical Sciences Directorate, this CAREER project investigates \"soft\" metal halide and chalcohalide semiconductors, which have shown great promise as emerging materials for electronics and energy applications. These compounds exhibit unusual behavior due to local distortions of the atomic structure, but these distortions are challenging to characterize because they are invisible to most routine characterization techniques. This limits the ability of scientists and engineers to tailor properties critical to electronic performance. Through this award, Prof. Kyle McCall and his team will characterize the local structure of these materials using X-ray scattering techniques sensitive to the local atomic environment. These structural analyses will be complemented by optical and electronic property evaluation, linking the hidden local structure distortions to physical properties, and thereby advancing the understanding needed to engineer desirable semiconducting properties based on local atomic distortions. Additionally, graduate and undergraduate students will receive training in materials chemistry and electronic characterization, strengthening the semiconductor workforce in the Dallas-Fort Worth Metroplex. This CAREER project will expand materials research opportunities with a 4-semester undergraduate team research course and by establishing an Emerging Materials Workshop that provides lesson plans and demonstrations for educators, fostering interest in materials research for undergraduate and K-12 students in the DFW area.\r\n\r\nPart 2: TECHNICAL SUMMARY\r\nThe development of emerging technologies including semiconductors and quantum materials requires in-depth understanding of the atomic structure underlying their performance. Heavy post-transition metal halides and chalcohalides host stereoactive lone pair electrons and large spin-orbit coupling, imparting anharmonicity that enables unusual properties and yields outstanding photovoltaics, ferroelectrics, and topological insulators. However, predicting and engineering such chemically \"soft\" anharmonic materials is an immense challenge due to limited understanding of local atomic structure deviations driven by the lone pair electrons. Long-range crystallography is blind to potentially active lone pairs, especially in materials with complex environments, and the resulting lack of quantitative information on local hidden lone pair stereochemistry is a critical knowledge gap. This CAREER project, with support from the Solid State and Materials Chemistry Program in NSF\u2019s Mathematical and Physical Sciences Directorate, addresses this knowledge gap by experimentally characterizing the local structure of anharmonic lone pair electrons in heteroleptic halide and chalcohalides using total X-ray scattering. Analysis of select chemical series will elucidate the role of specific chemical features on the local structure, providing design principles for tuning the degree and dynamics of anharmonic distortions. These structure-property relationships will be tested through design of new chalcohalides targeting high symmetry environments. This CAREER project will yield fundamental understanding of the local chemistry underlying anharmonic dynamics in heteroleptic halides and chalcohalides, contributing to chemical control of complex semiconductors for optoelectronic and ferroic applications. Integrated with these research objectives is an educational program comprising two initiatives: 1) a team research course on Materials Chemistry and Crystallography, enabling undergraduates to work with national user facilities, and 2) an Emerging Materials Workshop that will provide experiments, demonstrations, and lesson plans to educators in the Dallas-Fort Worth area. These efforts will bolster research opportunities and foster interest in STEM careers, contributing to workforce development needs of the DFW semiconductor industry.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Kyle",
+   "pi_last_name": "McCall",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Kyle M McCall",
+   "pi_email_addr": "Kyle.McCall@UTDallas.edu",
+   "nsf_id": "000864355",
+   "pi_start_date": "2026-02-11",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Texas at Dallas",
+  "inst_street_address": "800 WEST CAMPBELL RD.",
+  "inst_street_address_2": "SP2.25",
+  "inst_city_name": "RICHARDSON",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "9728832313",
+  "inst_zip_code": "750803021",
+  "inst_country_name": "United States",
+  "cong_dist_code": "24",
+  "st_cong_dist_code": "TX24",
+  "org_lgl_bus_name": "UNIVERSITY OF TEXAS AT DALLAS",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "EJCVPNN1WFS5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Texas at Dallas",
+  "perf_str_addr": "800 WEST CAMPBELL RD.",
+  "perf_city_name": "RICHARDSON",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "750803021",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "24",
+  "perf_st_cong_dist": "TX24",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "176200",
+   "pgm_ele_name": "SOLID STATE & MATERIALS CHEMIS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "106Z",
+   "pgm_ref_txt": "Microelectronics and Semiconductors"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  },
+  {
+   "pgm_ref_code": "8611",
+   "pgm_ref_txt": "Energy Efficiency and End Use"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 478361.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,110 @@
+{
+ "awd_id": "2504810",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: CIF: Medium: Ultrawideband Communications and Sensing with True Time Delay Arrays in the Upper Midband",
+ "cfda_num": "47.070",
+ "org_code": "05010000",
+ "po_phone": "7032922981",
+ "po_email": "pregalia@nsf.gov",
+ "po_sign_block_name": "Phillip Regalia",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2030-01-31",
+ "tot_intn_awd_amt": 400000.0,
+ "awd_amount": 400000.0,
+ "awd_min_amd_letter_date": "2026-01-20",
+ "awd_max_amd_letter_date": "2026-01-20",
+ "awd_abstract_narration": "Wireless communications, which has become an essential tool both for American consumers and the US industry, requires constantly increasing data rates to accommodate growing consumer demands. The US frequency regulator (Federal Communications Commission FCC) is currently making available new spectrum in the frequency range 7-24 GHz, also known as \u2018\u2019upper mid-band\u201d, to satisfy this demand. In order to efficiently use this spectrum, it is necessary to deploy adaptive antenna arrays at both base stations and user locations; such adaptive arrays can direct the transmissions into specific directions, thus reducing interference to other users, and extending the range over which wireless links can be sustained. The use of antenna arrays can reduce transmitted power as well. While adaptive antenna arrays have been widely used in the past, modifying them to communicate over the very wide bandwidth available in the upper mid-band presents a huge challenge. Conventional phased-array technology needlessly divides the upper mid-band into three or four sub-bands, each served by a dedicated narrowband antenna array. This project aims to develop a single wideband antenna array to communicate over the entire upper mid-band, in turn requiring a complete rethinking of both antenna structures and antenna adaptation algorithms, in addition to the development of new mathematical tools. A new generation of large ultra-wide-band (UWB) antenna arrays would offer powerful sensing capabilities on top of their communication functions. This research could materially improve the global competitiveness of the United States in wireless technologies. \r\n\r\nThe standard phase-shift techniques that underpin antenna beamforming for narrowband operating conditions is not effective for ultra-wide-bandwidth (UWB) operation. To overcome this limitation, this project will develop \u201ctrue time delay\u201d (TTD) beamforming methods necessary for deployment of UWB adaptive antenna arrays. The project exploits the fact that TTD beamforming is mathematically equivalent to the Radon transform, which has been extensively applied to computer tomography as well as to wide-band geophysical signal processing. The traditional space/frequency characterization of narrowband beamforming is not valid in the extremely large bandwidth regime of UWB communications.  In contrast, the Radon transform accurately describes the mathematics of beamforming in the UWB space/time domain.  Aperiodic arrays, which have been explored for both communication and sensing, have received little attention in the context of UWB operation, but are expected to have significant benefits for this operating regime; their optimization will also be analyzed via the Radon transform. To address the problem of UWB impedance matching, the project investigates the radical idea of not doing impedance matching of the antenna to the channel: rather it is proposed to drive the antenna with high impedance current sources during the tramsmit stage and to measure open circuit voltages during the receive stage. The research combines the development of communications theory with the development of experimental prototypes to demonstrate this novel approach to UWB space-time communication systems.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Thomas",
+   "pi_last_name": "Marzetta",
+   "pi_mid_init": "L",
+   "pi_sufx_name": "",
+   "pi_full_name": "Thomas L Marzetta",
+   "pi_email_addr": "marzetta@umd.edu",
+   "nsf_id": "000758472",
+   "pi_start_date": "2026-01-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Maryland, College Park",
+  "inst_street_address": "3112 LEE BUILDING",
+  "inst_street_address_2": "",
+  "inst_city_name": "COLLEGE PARK",
+  "inst_state_code": "MD",
+  "inst_state_name": "Maryland",
+  "inst_phone_num": "3014056269",
+  "inst_zip_code": "207425100",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "MD04",
+  "org_lgl_bus_name": "UNIVERSITY OF MARYLAND, COLLEGE PARK",
+  "org_prnt_uei_num": "NPU8ULVAAS23",
+  "org_uei_num": "NPU8ULVAAS23"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Maryland",
+  "perf_str_addr": "3112 Lee Building",
+  "perf_city_name": "College Park",
+  "perf_st_code": "MD",
+  "perf_st_name": "Maryland",
+  "perf_zip_code": "207425100",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "MD04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "779700",
+   "pgm_ele_name": "Comm & Information Foundations"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "045Z",
+   "pgm_ref_txt": "AWR-Advanced Wireless Research"
+  },
+  {
+   "pgm_ref_code": "7924",
+   "pgm_ref_txt": "MEDIUM PROJECT"
+  },
+  {
+   "pgm_ref_code": "7935",
+   "pgm_ref_txt": "COMM & INFORMATION THEORY"
+  },
+  {
+   "pgm_ref_code": "7936",
+   "pgm_ref_txt": "SIGNAL PROCESSING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 400000.0
+  }
+ ],
+ "por": null
+}

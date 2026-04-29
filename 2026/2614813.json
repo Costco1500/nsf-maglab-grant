@@ -1,0 +1,102 @@
+{
+ "awd_id": "2614813",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Travel: Travel: Conference: NSF Student Travel Grant for 2026 IEEE International Conference on Pervasive Computing and Communications (PerCom)",
+ "cfda_num": "47.070",
+ "org_code": "05050000",
+ "po_phone": "7032924760",
+ "po_email": "osokolsk@nsf.gov",
+ "po_sign_block_name": "Oleg Sokolsky",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2027-02-28",
+ "tot_intn_awd_amt": 25000.0,
+ "awd_amount": 25000.0,
+ "awd_min_amd_letter_date": "2026-02-22",
+ "awd_max_amd_letter_date": "2026-02-22",
+ "awd_abstract_narration": "This project provides funding for students from U.S. institutions of higher learning to attend the 2026 IEEE International Conference on Pervasive Computing and Communications (PerCom).  Pervasive computing focuses on technologies that are critical for many areas of high importance to society, such as smart cities, connected communities, efficient transportation networks and secure electrical grid.  These technologies enable the development of novel AI-based applications using inexpensive resource-constrained software and unreliable networks, allowing wide deployment across cities and communities.  Increased participation of US-based undergraduate and graduate students in PerCom would significantly contribute to the development of forward-looking CPS workforce.  It provides students with the opportunity to interact with more senior researchers, and exposes students to emerging ideas and current industry practices in this important area.\r\n\r\nPerCom 2026 is organized in March 2026 in Pisa, Italy.  In addition to the main conference, it includes a large number of workshops and networking-oriented activity, including the Ph.D. Forum for graduate students.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CNS",
+ "org_div_long_name": "Division Of Computer and Network Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Rosa",
+   "pi_last_name": "Arriaga",
+   "pi_mid_init": "I",
+   "pi_sufx_name": "",
+   "pi_full_name": "Rosa I Arriaga",
+   "pi_email_addr": "arriaga@cc.gatech.edu",
+   "nsf_id": "000083086",
+   "pi_start_date": "2026-02-22",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Georgia Tech Research Corporation",
+  "inst_street_address": "926 DALNEY ST NW",
+  "inst_street_address_2": "",
+  "inst_city_name": "ATLANTA",
+  "inst_state_code": "GA",
+  "inst_state_name": "Georgia",
+  "inst_phone_num": "4048944819",
+  "inst_zip_code": "303186395",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "GA05",
+  "org_lgl_bus_name": "GEORGIA TECH RESEARCH CORP",
+  "org_prnt_uei_num": "D7C9V83N2MR5",
+  "org_uei_num": "EMW9FC8J3HN4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Georgia Tech Research Corporation",
+  "perf_str_addr": "926 DALNEY ST NW",
+  "perf_city_name": "ATLANTA",
+  "perf_st_code": "GA",
+  "perf_st_name": "Georgia",
+  "perf_zip_code": "303186395",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "GA05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "791800",
+   "pgm_ele_name": "CPS-Cyber-Physical Systems"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  },
+  {
+   "pgm_ref_code": "7918",
+   "pgm_ref_txt": "CYBER-PHYSICAL SYSTEMS (CPS)"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 25000.0
+  }
+ ],
+ "por": null
+}

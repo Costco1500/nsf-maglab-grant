@@ -1,0 +1,102 @@
+{
+ "awd_id": "2615334",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "IRES Track I: Portable Point-of-Care Testing Device  for Pathogen Detection",
+ "cfda_num": "47.079",
+ "org_code": "01090000",
+ "po_phone": "7032924904",
+ "po_email": "kkuyuk@nsf.gov",
+ "po_sign_block_name": "Kristin Kuyuk",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-07-31",
+ "tot_intn_awd_amt": 294217.0,
+ "awd_amount": 138668.0,
+ "awd_min_amd_letter_date": "2026-02-10",
+ "awd_max_amd_letter_date": "2026-02-10",
+ "awd_abstract_narration": "This IRES project will provide an annual cohort of six US students with the opportunity to conduct research for eight summer weeks at Toyohashi University of Technology (TUT) in Japan. The overarching theme of the project is to develop portable point-of-care testing (POCT) devices for efficient detection of infectious pathogens including the coronavirus. Participating students will be recruited with an emphasis on underrepresented groups from the University of Nebraska-Lincoln (UNL) and local universities in Nebraska including native Indian tribal colleges. As pre-departure preparation trainings, students will participate in a science communication workshop focused on technical writing, virtual meetings with TUT mentors on research activities, and cultural and language lessons. Participating students will not only receive high-quality professional training and exposure to world-class researchers and state-of-the-art research facilities, but also experience a multicultural and interdisciplinary environment. In addition to research activities, participating students will visit Japanese world-leading companies such as Toyota and Yamaha. This project serves the national interest by (1) promoting the progress of science in pathogen detection and POCT technology, (2) advancing the national health and securing the national defense by developing innovative and efficient POCT devices for pathogen detection, and (3) engaging U.S. students in interdisciplinary and multicultural research and thus increasing the likelihood of their choice of STEM career.\r\n\r\nIn the wake of the COVID-19 pandemic, the significance of quick and accurate detection of coronavirus cannot be overemphasized. Although conventional detection methods can provide reliable and accurate results, there has been a pressing need for a compact, affordable, and easy-to-use tool that can rapidly detect coronavirus as well as other infectious pathogens with high levels of sensitivity and reliability at the point of care. POCT devices can be a solution for this urgent societal need, and this project aims to develop POCT devices by integrating a CMOS optical sensor and microchannel devices. Integrating microchannels for liquid sample pumping and guidance with a CMOS sensor in a portable case with other electronic components poses various research challenges. In overcoming the challenges in an integrated design approach, this project seeks to address the following research question: how can the microfluidic and CMOS components be optimized separately and integrated into a portable device? Participating students will research key parts of a portable POCT device separately based on respective research expertise of mentors, and then they will integrate their solutions at the system level of the device. This holistic and multifaceted research approach will (1) advance current knowledge of pathogen detection and portable POCT technology and (2) pave a way toward commercializable portable POCT devices.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "O/D",
+ "org_dir_long_name": "Office Of The Director",
+ "div_abbr": "OISE",
+ "org_div_long_name": "Office of International Science and Engineering",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Sangjin",
+   "pi_last_name": "Ryu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sangjin Ryu",
+   "pi_email_addr": "sryu@bradley.edu",
+   "nsf_id": "000642062",
+   "pi_start_date": "2026-02-10",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Bradley University",
+  "inst_street_address": "1501 W BRADLEY AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "PEORIA",
+  "inst_state_code": "IL",
+  "inst_state_name": "Illinois",
+  "inst_phone_num": "3096773493",
+  "inst_zip_code": "616250001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "17",
+  "st_cong_dist_code": "IL17",
+  "org_lgl_bus_name": "BRADLEY UNIVERSITY",
+  "org_prnt_uei_num": "HU69KMPT5HR3",
+  "org_uei_num": "D3ZVNXBL1DJ7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Bradley University",
+  "perf_str_addr": "1501 W BRADLEY AVE",
+  "perf_city_name": "PEORIA",
+  "perf_st_code": "IL",
+  "perf_st_name": "Illinois",
+  "perf_zip_code": "616250001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "17",
+  "perf_st_cong_dist": "IL17",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "772700",
+   "pgm_ele_name": "IRES Track I: IRES Sites (IS)"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "5921",
+   "pgm_ref_txt": "JAPAN"
+  },
+  {
+   "pgm_ref_code": "7639",
+   "pgm_ref_txt": "IRES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 138668.0
+  }
+ ],
+ "por": null
+}

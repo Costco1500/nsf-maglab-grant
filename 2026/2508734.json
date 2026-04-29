@@ -1,0 +1,102 @@
+{
+ "awd_id": "2508734",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Mapping the baryons with millisecond radio flashes: FRB cosmology via DSA-110",
+ "cfda_num": "47.049",
+ "org_code": "03020000",
+ "po_phone": "7032925387",
+ "po_email": "aberlind@nsf.gov",
+ "po_sign_block_name": "ANDREAS BERLIND",
+ "awd_eff_date": "2025-12-15",
+ "awd_exp_date": "2028-11-30",
+ "tot_intn_awd_amt": 417136.0,
+ "awd_amount": 417136.0,
+ "awd_min_amd_letter_date": "2025-12-12",
+ "awd_max_amd_letter_date": "2025-12-12",
+ "awd_abstract_narration": "Fast Radio Bursts (FRBs) are enigmatic pulses of radio waves that come from the distant Universe. In addition to the mystery of what produces them, FRBs can be used as a powerful tool to probe the missing ordinary matter in the Universe. This is the so-called \"missing baryon problem\", which has posed a challenge to astronomers for decades. The research team at Harvard University have a large data sample of FRBs thanks to the Deep Synoptic Array, an array of radio telescopes near Big Pine, California. They will use this sample to answer critical questions in the distribution of cosmic baryons. These investigations should mature the field of FRB cosmology and prepare the ground for the next generation of radio telescopes, such as the DSA-2000 to be built in Nevada. The team will create interactive 3D visualizations of the baryon cosmic web, with the goal of engaging the public and the broader scientific community.\r\n\r\nThis proposal will use a large existing sample of localized Fast Radio Bursts (FRBs) to measure and map the Universe\u2019s \"missing\" baryons. FRBs are millisecond radio pulses whose physical origin remains a key mystery in astronomy. Independent of their origins, the dispersion measure of FRBs directly probes all ionized gas between the observer and the source. To fully realize the long-sought goal of FRB cosmology requires a larger sample and new statistical methods that incorporate knowledge of intervening galaxies in their line-of-sight. The proposing team will use a growing catalog of localized FRBs discovered by the 110-antenna Deep Synoptic Array (DSA-110) to measure the distribution of baryons in the cosmic web. The current sample of roughly 70 localized FRBs is expected to double in the next twelve months, thanks to a significant increase in the number of DSA antennas. By 2027, the number of localized FRBs will exceed several thousand, as CHIME/VLBI, CHORD, and the DSA-2000 come online. The coming onslaught of localized FRBs and all-sky galaxy surveys requires a new framework for inferring cosmological gas parameters from observations. This work will be bolstered by forward-modelled mock FRB surveys in cosmological simulations such as MilleniumTNG.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "AST",
+ "org_div_long_name": "Division Of Astronomical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Liam",
+   "pi_last_name": "Connor",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Liam Connor",
+   "pi_email_addr": "liam.dean.connor@gmail.com",
+   "nsf_id": "000843602",
+   "pi_start_date": "2025-12-12",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Harvard University",
+  "inst_street_address": "1033 MASSACHUSETTS AVE STE 3",
+  "inst_street_address_2": "",
+  "inst_city_name": "CAMBRIDGE",
+  "inst_state_code": "MA",
+  "inst_state_name": "Massachusetts",
+  "inst_phone_num": "6174955501",
+  "inst_zip_code": "021385366",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "MA05",
+  "org_lgl_bus_name": "PRESIDENT AND FELLOWS OF HARVARD COLLEGE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "LN53LCFJFL45"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Harvard University",
+  "perf_str_addr": "60 GARDEN STREET",
+  "perf_city_name": "CAMBRIDGE",
+  "perf_st_code": "MA",
+  "perf_st_name": "Massachusetts",
+  "perf_zip_code": "021385366",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "MA05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "121700",
+   "pgm_ele_name": "EXTRAGALACTIC ASTRON & COSMOLO"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1207",
+   "pgm_ref_txt": "OBSERVATIONAL ASTRONOMY"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 417136.0
+  }
+ ],
+ "por": null
+}

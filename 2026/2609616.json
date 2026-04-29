@@ -1,0 +1,98 @@
+{
+ "awd_id": "2609616",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: CI PAOS: FAIROS PI Workshop",
+ "cfda_num": "47.070",
+ "org_code": "05090000",
+ "po_phone": "7032924278",
+ "po_email": "plsmith@nsf.gov",
+ "po_sign_block_name": "Plato Smith",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2026-12-31",
+ "tot_intn_awd_amt": 69525.0,
+ "awd_amount": 69525.0,
+ "awd_min_amd_letter_date": "2026-01-06",
+ "awd_max_amd_letter_date": "2026-01-06",
+ "awd_abstract_narration": "NSF FAIROS projects work to build and enhance coordination of researchers and other stakeholders advancing Findable, Accessible, Interoperable, and Reusable (FAIR) data principles, Open Science (OS) practices, and research data management (RDM) capabilities across distributed research communities of practice. The awards span a wide range of disciplines and stages in the date lifecycle. To broaden project impacts and enhance future directions, this workshop will allow FAIROS projects to work together to both evaluate successes and identify gaps in sustained efforts in FAIR, Open Science, and RDM activities across the US Science research landscape.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "OAC",
+ "org_div_long_name": "Office of Advanced Cyberinfrastructure (OAC)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "David",
+   "pi_last_name": "Elbert",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "David Elbert",
+   "pi_email_addr": "elbert@jhu.edu",
+   "nsf_id": "000786902",
+   "pi_start_date": "2026-01-06",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Johns Hopkins University",
+  "inst_street_address": "3400 N CHARLES ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "BALTIMORE",
+  "inst_state_code": "MD",
+  "inst_state_name": "Maryland",
+  "inst_phone_num": "4439971898",
+  "inst_zip_code": "212182608",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "MD07",
+  "org_lgl_bus_name": "THE JOHNS HOPKINS UNIVERSITY",
+  "org_prnt_uei_num": "GS4PNKTRNKL3",
+  "org_uei_num": "FTMTDMBR29C7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Johns Hopkins University",
+  "perf_str_addr": "3400 N CHARLES ST",
+  "perf_city_name": "BALTIMORE",
+  "perf_st_code": "MD",
+  "perf_st_name": "Maryland",
+  "perf_zip_code": "212182608",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "MD07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "741400",
+   "pgm_ele_name": "NSF Public Access Initiative"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "158Z",
+   "pgm_ref_txt": "Translational Research"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 69525.0
+  }
+ ],
+ "por": null
+}

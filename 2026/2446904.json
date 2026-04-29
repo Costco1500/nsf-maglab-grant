@@ -1,0 +1,125 @@
+{
+ "awd_id": "2446904",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "Multi-user Community Facility for Analyses of Earth Materials",
+ "cfda_num": "47.050",
+ "org_code": "06030000",
+ "po_phone": "7032920000",
+ "po_email": "afrasset@nsf.gov",
+ "po_sign_block_name": "Andy Frassetto",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2028-04-30",
+ "tot_intn_awd_amt": 699997.0,
+ "awd_amount": 397106.0,
+ "awd_min_amd_letter_date": "2026-04-06",
+ "awd_max_amd_letter_date": "2026-04-06",
+ "awd_abstract_narration": "This award funds the operation of two ion microprobes at University of California-Los Angeles (UCLA). These machines make many types of geochemical measurements on solid samples, such as pieces of rock, meteorites, and other materials.  These ion microprobes can investigate volumes of rock too small for most other methods, making them crucial for studying tiny geological features. These instruments are open to use by outside researchers. The facility will help users to study a wide range of topics and investigate the earliest periods of Earth and Solar System history, date geological events throughout Earth history, and study recent environmental changes recorded in younger rocks. The laboratory will provide data for hundreds of U.S. scientists and contribute to U.S. science education by collecting data for student dissertations and theses. \r\n\r\nThis award provides continuing support for the UCLA ion microprobe laboratory as a national user facility. Use of the facility\u2019s two large radius secondary ion mass spectrometers (SIMS) by members of the U.S. science community are subsidized by this award, providing access to high spatial resolution geochronology, stable isotope, and trace element data for geochemistry and cosmochemistry. During the award period, the laboratory will continue to focus on providing high quality isotopic data to the community while both expanding the range of isotopic analyses offered for users and pursuing fundamental research into the evolution of the early Earth and Solar System, accessory mineral geochemistry, and stable isotopes on a variety of geological and biological materials. The facility plans new technique development activities, enhancing its geochronological capabilities by investigating 40K-40Ca dating in sylvite to characterize the stability of salt deposits and their suitability as nuclear repository sites. Facility scientists will also develop U-Pb dating protocols for accessory minerals they have not previously pursued (e.g., apatite), and will expand their high spatial resolution U-Pb and trace element protocols to ever smaller mineral inclusions in order to better characterize geologic histories in a variety of geologic settings, facilitated by the very high spatial resolution of the ims1290 ion microprobe\u2019s Hyperion-II ion source. Facility researchers will also further develop U series dating for Quaternary volcanic materials. The facility will continue collaborations on samples returned from asteroid Bennu by NASA\u2019s OSIRIS-REx mission, which also benefit from the high spatial resolution of the ims1290. Facility researchers are also pursuing more recent environmental and biological applications, measuring stable isotopes in otoliths from endangered salmon to understand the effects of drought and changing temperatures on their mortality. The laboratory will continue to enhance the scientific infrastructure and science education in the United States, contributing to student thesis and dissertation research in a variety of topics in the Earth and planetary sciences.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "EAR",
+ "org_div_long_name": "Division Of Earth Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Elizabeth",
+   "pi_last_name": "Bell",
+   "pi_mid_init": "A",
+   "pi_sufx_name": "",
+   "pi_full_name": "Elizabeth A Bell",
+   "pi_email_addr": "ebell21@ucla.edu",
+   "nsf_id": "000699517",
+   "pi_start_date": "2026-04-06",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Timothy",
+   "pi_last_name": "Harrison",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Timothy M Harrison",
+   "pi_email_addr": "tmh@argon.ess.ucla.edu",
+   "nsf_id": "000476032",
+   "pi_start_date": "2026-04-06",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Kevin",
+   "pi_last_name": "McKeegan",
+   "pi_mid_init": "D",
+   "pi_sufx_name": "",
+   "pi_full_name": "Kevin D McKeegan",
+   "pi_email_addr": "kdm@ess.ucla.edu",
+   "nsf_id": "000181839",
+   "pi_start_date": "2026-04-06",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Los Angeles",
+  "inst_street_address": "10889 WILSHIRE BLVD STE 700",
+  "inst_street_address_2": "",
+  "inst_city_name": "LOS ANGELES",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "3107940102",
+  "inst_zip_code": "900244200",
+  "inst_country_name": "United States",
+  "cong_dist_code": "36",
+  "st_cong_dist_code": "CA36",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA, LOS ANGELES",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "RN64EPNH8JC6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "UCLA EPSS",
+  "perf_str_addr": "595 Charles E Young Dr, East",
+  "perf_city_name": "Los Angeles",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "900951567",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "36",
+  "perf_st_cong_dist": "CA36",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "158000",
+   "pgm_ele_name": "Instrumentation & Facilities"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002728DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 397106.0
+  }
+ ],
+ "por": null
+}

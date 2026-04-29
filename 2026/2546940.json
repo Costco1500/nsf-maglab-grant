@@ -1,0 +1,110 @@
+{
+ "awd_id": "2546940",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "REU Site: Botany and Conservation Biology Research at the Missouri Botanical Garden",
+ "cfda_num": "47.074",
+ "org_code": "08080000",
+ "po_phone": "7032924152",
+ "po_email": "mpilgrim@nsf.gov",
+ "po_sign_block_name": "Melissa A. Pilgrim",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 298630.0,
+ "awd_amount": 298630.0,
+ "awd_min_amd_letter_date": "2026-04-16",
+ "awd_max_amd_letter_date": "2026-04-16",
+ "awd_abstract_narration": "This REU Site award to the Missouri Botanical Garden, located in St. Louis, MO, will support the training of 8 students for 10 weeks during the summers of 2026-2028. It is anticipated that a total of 30 students, primarily from schools with limited research opportunities, will be trained in the program. The Garden is one of the world\u2019s most active botanical research institutions, with special strengths in conservation and taxonomy, giving students unusual opportunities to engage in research that addresses questions of practical importance. Students will learn how botanical research is conducted and will often co-author articles in scientific journals. Staff mentors also benefit from receiving training and opportunities to teach young people. Students\u2019 experiences and lasting benefits of the program will be assessed through a post-program survey and 5-year follow-up. Students should apply to the REU site using NSF ETAP (Education and Training Application: https://etap.nsf.gov).\r\n\r\nThis REU site will focus on botany and conservation biology. Mentors from throughout the Garden\u2019s research divisions will participate, offering projects in plant ecology, restoration ecology, taxonomy and systematics, conservation biology and population genetics, ethnobotany, and related fields. Candidates will be selected by a committee including the PI and co-PI, with input from mentors. Students will work on individual research projects and participate in group educational sessions, weekly seminars, and a journal club, concluding by presenting their results in a symposium. Students will be trained in ethics and responsible conduct of research, research methods and project design, scientific writing, preparing oral and poster presentations, applying to and succeeding in graduate school, and career development. Student experiences are assessed via an online survey and by post-program follow-up. Some alumni/ae later co-author journal articles; recent and pending publications describe new species from Madagascar and explore the population genetics of endangered species, long-term phenological change at the Garden\u2019s Shaw Nature Reserve, species pools for prairie restoration, and covariation of morphological traits in perennial crop candidate species. More information about the program is available from http://www.mobot.org/reu.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "DBI",
+ "org_div_long_name": "Division of Biological Infrastructure",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Wendy",
+   "pi_last_name": "Applequist",
+   "pi_mid_init": "L",
+   "pi_sufx_name": "",
+   "pi_full_name": "Wendy L Applequist",
+   "pi_email_addr": "wendy.applequist@mobot.org",
+   "nsf_id": "000313589",
+   "pi_start_date": "2026-04-16",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Aaron",
+   "pi_last_name": "Floden",
+   "pi_mid_init": "J",
+   "pi_sufx_name": "",
+   "pi_full_name": "Aaron J Floden",
+   "pi_email_addr": "afloden@mobot.org",
+   "nsf_id": "0000A1S7P",
+   "pi_start_date": "2026-04-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Missouri Botanical Garden",
+  "inst_street_address": "2345 TOWER GROVE AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "SAINT LOUIS",
+  "inst_state_code": "MO",
+  "inst_state_name": "Missouri",
+  "inst_phone_num": "3145775182",
+  "inst_zip_code": "631103420",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "MO01",
+  "org_lgl_bus_name": "MISSOURI BOTANICAL GARDEN",
+  "org_prnt_uei_num": "EE1XNE2UR4U1",
+  "org_uei_num": "JU1FNE8FJBM3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Missouri Botanical Garden",
+  "perf_str_addr": "2345 TOWER GROVE AVE",
+  "perf_city_name": "SAINT LOUIS",
+  "perf_st_code": "MO",
+  "perf_st_name": "Missouri",
+  "perf_zip_code": "631103420",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "MO01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "113900",
+   "pgm_ele_name": "RSCH EXPER FOR UNDERGRAD SITES"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9250",
+   "pgm_ref_txt": "REU SITE-Res Exp for Ugrd Site"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 298630.0
+  }
+ ],
+ "por": null
+}

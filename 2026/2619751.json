@@ -1,0 +1,146 @@
+{
+ "awd_id": "2619751",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Coordination of Nanotechnology Research Facilities",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032925394",
+ "po_email": "rnash@nsf.gov",
+ "po_sign_block_name": "Richard Nash",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2027-04-30",
+ "tot_intn_awd_amt": 725000.0,
+ "awd_amount": 725000.0,
+ "awd_min_amd_letter_date": "2026-04-21",
+ "awd_max_amd_letter_date": "2026-04-21",
+ "awd_abstract_narration": "The National Nanotechnology Coordinated Infrastructure (NNCI) comprises 16 university sites and their partners, funded by the National Science Foundation starting from 2015-2024, to provide open access to nanoscale fabrication and characterization user facilities and staff expertise across the nation. The Coordination of Nanotechnology Research Facilities is designed to facilitate and provide continuity of the NNCI as it transitions to a new network, the National Quantum and Nanotechnology Infrastructure (NQNI). The goal of this proposed effort is to maintain a national network that catalyzes discovery in nanoscience and nanoengineering and helps transform these discoveries into technologies and products that address global grand challenges. This objective is enabled through programs of user and site support, education and outreach, societal and ethical implications, computation, innovation and entrepreneurship, and helps provide linkages with other national and international nanotechnology resources. The activities of the NNCI contribute to the economic competitiveness of the U.S. in training a globally competitive workforce and in providing efficient access to resources for commercialization of nanotechnology. They also help to inform and educate the general public on fundamentals and advances of nanoscience and engineering and their societal impact.\r\n\r\nThe objective of the Coordination of Nanotechnology Research Facilities is to strengthen and accelerate discovery in nanoscale science and engineering throughout the US and world by supporting the continuing goals of the National Nanotechnology Coordinated Infrastructure (NNCI) to provide access to enabling infrastructure and staff expertise. The network working groups and research communities will be supported to solve common problems, share best practices, and address specific research areas. Workshops, symposia, and staff exchange activities will be funded to encourage collaboration. Development of materials, tools, and visualizations promoting and enabling wider use of simulation and education tools for the design, fabrication, and characterization in the area of nano/quantum technologies will be integrated into a tool-based curriculum hosted on the nanoHUB platform. The network\u2019s impact beyond the US will be enhanced through participation in Global Nanolab, an international consortium of nanofabrication networks recently initiated and designed to leverage collective expertise, share best practices, and support technical staff interactions. The NNCI network will continue to contribute to the economic competitiveness of the US by training a globally competitive workforce as well as innovators and entrepreneurs skilled in translating nano-enabled technologies for societal impact. The undergraduate student, graduate student, and industry users of the research facilities achieve skills in the techniques of nanoscale science and engineering resulting in professionals from all backgrounds who are ready to meet the global workforce demands of the 21st century. The education and public outreach activities coordinated through the network encourage K-12 students to participate in the STEM pipeline and help create an informed citizenry that supports the safe development of nanotechnology. An annual REU Convocation will help summer research interns develop communication and presentation skills and network with their peers. In addition, societal and ethical implications workshops are designed to enable nanoscale scientists and engineers to interact with social scientists and policy experts so that the potential impacts new discoveries might have on society are considered.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "David",
+   "pi_last_name": "Gottfried",
+   "pi_mid_init": "S",
+   "pi_sufx_name": "",
+   "pi_full_name": "David S Gottfried",
+   "pi_email_addr": "david.gottfried@ien.gatech.edu",
+   "nsf_id": "000320587",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Jameson",
+   "pi_last_name": "Wetmore",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jameson M Wetmore",
+   "pi_email_addr": "jameson.wetmore@asu.edu",
+   "nsf_id": "000295884",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Azad",
+   "pi_last_name": "Naeemi",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Azad Naeemi",
+   "pi_email_addr": "azad@gatech.edu",
+   "nsf_id": "000568952",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Matthew",
+   "pi_last_name": "Hull",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Matthew Hull",
+   "pi_email_addr": "mahull@vt.edu",
+   "nsf_id": "000609548",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Mikkel",
+   "pi_last_name": "Thomas",
+   "pi_mid_init": "A",
+   "pi_sufx_name": "",
+   "pi_full_name": "Mikkel A Thomas",
+   "pi_email_addr": "mikkel.thomas@ien.gatech.edu",
+   "nsf_id": "000918478",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Georgia Tech Research Corporation",
+  "inst_street_address": "926 DALNEY ST NW",
+  "inst_street_address_2": "",
+  "inst_city_name": "ATLANTA",
+  "inst_state_code": "GA",
+  "inst_state_name": "Georgia",
+  "inst_phone_num": "4048944819",
+  "inst_zip_code": "303186395",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "GA05",
+  "org_lgl_bus_name": "GEORGIA TECH RESEARCH CORP",
+  "org_prnt_uei_num": "D7C9V83N2MR5",
+  "org_uei_num": "EMW9FC8J3HN4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Georgia Tech Research Corporation",
+  "perf_str_addr": "926 DALNEY ST NW",
+  "perf_city_name": "ATLANTA",
+  "perf_st_code": "GA",
+  "perf_st_name": "Georgia",
+  "perf_zip_code": "303186395",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "GA05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "760100",
+   "pgm_ele_name": "NQNI-Natl Qutum&Nanotech Infra"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7601",
+   "pgm_ref_txt": "NNCI-Nat'l Nano. Coord. Infrastructure"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 725000.0
+  }
+ ],
+ "por": null
+}

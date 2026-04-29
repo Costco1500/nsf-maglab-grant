@@ -1,0 +1,126 @@
+{
+ "awd_id": "2605687",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "Collaborative Research: Mechanistic understanding of chemomechanics in phase-changing electroceramics for sodium-ion batteries",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032922937",
+ "po_email": "jmadison@nsf.gov",
+ "po_sign_block_name": "Jonathan Madison",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-04-30",
+ "tot_intn_awd_amt": 351750.0,
+ "awd_amount": 224741.0,
+ "awd_min_amd_letter_date": "2026-03-06",
+ "awd_max_amd_letter_date": "2026-03-06",
+ "awd_abstract_narration": "NON-TECHNICAL SUMMARY\r\nSodium-ion chemistry provides a significant alternative to the current lithium-ion technology for rechargeable batteries with its foremost advantage of natural abundance, low cost, and much wider choices of material selection, therefore providing a critical strategy to reduce the risk of the low reserve of scarce elements in the US. However, compared to lithium reactions, sodium chemistry poses a considerable mechanical deformation to the electrodes and creates more stress and degradation that compromise battery performance. This project, supported by the Ceramics Program within the Division of Materials Research, seeks to create a fundamental understanding of battery degradation via a close integration of novel experiments, data analysis, and modeling approaches. Such knowledge is crucial to elucidating the aging mechanisms of sodium-based batteries, which synergistically contribute to the development of materials of enhanced reliability for the same applications. The multifaceted collaboration between Purdue and Virginia Tech provides unique training opportunities for developing workforce for STEM related careers, with particular relevance to meeting the demand of the energy industries, which is expected to grow significantly in the coming decades. The research also provides a platform to continue the recruitment and engagement of future scientists on convergent research skills and entrepreneurial training.\r\n\r\nTECHNICAL SUMMARY\r\nThe project aims to achieve a holistic understanding of chemomechanics in phase-changing electroceramic electrodes through mechanistic studies of defects-charge coupling at the lattice scale, phase-stress coupling in single particles, and statistics of the particle network in the composite electrodes of sodium-ion batteries. The research is based on the hypothesis that: (i) the breakdown of the local structural symmetry not only induces lattice distortion and stress gradient at the nanoscale but also impacts the charge distribution in the lattice, (ii) the stochastic nature of material defects is coupled with the phase inhomogeneity in the single particles that gives rise to a stress/strain profile largely deviated from the conventional core-shell pattern; and (iii) in composite electrodes, the charge heterogeneity, mechanical damage, and electrochemical activities co-evolve, resulting in a dynamic ionic/electronic network in the cell. Following the hypothesis, the project includes the following research tasks. (i) Quantify the defect characteristics and map the defects-charging-composition at the nanoscale using controlled synthesis, synchrotron analytical techniques, and computational modeling. (ii) Understand the phase-stress coupling in the single electroceramic particles using the designs of grain engineering and surface coating. (iii) Identify the characteristic metrics of particle network in composite electrodes using machine learning, understand the dynamic evolution of particle network under operating conditions, and interpret the impact of mechanical degradation on battery performance. Overall, the research spans the basic understanding from the lattice scale up to the composite electrode and lays a foundation of mechanistic understanding of chemomechanical degradation in energy storage materia\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Feng",
+   "pi_last_name": "Lin",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Feng Lin",
+   "pi_email_addr": "fenglin@vt.edu",
+   "nsf_id": "000742517",
+   "pi_start_date": "2026-03-06",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Brown University",
+  "inst_street_address": "1 PROSPECT ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "PROVIDENCE",
+  "inst_state_code": "RI",
+  "inst_state_name": "Rhode Island",
+  "inst_phone_num": "4018632777",
+  "inst_zip_code": "029129100",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "RI01",
+  "org_lgl_bus_name": "BROWN UNIVERSITY",
+  "org_prnt_uei_num": "E3FDXZ6TBHW3",
+  "org_uei_num": "E3FDXZ6TBHW3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Brown University",
+  "perf_str_addr": "1 PROSPECT ST",
+  "perf_city_name": "PROVIDENCE",
+  "perf_st_code": "RI",
+  "perf_st_name": "Rhode Island",
+  "perf_zip_code": "029129100",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "RI01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "177400",
+   "pgm_ele_name": "CERAMICS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "090Z",
+   "pgm_ref_txt": "CAS-Critical Aspects of Sustainability"
+  },
+  {
+   "pgm_ref_code": "094Z",
+   "pgm_ref_txt": "Materials Data"
+  },
+  {
+   "pgm_ref_code": "095Z",
+   "pgm_ref_txt": "Materials AI"
+  },
+  {
+   "pgm_ref_code": "8084",
+   "pgm_ref_txt": "CDS&E"
+  },
+  {
+   "pgm_ref_code": "8249",
+   "pgm_ref_txt": "Sustainable Materials"
+  },
+  {
+   "pgm_ref_code": "8396",
+   "pgm_ref_txt": "Clean Energy Technology"
+  },
+  {
+   "pgm_ref_code": "8399",
+   "pgm_ref_txt": "Energy Storage or Transmission"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002526DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2025,
+   "fund_oblg_amt": 224741.0
+  }
+ ],
+ "por": null
+}

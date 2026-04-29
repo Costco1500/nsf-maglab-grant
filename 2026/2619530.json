@@ -1,0 +1,106 @@
+{
+ "awd_id": "2619530",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Evolutionary and neurogenomic mechanisms of species discrimination during character displacement",
+ "cfda_num": "47.074",
+ "org_code": "08090000",
+ "po_phone": "7032927887",
+ "po_email": "jjawor@nsf.gov",
+ "po_sign_block_name": "Jodie Jawor",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2028-06-30",
+ "tot_intn_awd_amt": 1297896.0,
+ "awd_amount": 1038105.0,
+ "awd_min_amd_letter_date": "2026-03-12",
+ "awd_max_amd_letter_date": "2026-03-12",
+ "awd_abstract_narration": "Speciation is a fundamental evolutionary process by which new species form. Behavioral isolation often plays a key role in speciation and occurs when mismatches in mating traits (signals and/or discrimination of those signals) prevent closely related species from interbreeding. The relative importance of changes in signals versus changes in signal discrimination to behavioral isolation remains unknown, as studying cognitive traits such as discrimination has traditionally posed a major challenge in natural populations. It is now feasible to develop genomic resources and functional genetic tools in non-model systems, providing an exciting opportunity to investigate the neural and genetic basis of behavioral isolation. This project will integrate cutting-edge transcriptomic and genomic approaches to connect patterns of behavioral, neural, and genomic variation within species to large-scale processes of species diversification. This innovative work will move the field forward by identifying how selection acts on cognitive traits underlying behavioral isolation, providing novel insight into the mechanisms that generate and maintain biodiversity. The broader impacts of this project focus on developing initiatives aimed at supporting underrepresented groups in biology. First, training opportunities and curriculum resources centered on inquiry-based learning will be provided to secondary education teachers from minority serving schools. Second, curriculum on coding for biology will be designed and implemented through an existing local program for girls interested in gaining experience in coding. Third, students from underrepresented groups will be recruited for paid research positions on this project.  \r\n\r\nInterspecific reproductive interactions can play a key role in species diversification by favoring the evolution of enhanced behavioral isolation in sympatry relative to allopatry between closely related species, resulting in a pattern of character displacement. Understanding how traits underlying behavioral isolation evolve is central to understanding how species diversify in this manner. Yet, strikingly little is known about the proximate mechanisms of behavioral isolation, representing a critical gap in our understanding of speciation. This project will test the hypothesis that selection on cognitive traits underlying species discrimination plays a key role in the evolution of behavioral isolation. Well-documented patterns of character displacement in darters, a diverse group of North American stream fishes, will be leveraged in combination with recently developed genomic resources and functional tools in this system. The mechanistic basis of enhanced behavioral isolation in sympatry will be investigated using three approaches: (1) individuals from sympatric and allopatric populations will be raised in the lab to investigate the genetic and environmental contributions to species discrimination, (2) molecular profiling of behaviorally relevant neurons will uncover the neurogenomic basis of species discrimination, and (3) population genomic analyses in sympatric and allopatric populations will identify the genetic basis of behavioral isolation and speciation. This integrative project will provide unprecedented insight into the mechanistic basis of behavioral isolation. Furthermore, this project will support the development of educational, training, and mentorship resources for secondary and post-secondary students from groups underrepresented in STEM and for high school biology teachers from minority-serving schools.\r\n\r\nThis project is jointly funded by the Behavioral Systems Cluster in the Division of Integrative and Organismal Systems, and the Evolutionary Processes program in the Division of Environmental Biology.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "IOS",
+ "org_div_long_name": "Division Of Integrative Organismal Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Rachel",
+   "pi_last_name": "Moran",
+   "pi_mid_init": "L",
+   "pi_sufx_name": "",
+   "pi_full_name": "Rachel L Moran",
+   "pi_email_addr": "rlmoran@tamu.edu",
+   "nsf_id": "000705575",
+   "pi_start_date": "2026-03-12",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Chicago",
+  "inst_street_address": "5801 S ELLIS AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "CHICAGO",
+  "inst_state_code": "IL",
+  "inst_state_name": "Illinois",
+  "inst_phone_num": "7737028669",
+  "inst_zip_code": "606375418",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "IL01",
+  "org_lgl_bus_name": "UNIVERSITY OF CHICAGO",
+  "org_prnt_uei_num": "ZUE9HKT2CLC9",
+  "org_uei_num": "ZUE9HKT2CLC9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Chicago",
+  "perf_str_addr": "5801 S ELLIS AVE",
+  "perf_city_name": "CHICAGO",
+  "perf_st_code": "IL",
+  "perf_st_name": "Illinois",
+  "perf_zip_code": "606375418",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "IL01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "112700",
+   "pgm_ele_name": "Evolutionary Processes"
+  },
+  {
+   "pgm_ele_code": "765900",
+   "pgm_ele_name": "Animal Behavior"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 1038104.0
+  }
+ ],
+ "por": null
+}

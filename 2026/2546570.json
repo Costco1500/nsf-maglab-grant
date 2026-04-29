@@ -1,0 +1,93 @@
+{
+ "awd_id": "2546570",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Understanding magma sources and formation through experiments and modeling",
+ "cfda_num": "47.050",
+ "org_code": "06030000",
+ "po_phone": "7032924739",
+ "po_email": "jwade@nsf.gov",
+ "po_sign_block_name": "Jennifer Wade",
+ "awd_eff_date": "2026-08-01",
+ "awd_exp_date": "2029-07-31",
+ "tot_intn_awd_amt": 354472.0,
+ "awd_amount": 354472.0,
+ "awd_min_amd_letter_date": "2026-04-16",
+ "awd_max_amd_letter_date": "2026-04-16",
+ "awd_abstract_narration": "This project will use high-pressure and high-temperature laboratory experiments to simulate processes of magma formation. Researchers will study different electrical charges of iron in Earth\u2019s mantle and how differing conditions affect key Earth processes.  Examples include the production of volcanic gases, the concentration of critical minerals and ores, and the formation of diamonds.  The team will then use the experimental results to develop a mathematical model and that model will be shared with other researchers to answer their own questions about how magmas form on Earth. The team will develop the U.S. STEM workforce by training students and researchers in cutting-edge laboratory and modeling techniques. Members of the public will be able to learn about this research through public programs.  Outcomes of this project will aid in strengthening national economic prosperity and global competitiveness. \r\n\r\nThe proposed project is a combined experimental, analytical, and modeling campaign with the major goal of determining the Fe3+/\u03a3Fe of peridotites in magma source regions in Earth\u2019s mantle by inverting measured Fe3+/\u03a3Fe of basalts. They will test whether differences in source oxygen fugacity between mid-ocean ridges basalts (MORB) and oceanic island basalts (OIB) may be accounted for by the difference between melting in the spinel stability field (MORB) versus the garnet stability field (OIB). New experiments will produce liquids saturated in either a garnet peridotite or spinel peridotite residue. Fe2O3 in these phases will be analyzed by a combination of electron microprobe and X-ray absorption near-edge structure (XANES) analyses. Fe2O3 mineral/melt partition coefficients relevant to melting in the spinel and garnet stability fields will update an empirical model of mantle melting that will allow investigation of the oxygen fugacity of melting under a range of possible temperature regimes and source peridotite compositions. This open-source model will be available for other researchers to use and modify for their own research questions. This project will train one masters student and one postdoctoral researcher in experimental petrology, microanalytical techniques, thermodynamics, and numerical modeling. Results will be disseminated through peer-reviewed publications as well as to lay audiences through public programs at Smithsonian\u2019s National Museum of Natural History in Washington D.C.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "EAR",
+ "org_div_long_name": "Division Of Earth Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Elizabeth",
+   "pi_last_name": "Cottrell",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Elizabeth Cottrell",
+   "pi_email_addr": "cottrelle@si.edu",
+   "nsf_id": "000088910",
+   "pi_start_date": "2026-04-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Smithsonian Institution",
+  "inst_street_address": "1000 JEFFERSON DR SW",
+  "inst_street_address_2": "",
+  "inst_city_name": "WASHINGTON",
+  "inst_state_code": "DC",
+  "inst_state_name": "District of Columbia",
+  "inst_phone_num": "2026337110",
+  "inst_zip_code": "205600008",
+  "inst_country_name": "United States",
+  "cong_dist_code": "00",
+  "st_cong_dist_code": "DC00",
+  "org_lgl_bus_name": "SMITHSONIAN INSTITUTION",
+  "org_prnt_uei_num": "KQ1KJG78NNS9",
+  "org_uei_num": "KQ1KJG78NNS9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Smithsonian Institution",
+  "perf_str_addr": "10th St. & Constitution Ave. NW",
+  "perf_city_name": "WASHINGTON",
+  "perf_st_code": "DC",
+  "perf_st_name": "District of Columbia",
+  "perf_zip_code": "205600008",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "00",
+  "perf_st_cong_dist": "DC00",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "330Y00",
+   "pgm_ele_name": "CESEV-Chem Evo of Earth & Volc"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 354472.0
+  }
+ ],
+ "por": null
+}

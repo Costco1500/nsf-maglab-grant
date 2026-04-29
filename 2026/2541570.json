@@ -1,0 +1,126 @@
+{
+ "awd_id": "2541570",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Understanding, Measuring, and Mitigating Privacy Risks in the Automotive Ecosystem",
+ "cfda_num": "47.070",
+ "org_code": "05050000",
+ "po_phone": "7032922812",
+ "po_email": "xiawang@nsf.gov",
+ "po_sign_block_name": "Xiaogang (Cliff)  Wang",
+ "awd_eff_date": "2026-06-01",
+ "awd_exp_date": "2031-05-31",
+ "tot_intn_awd_amt": 599654.0,
+ "awd_amount": 347286.0,
+ "awd_min_amd_letter_date": "2026-04-21",
+ "awd_max_amd_letter_date": "2026-04-21",
+ "awd_abstract_narration": "Modern vehicles are increasingly becoming networked computers on wheels that collect detailed information about where people go, how they drive, and how they use in-car services. These practices create a major privacy challenge because drivers often cannot tell what data is being collected, who receives it, or how to limit sharing. This project addresses that problem by developing a human-centered approach to automotive privacy that helps people understand and control how their data is used. The project\u2019s novelties are the integration of user-centered behavioral research with large-scale technical measurement of vehicle data practices, and the design of practical tools that make privacy more transparent and actionable. The project's broader significance and importance are advancing trust in connected vehicle technologies, informing consumer protection efforts, and supporting the development of policies and systems that better safeguard personal data. The work also strengthens the cybersecurity workforce by creating privacy-focused learning modules for South Carolina high school students, expanding hands-on research opportunities for undergraduate students, and sharing findings, tools, and educational materials with researchers, industry, and the public.\r\n\r\nThe project studies privacy risks in vehicles that use Android Automotive OS and related third-party applications. It combines interviews, think-aloud studies, and controlled comparison studies to characterize drivers' privacy attitudes, identify manipulative interface designs that steer users toward data sharing, and evaluate privacy-enhancing alternatives. In parallel, the project develops an automated analysis framework that maps what vehicle data applications access, analyzes outgoing encrypted traffic to infer what information is transmitted, and compares observed behavior with privacy policy disclosures to detect inconsistencies. These results inform the design and evaluation of an in-vehicle privacy dashboard that presents data practices in a clear, actionable form for drivers. The project also adapts the analysis framework into a scalable vetting tool for third-party automotive applications. Together, these activities produce methods, datasets, design guidance, and open tools for improving privacy in complex cyber-physical systems.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CNS",
+ "org_div_long_name": "Division Of Computer and Network Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Mert",
+   "pi_last_name": "Pes\u00e9",
+   "pi_mid_init": "D",
+   "pi_sufx_name": "",
+   "pi_full_name": "Mert D Pes\u00e9",
+   "pi_email_addr": "mpese@clemson.edu",
+   "nsf_id": "000938293",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Clemson University",
+  "inst_street_address": "201 SIKES HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "CLEMSON",
+  "inst_state_code": "SC",
+  "inst_state_name": "South Carolina",
+  "inst_phone_num": "8646562424",
+  "inst_zip_code": "296340001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "SC03",
+  "org_lgl_bus_name": "CLEMSON UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "H2BMNX7DSKU8"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Clemson University",
+  "perf_str_addr": "201 SIKES HALL",
+  "perf_city_name": "CLEMSON",
+  "perf_st_code": "SC",
+  "perf_st_name": "South Carolina",
+  "perf_zip_code": "296340001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "SC03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "806000",
+   "pgm_ele_name": "Secure &Trustworthy Cyberspace"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "025Z",
+   "pgm_ref_txt": "SaTC: Secure and Trustworthy Cyberspace"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "157Z",
+   "pgm_ref_txt": "Nat Security, Secure Border & Pub Safety"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 347286.0
+  }
+ ],
+ "por": null
+}

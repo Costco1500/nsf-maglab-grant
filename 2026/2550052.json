@@ -1,0 +1,93 @@
+{
+ "awd_id": "2550052",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "NERC/NSF-GEO: Constraining the source organism and function of bacteria membrane lipids to develop a robust terrestrial paleotemperature proxy",
+ "cfda_num": "47.050",
+ "org_code": "06030000",
+ "po_phone": "7032920000",
+ "po_email": "yyanes@nsf.gov",
+ "po_sign_block_name": "Yurena Yanes",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2029-02-28",
+ "tot_intn_awd_amt": 398442.0,
+ "awd_amount": 398442.0,
+ "awd_min_amd_letter_date": "2026-02-23",
+ "awd_max_amd_letter_date": "2026-02-23",
+ "awd_abstract_narration": "Reconstructing how land temperatures changed over geological time is critical for understanding Earth\u2019s geologic past. So far, oceans have been the main source of ancient geological data, leaving the land\u2019s history largely untold. This project will investigate a recently discovered, unique group of bacterial membrane lipids that are well preserved in the rock record and could function as molecular fossils that provide valuable information on past ecosystems. This work aims to improve understanding of Earth\u2019s environmental history, train the future workforce, and contribute to fields such as microbiology, biogeochemistry, and cellular dynamics. Insights on how microorganisms adapt to changing environmental conditions could also have implications for biotechnology, bioengineering, and even the search for life on other planets. \r\n\r\nThis project will explore the use of bacterial membrane lipids called branched glycerol monoalkyl glycerol tetraethers (brGMGTs) as geological proxies that can provide insight on past terrestrial environments. The study will (1) identify the bacteria that produce brGMGTs through heterologous gene expression, (2) develop a culture-based temperature calibration of brGMGT production, and (3) use computer simulations to determine the biophysical impacts of brGMGTs in membranes. These results will allow the development of a brGMGT paleothermometer that would be widely adopted as a robust terrestrial proxy. These advances could transform understanding of past terrestrial environments and open new research frontiers in microbial ecology, environmental chemistry, and microbial membrane dynamics. This award was made possible through the NSF/GEO-UKRI/NERC lead agency opportunity.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "EAR",
+ "org_div_long_name": "Division Of Earth Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Paula",
+   "pi_last_name": "Welander",
+   "pi_mid_init": "V",
+   "pi_sufx_name": "",
+   "pi_full_name": "Paula V Welander",
+   "pi_email_addr": "welander@stanford.edu",
+   "nsf_id": "000080314",
+   "pi_start_date": "2026-02-23",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Stanford University",
+  "inst_street_address": "450 JANE STANFORD WAY",
+  "inst_street_address_2": "",
+  "inst_city_name": "STANFORD",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "6507232300",
+  "inst_zip_code": "943052004",
+  "inst_country_name": "United States",
+  "cong_dist_code": "16",
+  "st_cong_dist_code": "CA16",
+  "org_lgl_bus_name": "THE LELAND STANFORD JUNIOR UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "HJD6G4D6TJY5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Stanford University",
+  "perf_str_addr": "450 JANE STANFORD WAY",
+  "perf_city_name": "STANFORD",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "943052004",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "16",
+  "perf_st_cong_dist": "CA16",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "332Y00",
+   "pgm_ele_name": "LET-Life & Enviro Through Time"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 398442.0
+  }
+ ],
+ "por": null
+}

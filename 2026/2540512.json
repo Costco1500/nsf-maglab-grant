@@ -1,0 +1,102 @@
+{
+ "awd_id": "2540512",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Developing Synthetic Microbiome Mimics to Study Microbe-Host Interactions",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032922390",
+ "po_email": "rbardhan@nsf.gov",
+ "po_sign_block_name": "Rizia Bardhan",
+ "awd_eff_date": "2026-07-01",
+ "awd_exp_date": "2031-06-30",
+ "tot_intn_awd_amt": 574462.0,
+ "awd_amount": 574462.0,
+ "awd_min_amd_letter_date": "2026-04-08",
+ "awd_max_amd_letter_date": "2026-04-08",
+ "awd_abstract_narration": "The human gut houses trillions of bacteria important for health. Bacteria help maintain the gut lining and balance the immune system by sending signals to the host. These signals can come from the bacterial outer membrane and from small molecules such as fatty acids produced by bacteria. Many of these signals are generated in the lower intestine, and it is often difficult to study what each signal does. Using live bacteria (or probiotics) to study these effects can also be challenging, because outcomes depend strongly on bacterial viability and on whether a strain can survive and grow in the gastrointestinal tract. This CAREER project will build synthetic microbiome mimics, which are nanoparticles that enable controlled delivery and unambiguous cause-and-effect studies in the gut. The mimics are tunable. They can be designed to release different bacterial products and be coated with membrane vesicles from different strains. The project will integrate computational models to predict where the mimics go and how they act. Results will show how different signals influence the gut lining, the immune system, and bacteria composition in the gut. The project will provide new course modules in microbiome and immune engineering and interdisciplinary workshops. K-12 outreach with the University of Washington (UW) Engineering Academy and the UW Microbiome Interactions and Microbiome Center will provide mentored summer research experiences for students.\r\n\r\nThis CAREER project addresses a central question in microbiome science and engineering: deconvoluting the distinct versus synergistic contributions of commensal-derived structural cues and microbial metabolites to gut barrier integrity and immune regulation at physiologically relevant distal gut sites. The project will: (i) engineer synthetic microbiome mimics (outer membrane vesicles-coated, metabolite-releasing polymer nanoparticles) with modular control of core chemistry and shell composition to systematically interrogate microbiome-host interactions; (ii) evaluate these mimics across clinically relevant in vitro/ex vivo and in vivo models to quantify effects on gut epithelial barrier function, immune modulation, and microbiome dynamics under healthy and dysbiotic conditions; (iii) develop an integrated physiologically based pharmacokinetic\u2013pharmacodynamic (PBPK-PD) modeling framework to predict intestinal transit, local exposure, and concentration-response relationships. The isolation, synthesis and characterization, testing, and optimization of the synthetic microbiome mimics are integral to biomanufacturing. The project will enable efficient formulation iteration, inform translational design for studying microbiome-derived signals, and guide next-generation oral therapeutics for microbiome and immune modulation.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Shijie",
+   "pi_last_name": "Cao",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Shijie Cao",
+   "pi_email_addr": "sjcao@uw.edu",
+   "nsf_id": "000985251",
+   "pi_start_date": "2026-04-08",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Washington",
+  "inst_street_address": "4333 BROOKLYN AVE NE",
+  "inst_street_address_2": "",
+  "inst_city_name": "SEATTLE",
+  "inst_state_code": "WA",
+  "inst_state_name": "Washington",
+  "inst_phone_num": "2065434043",
+  "inst_zip_code": "981951016",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "WA07",
+  "org_lgl_bus_name": "UNIVERSITY OF WASHINGTON",
+  "org_prnt_uei_num": "EJ1MZKTX7GR7",
+  "org_uei_num": "HD1WMN6945W6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Washington",
+  "perf_str_addr": "4333 BROOKLYN AVE NE",
+  "perf_city_name": "SEATTLE",
+  "perf_st_code": "WA",
+  "perf_st_name": "Washington",
+  "perf_zip_code": "981951016",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "WA07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "534500",
+   "pgm_ele_name": "Engineering of Biomed Systems"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "5345",
+   "pgm_ref_txt": "BIOMEDICAL ENGINEERING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 574462.0
+  }
+ ],
+ "por": null
+}

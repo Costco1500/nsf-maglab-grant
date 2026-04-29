@@ -1,0 +1,138 @@
+{
+ "awd_id": "2554916",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Soul and Shape: Metric structures and Geometric Analysis",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032927972",
+ "po_email": "plimafil@nsf.gov",
+ "po_sign_block_name": "Paulo Lima Filho",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2027-03-31",
+ "tot_intn_awd_amt": 30000.0,
+ "awd_amount": 30000.0,
+ "awd_min_amd_letter_date": "2026-03-09",
+ "awd_max_amd_letter_date": "2026-03-09",
+ "awd_abstract_narration": "\u201cSoul and Shape: Metric structures and Geometric Analysis\u201d will take place at the University of Oklahoma, April 8-10, 2026.  This meeting will bring together experts in Riemannian Geometry to share and discuss the latest techniques and outstanding, leading questions in the field.  Riemannian Geometry is the branch of mathematics that describes calculus on non-flat spaces.  This branch of mathematics provides the theoretical underpinnings of modern physics and allows us to create novel technologies, such as GPS.  The conference will serve the central region of the United States and expose participants, especially the junior participants from EPSCoR states and the surrounding region, to cutting edge research in Riemannian Geometry, by bringing speakers from across the United States and the world. The meeting will feature an array of speakers ranging from graduate students and postdocs to established researchers.  The participants will benefit from the unusual breadth of this conference, which will expose graduate students and junior researchers to these areas in a unified fashion, with leading researchers explaining the interaction of the central ideas.\r\n \r\nThe main topics to be explored are Geometric Analysis, including Ricci flow and minimal surfaces; Symmetry and metric geometry, including non-negative sectional curvature (such as the Soul Theorem); and Geodesics and Dynamics. The emphasis of the conference will be on recent progress and open problems, bringing together experts and future researchers including leading scientists, early career mathematicians, and graduate students. The confirmed speakers are outstanding mathematicians who have pioneered essential approaches in current research in these areas.\r\n \r\nDetails and registration can be found at  https://sites.google.com/view/soulandshape/.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ricardo Augusto",
+   "pi_last_name": "Mendes",
+   "pi_mid_init": "E",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ricardo Augusto E Mendes",
+   "pi_email_addr": "ricardo.mendes@ou.edu",
+   "nsf_id": "000814340",
+   "pi_start_date": "2026-03-09",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Guofang",
+   "pi_last_name": "Wei",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Guofang Wei",
+   "pi_email_addr": "wei@math.ucsb.edu",
+   "nsf_id": "000153925",
+   "pi_start_date": "2026-03-09",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Michael",
+   "pi_last_name": "Jablonski",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Michael Jablonski",
+   "pi_email_addr": "jablo@ou.edu",
+   "nsf_id": "000521945",
+   "pi_start_date": "2026-03-09",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Ara",
+   "pi_last_name": "Basmajian",
+   "pi_mid_init": "S",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ara S Basmajian",
+   "pi_email_addr": "ABasmajian@gc.cuny.edu",
+   "nsf_id": "000658499",
+   "pi_start_date": "2026-03-09",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Oklahoma Norman Campus",
+  "inst_street_address": "660 PARRINGTON OVAL RM 301",
+  "inst_street_address_2": "",
+  "inst_city_name": "NORMAN",
+  "inst_state_code": "OK",
+  "inst_state_name": "Oklahoma",
+  "inst_phone_num": "4053254757",
+  "inst_zip_code": "730193003",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "OK04",
+  "org_lgl_bus_name": "UNIVERSITY OF OKLAHOMA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "EVTSTTLCEWS5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Oklahoma Norman Campus",
+  "perf_str_addr": "660 PARRINGTON OVAL RM 301",
+  "perf_city_name": "NORMAN",
+  "perf_st_code": "OK",
+  "perf_st_name": "Oklahoma",
+  "perf_zip_code": "730193003",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "OK04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126500",
+   "pgm_ele_name": "GEOMETRIC ANALYSIS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 30000.0
+  }
+ ],
+ "por": null
+}

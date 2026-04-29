@@ -1,0 +1,130 @@
+{
+ "awd_id": "2550845",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: RAPID: Seafloor Eruption Opens a Window into Productivity and Ecosystem Recovery at Deep-Sea Vents",
+ "cfda_num": "47.050",
+ "org_code": "06040000",
+ "po_phone": "7032922092",
+ "po_email": "csuchman@nsf.gov",
+ "po_sign_block_name": "Cynthia Suchman",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2026-12-31",
+ "tot_intn_awd_amt": 100000.0,
+ "awd_amount": 100000.0,
+ "awd_min_amd_letter_date": "2025-12-23",
+ "awd_max_amd_letter_date": "2025-12-23",
+ "awd_abstract_narration": "A recent deep-sea volcanic eruption on the East Pacific Rise provides a rare, time-sensitive opportunity to investigate how deep-ocean ecosystems recover from catastrophic disturbance. Because this site has been studied for decades, researchers can compare current events to data from before the eruption and from past eruptions, offering insight into how ocean life responds to sudden natural change. Through this project, the scientific team is investigating how microorganisms and animals return to the area, how chemical conditions influence their survival, and whether early colonizers influence the long-term development of the communities. By examining a range of organisms from microbes to drifting larvae and newly-settled animals, the investigators are building a detailed understanding of how deep-sea ecosystems recover and how carbon and energy move through these systems after a disturbance. The project is supporting the training of graduate students and early-career researchers and is leveraging collaboration across multiple institutions. More broadly, understanding how seafloor communities recover is increasingly important as society considers the benefits and risks of deep-sea mining.\r\n\r\nOn April 29, 2025, an eruption started at the 9\u00b050'N vent field on the East Pacific Rise (EPR), presenting a unique chance to understand factors governing biological production in the ocean and to observe how vent ecosystems recover. Scientists have been monitoring this site for decades and these sustained data sets provide essential context for interpreting the influence of this most recent eruptive perturbation on the ecosystem. Through this project, the investigators are seeking to understand the biogeochemical and ecological processes that govern ecosystem recovery across microbial and animal communities. They are using integrative techniques to examine the eruption-related impacts on microbial activity and community structure, including measurements of microbial primary productivity, exoenzyme activity, and associated in situ fluid chemistry. When combined with a characterization of the microbial community\u2019s diversity (amplicon-based), gene expression (metatranscriptomics), and protein production (proteomics), the investigators are identifying active microorganisms, quantifying their contribution to deep sea carbon cycling, and exploring their potential as settlement cues for pioneer animal colonists. The microbial studies are co-located with sampling of animal colonists on the seafloor to identify the pioneers and document their association with microbial consortia. The investigators are identifying and quantifying larvae in the plankton to compare pre-and post-eruption availability. The range of data collected is laying the foundation for understanding the drivers of post-eruption succession and for testing a biophysical model currently in development to explore the influence of mesoscale eddies on inter-segment vent larval dispersal.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "OCE",
+ "org_div_long_name": "Division Of Ocean Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Lauren",
+   "pi_last_name": "Mullineaux",
+   "pi_mid_init": "S",
+   "pi_sufx_name": "",
+   "pi_full_name": "Lauren S Mullineaux",
+   "pi_email_addr": "lmullineaux@whoi.edu",
+   "nsf_id": "000418542",
+   "pi_start_date": "2025-12-23",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Anna",
+   "pi_last_name": "Michel",
+   "pi_mid_init": "P",
+   "pi_sufx_name": "",
+   "pi_full_name": "Anna P Michel",
+   "pi_email_addr": "amichel@whoi.edu",
+   "nsf_id": "000498639",
+   "pi_start_date": "2025-12-23",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Woods Hole Oceanographic Institution",
+  "inst_street_address": "266 WOODS HOLE RD",
+  "inst_street_address_2": "",
+  "inst_city_name": "WOODS HOLE",
+  "inst_state_code": "MA",
+  "inst_state_name": "Massachusetts",
+  "inst_phone_num": "5082893542",
+  "inst_zip_code": "025431535",
+  "inst_country_name": "United States",
+  "cong_dist_code": "09",
+  "st_cong_dist_code": "MA09",
+  "org_lgl_bus_name": "WOODS HOLE OCEANOGRAPHIC INSTITUTION",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "GFKFBWG2TV98"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Woods Hole Oceanographic Institution",
+  "perf_str_addr": "266 WOODS HOLE RD",
+  "perf_city_name": "WOODS HOLE",
+  "perf_st_code": "MA",
+  "perf_st_name": "Massachusetts",
+  "perf_zip_code": "025431535",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "09",
+  "perf_st_cong_dist": "MA09",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "165000",
+   "pgm_ele_name": "BIOLOGICAL OCEANOGRAPHY"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1174",
+   "pgm_ref_txt": "POPULATION DYNAMICS"
+  },
+  {
+   "pgm_ref_code": "1319",
+   "pgm_ref_txt": "RIDGE INTERDISC GLOBAL EXPERIMENTS"
+  },
+  {
+   "pgm_ref_code": "1389",
+   "pgm_ref_txt": "CARBON CYCLE RESEARCH"
+  },
+  {
+   "pgm_ref_code": "7914",
+   "pgm_ref_txt": "RAPID"
+  },
+  {
+   "pgm_ref_code": "8811",
+   "pgm_ref_txt": "Marine Microbial Ecology"
+  },
+  {
+   "pgm_ref_code": "9117",
+   "pgm_ref_txt": "MARINE BIOTECHNOLOGY"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 100000.0
+  }
+ ],
+ "por": null
+}

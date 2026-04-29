@@ -1,0 +1,122 @@
+{
+ "awd_id": "2513798",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Elements: DiffAI: Diffraction Database and Intelligent Analysis",
+ "cfda_num": "47.049, 47.070",
+ "org_code": "05090000",
+ "po_phone": "7032927116",
+ "po_email": "sghafoor@nsf.gov",
+ "po_sign_block_name": "Sheikh Ghafoor",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2029-04-30",
+ "tot_intn_awd_amt": 270000.0,
+ "awd_amount": 270000.0,
+ "awd_min_amd_letter_date": "2026-04-02",
+ "awd_max_amd_letter_date": "2026-04-02",
+ "awd_abstract_narration": "Modern technologies depend on understanding how atoms are arranged inside materials. This atomic arrangement determines how materials conduct electricity, withstand extreme environments, store energy, and perform in applications ranging from microelectronics to national defense systems. X-ray diffraction (XRD) and related scattering techniques are powerful tools for revealing atomic structure, yet analyzing XRD data is a complex task, especially since it is usually large in volume. Although thousands of diffraction patterns are generated every year in laboratories and national facilities, the results remain scattered across publications or stored locally without standardized formats, limiting its reuse and slowing scientific progress. There is no public database of experimental powder diffraction data. This project addresses this need. This project will develop DiffAI, an open, community driven platform that will host public experimental powder diffraction data, associated metadata, and provide artificial intelligence (AI) tools for automated analysis. These will enable more accurate structure determination of materials with complicated atomic arrangements, such as quantum materials that may underlie future quantum information technology. By making high-quality diffraction data findable, accessible, and reusable, DiffAI will accelerate and lower barriers for materials discovery. By democratizing access to experimental data and machine learning models, DiffAI will enable efficient analysis of diffraction data and foster collaboration within the global research community. Through open-access tools, student training, and community workshops, DiffAI aims to establish a global standard for sharing and analyzing diffraction data, ultimately driving progress in materials characterization and discovery.\r\n\r\nThis project advances the foundations of scientific cyberinfrastructure in three key ways: 1) A novel, extensible data architecture for experimental diffraction that will combine metadata schemas, JavaScript Object Notation (JSON) based data records, and a public data repository for experimental powder diffraction patterns that supports scalable, persistent storage of heterogeneous diffraction datasets. Persistent Digital Object Identifiers (DOIs), curated releases, and open APIs will facilitate reproducible workflows and long-term sustainability. 2) Automated agentic large language model (LLM) workflows for large-scale data extraction and digitization that identify relevant literature, detect and classify XRD figures, extract labels, and digitize plots into machine-readable formats. The team also plan to develop software tools for more automated data and metadata capture from laboratory instruments and synchrotron X-ray and neutron diffractometers at national laboratories, thereby creating a generalizable blueprint for automated experimental data recovery, an emerging need across multiple scientific domains. 3) Building on prior NSF work, DiffAI will implement domain-adapted AI models integrated into cyberinfrastructure that bridge synthetic training sets with real experimental data for automated XRD data and metadata validation tasks. These will enable more accurate structure determination for complex martials, such as quantum materials. Collectively, these advances will provide a scalable, community-driven cyberinfrastructure element that enables modern, AI-ready diffraction workflows.\r\n\r\n\r\nThis award by the Office of Advanced Cyberinfrastructure is jointly supported by the Materials Research Section within the Directorate for Mathematical and Physical Sciences.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "OAC",
+ "org_div_long_name": "Office of Advanced Cyberinfrastructure (OAC)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Simon",
+   "pi_last_name": "Billinge",
+   "pi_mid_init": "J",
+   "pi_sufx_name": "",
+   "pi_full_name": "Simon J Billinge",
+   "pi_email_addr": "sb2896@columbia.edu",
+   "nsf_id": "000207342",
+   "pi_start_date": "2026-04-02",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Columbia University",
+  "inst_street_address": "615 W 131ST ST",
+  "inst_street_address_2": "MC 8741",
+  "inst_city_name": "NEW YORK",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "2128546851",
+  "inst_zip_code": "100277922",
+  "inst_country_name": "United States",
+  "cong_dist_code": "13",
+  "st_cong_dist_code": "NY13",
+  "org_lgl_bus_name": "THE TRUSTEES OF COLUMBIA UNIVERSITY IN THE CITY OF NEW YORK",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "F4N1QNPB95M4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Columbia University",
+  "perf_str_addr": "500 West 120th Street",
+  "perf_city_name": "NEW YORK",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "100277922",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "13",
+  "perf_st_cong_dist": "NY13",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "800400",
+   "pgm_ele_name": "Software Institutes"
+  },
+  {
+   "pgm_ele_code": "171200",
+   "pgm_ele_name": "DMR SHORT TERM SUPPORT"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "054Z",
+   "pgm_ref_txt": "(MGI) Materials Genome Initiative"
+  },
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "095Z",
+   "pgm_ref_txt": "Materials AI"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  },
+  {
+   "pgm_ref_code": "8004",
+   "pgm_ref_txt": "Software Institutes"
+  },
+  {
+   "pgm_ref_code": "9216",
+   "pgm_ref_txt": "ADVANCED SOFTWARE TECH & ALGOR"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 270000.0
+  }
+ ],
+ "por": null
+}

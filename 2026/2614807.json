@@ -1,0 +1,114 @@
+{
+ "awd_id": "2614807",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Integrative Pathway Analysis for Cancer Subtyping, Patient Stratification, and Risk Prediction",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032927347",
+ "po_email": "sspengle@nsf.gov",
+ "po_sign_block_name": "Sylvia Spengler",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2027-06-30",
+ "tot_intn_awd_amt": 490039.0,
+ "awd_amount": 401833.0,
+ "awd_min_amd_letter_date": "2026-02-04",
+ "awd_max_amd_letter_date": "2026-02-04",
+ "awd_abstract_narration": "Cancer is an umbrella term that includes a range of disorders, from those that are fast-growing and lethal to indolent lesions with low potential for progression to death. In recent decades, important clinical advances in cancer treatments have been attributed to molecular subtyping and targeted treatments aiming at specific genes. However, a significant percentage of patients do not respond to targeted therapies or develop resistance over time. This implies that current methods for tumor characterization and therapeutic interventions are not sufficiently accurate. This project aims to develop novel technologies able to better differentiate among patients diagnosed with the same cancer type. Fundamental to this personalized analysis approach is the capability to explain why patients with similar cancer can greatly differ in terms of treatment success. The approach will also feature an effective integration methodology of multiple types of data. This work will enhance our ability to distinguish among patients who are in immediate danger and need the most aggressive treatments and those whose disease will progress slowly. This will lead to reduced health care costs and personal suffering while improving patient care by identifying the correct personalized treatment for each patient. This research will pave the way for future projects in identifying clinically applicable biomarkers that can be used in diagnosis, risk prediction, and monitoring treatment response and outcome. The project also has an extensive education and outreach component, including curriculum development, undergraduate research, museum exhibits for children, and outreach activities to community colleges and K-12 schools in Nevada.\r\n\r\n\r\nThis project will address two important challenges commonly faced in cancer subtyping: (1) incorporation of pathway knowledge in cancer subtyping, patient stratification, and risk prediction, and (2) efficient integration of multi-cohort and multi-omics data. To address the first challenge, the project will develop novel machine learning technologies to identify impacted pathways and compute personalized pathway profiles in individual patients. The innovation of this idea stems from combining classical probabilistic components with important biological factors that are not captured in existing techniques: i) all gene-gene interactions as described by each pathway, ii) topology among multi-omics layers, and iii) the crosstalk among pathways. The approach will transform all molecular data to a common pathway space, making it possible to efficiently address the second challenge: systematically integrate multi-omics and multi-cohort data. This will be realized by a non-negative-kernel, variational autoencoders. The non-negative kernel will effectively accumulate consistent signals of biomarkers while shrinking random noise of non-relevant components. The goal of this project will be achieved by three thrusts: 1) compute personalized pathway profiles that can be used for subtyping, 2) integrate multiple patient cohorts to increase sample size and statistical power of subtyping methods, and 3) validate the proposed methodologies using 10 subtype discovery methods, 6 patient stratification techniques, and 6 risk prediction models that will be tested on more than 70 cancer datasets. The investigator will make the methodologies publicly available via a Bioconductor package and a web-based platform, thus increasing their potential for wide adoption by the research communities.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Tin",
+   "pi_last_name": "Nguyen",
+   "pi_mid_init": "C",
+   "pi_sufx_name": "",
+   "pi_full_name": "Tin C Nguyen",
+   "pi_email_addr": "tin@wayne.edu",
+   "nsf_id": "000754184",
+   "pi_start_date": "2026-02-04",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Wayne State University",
+  "inst_street_address": "5700 CASS AVE STE 4900",
+  "inst_street_address_2": "",
+  "inst_city_name": "DETROIT",
+  "inst_state_code": "MI",
+  "inst_state_name": "Michigan",
+  "inst_phone_num": "3135772424",
+  "inst_zip_code": "482023692",
+  "inst_country_name": "United States",
+  "cong_dist_code": "13",
+  "st_cong_dist_code": "MI13",
+  "org_lgl_bus_name": "WAYNE STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "M6K6NTJ2MNE5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Wayne State University",
+  "perf_str_addr": "5700 CASS AVE STE 4900",
+  "perf_city_name": "DETROIT",
+  "perf_st_code": "MI",
+  "perf_st_name": "Michigan",
+  "perf_zip_code": "482023692",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "13",
+  "perf_st_cong_dist": "MI13",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "736400",
+   "pgm_ele_name": "Info Integration & Informatics"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7364",
+   "pgm_ref_txt": "INFO INTEGRATION & INFORMATICS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002223DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2022,
+   "fund_oblg_amt": 304052.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 97781.0
+  }
+ ],
+ "por": null
+}

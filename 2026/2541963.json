@@ -1,0 +1,98 @@
+{
+ "awd_id": "2541963",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Synthetic Strategy for Polycyclic Meroterpenoids and Sulfur-Containing Macrolatam Natural Products.",
+ "cfda_num": "47.049",
+ "org_code": "03090000",
+ "po_phone": "7032924946",
+ "po_email": "sboyes@nsf.gov",
+ "po_sign_block_name": "Stephen Boyes",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 750000.0,
+ "awd_amount": 750000.0,
+ "awd_min_amd_letter_date": "2026-02-27",
+ "awd_max_amd_letter_date": "2026-02-27",
+ "awd_abstract_narration": "With the support of the Chemical Synthesis Program in the Chemistry Section, Dr. Martin Tomanik of New York University is developing new approaches to build complex natural products, or secondary metabolites made by plants, fungi, and microorganisms. Such small molecules provide the basis for many important medicines, agrochemicals, and materials, but many of these compounds are difficult to prepare or modify using existing chemical techniques. As a result, the potential utility of many natural products is hindered by inefficient and laborious synthetic routes. A central tenet of this work is to implement modern chemical methods that have found limited application in the synthesis of complex molecules as key strategic elements. The resulting approaches developed for natural products in this program serve as a platform to identify new bond construction tactics and expand our understanding of reactivity in complex settings. The researchers involved in this program receive rigorous synthetic training, preparing them to drive innovation across a range of chemical industries. The project also provides educational benefits by introducing high school students in the New York City area to chemistry research through outreach programs, designing lessons that integrate modern chemical methods into teaching laboratories, and supporting undergraduate success in organic chemistry through peer-to-peer learning environments.\r\n\r\nThe award will support research on the development of modular synthetic platforms for the total synthesis of two architecturally complex natural products, including the talaromyolide meroterpenoids and sulfur-containing macrolactams. One major objective is the synthesis and structural reassignment of talaromyolide D and related family members using C\u2013H functionalization and stereoretentive electrochemical sp2\u2013sp3 cross-coupling transformations. These studies will confirm the correct molecular structure, provide access to previously unavailable congeners, and evaluate the generality of the key complexity-generating reactions across diverse terpenoid scaffolds. A second objective focuses on the synthesis of macrocyclic sulfur-containing natural products and fully synthetic analogs bearing redox-active sulfur motifs, enabling studies of their chemical activation and reactivity in complex molecular settings. Collectively, the project will establish broadly useful strategies for constructing and modifying complex molecular architectures and improve access to natural products that are otherwise difficult to obtain.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "CHE",
+ "org_div_long_name": "Division Of Chemistry",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Martin",
+   "pi_last_name": "Tomanik",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Martin Tomanik",
+   "pi_email_addr": "martin.tomanik@nyu.edu",
+   "nsf_id": "0000A0GDW",
+   "pi_start_date": "2026-02-27",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "New York University",
+  "inst_street_address": "70 WASHINGTON SQ S FL 11",
+  "inst_street_address_2": "",
+  "inst_city_name": "NEW YORK",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "2129982121",
+  "inst_zip_code": "10012",
+  "inst_country_name": "United States",
+  "cong_dist_code": "10",
+  "st_cong_dist_code": "NY10",
+  "org_lgl_bus_name": "NEW YORK UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NX9PXMKW5KW8"
+ },
+ "perf_inst": {
+  "perf_inst_name": "New York University",
+  "perf_str_addr": "70 WASHINGTON SQ S",
+  "perf_city_name": "NEW YORK",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "100121019",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "10",
+  "perf_st_cong_dist": "NY10",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "687800",
+   "pgm_ele_name": "Chemical Synthesis"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 750000.0
+  }
+ ],
+ "por": null
+}

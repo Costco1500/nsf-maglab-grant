@@ -1,0 +1,122 @@
+{
+ "awd_id": "2539218",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: A Unified Event-triggered Real-Time Scheduling and Control Co-Design Framework for Networked Safety-critical Control Systems",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032922303",
+ "po_email": "eabed@nsf.gov",
+ "po_sign_block_name": "Eyad Abed",
+ "awd_eff_date": "2026-06-01",
+ "awd_exp_date": "2031-05-31",
+ "tot_intn_awd_amt": 628260.0,
+ "awd_amount": 628260.0,
+ "awd_min_amd_letter_date": "2026-04-16",
+ "awd_max_amd_letter_date": "2026-04-16",
+ "awd_abstract_narration": "This NSF CAREER project aims to ensure the safety, reliability, and efficiency of modern interconnected autonomous systems, such as robot swarms, intelligent transportation networks, and smart manufacturing. The project will bring transformative change to how these complex systems share limited resources, including communication networks, computer processors, and shared physical space, by preventing the \"traffic jams\" of data or physical collision that cause catastrophic physical accidents or energy waste. This will be achieved by creating new mathematical methods that allow networked systems to smartly schedule actions and design controls that compensate for time delays in real time. The intellectual merit of the project includes establishing a unified theoretical framework that links complex timing delays with physical stability guarantees, enabling safe resource management for large-scale autonomous technologies. The broader impacts of the project include contributing to national prosperity through potential economic savings from mitigated traffic congestion and improved manufacturing efficiency. Furthermore, the project cultivates a highly skilled engineering workforce by integrating these research concepts into the Airborne Robotics Competition (ARC), an accessible, low-cost national robotic blimp competition where K-12 students gain hands-on experience with the critical importance of networked real-time robotic systems.\r\n\r\nThe fundamental technical challenge in large-scale networked control systems is \"correlated resource contention,\" where simultaneous demands for shared resources create complex non-linear timing dynamics. Traditional periodic or centralized methods fail to predict when these unpredictable scheduling delays will destabilize the physical system or determine how to scale up safely. To resolve these issues, this research develops a decentralized real-time scheduling and control co-design framework. First, novel models are formulated to accurately capture timing dynamics caused by multi-layered resource competition. Next, the project designs timing-aware event-triggered control mechanisms that only consume network resources when necessary. A key contribution of this work is establishing rigorous analytical tools to certify \"schedu-stability,\" which is a joint guarantee of scheduling deadline feasibility and control system stability. Finally, the project creates a computationally efficient decentralized optimization framework to solve previously intractable co-design problems for large-scale systems. The optimal solutions and verified timing models resulting from this framework can be used to generate high-quality training data for methods such as imitation learning or reinforcement learning, for even larger system scales, where real-time computation of optimality is infeasible. All theoretical advancements will be integrated into an open-source software toolbox, lowering the barrier for researchers to analyze complex timing behaviors in cyber-physical systems.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ningshi",
+   "pi_last_name": "Yao",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ningshi Yao",
+   "pi_email_addr": "nyao4@gmu.edu",
+   "nsf_id": "000873459",
+   "pi_start_date": "2026-04-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "George Mason University",
+  "inst_street_address": "4400 UNIVERSITY DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "FAIRFAX",
+  "inst_state_code": "VA",
+  "inst_state_name": "Virginia",
+  "inst_phone_num": "7039932295",
+  "inst_zip_code": "220304422",
+  "inst_country_name": "United States",
+  "cong_dist_code": "11",
+  "st_cong_dist_code": "VA11",
+  "org_lgl_bus_name": "GEORGE MASON UNIVERSITY",
+  "org_prnt_uei_num": "H4NRWLFCDF43",
+  "org_uei_num": "EADLFP7Z72E5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "George Mason University",
+  "perf_str_addr": "4400 UNIVERSITY DR",
+  "perf_city_name": "FAIRFAX",
+  "perf_st_code": "VA",
+  "perf_st_name": "Virginia",
+  "perf_zip_code": "220304422",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "11",
+  "perf_st_cong_dist": "VA11",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "760700",
+   "pgm_ele_name": "EPCL: Energy, Power, Control,"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "073E",
+   "pgm_ref_txt": "OPTIMIZATION & DECISION MAKING"
+  },
+  {
+   "pgm_ref_code": "092E",
+   "pgm_ref_txt": "Control systems & applications"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "152E",
+   "pgm_ref_txt": "Cyber-Physical Systems"
+  },
+  {
+   "pgm_ref_code": "1632",
+   "pgm_ref_txt": "CONTROL SYSTEMS"
+  },
+  {
+   "pgm_ref_code": "6840",
+   "pgm_ref_txt": "ROBOTICS"
+  },
+  {
+   "pgm_ref_code": "8888",
+   "pgm_ref_txt": "LEARNING & INTELLIGENT SYSTEMS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 628260.0
+  }
+ ],
+ "por": null
+}

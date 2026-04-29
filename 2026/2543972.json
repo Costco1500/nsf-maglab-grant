@@ -1,0 +1,110 @@
+{
+ "awd_id": "2543972",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Efficient Multiplexed Classical Interfaces for Scalable Cryogenic Quantum Processors",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032927360",
+ "po_email": "jenlin@nsf.gov",
+ "po_sign_block_name": "Jenshan Lin",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2031-04-30",
+ "tot_intn_awd_amt": 548598.0,
+ "awd_amount": 548598.0,
+ "awd_min_amd_letter_date": "2026-03-25",
+ "awd_max_amd_letter_date": "2026-03-25",
+ "awd_abstract_narration": "Quantum computing has the potential to revolutionize industries such as cryptography, pharmaceuticals, and finance by solving complex problems that are beyond the capabilities of classical computers.  However, scaling quantum processors to control and read out thousands or even millions of qubits is a significant challenge due to limitations in current technologies, such as the use of bulky coaxial cables and inefficient control systems.  This project aims to overcome these barriers by developing innovative, energy-efficient, and scalable interfaces for cryogenically cooled quantum processors.  By addressing the input/output bottleneck, the project seeks to accelerate the development of quantum processors, bringing us closer to achieving quantum supremacy and enabling transformative advancements in computing, secure communications, and sensing technologies.  The project also includes an education and outreach plan to engage high school and undergraduate students, modernize curricula, and create open-source software to broaden participation in quantum-related research.  These efforts aim to address the critical need for skilled professionals in quantum technology and microelectronics, ensuring the U.S. remains a global leader in these fields.\r\n\r\nThe project focuses on designing and demonstrating three key innovations for scalable cryogenic quantum systems.  First, it will develop multiplexed all-passive photonic ingress interfaces using wavelength-division multiplexing (WDM) systems and cryogenic receivers to directly control qubits with minimal heat load and high energy efficiency.  Second, it will create photonic ingress data links for hybrid integration with novel qubit controllers, enabling efficient delivery of digital signals and reducing memory access overhead.  Third, it will design sub-THz dielectric-waveguide-based egress interfaces for multiplexed qubit readout, leveraging low-loss polymer-based waveguides to upconvert readout signals to sub-THz carriers for scalable data transmission.  The project will utilize advanced semiconductor fabrication technologies and will integrate cryogenic and room-temperature systems for full demonstrations. These innovations promise to set new benchmarks for scalable qubit control, transforming quantum computing and enabling its widespread adoption across industries.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Mohamed",
+   "pi_last_name": "Ibrahim",
+   "pi_mid_init": "I",
+   "pi_sufx_name": "",
+   "pi_full_name": "Mohamed I Ibrahim",
+   "pi_email_addr": "mibrahim@cornell.edu",
+   "nsf_id": "000982397",
+   "pi_start_date": "2026-03-25",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Cornell University",
+  "inst_street_address": "341 PINE TREE RD",
+  "inst_street_address_2": "",
+  "inst_city_name": "ITHACA",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "6072555014",
+  "inst_zip_code": "148502820",
+  "inst_country_name": "United States",
+  "cong_dist_code": "19",
+  "st_cong_dist_code": "NY19",
+  "org_lgl_bus_name": "CORNELL UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "G56PUALJ3KT5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Cornell University",
+  "perf_str_addr": "341 PINE TREE RD",
+  "perf_city_name": "ITHACA",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "148502820",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "19",
+  "perf_st_cong_dist": "NY19",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "756400",
+   "pgm_ele_name": "CSCS: Circuits and Systems for"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "096E",
+   "pgm_ref_txt": "High freq comm/sensing circuits"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "105E",
+   "pgm_ref_txt": "RF/Microwave & mm-wave tech"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 548598.0
+  }
+ ],
+ "por": null
+}

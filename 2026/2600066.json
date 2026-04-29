@@ -1,0 +1,170 @@
+{
+ "awd_id": "2600066",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Privacy-preserving Transfer Learning for Process-defect Modeling toward Accelerated Cross-system Certification for Metal Additive Manufacturing",
+ "cfda_num": "47.041, 47.083",
+ "org_code": "07030000",
+ "po_phone": "7032922487",
+ "po_email": "jterpenn@nsf.gov",
+ "po_sign_block_name": "Janis Terpenny",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-04-30",
+ "tot_intn_awd_amt": 515651.0,
+ "awd_amount": 244833.0,
+ "awd_min_amd_letter_date": "2025-12-30",
+ "awd_max_amd_letter_date": "2025-12-30",
+ "awd_abstract_narration": "The process-defect relationship is one of the key elements to the certification of additive manufacturing (AM) parts, which has been a major challenge in accelerating AM technology deployments in the industry. Advanced machine learning methods that leverage massive data to characterize the process-defect relationship have been studied for AM certifications. However, some AM fabrications and certification courses, especially for high-valued metallic parts, are lengthy and costly; thus, if the certification could be transferrable between different AM systems, it may greatly broaden the industrial use of AM technologies. Though feasible in theory, combining data from multiple AM systems on a shared platform for the certification purpose is not practical because of the desire to protect intellectual properties and sensitive data. What is lacking, therefore, is a holistic strategy to share knowledge learned from different AM systems without compromising the private information. This Faculty Early Career Development (CAREER) award supports fundamental research on privacy-preserving AM process-defect modeling and certification means across different systems. The project aims to establish a transfer learning groundwork, while protecting the process and part confidentiality, to understand and establish the process-defect relationship in metal AM between different systems. In addition, educational activities closely integrated with the research will provide basic training in privacy-preserving manufacturing systems modeling to next-generation manufacturing engineers from diverse groups, including minorities and women. \r\n\r\nCurrent data-driven AM certification schemes largely focus on characterizing the process-defect relationship of individual systems (i.e., one model for each single system and not generalizable to other systems, even similar ones). Although the state-of-the-art transfer learning methods can leverage data collected from multiple machines for cross-system studies, the research need is to maintain certain confidentiality\u2014for both the part and process\u2014to realize such collaboration. The goal of this project, hence, is to advance the scale-up of metal AM technologies by establishing a data-sharing platform, which enables process-defect modeling among multiple AM systems without divulging critical part and processing data. If successful, the major contribution of the research project will be a privacy-preserving transfer learning framework derived from the following research activities using directed energy deposition AM as an example: 1) constructing masked process features through de-coupling variability components assignable to product designs and process quality using a physics-informed tensor decomposition method, 2) establishing cross-system process-defect relationship through multi-task transfer learning to characterize intra- and inter-system variability and 3) enhancing AM certification capability by integrating part-level density and process-level thermal data based on fundamental physics principles. This project is jointly funded by the division of Civil, Mechanical and Manufacturing Innovation (CMMI) and the Established Program to Stimulate Competitive Research (EPSCoR).\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Wenmeng",
+   "pi_last_name": "Tian",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Wenmeng Tian",
+   "pi_email_addr": "Wenmeng.tian@okstate.edu",
+   "nsf_id": "000800551",
+   "pi_start_date": "2025-12-30",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Oklahoma State University",
+  "inst_street_address": "401 WHITEHURST HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "STILLWATER",
+  "inst_state_code": "OK",
+  "inst_state_name": "Oklahoma",
+  "inst_phone_num": "4057449995",
+  "inst_zip_code": "740781031",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "OK03",
+  "org_lgl_bus_name": "OKLAHOMA STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NNYDFK5FTSX9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Oklahoma State University",
+  "perf_str_addr": "401 WHITEHURST HALL",
+  "perf_city_name": "STILLWATER",
+  "perf_st_code": "OK",
+  "perf_st_name": "Oklahoma",
+  "perf_zip_code": "740781031",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "OK03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "088Y00",
+   "pgm_ele_name": "AM-Advanced Manufacturing"
+  },
+  {
+   "pgm_ele_code": "104500",
+   "pgm_ele_name": "CAREER: FACULTY EARLY CAR DEV"
+  },
+  {
+   "pgm_ele_code": "915000",
+   "pgm_ele_name": "EPSCoR Co-Funding"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "116E",
+   "pgm_ref_txt": "RESEARCH EXP FOR UNDERGRADS"
+  },
+  {
+   "pgm_ref_code": "8037",
+   "pgm_ref_txt": "Advanced Manufacturing"
+  },
+  {
+   "pgm_ref_code": "9102",
+   "pgm_ref_txt": "WOMEN, MINORITY, DISABLED, NEC"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "9231",
+   "pgm_ref_txt": "SUPPL FOR UNDERGRAD RES ASSIST"
+  },
+  {
+   "pgm_ref_code": "9251",
+   "pgm_ref_txt": "REU SUPP-Res Exp for Ugrd Supp"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002122DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002223DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2021,
+   "fund_oblg_amt": 196833.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2022,
+   "fund_oblg_amt": 16000.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 16000.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 16000.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,134 @@
+{
+ "awd_id": "2552927",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: 59th Spring Topology and Dynamics Conference",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032924885",
+ "po_email": "tbartosz@nsf.gov",
+ "po_sign_block_name": "Tomek Bartoszynski",
+ "awd_eff_date": "2026-03-15",
+ "awd_exp_date": "2027-02-28",
+ "tot_intn_awd_amt": 30000.0,
+ "awd_amount": 30000.0,
+ "awd_min_amd_letter_date": "2026-03-06",
+ "awd_max_amd_letter_date": "2026-03-06",
+ "awd_abstract_narration": "The University of Alabama at Birmingham (UAB) will host the 59th Annual Spring Topology and Dynamical Systems Conference (STDC), March 11-13, 2026, in Birmingham, Alabama. The STDC is one of the longest standing regular conferences in general topology, having started in 1967 and continuing as an annual conference.  It attracts participants nationally and internationally. There are 7 plenary talks and 12 semi-plenary talks in most areas of topology and its applications by established researchers.  Talks bridging two or more research areas are encouraged.  In a highly technological society like the USA, a high level science research, and in particular mathematics research, is crucial for further progress. Conferences are an essential part for developing successful and competitive research programs in mathematics and for the education of young researchers. The STDC has played an essential part in the success and education of many of its participants. The conference will include contributed talks by PhD students, post-doctoral students, as well as junior mathematicians.  There are six special sessions in subareas of topology including a new session in Applied Topology and Topological Data. \r\n\r\nThe 59th Spring Topology and Dynamical Systems Conference will run six special sessions: Continuum Theory, Dynamical Systems, Geometric Topology, Geometric Group Theory, General and Set Theoretic Topology, and Applied Topology and Topological Data that will include most topics of contemporary research in topology as well as highlighting connections between topology and other mathematical subjects. The winner of the Mary Ellen Rudin Award for beginning mathematician will be announced at this meeting and will be invited to give a plenary address.  The conference has succeeded in strengthening major connections between areas which normally do not interact. Particularly effective have been interactions between dynamical systems and continuum theory, between geometric topology and continuum theory, between geometric topology and geometric group theory, and between set theoretic topology and continuum theory. The interaction between these areas and graph theory is being encouraged by particularly inviting speakers who can bridge between the former areas and graph theory. The STDC encourages these interactions by providing travel support to students, post-docs, and junior mathematicians.\r\nMore information and an invitation to participate may be found at the conference website:  https://scholarlattice.org/collections/ddc12896-b56a-4419-872b-1a0a0a161829.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Nikita",
+   "pi_last_name": "Selinger",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Nikita Selinger",
+   "pi_email_addr": "selinger@uab.edu",
+   "nsf_id": "000602347",
+   "pi_start_date": "2026-03-06",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "John",
+   "pi_last_name": "Mayer",
+   "pi_mid_init": "C",
+   "pi_sufx_name": "",
+   "pi_full_name": "John C Mayer",
+   "pi_email_addr": "mayer@math.uab.edu",
+   "nsf_id": "000202188",
+   "pi_start_date": "2026-03-06",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Alexander",
+   "pi_last_name": "Blokh",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Alexander M Blokh",
+   "pi_email_addr": "ablokh@math.uab.edu",
+   "nsf_id": "000171630",
+   "pi_start_date": "2026-03-06",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Alabama at Birmingham",
+  "inst_street_address": "701 S 20TH STREET",
+  "inst_street_address_2": "",
+  "inst_city_name": "BIRMINGHAM",
+  "inst_state_code": "AL",
+  "inst_state_name": "Alabama",
+  "inst_phone_num": "2059345266",
+  "inst_zip_code": "352940001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "AL07",
+  "org_lgl_bus_name": "UNIVERSITY OF ALABAMA AT BIRMINGHAM",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "YND4PLMC9AN7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Alabama at Birmingham",
+  "perf_str_addr": "701 S 20TH STREET",
+  "perf_city_name": "BIRMINGHAM",
+  "perf_st_code": "AL",
+  "perf_st_name": "Alabama",
+  "perf_zip_code": "352940001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "AL07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "128100",
+   "pgm_ele_name": "ANALYSIS PROGRAM"
+  },
+  {
+   "pgm_ele_code": "126800",
+   "pgm_ele_name": "FOUNDATIONS"
+  },
+  {
+   "pgm_ele_code": "126700",
+   "pgm_ele_name": "TOPOLOGY"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 30000.0
+  }
+ ],
+ "por": null
+}

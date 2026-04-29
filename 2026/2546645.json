@@ -1,0 +1,93 @@
+{
+ "awd_id": "2546645",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Developing a Rigorous Methodology to Enhance State-Level Technology Innovation and Workforce Development",
+ "cfda_num": "47.084",
+ "org_code": "15010000",
+ "po_phone": "7032922898",
+ "po_email": "jswanson@nsf.gov",
+ "po_sign_block_name": "J.D. Swanson",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2026-09-30",
+ "tot_intn_awd_amt": 393066.0,
+ "awd_amount": 393066.0,
+ "awd_min_amd_letter_date": "2026-03-27",
+ "awd_max_amd_letter_date": "2026-03-27",
+ "awd_abstract_narration": "Nontechnical description\r\n\r\nIntellectual Merit\r\nThis project creates a new way for U.S. states to plan how they grow their economies including good-quality, good-wage jobs through research and innovation. It uses proven tools to help leaders from government, business, and education work together to build smart strategies based on real data. Instead of one-size-fits-all plans, each state has the opportunity to create a custom technology and workforce roadmap that fits its unique strengths and needs. The project tests this approach in several states to make sure it works well and can be used by others. This helps build better, more efficient ways to support technology innovation and workforce development across the country, in turn enabling regional leadership, economic growth, and job creation.\r\n\r\nBroader Impacts\r\nBy helping states plan smarter, this project supports job creation, stronger local economies, and better use of public resources. It ensures every state, including smaller or rural ones, can identify and pursue its strengths, building strong partnerships that in turn accelerate technology and innovation, workforce development, and positioning in the national economic and supply chain. Over time, this will help the U.S. regain its leadership in technology-driven innovation and economic growth and competitiveness.\r\n\r\nTechnical description\r\n\r\nIntellectual Merit\r\nThis project advances a replicable, data-informed methodology for strategic planning of U.S. state-level technology innovation and workforce development ecosystems. By integrating established analytical frameworks with publicly available data, the methodology enables states to co-create actionable technology innovation and workforce development roadmaps tailored to their unique assets and priorities. The intellectual contribution lies in shifting strategic planning from static assessments to dynamic, participatory processes that build strategic capacity and foster alignment with national technology innovation and workforce development goals. This pilot phase will validate the approach across two different design workshops, each comprising a set of multiple U.S. states with similar contexts. These meetings will generate transferable insights into technology innovation and workforce development system dynamics and provide the information necessary to enhance the scholarly understanding of ecosystem-level planning and stakeholder engagement within the context of those states.  \r\n\r\nBroader Impacts\r\nThe project directly supports NSF\u2019s mission to strengthen regional participation in the national economy and supply chain by allowing all U.S. states to understand their unique strengths and challenges in research, innovation, and workforce. By equipping states with a scalable planning framework, it empowers them to identify strategic priorities and align public-private partnerships to pursue these priorities. The methodology is designed to be low-burden and adaptable, enabling widespread adoption across all U.S. states. Its dissemination will enhance local and regional economic resilience, thereby ensuring renewed and long-term American competitiveness.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "TIP",
+ "org_dir_long_name": "Directorate for Technology, Innovation, and Partnerships",
+ "div_abbr": "TF",
+ "org_div_long_name": "Technology Frontiers",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ryan",
+   "pi_last_name": "Hammer",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ryan Hammer",
+   "pi_email_addr": "ryan@renaissanceteams.com",
+   "nsf_id": "0000A55QQ",
+   "pi_start_date": "2026-03-27",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "RENAISSANCE TEAMS, LLC",
+  "inst_street_address": "7860 BUSEY RD NW",
+  "inst_street_address_2": "",
+  "inst_city_name": "CANAL WINCHESTER",
+  "inst_state_code": "OH",
+  "inst_state_name": "Ohio",
+  "inst_phone_num": "6142665695",
+  "inst_zip_code": "431109205",
+  "inst_country_name": "United States",
+  "cong_dist_code": "12",
+  "st_cong_dist_code": "OH12",
+  "org_lgl_bus_name": "RENAISSANCE TEAMS, LLC",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "JADDQ1SANBZ6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "RENAISSANCE TEAMS, LLC",
+  "perf_str_addr": "7860 BUSEY RD NW",
+  "perf_city_name": "CANAL WINCHESTER",
+  "perf_st_code": "OH",
+  "perf_st_name": "Ohio",
+  "perf_zip_code": "431109205",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "12",
+  "perf_st_cong_dist": "OH12",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "226Y00",
+   "pgm_ele_name": "Special Projects"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 393066.0
+  }
+ ],
+ "por": null
+}

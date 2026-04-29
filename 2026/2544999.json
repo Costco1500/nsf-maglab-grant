@@ -1,0 +1,98 @@
+{
+ "awd_id": "2544999",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Set Theory:  Large Cardinals, Forcing and Higher Order Languages",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032924885",
+ "po_email": "tbartosz@nsf.gov",
+ "po_sign_block_name": "Tomek Bartoszynski",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2026-10-31",
+ "tot_intn_awd_amt": 34826.0,
+ "awd_amount": 34826.0,
+ "awd_min_amd_letter_date": "2026-01-20",
+ "awd_max_amd_letter_date": "2026-01-20",
+ "awd_abstract_narration": "This award a conference taking place at University of California, Irvine from February 9 to February 12, 2026.  The title is: Set Theory: Larger Cardinals, Forcing and Higher Order Languages. The meeting is devoted to advances in finding a critical understanding the underlying assumptions and logic that mathematicians use. What separates mathematics from other fields of science is that mathematical facts are known for certain, and not subject to data errors, or a changing environment. The method used for this is that of proofs. For a mathematical fact (such as the Central Limit Theorem)  to be known, there has to be a proof of it.  But Proofs are divided into assumptions A and consequences B and a proof that A implies B. What constitutes a proof is well understood, but there are many unknown questions about what the appropriate assumptions are. Most of mathematics follows from the collection of assumptions referred to as ZFC.  But important questions cannot be settled by ZFC.  This meeting studies the relationships between the assumptions that can be added to augment the ZFC assumptions and clarifies what they imply.\r\n\r\nThere are three well-accepted methods for adding and comparing axiom systems for mathematics.  They are: adding Large Cardinal assumptions, using the method of Forcing to alter examples where ZFC plus the additional axioms hold and a method called Inner Model Theory. Some of the assumptions combine both Large Cardinals and Forcing (these are called Strong Forcing Axioms).  Much of the conference will be devoted to understanding the relationship between Forcing, Large Cardinals and how the power set operation behaves. This will be related to the use of powerful languages (Strong Logics) to construct inner models, and the construction of mathematical trees with strong properties. Organizers expect to be able to support about ten graduate students and postdocs and similar number of senior mathematicians.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Matthew",
+   "pi_last_name": "Foreman",
+   "pi_mid_init": "D",
+   "pi_sufx_name": "",
+   "pi_full_name": "Matthew D Foreman",
+   "pi_email_addr": "mforeman@math.uci.edu",
+   "nsf_id": "000385353",
+   "pi_start_date": "2026-01-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Irvine",
+  "inst_street_address": "160 ALDRICH HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "IRVINE",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "9498247295",
+  "inst_zip_code": "926970001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "47",
+  "st_cong_dist_code": "CA47",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA IRVINE",
+  "org_prnt_uei_num": "MJC5FCYQTPE6",
+  "org_uei_num": "MJC5FCYQTPE6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California-Irvine",
+  "perf_str_addr": "340 Rowland Hall",
+  "perf_city_name": "IRVINE",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "926970001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "47",
+  "perf_st_cong_dist": "CA47",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126800",
+   "pgm_ele_name": "FOUNDATIONS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 34826.0
+  }
+ ],
+ "por": null
+}

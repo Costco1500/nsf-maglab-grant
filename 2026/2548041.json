@@ -1,0 +1,118 @@
+{
+ "awd_id": "2548041",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "REU Site: Hands-On Research in Federated Learning Security through Red Team vs. Blue Team Exercises",
+ "cfda_num": "47.070",
+ "org_code": "05010000",
+ "po_phone": "7032920000",
+ "po_email": "amarcus@nsf.gov",
+ "po_sign_block_name": "Andrian Marcus",
+ "awd_eff_date": "2026-10-01",
+ "awd_exp_date": "2029-09-30",
+ "tot_intn_awd_amt": 460922.0,
+ "awd_amount": 460922.0,
+ "awd_min_amd_letter_date": "2026-04-21",
+ "awd_max_amd_letter_date": "2026-04-21",
+ "awd_abstract_narration": "This Research Experiences for Undergraduates Site at the University of Nevada, Las Vegas supports 10 students each year in a 10-week summer research program on the security of federated learning, a way for many devices or organizations to train a shared artificial intelligence model without exchanging their raw data. This approach can help protect privacy, but it also creates new security risks because attackers may try to corrupt the training process, steal information from the model, or reduce system reliability. The project\u2019s novelties are the integration of hands-on attack-and-defense research across the full federated learning process and the use of Red Team versus Blue Team exercises to study these problems in realistic settings. The project's broader significance and importance are that it advances safer privacy-preserving artificial intelligence, expands access to advanced undergraduate research opportunities, and helps prepare the future artificial intelligence and cybersecurity workforce. The project contributes to a stronger national capacity for building trustworthy data-driven systems.\r\n\r\nThe research project focuses on threats and defenses in the data collection, training, and inference stages of federated learning. Students and mentors investigate representative attacks including botnet-style disruption, poisoning, backdoor insertion, privacy leakage, membership inference, and data reconstruction, and they evaluate defenses such as robust aggregation, anomaly detection, and differential privacy. The work uses a dedicated federated learning cybersecurity range, realistic datasets from computer vision, language, and network traffic applications, and distributed computing resources for controlled experimentation. Through iterative Red Team and Blue Team studies, the project produces software, tutorials, datasets, and empirical results that improve understanding of secure and privacy-preserving distributed learning. The anticipated outcome is stronger technical foundations for trustworthy artificial intelligence and a broader pipeline of students prepared for research and professional practice in cybersecurity and artificial intelligence.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Junggab",
+   "pi_last_name": "Son",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Junggab Son",
+   "pi_email_addr": "junggab.son@unlv.edu",
+   "nsf_id": "000764481",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Zuobin",
+   "pi_last_name": "Xiong",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Zuobin Xiong",
+   "pi_email_addr": "zuobin.xiong@unlv.edu",
+   "nsf_id": "000940904",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Nevada Las Vegas",
+  "inst_street_address": "4505 S MARYLAND PKWY",
+  "inst_street_address_2": "",
+  "inst_city_name": "LAS VEGAS",
+  "inst_state_code": "NV",
+  "inst_state_name": "Nevada",
+  "inst_phone_num": "7028951357",
+  "inst_zip_code": "891549900",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "NV01",
+  "org_lgl_bus_name": "BOARD OF REGENTS OF NEVADA SYSTEM OF HIGHER EDUCATION",
+  "org_prnt_uei_num": "F995DBS4SRN3",
+  "org_uei_num": "DLUTVJJ15U66"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Nevada Las Vegas",
+  "perf_str_addr": "4505 S MARYLAND PKWY",
+  "perf_city_name": "LAS VEGAS",
+  "perf_st_code": "NV",
+  "perf_st_name": "Nevada",
+  "perf_zip_code": "891544019",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "NV01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "113900",
+   "pgm_ele_name": "RSCH EXPER FOR UNDERGRAD SITES"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  },
+  {
+   "pgm_ref_code": "9250",
+   "pgm_ref_txt": "REU SITE-Res Exp for Ugrd Site"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 460922.0
+  }
+ ],
+ "por": null
+}

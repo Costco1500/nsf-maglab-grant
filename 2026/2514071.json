@@ -1,0 +1,118 @@
+{
+ "awd_id": "2514071",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Elements: AnalogEDA-Hub: At-Scale Analog Circuit Electronic Design Automation with An Open and Efficient Platform",
+ "cfda_num": "47.070",
+ "org_code": "05090000",
+ "po_phone": "7032927116",
+ "po_email": "sghafoor@nsf.gov",
+ "po_sign_block_name": "Sheikh Ghafoor",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2029-04-30",
+ "tot_intn_awd_amt": 599971.0,
+ "awd_amount": 599971.0,
+ "awd_min_amd_letter_date": "2026-04-01",
+ "awd_max_amd_letter_date": "2026-04-01",
+ "awd_abstract_narration": "Foundational semiconductor integrated circuits (ICs) research provides a core national competitiveness by driving both trillion-dollar economic growth and advances of various transformative technologies. Thus, advancing Electronic Design Automation (EDA) tools to enable agile, low-cost, and high-quality development of ICs is a national research priority. While digital ICs have enjoyed mature automated design flows to cope with the need for higher productivity and stronger capabilities, analog ICs have historically relied on manual design processes despite their essential role in ubiquitous electronic systems. This unsustainable, handcrafted process has been a major bottleneck to cost reduction and productivity improvements in the current IC ecosystem. While analog EDA has long been sought after by academia and industry since the 1950s, there are still no mature methods widely embraced. This is largely due to the lack of foundational cyberinfrastructure to address the scalability of the current analog EDA research paradigm. The need for such a cyberinfrastructure has become increasingly urgent due to the recent shift toward AI/ML-enabled analog EDA research, which is inherently data-driven and benchmark-focused. This urgency is further amplified by the unprecedented demand for and scale of analog ICs, driven by the growing complexities of emerging technologies such as generative AI, 5G/6G communication, and quantum computing.\r\n\r\nThis project will develop AnalogEDA-Hub, the first-of-its-kind open and efficient platform for AI-driven analog EDA research at scale. AnalogEDA-Hub serves as a comprehensive open-source infrastructure, offering multi-modal datasets, learning-based tools, and standardized design environments for versatile and representative analog circuits. It aims to facilitate scalable, generalized, and holistic development of diverse analog EDA methodologies across communities. The platform enables users to efficiently develop and benchmark various EDA methods in a structured, interactive, and reproducible manner, while also accelerating the generation/discovery of novel analog circuits to sustain the performance of analog ICs in the post-Moore era. Fully compatible with existing learning frameworks and conventional optimization algorithms, AnalogEDA-Hub ensures broad accessibility and usability, significantly expanding its impact across diverse research and development communities. In addition to advancing research, this project integrates a robust outreach plan and fosters collaboration among stakeholders to train the next generation of talent in the IC, EDA, and AI/ML fields. By engaging graduate, undergraduate, and high school students in education and training, AnalogEDA-Hub will play a vital role in building a skilled workforce for future technology innovation and democratizing domestic analog IC development.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "OAC",
+ "org_div_long_name": "Office of Advanced Cyberinfrastructure (OAC)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Weidong",
+   "pi_last_name": "Cao",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Weidong Cao",
+   "pi_email_addr": "weidong.cao@email.gwu.edu",
+   "nsf_id": "000932356",
+   "pi_start_date": "2026-04-01",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Tian",
+   "pi_last_name": "Lan",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Tian Lan",
+   "pi_email_addr": "tlan@gwu.edu",
+   "nsf_id": "000610915",
+   "pi_start_date": "2026-04-01",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "George Washington University",
+  "inst_street_address": "1918 F ST NW",
+  "inst_street_address_2": "",
+  "inst_city_name": "WASHINGTON",
+  "inst_state_code": "DC",
+  "inst_state_name": "District of Columbia",
+  "inst_phone_num": "2029940728",
+  "inst_zip_code": "200520042",
+  "inst_country_name": "United States",
+  "cong_dist_code": "00",
+  "st_cong_dist_code": "DC00",
+  "org_lgl_bus_name": "GEORGE WASHINGTON UNIVERSITY (THE)",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "ECR5E2LU5BL6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "George Washington University",
+  "perf_str_addr": "1918 F ST NW",
+  "perf_city_name": "WASHINGTON",
+  "perf_st_code": "DC",
+  "perf_st_name": "District of Columbia",
+  "perf_zip_code": "200520042",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "00",
+  "perf_st_cong_dist": "DC00",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "800400",
+   "pgm_ele_name": "Software Institutes"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "106Z",
+   "pgm_ref_txt": "Microelectronics and Semiconductors"
+  },
+  {
+   "pgm_ref_code": "8004",
+   "pgm_ref_txt": "Software Institutes"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 599971.0
+  }
+ ],
+ "por": null
+}

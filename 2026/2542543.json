@@ -1,0 +1,106 @@
+{
+ "awd_id": "2542543",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Scaling Deep Reinforcement Learning for Societal-Scale Cyber-Physical Systems",
+ "cfda_num": "47.070",
+ "org_code": "05050000",
+ "po_phone": "7032924760",
+ "po_email": "osokolsk@nsf.gov",
+ "po_sign_block_name": "Oleg Sokolsky",
+ "awd_eff_date": "2026-07-01",
+ "awd_exp_date": "2031-06-30",
+ "tot_intn_awd_amt": 685588.0,
+ "awd_amount": 685588.0,
+ "awd_min_amd_letter_date": "2026-04-17",
+ "awd_max_amd_letter_date": "2026-04-17",
+ "awd_abstract_narration": "This project will develop artificial intelligence techniques to improve the operation of large-scale infrastructure systems, such as smart transportation networks and electric power grids, which are essential to modern life. These complex systems, known as societal-scale cyber-physical systems, integrate physical infrastructure with thousands of sensors, computing devices, and actuators. Due to their scale and distributed nature, managing these systems in real time poses a significant challenge. To address this challenge, the project will leverage deep reinforcement learning, a form of artificial intelligence that learns optimal decision-making strategies directly from data. By improving the efficiency and reliability of critical infrastructure systems, the research will further the national interest through reducing traffic congestion, improving emergency response times, and increasing the stability of the power grid. This project will also develop a highly skilled science, technology, engineering, and mathematics (STEM) talent pipeline. These development activities will include creating interactive, game-based learning modules for K-12 students, developing an interdisciplinary graduate course on AI and cyber-physical systems, and providing training materials to help community partners effectively adopt artificial intelligence technologies.\r\n\r\nThis project will advance the foundations of sequential decision-making for societal-scale cyber-physical systems (CPS) by addressing the fundamental scalability and communication challenges faced by existing deep reinforcement learning (DRL) approaches. The scope of the research will encompass theoretical and algorithmic innovations to develop a hierarchical and communication-aware DRL framework, which will be tailored to the vast state-action spaces and distributed nature of societal-scale CPS. First, the project will introduce a cyber-physical feudal reinforcement learning framework that will provide automated, data-driven system decomposition. This approach will partition a complex cyber-physical system into tractable subsystems based on their underlying dynamic cyber-physical couplings. The framework will then train a hierarchy of DRL policies to control the system: a high-level coordination policy will generate abstract but physically achievable goals for ensembles of decentralized, low-level subsystem policies. Second, to address the communication constraints of distributed CPS, the project will extend the feudal DRL framework to be communication-aware. To minimize bandwidth overhead, the framework will integrate physics-informed causal abstraction to compress state representations and trigger communication only when necessary. To handle communication disruptions and missing data, the framework will employ adversarial curriculum learning to train robust policies that will rely on belief states and learned intrinsic motivation to ensure graceful degradation. The project will evaluate the proposed innovations using high-fidelity simulations, real-world datasets from transportation and power systems, and community partnerships, rigorously demonstrating the intellectual contributions required to deploy scalable, data-driven control policies across critical distributed infrastructure.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CNS",
+ "org_div_long_name": "Division Of Computer and Network Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Aron",
+   "pi_last_name": "Laszka",
+   "pi_mid_init": "B",
+   "pi_sufx_name": "",
+   "pi_full_name": "Aron B Laszka",
+   "pi_email_addr": "aql5923@psu.edu",
+   "nsf_id": "000709693",
+   "pi_start_date": "2026-04-17",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Pennsylvania State Univ University Park",
+  "inst_street_address": "201 OLD MAIN",
+  "inst_street_address_2": "",
+  "inst_city_name": "UNIVERSITY PARK",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "8148651372",
+  "inst_zip_code": "16802",
+  "inst_country_name": "United States",
+  "cong_dist_code": "15",
+  "st_cong_dist_code": "PA15",
+  "org_lgl_bus_name": "THE PENNSYLVANIA STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NPM2J7MSCF61"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Pennsylvania State Univ University Park",
+  "perf_str_addr": "201 OLD MAIN",
+  "perf_city_name": "UNIVERSITY PARK",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "168021503",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "15",
+  "perf_st_cong_dist": "PA15",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "791800",
+   "pgm_ele_name": "CPS-Cyber-Physical Systems"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7918",
+   "pgm_ref_txt": "CYBER-PHYSICAL SYSTEMS (CPS)"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 685588.0
+  }
+ ],
+ "por": null
+}

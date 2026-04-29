@@ -1,0 +1,122 @@
+{
+ "awd_id": "2541848",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Learning to See, Reason, and Act: Language-Grounded Video Intelligence for Perceptual AI Agents",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032924768",
+ "po_email": "jyang@nsf.gov",
+ "po_sign_block_name": "Jie Yang",
+ "awd_eff_date": "2026-08-01",
+ "awd_exp_date": "2031-07-31",
+ "tot_intn_awd_amt": 584937.0,
+ "awd_amount": 343839.0,
+ "awd_min_amd_letter_date": "2026-04-19",
+ "awd_max_amd_letter_date": "2026-04-19",
+ "awd_abstract_narration": "Modern artificial intelligence (AI) systems can recognize simple actions in short video clips, yet they cannot understand the full complexity of events unfolding over time. They struggle to follow multi-step activities, explain why something happened, imagine what would happen under different circumstances, or use what they observe to guide physical actions. These limitations prevent AI from having a transformative impact in areas of national importance such as robotics, healthcare, and manufacturing, where understanding dynamic visual scenes is essential. This project will develop a new generation of AI systems that can watch videos of the real world, understand what is happening at multiple levels of detail, reason about causes and consequences, and translate that understanding into purposeful action. For example, a robot watching a person assemble furniture could learn the sequence of steps involved, reason about why a particular step failed, and adapt its own plan accordingly. The educational activities integrated into this project will develop new university courses, mentor undergraduate and high school students, and engage the broader public through outreach programs connecting AI to accessible topics such as sports and skill learning. All software, trained models, and datasets produced by this project will be released publicly to accelerate scientific progress and support the responsible development of AI.\r\n\r\nThis project develops a unified framework for video perception, reasoning, and control, grounded in natural language supervision. The research is organized around three integrated thrusts. The first thrust develops structured, multi-level video representations by leveraging narrated instructional video. Actions are modeled as learnable transformations applied to object representations, enabling the system to recognize novel combinations of actions and objects not seen during training. A hierarchical extension captures complex activities at multiple temporal scales in hour-long videos by learning multi-level language descriptions conditioned on visual input. The second thrust builds reasoning capabilities on top of these representations. A hierarchical prediction model anticipates future events at multiple levels of abstraction, from fine-grained physical motions to high-level goals. A language-guided counterfactual simulation model answers targeted \"what if\" queries by modifying specific elements within the learned representations and predicting the resulting outcomes. Together, these modules support causal hypothesis testing by comparing predictions under actual and alternative conditions. The third thrust bridges perception and reasoning to physical action. A learning module uses both visual observations and natural language descriptions to discover abstract, hardware-independent action representations from human demonstration videos. Modular low-level control policies translate these action representations into specific robot motor commands, and a hierarchical planner integrates causal and counterfactual reasoning to select robust action sequences for tasks that unfold over extended time horizons.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Gediminas",
+   "pi_last_name": "Bertasius",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Gediminas Bertasius",
+   "pi_email_addr": "gedas@cs.unc.edu",
+   "nsf_id": "000867046",
+   "pi_start_date": "2026-04-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of North Carolina at Chapel Hill",
+  "inst_street_address": "104 AIRPORT DR STE 2200",
+  "inst_street_address_2": "",
+  "inst_city_name": "CHAPEL HILL",
+  "inst_state_code": "NC",
+  "inst_state_name": "North Carolina",
+  "inst_phone_num": "9199663411",
+  "inst_zip_code": "275995023",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "NC04",
+  "org_lgl_bus_name": "UNIVERSITY OF NORTH CAROLINA AT CHAPEL HILL",
+  "org_prnt_uei_num": "NEYCH3CVBTR6",
+  "org_uei_num": "D3LHU66KBLD5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of North Carolina at Chapel Hill",
+  "perf_str_addr": "104 AIRPORT DR STE 2200",
+  "perf_city_name": "CHAPEL HILL",
+  "perf_st_code": "NC",
+  "perf_st_name": "North Carolina",
+  "perf_zip_code": "275995023",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "NC04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "749500",
+   "pgm_ele_name": "Robust Intelligence"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7495",
+   "pgm_ref_txt": "ROBUST INTELLIGENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 343839.0
+  }
+ ],
+ "por": null
+}

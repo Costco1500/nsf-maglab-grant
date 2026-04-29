@@ -1,0 +1,98 @@
+{
+ "awd_id": "2542015",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: A Framework for Predictive Design of Wear-Resistant Polymer Composites",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927125",
+ "po_email": "cawalker@nsf.gov",
+ "po_sign_block_name": "Catherine Walker",
+ "awd_eff_date": "2026-08-01",
+ "awd_exp_date": "2031-07-31",
+ "tot_intn_awd_amt": 548632.0,
+ "awd_amount": 548632.0,
+ "awd_min_amd_letter_date": "2026-03-31",
+ "awd_max_amd_letter_date": "2026-03-31",
+ "awd_abstract_narration": "This project will conduct experiments on \u201clow-wear polymer composite\u201d materials. These materials consist of particles in a polymer matrix. They are often used to reduce friction and mechanical damage (called \u201cwear\u201d) between sliding surfaces. During sliding, low-wear composites form protective films on the sliding surfaces. The project will investigate how polymers, particles, and opposing surface interact to create these protective films. Results will advance predictive design of polymer composites which decrease friction and wear. Friction wastes energy, while wear causes mechanical failures. Therefore, improvements in low-wear materials will benefit a wide range of manufacturing applications. These include bearings in cars, gears in machinery, or hip implants. Further benefits will come from educational activities developed during this project. These include training undergraduate students in advanced materials testing and teaching middle and high school students about the science and engineering of materials, friction, and wear.\r\n\r\nThis research will develop cause-effect relationships between composite structures and their properties. It will focus on how the wear behavior depends not just on the mechanical properties of the filler particles, matrix, and counterface material, but also chemical properties. The novelty of proposed research is that interactions between particles, matrix, and the counterface will be investigated across a wide range of length scales. This work will be conducted on model thermoplastic polymers and a select range of filler/counterface chemistries that promote low and high wear. These measurements will be enabled through custom macroscale tribometry, nanoscale mechanics using scanning probe microscopy, as well as multi-length scale spectroscopic characterization. The scientific outcome of the proposed research will be predictive design rules for mitigating wear in polymer composites. This project represents a transformative step toward predictive design of tribological polymer composites. The results will impact the design and manufacturing of mechanical components. Additionally the project will create new outreach opportunities for Gonzaga students and the broader Spokane community in the area of materials education and scientific literacy.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Harmandeep",
+   "pi_last_name": "Khare",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Harmandeep Khare",
+   "pi_email_addr": "khare@gonzaga.edu",
+   "nsf_id": "000795430",
+   "pi_start_date": "2026-03-31",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Gonzaga University",
+  "inst_street_address": "502 E BOONE AVE RM 104",
+  "inst_street_address_2": "",
+  "inst_city_name": "SPOKANE",
+  "inst_state_code": "WA",
+  "inst_state_name": "Washington",
+  "inst_phone_num": "5093135588",
+  "inst_zip_code": "992581774",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "WA05",
+  "org_lgl_bus_name": "THE CORPORATION OF GONZAGA UNIVERSITY",
+  "org_prnt_uei_num": "QP7WHVK529V3",
+  "org_uei_num": "Y14CPR31B6C3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Gonzaga University",
+  "perf_str_addr": "502 E BOONE AVE RM 104",
+  "perf_city_name": "SPOKANE",
+  "perf_st_code": "WA",
+  "perf_st_name": "Washington",
+  "perf_zip_code": "992581774",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "WA05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "141700",
+   "pgm_ele_name": "Interfacial Engineering Progra"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 548632.0
+  }
+ ],
+ "por": null
+}

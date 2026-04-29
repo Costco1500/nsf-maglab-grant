@@ -1,0 +1,122 @@
+{
+ "awd_id": "2545830",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Integrating Research and Illustration in Number Theory",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032922976",
+ "po_email": "ewitt@nsf.gov",
+ "po_sign_block_name": "Emily E. Witt",
+ "awd_eff_date": "2026-02-15",
+ "awd_exp_date": "2027-01-31",
+ "tot_intn_awd_amt": 20000.0,
+ "awd_amount": 20000.0,
+ "awd_min_amd_letter_date": "2026-02-04",
+ "awd_max_amd_letter_date": "2026-02-04",
+ "awd_abstract_narration": "The workshop Integrating Research and Illustration in Number Theory will be held March 23-27, 2026 at the Institute Henri Poincar\u00e9 in Paris, France, as part of a trimester program focusing on illustration as a research technique in mathematics.  In regard to the program, the term \u201cillustration\u201d is used to encompass any of the many ways one might bring a mathematical idea into physical form or experience, including computer visualization, 3D printing, and virtual reality.  The week-long workshop will bring together mathematicians using illustration as a research tool with those newly learning these tools. The main goals of the workshop are to advance research through the use of mathematical illustration, disseminate the skills for the creation of mathematical illustration and its use in research, and further the theory of illustration as a tool. Broader impacts of the workshop include raising public awareness about illustration as a scientific tool and providing new channels of communication in teaching and outreach.\r\n\r\nAmong the many approaches to studying mathematics, illustration has been a companion to--and tool for-- research for as long as research has taken place.  With modern tools, illustration can even make mathematics an experimental science, so that computational results can drive the cycle of problem, conjecture, and proof. Today, modern technology for the first time places the production of far more complicated 3D models within the reach of many individual mathematicians. Moreover, the very process of illustration itself challenges human understanding of a mathematical topic and forces mathematicians to answer questions that they may not have posed otherwise.  Workshop speakers' mathematical expertise includes homogeneous dynamics, continued fractions, Kleinian groups, random matrices, p-adic analysis, modular forms, Gaussian periods, arithmetic geometry, and more. The structure of the workshop will include research talks, research in groups, lightning talks, and community-building activities; it has been designed to provide a wide variety of opportunities for participants not just to disseminate research, but to form new collaborations and to learn new skills.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Catherine",
+   "pi_last_name": "Hsu",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Catherine M Hsu",
+   "pi_email_addr": "chsu2@swarthmore.edu",
+   "nsf_id": "000977026",
+   "pi_start_date": "2026-02-04",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Katherine",
+   "pi_last_name": "Stange",
+   "pi_mid_init": "E",
+   "pi_sufx_name": "",
+   "pi_full_name": "Katherine E Stange",
+   "pi_email_addr": "kstange@math.colorado.edu",
+   "nsf_id": "000079806",
+   "pi_start_date": "2026-02-04",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Ellen",
+   "pi_last_name": "Eischen",
+   "pi_mid_init": "E",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ellen E Eischen",
+   "pi_email_addr": "eeischen@uoregon.edu",
+   "nsf_id": "000601061",
+   "pi_start_date": "2026-02-04",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Swarthmore College",
+  "inst_street_address": "500 COLLEGE AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "SWARTHMORE",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "6103288000",
+  "inst_zip_code": "19081",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "PA05",
+  "org_lgl_bus_name": "SWARTHMORE COLLEGE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "KPALJZQMJAX6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Swarthmore College",
+  "perf_str_addr": "500 COLLEGE AVE",
+  "perf_city_name": "SWARTHMORE",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "190811390",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "PA05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126400",
+   "pgm_ele_name": "ALGEBRA,NUMBER THEORY,AND COM"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 20000.0
+  }
+ ],
+ "por": null
+}

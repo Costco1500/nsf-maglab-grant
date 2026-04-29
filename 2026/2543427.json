@@ -1,0 +1,122 @@
+{
+ "awd_id": "2543427",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Enabling Secure and Efficient AI Infrastructure with CXL-Enabled Disaggregated Shared Memory",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032927498",
+ "po_email": "achtchel@nsf.gov",
+ "po_sign_block_name": "Almadena Chtchelkanova",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 730000.0,
+ "awd_amount": 464384.0,
+ "awd_min_amd_letter_date": "2026-03-23",
+ "awd_max_amd_letter_date": "2026-03-23",
+ "awd_abstract_narration": "Large machine learning models are advancing healthcare, scientific discovery, economic innovation, and national security. As these models increase in scale and capability, they require unprecedented memory capacity, creating a critical bottleneck for future Artificial Intelligence (AI) infrastructure. Emerging technologies such as Compute Express Link (CXL) enable large-scale memory resources to be shared across multiple servers, expanding capacity beyond the limits of a single server. However, sharing memory among multiple users introduces significant challenges to data privacy and system security. Without effective safeguards, cloud providers and data centers may be unable to safely deploy next-generation AI infrastructures based on CXL-enabled shared memory. This project addresses this challenge by developing secure and scalable abstractions and architectural designs for AI infrastructure using CXL-enabled shared memory, enabling continued technological advancement while strengthening economic competitiveness and national security. Research findings and simulation artifacts will be disseminated through publications, professional meetings, and a public website, and will be integrated into undergraduate and graduate curricula as well as K\u201312 outreach activities to advance education and workforce development in emerging computing technologies.\r\n\r\nThis project establishes a secure and efficient AI infrastructure based on CXL-enabled disaggregated shared memory by addressing two research questions: how to secure disaggregated shared memory in multi-host and multi-tenant environments, and how to reduce security overhead to fully realize system performance. The project develops a new enclave abstraction tailored to disaggregated AI infrastructures that defines protected memory regions spanning multiple hosts and enables secure multi-tenant data allocation and management with strong confidentiality and integrity guarantees. The research investigates challenges unique to disaggregated settings, including cross-host isolation, secure resource coordination, and protection mechanisms against both software and hardware attacks, extending enclave-based protection beyond traditional single-server deployments. To reduce security overhead, the project introduces performance\u2013security co-design techniques that incorporate workload data access characteristics, particularly those of machine learning models, into memory protection strategies. These techniques include workload-aware page prefetching and secure page migration mechanisms that improve efficiency while preserving strong security guarantees. The project conducts rigorous architectural and system-level evaluation of the proposed hardware and software designs using large-scale machine learning and memory-intensive workloads to assess scalability, security strength, and performance trade-offs. The resulting framework provides broadly applicable foundations for secure, scalable, and high-performance AI infrastructure built on CXL-enabled disaggregated shared memory.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Yuanchao",
+   "pi_last_name": "Xu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Yuanchao Xu",
+   "pi_email_addr": "yxu314@ucsc.edu",
+   "nsf_id": "000958045",
+   "pi_start_date": "2026-03-23",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Santa Cruz",
+  "inst_street_address": "1156 HIGH ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "SANTA CRUZ",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "8314595278",
+  "inst_zip_code": "950641077",
+  "inst_country_name": "United States",
+  "cong_dist_code": "19",
+  "st_cong_dist_code": "CA19",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA SANTA CRUZ",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "VXUFPE4MCZH5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California-Santa Cruz",
+  "perf_str_addr": "1156 HIGH ST",
+  "perf_city_name": "SANTA CRUZ",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "950641077",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "19",
+  "perf_st_cong_dist": "CA19",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "779800",
+   "pgm_ele_name": "Software & Hardware Foundation"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7941",
+   "pgm_ref_txt": "COMPUTER ARCHITECTURE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 464384.0
+  }
+ ],
+ "por": null
+}

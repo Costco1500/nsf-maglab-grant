@@ -1,0 +1,98 @@
+{
+ "awd_id": "2531825",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "EPSCoR Research Fellows: NSF: Multiphysics Computational Framework and Reinforcement Learning for Compressible Flows",
+ "cfda_num": "47.083",
+ "org_code": "01060100",
+ "po_phone": "7032928867",
+ "po_email": "hluo@nsf.gov",
+ "po_sign_block_name": "Hongmei Luo",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2028-04-30",
+ "tot_intn_awd_amt": 300000.0,
+ "awd_amount": 300000.0,
+ "awd_min_amd_letter_date": "2026-04-10",
+ "awd_max_amd_letter_date": "2026-04-10",
+ "awd_abstract_narration": "This Research Infrastructure Improvement (RII) EPSCoR Research Fellows project provides a fellowship to an Assistant Professor and training for a graduate student at Auburn University. This work is conducted in collaboration with researchers at Los Alamos National Laboratory (LANL). Through the fellowship, the principal investigator (PI) will develop high-fidelity, massively parallel computational tools to enable robust simulations of fluid-structure interactions and turbulent combustion. The flow data generated from the proposed simulations will be utilized to construct a machine learning (ML) algorithm to control flow behavior. The project integrates applied mathematics, fluid dynamics, and artificial intelligence to develop numerical tools that will reduce the cost and improve the accuracy of computational methodologies for aircraft and spacecraft design. The developed tools will help alleviate the dependency on expensive wind tunnel and flight tests in transonic and supersonic regimes. The project will also help train a graduate student on applying ML to fluid dynamics. \r\n\r\nThis project will implement high-order numerical methods for execution on heterogeneous supercomputing platforms to conduct fluid-structure interaction (FSI) simulations in practical domains at transonic/supersonic flow conditions. The complex geometries and moving boundaries of interest in engineering applications make it challenging to ensure high-order solution accuracy without prohibitive computational cost. This study will leverage the computing expertise and resources at LANL to integrate and implement adaptive mesh refinement with cut-cell methodology, developed by the PI, helping enable scale-resolving FSI simulations in flow regimes that have been computationally intractable so far. Furthermore, a flow control strategy based on deep reinforcement learning will be tested to mitigate the adverse FSI effects. The fellowship will help the PI establish a strong multiphysics computational research program to train graduate and undergraduate researchers in Alabama for fundamental flow physics investigations in aerodynamics and propulsion. This long-term capability will allow meaningful collaborations with NASA Marshall and the Propulsion Research Center at the University of Alabama Huntsville. This project is supported by the EPSCoR Research Infrastructure Improvement Program: EPSCoR Research Fellows, which supports early- and mid-career investigators in eligible jurisdictions to develop collaborations at the nation\u2019s private, government or academic research institutions.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "O/D",
+ "org_dir_long_name": "Office Of The Director",
+ "div_abbr": "OIA",
+ "org_div_long_name": "OIA-Office of Integrative Activities",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Nek",
+   "pi_last_name": "Sharan",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Nek Sharan",
+   "pi_email_addr": "nsharan@auburn.edu",
+   "nsf_id": "000880374",
+   "pi_start_date": "2026-04-10",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Auburn University",
+  "inst_street_address": "321-A INGRAM HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "AUBURN",
+  "inst_state_code": "AL",
+  "inst_state_name": "Alabama",
+  "inst_phone_num": "3348444438",
+  "inst_zip_code": "36849",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "AL03",
+  "org_lgl_bus_name": "AUBURN UNIVERSITY",
+  "org_prnt_uei_num": "DMQNDJDHTDG4",
+  "org_uei_num": "DMQNDJDHTDG4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Los Alamos National Laboratory",
+  "perf_str_addr": "125 15th Street",
+  "perf_city_name": "Los Alamos",
+  "perf_st_code": "NM",
+  "perf_st_name": "New Mexico",
+  "perf_zip_code": "875450001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "NM03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "196Y00",
+   "pgm_ele_name": "EPSCoR RII: EPSCoR Research Fe"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 300000.0
+  }
+ ],
+ "por": null
+}

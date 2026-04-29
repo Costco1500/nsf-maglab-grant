@@ -1,0 +1,114 @@
+{
+ "awd_id": "2410650",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Many-body Physics with Electrons on Helium",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032924644",
+ "po_email": "dsavin@nsf.gov",
+ "po_sign_block_name": "Daniel Savin",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2029-01-31",
+ "tot_intn_awd_amt": 535916.0,
+ "awd_amount": 535916.0,
+ "awd_min_amd_letter_date": "2025-12-31",
+ "awd_max_amd_letter_date": "2025-12-31",
+ "awd_abstract_narration": "Non-Technical Abstract:\r\n\r\nLow-dimensional electron systems play an important role in modern condensed-matter physics and quantum information science (QIS). A uniquely clean and well-controlled example is provided by electrons trapped on the surface of superfluid helium. In this system, electrons float in vacuum just above the helium surface at temperatures near absolute zero, where the helium is superfluid. The absence of disorder and defects makes electrons on helium the most pristine two-dimensional electron system known and a paradigm for quantum information science many-body systems. Because of its exceptional properties, electrons on helium provide a ideal platform for exploring collective quantum behavior that is difficult or impossible to study in conventional materials. The interactions between electrons can be tuned by controlling their spacing, while their coupling to excitations of the helium surface can also be experimentally controlled. This allows direct investigation of how different types of interactions shape the behavior of quantum many-particle systems. The proposed research will use this platform to study new collective effects in low-dimensional systems and to build analogues of problems in QIS, including models of how electron qubits interact with lattice vibrations in solids. Such interactions are central to many technologies in quantum sensing and quantum information but are difficult to tune in real materials. In addition to advancing fundamental understanding, this work provides a powerful setting for training students at the intersection of experiment, theory, and quantum information science.\r\n\r\nTechnical Abstract:\r\n\r\nThe goal of this joint theoretical and experimental effort is to understand the many-body quantum physics of electrons on helium and how it informs the understanding of other condensed matter and quantum information science systems, particularly in the solid state. The richness of the system comes from the interplay of the long-range electron-electron interaction and the electron coupling to the quantum field of excitations in liquid helium. The theoretical and experimental work will (i) use single electrons on helium in quantum dots to emulate the physics of synthetic color centers by implementing a tunable polaronic coupling; (ii) investigate the high-frequency dynamics of the two-dimensional Wigner crystal; (iii) perform and theoretically model unprecedentedly high-frequency transport measurements of electrons on helium to investigate the nature of non-equilibrium melting of the Wigner crystal state and use single-electron devices to explore the microscopic nature of the giant nonlinearity of the electron mobility in this electronic crystalline phase; (iv) investigate the spin dynamics and spin-dependent transport of electrons on helium using microchannel devices integrated with micromagnet \u201cspin-filters\u201d.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Johannes",
+   "pi_last_name": "Pollanen",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Johannes Pollanen",
+   "pi_email_addr": "pollanen@pa.msu.edu",
+   "nsf_id": "000733528",
+   "pi_start_date": "2025-12-31",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Mark",
+   "pi_last_name": "Dykman",
+   "pi_mid_init": "I",
+   "pi_sufx_name": "",
+   "pi_full_name": "Mark I Dykman",
+   "pi_email_addr": "dykman@pa.msu.edu",
+   "nsf_id": "000488479",
+   "pi_start_date": "2025-12-31",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Michigan State University",
+  "inst_street_address": "426 AUDITORIUM RD RM 360",
+  "inst_street_address_2": "",
+  "inst_city_name": "EAST LANSING",
+  "inst_state_code": "MI",
+  "inst_state_name": "Michigan",
+  "inst_phone_num": "5173555040",
+  "inst_zip_code": "488242600",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "MI07",
+  "org_lgl_bus_name": "MICHIGAN STATE UNIVERSITY",
+  "org_prnt_uei_num": "R28EKN92ZTZ9",
+  "org_uei_num": "R28EKN92ZTZ9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Michigan State University",
+  "perf_str_addr": "426 AUDITORIUM RD RM 2",
+  "perf_city_name": "EAST LANSING",
+  "perf_st_code": "MI",
+  "perf_st_name": "Michigan",
+  "perf_zip_code": "488242600",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "MI07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "171000",
+   "pgm_ele_name": "CONDENSED MATTER PHYSICS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "054Z",
+   "pgm_ref_txt": "(MGI) Materials Genome Initiative"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 535916.0
+  }
+ ],
+ "por": null
+}

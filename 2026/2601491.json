@@ -1,0 +1,106 @@
+{
+ "awd_id": "2601491",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Accessing and Stabilizing Metastable States by Coupling Plasma and Surface Chemistry",
+ "cfda_num": "47.049",
+ "org_code": "03090000",
+ "po_phone": "7032928441",
+ "po_email": "kmoloy@nsf.gov",
+ "po_sign_block_name": "Kenneth Moloy",
+ "awd_eff_date": "2025-12-01",
+ "awd_exp_date": "2027-11-30",
+ "tot_intn_awd_amt": 576640.0,
+ "awd_amount": 236075.0,
+ "awd_min_amd_letter_date": "2025-11-20",
+ "awd_max_amd_letter_date": "2025-11-20",
+ "awd_abstract_narration": "With support from the Chemical Catalysis program in the Division of Chemistry,  Casey O\u2019Brien and William Schneider of the University of Notre Dame are working collaboratively (1) to clarify the mechanisms by which atmospheric pressure plasmas couple with solid surfaces to access and stabilize metastable nitrogen species, and (2) to explore the potential to exploit these metastable states to drive novel reactions. The integration of atmospheric pressure plasmas with heterogeneous catalysts (plasma catalysis) has recently gained considerable attention because of its potential to carry out transformations that are difficult or impossible using conventional thermal catalysis, and in modular units powered by renewable electricity. Realization of this potential would lead to more energy-efficient and environmentally sustainable chemical processes. Nitrogen activation in particular has attracted substantial interest in the plasma catalysis community because of the ability of plasma to activate the strong dinitrogen triple bond. Preliminary work in the O\u2019Brien lab suggests that the types of adsorbed nitrogen species relevant to plasma catalysis may be richer than previously thought. This project focuses on clarifying the nature and reactivity of plasma-generated nitrogen species using spectroscopic techniques developed in the O\u2019Brien lab and computational approaches in the Schneider lab. The theory-informed spectroscopic approach and proof-of-concept catalytic examples will broadly impact both catalysis science and technology. This research will also enhance advanced scientific education through training of graduate students in experimental and computational research, communication, scientific rigor, and the ethical conduct of research.\r\n\r\nThis proposal explores a strategy to access, stabilize, and concentrate metastable intermediates that are thermally inaccessible by coupling plasma and surface chemistry, and to exploit these metastable species for novel surface reactions. Casey O\u2019Brien and William Schneider will collaboratively explore these concepts in the context of nitrogen activation. Recent unpublished work in the O\u2019Brien lab suggests that metastable azides, or N3, are stabilized by metal surfaces during exposure to N2 plasmas. While preliminary experiments indicate that LTP(low temperature plasma)-exposed metal surfaces can accommodate metastable N3 species, there are many fundamental science questions that remain unanswered: (i) What is the identity (N2, N3, or other) and nature of this species? (ii) Is this species formed in the plasma first and subsequently trapped by the metal surface, or does the surface facilitate its formation? (iii) How reactive are these surface-adsorbed species towards other reactants? This project will address these fundamental science questions to develop strategies to exploit metastable species generally, and azides specifically, to drive chemical transformations that cannot be achieved by conventional thermal catalysis or plasma alone. To this end, this project integrates experimental and computational approaches to clarify the mechanisms by which atmospheric pressure plasmas couple with solid surfaces to access and stabilize metastable N3 species and explore the potential to exploit these metastable states to drive novel reactions. The work leverages state-of-the-art in-situ spectroscopy techniques developed in the O\u2019Brien, and density functional theory calculations that predict the relationship between surface composition, structure, products, and reactivity, providing a theoretical framework for understanding and guiding experiments.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "CHE",
+ "org_div_long_name": "Division Of Chemistry",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Casey",
+   "pi_last_name": "O'Brien",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Casey O'Brien",
+   "pi_email_addr": "casobrie@ttu.edu",
+   "nsf_id": "000756037",
+   "pi_start_date": "2025-11-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Texas Tech University",
+  "inst_street_address": "2500 BROADWAY",
+  "inst_street_address_2": "",
+  "inst_city_name": "LUBBOCK",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "8067423884",
+  "inst_zip_code": "79409",
+  "inst_country_name": "United States",
+  "cong_dist_code": "19",
+  "st_cong_dist_code": "TX19",
+  "org_lgl_bus_name": "TEXAS TECH UNIVERSITY SYSTEM",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "EGLKRQ5JBCZ7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Texas Tech University",
+  "perf_str_addr": "2500 BROADWAY",
+  "perf_city_name": "LUBBOCK",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "79409",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "19",
+  "perf_st_cong_dist": "TX19",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "688400",
+   "pgm_ele_name": "Chemical Catalysis"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "8396",
+   "pgm_ref_txt": "Clean Energy Technology"
+  },
+  {
+   "pgm_ref_code": "090Z",
+   "pgm_ref_txt": "CAS-Critical Aspects of Sustainability"
+  },
+  {
+   "pgm_ref_code": "9263",
+   "pgm_ref_txt": "COMPUTATIONAL SCIENCE & ENGING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 236075.0
+  }
+ ],
+ "por": null
+}

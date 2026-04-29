@@ -1,0 +1,150 @@
+{
+ "awd_id": "2621730",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Expanding Undergraduate Research Experiences in Computing",
+ "cfda_num": "47.070",
+ "org_code": "05010000",
+ "po_phone": "7032925336",
+ "po_email": "ddasilva@nsf.gov",
+ "po_sign_block_name": "Dilma Da Silva",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2027-03-31",
+ "tot_intn_awd_amt": 5000000.0,
+ "awd_amount": 5000000.0,
+ "awd_min_amd_letter_date": "2026-04-09",
+ "awd_max_amd_letter_date": "2026-04-09",
+ "awd_abstract_narration": "The \"Expanding Undergraduate Research Experiences in Computing\" project is a pilot initiative led by the Computing Research Association (CRA) to expand Research Experiences for Undergraduates (REU) opportunities for domestic students. The program addresses the need for efficient recruitment, selection, and reporting of REU activities by supporting students to work on research projects currently funded by selected NSF CISE programs. The project is structured around three primary goals: (1) expanding impactful research opportunities for domestic undergraduate students in areas aligned with NSF priorities; (2) providing optional evidence-based mentoring and student-mentor matching to enhance quality of the research experience; and (3) establishing a coordinated evaluation framework to generate data-driven insights into student development and persistence in computing research pathways. \r\n\r\nThe project ensures the quality of the undergraduate research experiences by leveraging current, peer-reviewed NSF CISE awards. By centralizing stipend distribution and offering optional training modules, the program reduces administrative burden for principal investigators (PIs) while maximizing the educational impact for participants. By providing immersion in high-level research and faculty mentorship, the program increases student awareness of innovation pathways and prepares them for admission to graduate school. The initiative aims to increase the number of domestic students pursuing advanced degrees in computing. Furthermore, by offering optional mentoring training for both undergraduate researchers and graduate student mentors, the project increases the institutional capacity of departments to host undergraduate researchers without increasing local training workload. CRA\u2019s Center for Evaluating the Research Pipeline (CERP) will utilize its national data collection capacity to perform a comparative analysis between program participants and a control group of peers in other REU programs, including NSF REU sites. This research will explore measurable increases in research self-efficacy, scientific identity, professional skill acquisition, and the influence of mentoring on students' long-term interest in graduate studies. The resulting longitudinal data will contribute valuable insights to the broader computing community regarding effective intervention strategies for developing the next generation of researchers.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Tracy",
+   "pi_last_name": "Camp",
+   "pi_mid_init": "K",
+   "pi_sufx_name": "",
+   "pi_full_name": "Tracy K Camp",
+   "pi_email_addr": "camp@cra.org",
+   "nsf_id": "000323256",
+   "pi_start_date": "2026-04-09",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Lori",
+   "pi_last_name": "Pollock",
+   "pi_mid_init": "L",
+   "pi_sufx_name": "",
+   "pi_full_name": "Lori L Pollock",
+   "pi_email_addr": "pollock@udel.edu",
+   "nsf_id": "000212323",
+   "pi_start_date": "2026-04-09",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Soha",
+   "pi_last_name": "Hassoun",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Soha Hassoun",
+   "pi_email_addr": "soha.hassoun@tufts.edu",
+   "nsf_id": "000319481",
+   "pi_start_date": "2026-04-09",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Jeffrey",
+   "pi_last_name": "Forbes",
+   "pi_mid_init": "R",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jeffrey R Forbes",
+   "pi_email_addr": "jforbes@cra.org",
+   "nsf_id": "000199804",
+   "pi_start_date": "2026-04-09",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Erik",
+   "pi_last_name": "Russell",
+   "pi_mid_init": "C",
+   "pi_sufx_name": "",
+   "pi_full_name": "Erik C Russell",
+   "pi_email_addr": "erik@cra.org",
+   "nsf_id": "000614618",
+   "pi_start_date": "2026-04-09",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Computing Research Association",
+  "inst_street_address": "1828 L ST NW",
+  "inst_street_address_2": "STE 800",
+  "inst_city_name": "WASHINGTON",
+  "inst_state_code": "DC",
+  "inst_state_name": "District of Columbia",
+  "inst_phone_num": "2022662949",
+  "inst_zip_code": "200365104",
+  "inst_country_name": "United States",
+  "cong_dist_code": "00",
+  "st_cong_dist_code": "DC00",
+  "org_lgl_bus_name": "COMPUTING RESEARCH ASSOCIATION INC",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "GL8EKK2U5YE9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Computing Research Association",
+  "perf_str_addr": "1828 L ST NW",
+  "perf_city_name": "WASHINGTON",
+  "perf_st_code": "DC",
+  "perf_st_name": "District of Columbia",
+  "perf_zip_code": "200365104",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "00",
+  "perf_st_cong_dist": "DC00",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "354Y00",
+   "pgm_ele_name": "CER-ComputingEducationResearch"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 5000000.0
+  }
+ ],
+ "por": null
+}

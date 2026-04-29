@@ -1,0 +1,106 @@
+{
+ "awd_id": "2608091",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Increasing Science Literacy in Microbiology through the Use of Open Education Resources",
+ "cfda_num": "47.076",
+ "org_code": "11040000",
+ "po_phone": "7032922277",
+ "po_email": "jeosborn@nsf.gov",
+ "po_sign_block_name": "Jeffrey Osborn",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2026-10-31",
+ "tot_intn_awd_amt": 30218.0,
+ "awd_amount": 718.0,
+ "awd_min_amd_letter_date": "2026-01-28",
+ "awd_max_amd_letter_date": "2026-01-28",
+ "awd_abstract_narration": "This project aims to serve the national interest by engaging students in a novel way to improve their understanding of microbiology concepts. Understanding the scientific process and developing critical thinking are important skills for everyone, but especially for college students pursuing careers in STEM fields. However, students frequently struggle with learning how to effectively read, analyze, and write about science. Moreover, many students leave science because they feel unconnected and uninspired by traditional teaching methods. At the same time, teachers struggle to find teaching resources that are effective and innovative to engage their students in the scientific process. This project aims to address these issues using successful innovative methods such as having students practice science while working in teams on real problems and generating readily available teaching materials. Teams of teachers and students will create accessible and free learning materials based on popular science podcasts. The project is novel because it will use modern communication tools to engage students and teachers. The impact of these training and learning materials on student science literacy, identity, and motivation will be investigated. The project will also be evaluated to determine best practices for training faculty to implement these materials in the classroom.\r\n\r\nA guiding imperative of this project is to support the training of a diverse STEM workforce using active methods and accessible materials that build science literacy and critical thinking. Through the creation of open education resources, which are free, adaptable, of high quality, and accessible, this project is focused on enhancing science literacy and critical thinking. Moreover, this project strives to increase inclusivity in STEM education given that publicly and widely available resources usually engage larger, more diverse populations by removing accessibility barriers. With these goals in mind, this project aims to expand a successful digital initiative that uses \"This Week in Microbiology (TWiM),\" a podcast that i) features professional scientists discussing current papers, ii) is licensed under Creative Commons, and iii) is supported by the American Society for Microbiology. Under this initiative students annotate the TWiM podcasts with materials they think other undergraduates would connect with (cultural relevancy, current events, etc.) and tie these back to a course\u2019s learning objectives. Critically, the project uses methods known to increase long term retention in STEM, including building a collaborative faculty learning community, student participation in the practice of science, building student science identity, and working on relevant, real-world scientific problems. There are three main components to this project. First, it aims to train teachers and students using an established collaborative workflow. Key features of this workflow are the use of learning methods and materials that are accessible, inclusive of underrepresented groups, and known to increase science literacy and promote the formation of science identity. Second, the project aims to produce a free electronic book called Podcast Annotation Resources: Microbiology. Third, the project aims to use validated methods to assess the effect of these active learning materials on metrics known to promote long-term STEM success: student content understanding, STEM motivation, science literacy, and science identity. By identifying benefits and barriers to adoption of this type of active learning and collaboration, the project will enhance the learning experiences of all participants as they work on complex and relevant topics in diverse collaborative teams. By training additional faculty, using a professional society\u2019s podcast with a global reach, and disseminating research findings through meeting attendance and publication, the availability of learning materials and methods will enable teachers across the nation to easily find and adopt active learning materials. The NSF IUSE: EDU Program supports research and development projects to improve the effectiveness of STEM education for all students. Through its Engaged Student Learning track, the program supports the creation, exploration, and implementation of promising practices and tools.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "EDU",
+ "org_dir_long_name": "Directorate for STEM Education",
+ "div_abbr": "DUE",
+ "org_div_long_name": "Division Of Undergraduate Education",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Gwendowlyn",
+   "pi_last_name": "Knapp",
+   "pi_mid_init": "S",
+   "pi_sufx_name": "",
+   "pi_full_name": "Gwendowlyn S Knapp",
+   "pi_email_addr": "gknapp1@depaul.edu",
+   "nsf_id": "000919734",
+   "pi_start_date": "2026-01-28",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "DePaul University",
+  "inst_street_address": "1 E JACKSON BLVD STE 6317",
+  "inst_street_address_2": "",
+  "inst_city_name": "CHICAGO",
+  "inst_state_code": "IL",
+  "inst_state_name": "Illinois",
+  "inst_phone_num": "3123627388",
+  "inst_zip_code": "60604",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "IL07",
+  "org_lgl_bus_name": "DEPAUL UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "MNZ8KMRWTDB6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "DePaul University",
+  "perf_str_addr": "1 E JACKSON BLVD",
+  "perf_city_name": "CHICAGO",
+  "perf_st_code": "IL",
+  "perf_st_name": "Illinois",
+  "perf_zip_code": "606042287",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "IL07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "199800",
+   "pgm_ele_name": "IUSE"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "8209",
+   "pgm_ref_txt": "Improv Undergrad STEM Ed(IUSE)"
+  },
+  {
+   "pgm_ref_code": "8244",
+   "pgm_ref_txt": "EHR CL Opportunities (NSF 14-302)"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "04002324DB",
+   "fund_name": "NSF STEM Education",
+   "fund_symb_id": "040106"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 718.0
+  }
+ ],
+ "por": null
+}

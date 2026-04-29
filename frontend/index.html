@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NSF Grant Advisor</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <style>
+    /* Markdown rendered output */
+    .prose h2 { font-size: 1.2rem; font-weight: 700; margin-top: 1.4rem; margin-bottom: 0.4rem; color: #1e3a5f; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.25rem; }
+    .prose h3 { font-size: 1rem; font-weight: 600; margin-top: 1rem; margin-bottom: 0.3rem; color: #2d4a7a; }
+    .prose p  { margin-bottom: 0.75rem; line-height: 1.7; color: #374151; }
+    .prose ul { list-style: disc; padding-left: 1.5rem; margin-bottom: 0.75rem; }
+    .prose li { margin-bottom: 0.35rem; line-height: 1.6; color: #374151; }
+    .prose strong { color: #1e3a5f; }
+
+    /* Drop zone active */
+    .drop-active { border-color: #2563eb !important; background-color: #eff6ff !important; }
+
+    /* Spinner */
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .spinner { display: inline-block; width: 1rem; height: 1rem; border: 2px solid #fff; border-top-color: transparent; border-radius: 50%; animation: spin 0.7s linear infinite; }
+    .spinner-dark { border-color: #1e3a5f; border-top-color: transparent; }
+
+    /* Step indicator */
+    .step-done  { color: #16a34a; }
+    .step-active { color: #2563eb; font-weight: 600; }
+    .step-idle  { color: #9ca3af; }
+
+    /* Smooth reveal */
+    .fade-in { animation: fadeIn 0.4s ease; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+<body class="bg-gray-50 min-h-screen font-sans">
+
+  <!-- ── Header ─────────────────────────────────────────────────────────── -->
+  <header class="bg-[#1e3a5f] text-white shadow-lg">
+    <div class="max-w-4xl mx-auto px-6 py-5 flex items-center gap-4">
+      <div class="text-3xl select-none">🔬</div>
+      <div>
+        <h1 class="text-2xl font-bold tracking-tight">NSF Grant Advisor</h1>
+        <p class="text-blue-200 text-sm mt-0.5">Local AI feedback grounded in real NSF award data</p>
+      </div>
+      <div class="ml-auto flex items-center gap-2">
+        <span id="ollamaStatus" class="text-xs px-2 py-1 rounded-full bg-gray-600 text-gray-300">Checking…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-6 py-8 space-y-6">
+
+    <!-- ── Dataset Status Bar ─────────────────────────────────────────── -->
+    <section class="bg-white rounded-xl shadow-sm border border-gray-200 p-5">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <p class="text-sm font-semibold text-gray-700 uppercase tracking-wide">Dataset Status</p>
+          <p id="recordCount" class="text-2xl font-bold text-[#1e3a5f] mt-1">—</p>
+          <p class="text-xs text-gray-500 mt-0.5">NSF award records in ChromaDB</p>
+        </div>
+        <div class="flex flex-col items-end gap-2">
+          <button id="ingestBtn"
+            class="flex items-center gap-2 bg-[#1e3a5f] hover:bg-[#16305a] text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition-colors disabled:opacity-60 disabled:cursor-not-allowed">
+            <span id="ingestBtnIcon">📥</span>
+            <span id="ingestBtnText">Ingest Dataset</span>
+          </button>
+          <p id="ingestMsg" class="text-xs text-gray-500 text-right max-w-xs"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Upload Section ─────────────────────────────────────────────── -->
+    <section class="bg-white rounded-xl shadow-sm border border-gray-200 p-6">
+      <h2 class="text-base font-semibold text-gray-800 mb-4">Upload Grant Proposal (PDF)</h2>
+
+      <!-- Drop zone -->
+      <div id="dropZone"
+        class="border-2 border-dashed border-gray-300 rounded-xl p-10 text-center cursor-pointer transition-colors hover:border-blue-400 hover:bg-blue-50">
+        <div class="text-4xl mb-3">📄</div>
+        <p class="text-gray-600 font-medium">Drag &amp; drop your PDF here</p>
+        <p class="text-gray-400 text-sm mt-1">or click to browse</p>
+        <input id="fileInput" type="file" accept=".pdf" class="hidden" />
+      </div>
+
+      <!-- Selected file -->
+      <div id="fileInfo" class="hidden mt-4 flex items-center gap-3 bg-blue-50 border border-blue-200 rounded-lg px-4 py-3">
+        <span class="text-xl">📎</span>
+        <div class="flex-1 min-w-0">
+          <p id="fileName" class="text-sm font-semibold text-blue-800 truncate"></p>
+          <p id="fileSize" class="text-xs text-blue-600"></p>
+        </div>
+        <button id="clearFile" class="text-blue-400 hover:text-blue-700 text-lg leading-none">✕</button>
+      </div>
+
+      <!-- Analyze button -->
+      <button id="analyzeBtn"
+        class="mt-5 w-full flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-lg transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+        disabled>
+        <span id="analyzeBtnIcon">🚀</span>
+        <span id="analyzeBtnText">Analyze Proposal</span>
+      </button>
+    </section>
+
+    <!-- ── Progress Steps ─────────────────────────────────────────────── -->
+    <section id="progressSection" class="hidden bg-white rounded-xl shadow-sm border border-gray-200 p-5">
+      <h2 class="text-sm font-semibold text-gray-500 uppercase tracking-wide mb-4">Progress</h2>
+      <ol class="space-y-2 text-sm">
+        <li id="step1" class="flex items-center gap-2 step-idle">
+          <span id="step1Icon">○</span> Parsing PDF…
+        </li>
+        <li id="step2" class="flex items-center gap-2 step-idle">
+          <span id="step2Icon">○</span> Retrieving similar awards…
+        </li>
+        <li id="step3" class="flex items-center gap-2 step-idle">
+          <span id="step3Icon">○</span> Generating AI feedback…
+        </li>
+        <li id="step4" class="flex items-center gap-2 step-idle">
+          <span id="step4Icon">○</span> Done
+        </li>
+      </ol>
+    </section>
+
+    <!-- ── Results Section ────────────────────────────────────────────── -->
+    <section id="resultsSection" class="hidden fade-in space-y-5">
+
+      <!-- Feedback card -->
+      <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6">
+        <div class="flex items-center justify-between mb-5">
+          <h2 class="text-lg font-bold text-[#1e3a5f]">AI Review</h2>
+          <button id="copyBtn"
+            class="flex items-center gap-1.5 text-sm text-gray-500 hover:text-gray-800 border border-gray-300 hover:border-gray-500 px-3 py-1.5 rounded-lg transition-colors">
+            📋 Copy Report
+          </button>
+        </div>
+        <div id="feedbackContent" class="prose max-w-none"></div>
+      </div>
+
+      <!-- Similar awards card -->
+      <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
+        <button id="awardsToggle"
+          class="w-full flex items-center justify-between px-6 py-4 text-left hover:bg-gray-50 transition-colors">
+          <span class="font-semibold text-gray-800">Similar Awards Used for Context</span>
+          <span id="awardsChevron" class="text-gray-400 transition-transform duration-200">▼</span>
+        </button>
+        <div id="awardsPanel" class="hidden border-t border-gray-100">
+          <div id="awardsContent" class="divide-y divide-gray-100"></div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ── Error Banner ───────────────────────────────────────────────── -->
+    <div id="errorBanner" class="hidden bg-red-50 border border-red-200 rounded-xl p-4 text-red-700 text-sm"></div>
+
+  </main>
+
+  <footer class="max-w-4xl mx-auto px-6 py-6 text-center text-xs text-gray-400">
+    NSF Grant Advisor — runs entirely on your machine &nbsp;·&nbsp; Powered by Ollama + ChromaDB
+  </footer>
+
+<script>
+// ── Config ──────────────────────────────────────────────────────────────────
+// Auto-detect API URL: use environment variable if available, otherwise localhost
+const API = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'
+  ? 'http://localhost:8000'
+  : (window.API_URL || 'https://nsf-grant-advisor-api.onrender.com');  // Update this URL after deploying backend
+
+// ── DOM refs ─────────────────────────────────────────────────────────────────
+const ollamaStatus   = document.getElementById('ollamaStatus');
+const recordCount    = document.getElementById('recordCount');
+const ingestBtn      = document.getElementById('ingestBtn');
+const ingestBtnIcon  = document.getElementById('ingestBtnIcon');
+const ingestBtnText  = document.getElementById('ingestBtnText');
+const ingestMsg      = document.getElementById('ingestMsg');
+
+const dropZone       = document.getElementById('dropZone');
+const fileInput      = document.getElementById('fileInput');
+const fileInfo       = document.getElementById('fileInfo');
+const fileName       = document.getElementById('fileName');
+const fileSize       = document.getElementById('fileSize');
+const clearFile      = document.getElementById('clearFile');
+const analyzeBtn     = document.getElementById('analyzeBtn');
+const analyzeBtnIcon = document.getElementById('analyzeBtnIcon');
+const analyzeBtnText = document.getElementById('analyzeBtnText');
+
+const progressSection = document.getElementById('progressSection');
+const resultsSection  = document.getElementById('resultsSection');
+const feedbackContent = document.getElementById('feedbackContent');
+const copyBtn         = document.getElementById('copyBtn');
+const awardsToggle    = document.getElementById('awardsToggle');
+const awardsChevron   = document.getElementById('awardsChevron');
+const awardsPanel     = document.getElementById('awardsPanel');
+const awardsContent   = document.getElementById('awardsContent');
+const errorBanner     = document.getElementById('errorBanner');
+
+let selectedFile = null;
+let rawMarkdown  = '';
+
+// ── Utility ──────────────────────────────────────────────────────────────────
+function fmtBytes(b) {
+  if (b < 1024) return b + ' B';
+  if (b < 1024 * 1024) return (b / 1024).toFixed(1) + ' KB';
+  return (b / (1024 * 1024)).toFixed(1) + ' MB';
+}
+
+function fmtMoney(s) {
+  const n = parseInt(s, 10);
+  if (isNaN(n)) return s || 'N/A';
+  return '$' + n.toLocaleString();
+}
+
+function showError(msg) {
+  errorBanner.textContent = '⚠️  ' + msg;
+  errorBanner.classList.remove('hidden');
+  setTimeout(() => errorBanner.classList.add('hidden'), 12000);
+}
+
+function hideError() {
+  errorBanner.classList.add('hidden');
+}
+
+// ── Step helpers ─────────────────────────────────────────────────────────────
+const steps = [null, 'step1', 'step2', 'step3', 'step4'];
+
+function setStep(n, state) {
+  // state: 'idle' | 'active' | 'done'
+  const el   = document.getElementById(steps[n]);
+  const icon = document.getElementById(steps[n] + 'Icon');
+  el.className = 'flex items-center gap-2 ' + (
+    state === 'done'   ? 'step-done'   :
+    state === 'active' ? 'step-active' : 'step-idle'
+  );
+  icon.textContent = state === 'done' ? '✓' : state === 'active' ? '●' : '○';
+}
+
+function resetSteps() {
+  for (let i = 1; i <= 4; i++) setStep(i, 'idle');
+}
+
+// ── Health check ─────────────────────────────────────────────────────────────
+async function checkHealth() {
+  try {
+    const res  = await fetch(`${API}/health`);
+    const data = await res.json();
+
+    recordCount.textContent = data.record_count.toLocaleString();
+
+    if (data.llm_ok) {
+      ollamaStatus.textContent = '✓ ' + data.llm_provider + ' (' + data.llm_model + ')';
+      ollamaStatus.className   = 'text-xs px-2 py-1 rounded-full bg-green-700 text-green-100';
+    } else {
+      ollamaStatus.textContent = '✗ ' + data.llm_provider + ' offline';
+      ollamaStatus.className   = 'text-xs px-2 py-1 rounded-full bg-red-700 text-red-100';
+    }
+  } catch {
+    ollamaStatus.textContent = '✗ Backend offline';
+    ollamaStatus.className   = 'text-xs px-2 py-1 rounded-full bg-red-700 text-red-100';
+    recordCount.textContent  = '—';
+  }
+}
+
+// ── Ingest ───────────────────────────────────────────────────────────────────
+ingestBtn.addEventListener('click', async () => {
+  ingestBtn.disabled   = true;
+  ingestBtnIcon.innerHTML = '<span class="spinner spinner-dark"></span>';
+  ingestBtnText.textContent = 'Ingesting…';
+  ingestMsg.textContent = '';
+  hideError();
+
+  try {
+    const res  = await fetch(`${API}/ingest`, { method: 'POST' });
+    const data = await res.json();
+
+    if (!res.ok) {
+      showError(data.detail || 'Ingest failed.');
+    } else {
+      ingestMsg.textContent =
+        `Added ${data.added.toLocaleString()} · Skipped ${data.skipped.toLocaleString()} · Errors ${data.errors} · Total ${data.total.toLocaleString()}`;
+      recordCount.textContent = data.total.toLocaleString();
+    }
+  } catch (e) {
+    showError('Could not reach backend. Is uvicorn running?');
+  } finally {
+    ingestBtn.disabled    = false;
+    ingestBtnIcon.textContent = '📥';
+    ingestBtnText.textContent = 'Ingest Dataset';
+  }
+});
+
+// ── File selection ────────────────────────────────────────────────────────────
+function setFile(f) {
+  if (!f || f.type !== 'application/pdf') {
+    showError('Please select a PDF file.');
+    return;
+  }
+  selectedFile = f;
+  fileName.textContent = f.name;
+  fileSize.textContent = fmtBytes(f.size);
+  fileInfo.classList.remove('hidden');
+  analyzeBtn.disabled = false;
+  hideError();
+}
+
+dropZone.addEventListener('click', () => fileInput.click());
+
+fileInput.addEventListener('change', () => {
+  if (fileInput.files[0]) setFile(fileInput.files[0]);
+});
+
+dropZone.addEventListener('dragover', e => {
+  e.preventDefault();
+  dropZone.classList.add('drop-active');
+});
+dropZone.addEventListener('dragleave', () => dropZone.classList.remove('drop-active'));
+dropZone.addEventListener('drop', e => {
+  e.preventDefault();
+  dropZone.classList.remove('drop-active');
+  if (e.dataTransfer.files[0]) setFile(e.dataTransfer.files[0]);
+});
+
+clearFile.addEventListener('click', () => {
+  selectedFile = null;
+  fileInput.value = '';
+  fileInfo.classList.add('hidden');
+  analyzeBtn.disabled = true;
+});
+
+// ── Analyze ───────────────────────────────────────────────────────────────────
+analyzeBtn.addEventListener('click', async () => {
+  if (!selectedFile) return;
+  hideError();
+
+  // Reset UI
+  resultsSection.classList.add('hidden');
+  progressSection.classList.remove('hidden');
+  resetSteps();
+  analyzeBtn.disabled    = true;
+  analyzeBtnIcon.innerHTML = '<span class="spinner"></span>';
+  analyzeBtnText.textContent = 'Analyzing…';
+
+  // Step 1 — parsing (client side, instant)
+  setStep(1, 'active');
+  await tick();
+
+  const form = new FormData();
+  form.append('file', selectedFile);
+
+  setStep(1, 'done');
+  setStep(2, 'active');
+  await tick();
+
+  let data;
+  try {
+    const res = await fetch(`${API}/analyze`, { method: 'POST', body: form });
+    data = await res.json();
+
+    if (!res.ok) {
+      throw new Error(data.detail || `Server error ${res.status}`);
+    }
+  } catch (e) {
+    showError(e.message || 'Analysis failed. Check that the backend is running.');
+    resetSteps();
+    progressSection.classList.add('hidden');
+    analyzeBtn.disabled    = false;
+    analyzeBtnIcon.textContent = '🚀';
+    analyzeBtnText.textContent = 'Analyze Proposal';
+    return;
+  }
+
+  setStep(2, 'done');
+  setStep(3, 'active');
+  await tick();
+
+  // Render feedback
+  rawMarkdown = data.feedback || '';
+  feedbackContent.innerHTML = marked.parse(rawMarkdown);
+
+  setStep(3, 'done');
+  setStep(4, 'done');
+
+  // Render similar awards
+  renderAwards(data.similar_awards || []);
+
+  // Show results
+  resultsSection.classList.remove('hidden');
+  resultsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+  analyzeBtn.disabled    = false;
+  analyzeBtnIcon.textContent = '🚀';
+  analyzeBtnText.textContent = 'Analyze Proposal';
+});
+
+function tick() {
+  return new Promise(r => setTimeout(r, 60));
+}
+
+// ── Awards panel ──────────────────────────────────────────────────────────────
+function renderAwards(awards) {
+  awardsContent.innerHTML = '';
+  if (!awards.length) {
+    awardsContent.innerHTML = '<p class="px-6 py-4 text-sm text-gray-500">No similar awards found.</p>';
+    return;
+  }
+
+  awards.forEach((a, i) => {
+    const pct = Math.round((a.similarity || 0) * 100);
+    const div = document.createElement('div');
+    div.className = 'px-6 py-4 hover:bg-gray-50 transition-colors';
+    div.innerHTML = `
+      <div class="flex items-start justify-between gap-4">
+        <div class="flex-1 min-w-0">
+          <p class="text-sm font-semibold text-[#1e3a5f] leading-snug">${escHtml(a.title)}</p>
+          <p class="text-xs text-gray-500 mt-1">
+            ${escHtml(a.directorate)}
+            ${a.division ? ' · ' + escHtml(a.division) : ''}
+          </p>
+          ${a.pi_names ? `<p class="text-xs text-gray-400 mt-0.5">PI: ${escHtml(a.pi_names)}</p>` : ''}
+          ${a.inst_name ? `<p class="text-xs text-gray-400">Institution: ${escHtml(a.inst_name)}</p>` : ''}
+          ${a.abstract ? `<p class="text-xs text-gray-500 mt-2 line-clamp-3 italic">"${escHtml(a.abstract)}…"</p>` : ''}
+        </div>
+        <div class="flex flex-col items-end gap-1 shrink-0">
+          <span class="text-sm font-bold text-green-700">${fmtMoney(a.amount)}</span>
+          <span class="text-xs text-gray-400">${a.eff_date || ''}</span>
+          <span class="text-xs px-2 py-0.5 rounded-full bg-blue-100 text-blue-700 font-medium">${pct}% match</span>
+        </div>
+      </div>`;
+    awardsContent.appendChild(div);
+  });
+}
+
+awardsToggle.addEventListener('click', () => {
+  const open = !awardsPanel.classList.contains('hidden');
+  awardsPanel.classList.toggle('hidden', open);
+  awardsChevron.style.transform = open ? '' : 'rotate(180deg)';
+});
+
+// ── Copy report ───────────────────────────────────────────────────────────────
+copyBtn.addEventListener('click', async () => {
+  if (!rawMarkdown) return;
+  try {
+    await navigator.clipboard.writeText(rawMarkdown);
+    copyBtn.textContent = '✓ Copied!';
+    setTimeout(() => { copyBtn.innerHTML = '📋 Copy Report'; }, 2000);
+  } catch {
+    showError('Clipboard access denied. Try copying manually.');
+  }
+});
+
+// ── Escape HTML ───────────────────────────────────────────────────────────────
+function escHtml(s) {
+  return String(s)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+// ── Init ──────────────────────────────────────────────────────────────────────
+checkHealth();
+setInterval(checkHealth, 30000);
+</script>
+</body>
+</html>

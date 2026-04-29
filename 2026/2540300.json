@@ -1,0 +1,118 @@
+{
+ "awd_id": "2540300",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Distributed Intelligence for Assessing and Enforcing Transient Stability of Electric Power Networks with Heterogeneous Energy Resources",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032922303",
+ "po_email": "eabed@nsf.gov",
+ "po_sign_block_name": "Eyad Abed",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2031-04-30",
+ "tot_intn_awd_amt": 550000.0,
+ "awd_amount": 550000.0,
+ "awd_min_amd_letter_date": "2026-04-16",
+ "awd_max_amd_letter_date": "2026-04-16",
+ "awd_abstract_narration": "This project is motivated by the unprecedented complexity faced today in ensuring the dynamic security of electric power networks hosting heterogeneous electric energy resources (EERs). The project aims to develop two types of distributed intelligence (DI), namely DI-1 and DI-2, for assessing and enforcing system-level, electromagnetic transient (EMT) stability of a broad class of electric power networks in the presence of large disturbances. The project will bring transformative change in how to reliably operate electric power networks with both legacy and next-generation resources. This will be achieved by DI-1, a power-electronic interface that can enforce stability without reprogramming of EER controllers, and DI-2, a software module that self-checks the compatibility of an EER with its host network and adaptively tunes EER controllers to ensure this compatibility. The intellectual merits include: 1) Both types of DI will be able to address the high-order, nonlinear dynamics governing power networks with heterogeneous EERs. 2) DI-1 can self-check and self-enforce the compatibility of EERs with their host grids without reprogramming the controllers of EERs. 3) DI-2 can provide grid operators with real-time situational awareness of grids\u2019 resilience to large external disturbances. 4) EMT-Cloud is the first-of-its-kind, open-access cloud platform enabling nationwide undergraduate and graduate researchers to remotely perform EMT simulations and hardware-in-the-loop (HIL) tests. The broader impacts include: 1) The proposed intelligence will enhance the U.S. grids\u2019 resilience under large disturbances by providing system operators with situational awareness on grid stability and by preventing heterogeneous EERs from destabilizing the systems. 2) EMT-Cloud provides nationwide student researchers with an efficient platform for prototyping their power system research ideas requiring HIL/EMT simulations. 3) The project will introduce a course featuring Inverter-Based Resource (IBR) modeling, decentralized/distributed control, and real-time simulations. The project will also include two hands-on training workshops open to students nationwide. These efforts will contribute to workforce development in the U.S.\r\n\r\nThis project includes three synergetic thrusts. Thrust 1 aims to design DI-1 for Non-Manufacturer Parties (NMPs). DI-1 checks and enforces local stability conditions without accessing or reprogramming EER controllers. Thrust 2 will focus on design DI-2 for EER manufacturers. DI-2 will be able to significantly accelerate transient stability assessment through an asynchronous learning-falsification method. DI-1 and DI-2 will support interoperability among legacy and next-generation resources, and they can stabilize their host networks collaboratively regardless of the availability of communication. With the two types of DI, Thrust 3 will establish a framework that enables grid operators to stabilize the networks with minimal changes to the network topology.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Tong",
+   "pi_last_name": "Huang",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Tong Huang",
+   "pi_email_addr": "thuang7@sdsu.edu",
+   "nsf_id": "000903390",
+   "pi_start_date": "2026-04-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "San Diego State University Foundation",
+  "inst_street_address": "5250 CAMPANILE DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "SAN DIEGO",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "6195945731",
+  "inst_zip_code": "92182",
+  "inst_country_name": "United States",
+  "cong_dist_code": "51",
+  "st_cong_dist_code": "CA51",
+  "org_lgl_bus_name": "SAN DIEGO STATE UNIVERSITY FOUNDATION",
+  "org_prnt_uei_num": "H59JKGFZKHL7",
+  "org_uei_num": "H59JKGFZKHL7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "San Diego State University Research Foundation",
+  "perf_str_addr": "5250 CAMPANILE DR",
+  "perf_city_name": "SAN DIEGO",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "921821931",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "51",
+  "perf_st_cong_dist": "CA51",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "760700",
+   "pgm_ele_name": "EPCL: Energy, Power, Control,"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "092E",
+   "pgm_ref_txt": "Control systems & applications"
+  },
+  {
+   "pgm_ref_code": "103E",
+   "pgm_ref_txt": "Energy efficient electronics"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "155E",
+   "pgm_ref_txt": "Electric power networks"
+  },
+  {
+   "pgm_ref_code": "1632",
+   "pgm_ref_txt": "CONTROL SYSTEMS"
+  },
+  {
+   "pgm_ref_code": "8888",
+   "pgm_ref_txt": "LEARNING & INTELLIGENT SYSTEMS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 550000.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,154 @@
+{
+ "awd_id": "2610046",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: 2026 Great Plains Operator Theory Symposium",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032924630",
+ "po_email": "winli@nsf.gov",
+ "po_sign_block_name": "Wing Suet Li",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2027-04-30",
+ "tot_intn_awd_amt": 40000.0,
+ "awd_amount": 40000.0,
+ "awd_min_amd_letter_date": "2026-03-05",
+ "awd_max_amd_letter_date": "2026-03-05",
+ "awd_abstract_narration": "The 2026 Great Plains Operator Theory Symposium (GPOTS) is a conference to be held at the University of Iowa in Iowa City, May 26\u201330, 2026. GPOTS is a major international conference series in operator theory and operator algebras, attracting mathematicians at all career stages from around the world each year. The 2026 meeting will feature invited and contributed talks spanning a broad range of topics in these areas. Participants will present significant new developments and identify directions and open problems for future research.\r\n\r\nGPOTS highlights recent advances in operator algebras and operator theory, including the structure and classification of C*-algebras and von Neumann algebras, free probability, operator theory, noncommutative geometry, the theory of operator spaces, and quantum information theory. These areas have a rich history within analysis and provide deep connections to other fields, including dynamical systems, group theory, logic, differential geometry, quantum computing, and mathematical physics. The conference offers a dynamic forum for collaboration and exchange: plenary speakers will present the latest developments and trends in the field, while contributed sessions will allow participants at all career stages to share their research and engage with colleagues. The conference website is https://sites.google.com/view/gpots-2026\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ionut",
+   "pi_last_name": "Chifan",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ionut Chifan",
+   "pi_email_addr": "ionut-chifan@uiowa.edu",
+   "nsf_id": "000543386",
+   "pi_start_date": "2026-03-05",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Palle",
+   "pi_last_name": "Jorgensen",
+   "pi_mid_init": "E",
+   "pi_sufx_name": "",
+   "pi_full_name": "Palle E Jorgensen",
+   "pi_email_addr": "palle-jorgensen@uiowa.edu",
+   "nsf_id": "000214888",
+   "pi_start_date": "2026-03-05",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Raul",
+   "pi_last_name": "Curto",
+   "pi_mid_init": "E",
+   "pi_sufx_name": "",
+   "pi_full_name": "Raul E Curto",
+   "pi_email_addr": "raul-curto@uiowa.edu",
+   "nsf_id": "000182506",
+   "pi_start_date": "2026-03-05",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Sergii",
+   "pi_last_name": "Bezuglyi",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sergii Bezuglyi",
+   "pi_email_addr": "sergii-bezuglyi@uiowa.edu",
+   "nsf_id": "000808898",
+   "pi_start_date": "2026-03-05",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Daniel",
+   "pi_last_name": "Drimbe",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Daniel Drimbe",
+   "pi_email_addr": "daniel-drimbe@uiowa.edu",
+   "nsf_id": "0000A13NB",
+   "pi_start_date": "2026-03-05",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Iowa",
+  "inst_street_address": "105 JESSUP HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "IOWA CITY",
+  "inst_state_code": "IA",
+  "inst_state_name": "Iowa",
+  "inst_phone_num": "3193352123",
+  "inst_zip_code": "522421316",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "IA01",
+  "org_lgl_bus_name": "THE UNIVERSITY OF IOWA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "Z1H9VJS8NG16"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Iowa",
+  "perf_str_addr": "105 JESSUP HALL",
+  "perf_city_name": "IOWA CITY",
+  "perf_st_code": "IA",
+  "perf_st_name": "Iowa",
+  "perf_zip_code": "522421316",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "IA01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "128100",
+   "pgm_ele_name": "ANALYSIS PROGRAM"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  },
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 40000.0
+  }
+ ],
+ "por": null
+}

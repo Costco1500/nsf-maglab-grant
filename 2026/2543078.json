@@ -1,0 +1,122 @@
+{
+ "awd_id": "2543078",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Circuit discovery in the Drosophila connectome",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032924768",
+ "po_email": "jyang@nsf.gov",
+ "po_sign_block_name": "Jie Yang",
+ "awd_eff_date": "2026-09-01",
+ "awd_exp_date": "2031-08-31",
+ "tot_intn_awd_amt": 552221.0,
+ "awd_amount": 256207.0,
+ "awd_min_amd_letter_date": "2026-04-03",
+ "awd_max_amd_letter_date": "2026-04-03",
+ "awd_abstract_narration": "The fruit fly uses its senses, its memory, and its internal states to make decisions about where to lay an egg, what to eat, and whether to pursue or accept a mate. This project seeks to discover the neural pathways and circuits in the fruit fly\u2019s brain that enable it to flexibly make decisions. These parts of the brain are difficult to study with traditional methods. The recent availability of connectome data \u2013 full reconstructions of entire brain volumes \u2013 now provide researchers with access to the parts of the fly\u2019s brain that ostensibly combine sensory information with memories and internal states to effect an action. This project will analyze the fruit fly connectome using methods that have traditionally been used for studying social networks. Network science tools can identify groups of neurons that interact with regions of known function, thus enabling the discovery of neural circuits that support cognitive-level function in the fruit fly. This project will advance our understanding of how flexible, context-dependent interactions happen in the brain. Current technology cannot autonomously emulate these flexible and context-dependent behaviors at such a small scale. The project\u2019s education plan will broaden participation in scientific research through innovative workshops and courses for middle school, high school and college students that engage the next generation of researchers in learning basic coding and network analyses, and in exploring the connectome. The public availability of connectome data also makes it possible to engage young people in computational neuroscience research at scale. In addition to strengthening the U.S. domestic workforce through student training, this project will increase national competitiveness in science and engineering \u2013 specifically in pursuit of elucidating the parts of the fly\u2019s brain that endow it with flexible, context-dependent behavior. \r\n\r\nThe neural circuits that perform context-dependent computations are largely unknown and difficult to study with commonly used methods such as genetic manipulations which require a known target with an associated driver line. Researchers posit that the diffuse neuropils of the superior protocerebrum contain circuits for higher-order processing. The Drosophila connectome is a volumetric reconstruction of an entire brain, including annotated cell types with no currently known function in the diffuse regions of the brain. This project will leverage the connectome to discover the neural circuits that produce cognitive-level computations related to decision-making in oviposition, and other ethologically-relevant behaviors. Community detection methods, together with other statistical network analyses and computational modeling, will be employed to: (1) characterize the circuit structure of the understudied regions of the brain believed to support context-dependent computations; (2) investigate the inputs to the oviposition pre-motor circuit to connect populations of unknown cell types to behaviorally-relevant function; and, (3) determine the utility of community detection methods for detecting microscale circuits for dendritic processing. The project will lead to experimentally testable predictions for the neurons, cell types, and circuits that drive context-dependent behaviors in a model organism that has a wealth of genetic tools available for testing the resulting predictions. Furthermore, these studies will lead to computational principles of Drosophila brain organization and an enhanced understanding of how to use network science tools to reveal and investigate neuronal circuits.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Gabrielle",
+   "pi_last_name": "Gutierrez",
+   "pi_mid_init": "J",
+   "pi_sufx_name": "",
+   "pi_full_name": "Gabrielle J Gutierrez",
+   "pi_email_addr": "ggutierr@barnard.edu",
+   "nsf_id": "0000A03DY",
+   "pi_start_date": "2026-04-03",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Barnard College",
+  "inst_street_address": "3009 BROADWAY",
+  "inst_street_address_2": "",
+  "inst_city_name": "NEW YORK",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "2128542708",
+  "inst_zip_code": "100276909",
+  "inst_country_name": "United States",
+  "cong_dist_code": "13",
+  "st_cong_dist_code": "NY13",
+  "org_lgl_bus_name": "BARNARD COLLEGE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "LPQ1NHRK78M9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Barnard College",
+  "perf_str_addr": "3009 BROADWAY",
+  "perf_city_name": "NEW YORK",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "100276909",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "13",
+  "perf_st_cong_dist": "NY13",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "749500",
+   "pgm_ele_name": "Robust Intelligence"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7495",
+   "pgm_ref_txt": "ROBUST INTELLIGENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 256207.0
+  }
+ ],
+ "por": null
+}

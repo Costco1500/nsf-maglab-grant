@@ -1,0 +1,98 @@
+{
+ "awd_id": "2531816",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "EPSCoR Research Fellows: NSF: Advancing Kinetic Modeling of Low-Temperature Plasma through GPU-Accelerated High-Performance Computing",
+ "cfda_num": "47.083",
+ "org_code": "01060100",
+ "po_phone": "7032928867",
+ "po_email": "hluo@nsf.gov",
+ "po_sign_block_name": "Hongmei Luo",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2028-04-30",
+ "tot_intn_awd_amt": 299677.0,
+ "awd_amount": 299677.0,
+ "awd_min_amd_letter_date": "2026-04-10",
+ "awd_max_amd_letter_date": "2026-04-10",
+ "awd_abstract_narration": "This Research Infrastructure Improvement (RII) EPSCoR Research Fellows project provides a fellowship to an Assistant Professor and training for a graduate student at the University of North Dakota. This work is conducted in collaboration with Dr. Mark Shephard at Rensselaer Polytechnic Institute. Through the fellowship, the PI will develop efficient numerical algorithms and models to study low-temperature plasma on high-performance computing platforms powered by graphics processing units (GPUs). Using the developed computational tools, this research will investigate long-standing questions in electric space propulsion and plasma-surface interactions in microelectronics. Plasma, known as the fourth state of matter, plays a crucial role in a wide range of applications, including space propulsion, semiconductor manufacturing, materials processing, and water treatment. The project will expand computational research capacity in North Dakota, provide students with hands-on training in numerical methods and plasma physics, and broaden STEM workforce development.\r\n\r\nThis project will advance the computational modeling and simulation of low-temperature plasma by developing numerical algorithms and models for particle-in-cell (PIC) simulations on GPU-accelerated high-performance computing platforms. It will create accurate, scalable, and efficient algorithms for high-fidelity PIC simulations on unstructured meshes. These algorithms will be integrated into a modern computational framework capable of handling hundreds of billions of PIC simulation particles and operating on thousands of GPUs. The project will employ rigorous verification and validation to ensure reliable results across multiple time and length scales. Using this framework, the project will investigate low-temperature E \u00d7 B plasma discharge in electric space propulsion, including anomalous electron transport and plasma-surface interactions, which are also relevant to microelectronics. The project will enhance the PI\u2019s expertise in low-temperature plasma modeling while providing training opportunities for both graduate and undergraduate students in plasma physics and high-performance computing. It will strengthen computational science research at the University of North Dakota and foster collaboration. This project is supported by the EPSCoR Research Infrastructure Improvement Program: EPSCoR Research Fellows, which supports early- and mid-career investigators in eligible jurisdictions to develop collaborations at the nation\u2019s private, government or academic research institutions.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "O/D",
+ "org_dir_long_name": "Office Of The Director",
+ "div_abbr": "OIA",
+ "org_div_long_name": "OIA-Office of Integrative Activities",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Chonglin",
+   "pi_last_name": "Zhang",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Chonglin Zhang",
+   "pi_email_addr": "chonglin.zhang@und.edu",
+   "nsf_id": "0000A02J7",
+   "pi_start_date": "2026-04-10",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of North Dakota Main Campus",
+  "inst_street_address": "264 CENTENNIAL DR STOP 8371",
+  "inst_street_address_2": "",
+  "inst_city_name": "GRAND FORKS",
+  "inst_state_code": "ND",
+  "inst_state_name": "North Dakota",
+  "inst_phone_num": "7017774151",
+  "inst_zip_code": "582028371",
+  "inst_country_name": "United States",
+  "cong_dist_code": "00",
+  "st_cong_dist_code": "ND00",
+  "org_lgl_bus_name": "UNIVERSITY OF NORTH DAKOTA",
+  "org_prnt_uei_num": "L4NWBKHV1J23",
+  "org_uei_num": "RSWNKK6J8CF3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Rensselaer Polytechnic Institute",
+  "perf_str_addr": "110 Eighth Street",
+  "perf_city_name": "Troy",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "121803522",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "20",
+  "perf_st_cong_dist": "NY20",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "196Y00",
+   "pgm_ele_name": "EPSCoR RII: EPSCoR Research Fe"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 299677.0
+  }
+ ],
+ "por": null
+}

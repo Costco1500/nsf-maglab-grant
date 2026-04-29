@@ -1,0 +1,150 @@
+{
+ "awd_id": "2538723",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Travel Support for the 11th Thermal and Fluids Engineering Conference",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032924736",
+ "po_email": "fcao@nsf.gov",
+ "po_sign_block_name": "Fangyu Cao",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2026-12-31",
+ "tot_intn_awd_amt": 24997.0,
+ "awd_amount": 24997.0,
+ "awd_min_amd_letter_date": "2026-01-23",
+ "awd_max_amd_letter_date": "2026-01-23",
+ "awd_abstract_narration": "The 11th Thermal and Fluids Engineering Conference (TFEC), organized by the American Society of Thermal and Fluids Engineers, will take place March 9 - 12, 2026 on the campus of Arizona State University in Tempe, Arizona.  TFEC brings together thermal and fluids researchers from academia, industry, and national laboratories to advance the field and educate the next generation of researchers. NSF support will provide partial travel and registration costs for US-based researchers who would not otherwise be able to participate.  Students and post-doctoral researchers selected through a competitive process will receive travel grants to help offset expenses. This support ensures the most deserving and promising junior investigators can participate, facilitating vital mentorship and networking. Ultimately, this sustains and enhances the vibrancy of the US thermal and fluids engineering enterprise.\r\n\r\nThe thermal and fluids engineering research and education community addresses critical national challenges, including industrial process heating, building efficiency, data center cooling for AI, electronics thermal management, and aerospace propulsion. NSF funding will support the research community in discussions and critiques of current work while enabling junior investigators, including students and post-doctoral researchers, to receive feedback on their findings and engage with leaders in the field.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Patrick",
+   "pi_last_name": "Phelan",
+   "pi_mid_init": "E",
+   "pi_sufx_name": "",
+   "pi_full_name": "Patrick E Phelan",
+   "pi_email_addr": "phelan@asu.edu",
+   "nsf_id": "000349248",
+   "pi_start_date": "2026-01-23",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Robert",
+   "pi_last_name": "Wang",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Robert Wang",
+   "pi_email_addr": "rywang@asu.edu",
+   "nsf_id": "000612115",
+   "pi_start_date": "2026-01-23",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Beomjin",
+   "pi_last_name": "Kwon",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Beomjin Kwon",
+   "pi_email_addr": "kwon@asu.edu",
+   "nsf_id": "000796480",
+   "pi_start_date": "2026-01-23",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Ryan",
+   "pi_last_name": "Milcarek",
+   "pi_mid_init": "J",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ryan J Milcarek",
+   "pi_email_addr": "Ryan.Milcarek@asu.edu",
+   "nsf_id": "000836996",
+   "pi_start_date": "2026-01-23",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Tianyu",
+   "pi_last_name": "Yang",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Tianyu Yang",
+   "pi_email_addr": "tyang123@asu.edu",
+   "nsf_id": "0000A2FWT",
+   "pi_start_date": "2026-01-23",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Arizona State University",
+  "inst_street_address": "1475 N SCOTTSDALE RD STE 200",
+  "inst_street_address_2": "",
+  "inst_city_name": "SCOTTSDALE",
+  "inst_state_code": "AZ",
+  "inst_state_name": "Arizona",
+  "inst_phone_num": "4809655479",
+  "inst_zip_code": "852573538",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "AZ01",
+  "org_lgl_bus_name": "ARIZONA STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NTLHJXM55KZ6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Arizona State University",
+  "perf_str_addr": "660 S MILL AVENUE STE 204",
+  "perf_city_name": "TEMPE",
+  "perf_st_code": "AZ",
+  "perf_st_name": "Arizona",
+  "perf_zip_code": "852813670",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "AZ04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "140600",
+   "pgm_ele_name": "TTP-Thermal Transport Process"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1443",
+   "pgm_ref_txt": "FLUID DYNAMICS"
+  },
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 24997.0
+  }
+ ],
+ "por": null
+}

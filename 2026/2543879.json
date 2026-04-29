@@ -1,0 +1,98 @@
+{
+ "awd_id": "2543879",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Harnessing Environmental Complexity in Bio-Inspired Locomotion",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927030",
+ "po_email": "rjoslin@nsf.gov",
+ "po_sign_block_name": "Ron Joslin",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2031-02-28",
+ "tot_intn_awd_amt": 539325.0,
+ "awd_amount": 539325.0,
+ "awd_min_amd_letter_date": "2026-04-08",
+ "awd_max_amd_letter_date": "2026-04-08",
+ "awd_abstract_narration": "Flows in the atmosphere and ocean exhibit complicated patterns that include swirls, gusts, and waves.  Underwater and aerial vehicles must contend with variability in the flow surrounding the vehicle, which often reduces their efficiency.  However, many animals can take advantage of flow variability to improve their propulsion.  This project will use mathematical modeling, computer simulation and wind tunnel experiments to find ways to exploit flow variability in locomotion. Results will improve the performance and reliability of underwater and aerial vehicles. Vehicles that can adapt to flow variability will improve ocean exploration and observation, underwater inspection and cleanup, aquaculture, and defense applications. The project will engage students in hands-on STEM research and outreach to encourage students to pursue careers in STEM fields and contribute to a strong national workforce. \r\n \r\nThis project will identify ways to harness environmental flow heterogeneity and unsteadiness in the context of locomotion. The research will focus on swimming, but it will exploit similarities between swimming and flight. Aim 1 will study how to harness interactions between swimmers and complex boundaries by relating boundary shape to the dynamics, efficiency, and propulsive performance of swimmers. Aim 2 will study how structured ambient flow disturbances can be harnessed for propulsion. Aim 3 will study how to maintain the stability and cohesion of large collectives of swimmers. A combination of mathematical modeling, computer simulations, and water tunnel experiments will be used to study these effects across a range of conditions. This layered approach will help identify physical mechanisms and define limits of simplified models. By extending research in bio-inspired locomotion from highly idealized flow environments to realistic ones, this project will help understand how locomoting organisms and machines interact with real flows. Results will aid the design of next-generation underwater and aerial vehicles, foster collaboration across engineering and life sciences, and engage students in research and education at the intersection of physics, biology, and robotics.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Daniel",
+   "pi_last_name": "Floryan",
+   "pi_mid_init": "C",
+   "pi_sufx_name": "",
+   "pi_full_name": "Daniel C Floryan",
+   "pi_email_addr": "dfloryan@uh.edu",
+   "nsf_id": "000865308",
+   "pi_start_date": "2026-04-08",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Houston",
+  "inst_street_address": "4300 MARTIN LUTHER KING BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "HOUSTON",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "7137435773",
+  "inst_zip_code": "77204",
+  "inst_country_name": "United States",
+  "cong_dist_code": "18",
+  "st_cong_dist_code": "TX18",
+  "org_lgl_bus_name": "UNIVERSITY OF HOUSTON SYSTEM",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "QKWEF8XLMTT3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Houston",
+  "perf_str_addr": "4300 MARTIN LUTHER KING BLVD",
+  "perf_city_name": "HOUSTON",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "772043067",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "18",
+  "perf_st_cong_dist": "TX18",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "144300",
+   "pgm_ele_name": "FD-Fluid Dynamics"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 539325.0
+  }
+ ],
+ "por": null
+}

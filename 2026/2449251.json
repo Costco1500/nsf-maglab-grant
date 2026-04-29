@@ -1,0 +1,117 @@
+{
+ "awd_id": "2449251",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: BoCP-Implementation: Ancient DNA approaches to reconstruct environmental impacts on coral reefs",
+ "cfda_num": "47.074",
+ "org_code": "08010000",
+ "po_phone": "7032925361",
+ "po_email": "mherron@nsf.gov",
+ "po_sign_block_name": "Matthew Herron",
+ "awd_eff_date": "2025-12-15",
+ "awd_exp_date": "2028-11-30",
+ "tot_intn_awd_amt": 1867914.0,
+ "awd_amount": 1867914.0,
+ "awd_min_amd_letter_date": "2025-12-18",
+ "awd_max_amd_letter_date": "2025-12-18",
+ "awd_abstract_narration": "Coral reefs nurture fisheries, protect coastlines, and support rich ecological communities. Reef-building corals depend on microbes living in their tissues to keep them healthy and thriving. This community of microbes \u2013 the coral's microbiome \u2013 includes algae that provide food and bacteria that promote coral health. Changes in reef conditions can affect the makeup of this microbiome. In coastal regions near coral reefs, environmental stresses have intensified, especially over the past several decades. These changes have impacted coral health. Some corals can live for decades or centuries and have survived these changes. The chemistry of a coral's skeleton reflects the conditions under which it grew. Researchers will measure the chemistry of the coral skeleton from its earliest growth to today. These data will provide a history of warm and cool extremes, periods of fast and slow growth, and changes in seawater salinity, nutrients, pollution, and clarity. Coral skeletons also preserve the DNA of the coral and its associated microbiome. Researchers will use the DNA preserved in the skeleton to describe the composition of the entire community. By pairing DNA analysis with histories of reef conditions, this research represents a major breakthrough to understand how corals and their microbes are surviving in a changing ocean.\r\n\r\nThis study will reconstruct the recent environmental and ecological history of massive corals in the Caribbean (Siderastrea siderea) and the Great Barrier Reef (Porites lobata). Using paleoenvironmental and paleometagenomic reconstructions, this research will elucidate how the coral holobiont - the coral and its associated microorganisms - responds to specific changes in the reef environment. The use of corals from different reef locations will highlight how different species and different ecosystems may show distinctive types of responses to environmental stressors. Historical reconstructions that compare holobiont communities from the pre-industrial era (1600-1850\u2019s) to present day will be used to assess and identify microbial taxa that are robust to environmental stressors, as well as gene functions that appear to be adaptive over time to specific environmental conditions. This will be the first research to document how the dynamics of coral holobionts respond to disturbance events at fine temporal scales, applying new ancient DNA techniques to long-lived coral skeletons over decades to centuries. Broader Impacts of this research will facilitate the creation of a Global Coral ancient DNA Paleobiology Network that will include several teams already in possession of coral cores from different oceans, thus expanding the reach of our efforts to planetary scales.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "DEB",
+ "org_div_long_name": "Division Of Environmental Biology",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Monica",
+   "pi_last_name": "Medina",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Monica Medina",
+   "pi_email_addr": "monicamedina@ucla.edu",
+   "nsf_id": "000455237",
+   "pi_start_date": "2025-12-18",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "George",
+   "pi_last_name": "Perry",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "George Perry",
+   "pi_email_addr": "ghp3@psu.edu",
+   "nsf_id": "000611613",
+   "pi_start_date": "2025-12-18",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Laura",
+   "pi_last_name": "Weyrich",
+   "pi_mid_init": "S",
+   "pi_sufx_name": "",
+   "pi_full_name": "Laura S Weyrich",
+   "pi_email_addr": "lsw132@psu.edu",
+   "nsf_id": "000630188",
+   "pi_start_date": "2025-12-18",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Los Angeles",
+  "inst_street_address": "10889 WILSHIRE BLVD STE 700",
+  "inst_street_address_2": "",
+  "inst_city_name": "LOS ANGELES",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "3107940102",
+  "inst_zip_code": "900244200",
+  "inst_country_name": "United States",
+  "cong_dist_code": "36",
+  "st_cong_dist_code": "CA36",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA, LOS ANGELES",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "RN64EPNH8JC6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "UNIVERSITY OF CALIFORNIA, LOS ANGELES",
+  "perf_str_addr": "10889 WILSHIRE BLVD STE 700",
+  "perf_city_name": "LOS ANGELES",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "900244200",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "36",
+  "perf_st_cong_dist": "CA36",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "727500",
+   "pgm_ele_name": "Cross-BIO Activities"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 1867914.0
+  }
+ ],
+ "por": null
+}

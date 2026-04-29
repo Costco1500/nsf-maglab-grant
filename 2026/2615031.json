@@ -1,0 +1,93 @@
+{
+ "awd_id": "2615031",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Testing stable zirconium isotope variability in the ocean",
+ "cfda_num": "47.050",
+ "org_code": "06040000",
+ "po_phone": "7032927427",
+ "po_email": "hedmonds@nsf.gov",
+ "po_sign_block_name": "Henrietta Edmonds",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2027-08-31",
+ "tot_intn_awd_amt": 704713.0,
+ "awd_amount": 585639.0,
+ "awd_min_amd_letter_date": "2026-03-18",
+ "awd_max_amd_letter_date": "2026-03-18",
+ "awd_abstract_narration": "All chemical elements are present dissolved in the ocean. Differences in their concentrations and in the relative amounts of their isotopes at various locations and depths are used to understand the workings of the ocean and the geochemical cycles of the planet as a whole. In this project, investigators from three institutions will conduct the first study of the marine chemistry of zirconium isotopes. Pilot data from the team have indicated differences in isotopic composition between seawater and sediments. The proposed work will build on these pilot data by characterizing the zirconium isotopic composition of a comprehensive array of seawater, particle, and sediment samples already collected from the Pacific Ocean. One aim of the work will be to test the idea of whether zirconium isotopes in sediments provide a record of past ocean conditions. The project will support one PhD student and provide research experience for one undergraduate student. The results of this research will be incorporated into class material taught by the PIs and reported in plain language summaries on their research websites and through university press releases. This work will support a diverse, interdisciplinary team of three early career faculty. The team will promote broadening participation in science through targeted educational outreach including the development of educational modules for high school students to spur interest in chemical oceanography and isotope geochemistry among students at an early career stage. \r\n\r\nPrevious work on high field strength elements including zirconium (Zr) and hafnium (Hf) indicated that the ratio of dissolved Zr/Hf varies extensively and systematically with latitude and depth in the ocean. Pilot data obtained by this team on the stable Zr isotopic composition of marine authigenic sediments and seawater has revealed systematic fractionations, but further investigation of this proxy in seawater profiles and marine particulates that intersect major currents is crucial for: i) providing insight into the mechanisms responsible for the isotopic fractionations observed in the ocean; and ii) further developing their application as a potential tracer of paleo-oceanographic processes. The proposed work aims to build upon the pilot observations by characterizing the Zr isotopic composition of seawater, marine particulates, sediments, and leaches in an array of well-characterized samples collected during a previous cruise. This project will apply high-precision, novel non-traditional stable isotope techniques to marine samples to: (1) determine the stable Zr isotopic composition of various endmembers in the ocean (dissolved, particulate, authigenic sediments), (2) probe whether these isotopic compositions correlate with water mass age, (3) test whether the Zr isotopic composition of authigenic sediments faithfully record the water composition they originated from, and (4) test whether adsorption of dissolved Zr onto sinking particulates is the driver of the observed Zr isotopic fractionation in the ocean.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "OCE",
+ "org_div_long_name": "Division Of Ocean Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Sarah",
+   "pi_last_name": "Aarons",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sarah Aarons",
+   "pi_email_addr": "sma2307@columbia.edu",
+   "nsf_id": "000796341",
+   "pi_start_date": "2026-03-18",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Columbia University",
+  "inst_street_address": "615 W 131ST ST",
+  "inst_street_address_2": "MC 8741",
+  "inst_city_name": "NEW YORK",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "2128546851",
+  "inst_zip_code": "100277922",
+  "inst_country_name": "United States",
+  "cong_dist_code": "13",
+  "st_cong_dist_code": "NY13",
+  "org_lgl_bus_name": "THE TRUSTEES OF COLUMBIA UNIVERSITY IN THE CITY OF NEW YORK",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "F4N1QNPB95M4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Columbia University",
+  "perf_str_addr": "615 W 131ST ST",
+  "perf_city_name": "NEW YORK",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "100277922",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "13",
+  "perf_st_cong_dist": "NY13",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "167000",
+   "pgm_ele_name": "Chemical Oceanography"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 585639.0
+  }
+ ],
+ "por": null
+}

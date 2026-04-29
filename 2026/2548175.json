@@ -1,0 +1,118 @@
+{
+ "awd_id": "2548175",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "REU Site: Summer Undergraduate Research Experiences in Integrative Biology and Ecology",
+ "cfda_num": "47.074",
+ "org_code": "08080000",
+ "po_phone": "7032924152",
+ "po_email": "mpilgrim@nsf.gov",
+ "po_sign_block_name": "Melissa A. Pilgrim",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 467374.0,
+ "awd_amount": 467374.0,
+ "awd_min_amd_letter_date": "2026-04-15",
+ "awd_max_amd_letter_date": "2026-04-15",
+ "awd_abstract_narration": "This REU Site award to The University of Alabama, located in Tuscaloosa, AL, will support the training of ten students for 10 weeks during the summers of 2026-2028. This activity provides students with the opportunity for hands-on lab and field research experiences that put their knowledge learned in the classroom into practice, further developing their critical thinking and problem-solving skills, and in doing so improve graduation rates and increase the likelihood of participants remaining in a scientific discipline. In addition, the professional development provided to participants assists them in establishing professional networks, building confidence, and gaining scientific proficiency that is transferable to their future endeavors. Students will learn how to conduct research and have the opportunity to contribute to peer-reviewed publications and present their results at scientific conferences. Assessment of this program will be done through an online tool developed by the Institute for Social Science Research at the University of Alabama. This tool will be used to assess both academic and scientific self-efficacy and self-confidence, as well as attitudes about future participation in graduate school. Students should apply to the REU site using NSF ETAP (Education and Training Application: https://etap.nsf.gov). The training students will receive is aligned with NSF priorities in Biotechnology.\r\n\r\nThe focus of this REU is Integrative Biology and Ecology, an interdisciplinary field that investigates interrelationships between living organisms and their environments, and in doing so can address a wide variety of issues of relevance related to human health, conservation and biodiversity, and/or ecosystem services. Students will perform research in the Department of Biological Sciences and have the opportunity to participate in a variety of disciplines including molecular ecology, comparative anatomy, behavior, physiology, toxicology, drug-discovery, neurobiology, immunology, microbiology, bioinformatics, computational biology, and/or ecology. REU students will be encouraged to develop research projects that address multi-dimensional questions that cannot be addressed by any single biological discipline. Participants will explore all aspects of research, including literature review, research ethics training, experimental design, data analysis, and presentation of results. Other activities will include field trips to Alabama research centers, professional development activities to assist students with pursuing future graduate or professional training, and other activities providing information on science careers in academia, government, and industry. After submitting applications using the NSF ETAP website (https://etap.nsf.gov), top applicants will participate in Zoom conversations before the final selection of participants. More information about the program is available by visiting https://bsc.ua.edu/undergraduate/reu-program/, or by contacting the PI (Dr. Jenny at mjjenny@ua.edu) or the co-PI (Dr. Ciesla at lmciesla@ua.edu).\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "DBI",
+ "org_div_long_name": "Division of Biological Infrastructure",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Matthew",
+   "pi_last_name": "Jenny",
+   "pi_mid_init": "J",
+   "pi_sufx_name": "IV",
+   "pi_full_name": "Matthew J Jenny",
+   "pi_email_addr": "mjjenny@as.ua.edu",
+   "nsf_id": "000570417",
+   "pi_start_date": "2026-04-15",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Lukasz",
+   "pi_last_name": "Ciesla",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Lukasz Ciesla",
+   "pi_email_addr": "lmciesla@ua.edu",
+   "nsf_id": "000794485",
+   "pi_start_date": "2026-04-15",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Alabama Tuscaloosa",
+  "inst_street_address": "801 UNIVERSITY BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "TUSCALOOSA",
+  "inst_state_code": "AL",
+  "inst_state_name": "Alabama",
+  "inst_phone_num": "2053485152",
+  "inst_zip_code": "35401",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "AL07",
+  "org_lgl_bus_name": "UNIVERSITY OF ALABAMA",
+  "org_prnt_uei_num": "GRXEUMHZY2C3",
+  "org_uei_num": "RCNJEHZ83EV6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Alabama Tuscaloosa",
+  "perf_str_addr": "801 UNIVERSITY BLVD",
+  "perf_city_name": "TUSCALOOSA",
+  "perf_st_code": "AL",
+  "perf_st_name": "Alabama",
+  "perf_zip_code": "35401",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "AL07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "113900",
+   "pgm_ele_name": "RSCH EXPER FOR UNDERGRAD SITES"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "8038",
+   "pgm_ref_txt": "Biotechnology"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  },
+  {
+   "pgm_ref_code": "9250",
+   "pgm_ref_txt": "REU SITE-Res Exp for Ugrd Site"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 467374.0
+  }
+ ],
+ "por": null
+}

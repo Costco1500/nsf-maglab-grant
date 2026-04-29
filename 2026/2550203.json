@@ -1,0 +1,105 @@
+{
+ "awd_id": "2550203",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "POSE: Phase I: OpenLibSignal: Building a Distributed Open-Source Ecosystem for AI-Enabled Urban Systems Research",
+ "cfda_num": "47.084",
+ "org_code": "15030000",
+ "po_phone": "7032924938",
+ "po_email": "azaffos@nsf.gov",
+ "po_sign_block_name": "Andrew Zaffos",
+ "awd_eff_date": "2026-03-15",
+ "awd_exp_date": "2027-02-28",
+ "tot_intn_awd_amt": 298888.0,
+ "awd_amount": 298888.0,
+ "awd_min_amd_letter_date": "2026-03-04",
+ "awd_max_amd_letter_date": "2026-03-04",
+ "awd_abstract_narration": "Researchers use a variety of software tools and datasets to study and simulate traffic in cities. These tools are vital for city planning and proactively managing traffic. The OpenLibSignal project aims to develop an open-source ecosystem of users and content developers that can improve connectivity among three popular open-source traffic management tools and datasets - CityFlow, LibSignal, and RL-Signal. Creating an integrated ecosystem around these tools will allow for more reliable and reproducible analysis of traffic patterns among different sites, which will improve the quality of urban systems research and assist policymakers. The ecosystem will also serve to improve the security and long-term sustainability of these resources.\r\n\r\nOpenLibSignal is a community-driven, open-source ecosystem for reproducible, low-cost, and scalable research in artificial intelligence (AI)-enabled urban simulation. Despite the rapid growth of open-source platforms for traffic management and urban simulation, current systems remain fragmented and difficult to sustain. Existing tools are often tied to a single simulator, lack standardized evaluation workflows, and provide only ad hoc support for community contributions, making reproducibility and comparability across sites inconsistent. Governance and sustainability mechanisms are also underdeveloped, leaving projects dependent on small core teams and vulnerable to single points of failure. To address these challenges, this project unifies three existing open-source artifacts \u2014 CityFlow (simulator), LibSignal (benchmarking algorithms), and RL-Signal (datasets/pipelines) \u2014 into a single, comparable workflow that supports traffic signal control, multi-modal mobility planning, and sustainability-focused policy evaluation. Phase I (1) establishes a distributed development workflow with rigorous testing and reproducibility checks; (2) designs and pilots a governance model with clear roles, processes, and release policies; and (3) grows a developer\u2013user\u2013educator community through targeted onboarding, tutorials, and events. By lowering barriers for municipalities, startups, and academic groups to prototype and evaluate urban system strategies before field deployment, OpenLibSignal advances reproducible AI research and contributes to national goals in transportation efficiency, environmental stewardship, and urban resilience.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "TIP",
+ "org_dir_long_name": "Directorate for Technology, Innovation, and Partnerships",
+ "div_abbr": "TI",
+ "org_div_long_name": "Translational Impacts",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Hua",
+   "pi_last_name": "Wei",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Hua Wei",
+   "pi_email_addr": "hua.wei@asu.edu",
+   "nsf_id": "000864617",
+   "pi_start_date": "2026-03-04",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Xiyang",
+   "pi_last_name": "Hu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Xiyang Hu",
+   "pi_email_addr": "xiyanghu@asu.edu",
+   "nsf_id": "0000A4B59",
+   "pi_start_date": "2026-03-04",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Arizona State University",
+  "inst_street_address": "1475 N SCOTTSDALE RD STE 200",
+  "inst_street_address_2": "",
+  "inst_city_name": "SCOTTSDALE",
+  "inst_state_code": "AZ",
+  "inst_state_name": "Arizona",
+  "inst_phone_num": "4809655479",
+  "inst_zip_code": "852573538",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "AZ01",
+  "org_lgl_bus_name": "ARIZONA STATE UNIVERSITY",
+  "org_prnt_uei_num": "NKJGJQYQJKR3",
+  "org_uei_num": "NTLHJXM55KZ6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Arizona State University",
+  "perf_str_addr": "660 S MILL AVENUE STE 204",
+  "perf_city_name": "TEMPE",
+  "perf_st_code": "AZ",
+  "perf_st_name": "Arizona",
+  "perf_zip_code": "852813670",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "AZ04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "211Y00",
+   "pgm_ele_name": "POSE"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 298888.0
+  }
+ ],
+ "por": null
+}

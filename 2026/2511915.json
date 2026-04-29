@@ -1,0 +1,158 @@
+{
+ "awd_id": "2511915",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Equipment: MRI: Track 1 Acquisition of a High-Performance GPU Compute Cluster for Quantum- and AI-driven Chemistry and Materials Research",
+ "cfda_num": "47.070, 47.083",
+ "org_code": "05090000",
+ "po_phone": "7032922841",
+ "po_email": "akanaev@nsf.gov",
+ "po_sign_block_name": "Andrey Kanaev",
+ "awd_eff_date": "2026-03-15",
+ "awd_exp_date": "2029-02-28",
+ "tot_intn_awd_amt": 1399999.0,
+ "awd_amount": 1399999.0,
+ "awd_min_amd_letter_date": "2026-03-17",
+ "awd_max_amd_letter_date": "2026-03-17",
+ "awd_abstract_narration": "This project supports the acquisition and operation of a dedicated graphics processing unit (GPU)-based, large-memory, parallel high-performance supercomputing cluster, as a state-of-the-art resource for AI- and quantum-driven chemistry and materials research at the University of New Mexico (UNM). The computing resource will enable simulations algorithm development by faculty and researchers from chemistry, physics, and engineering, with shared affiliations through the Center for Computational Chemistry (C^3) and Center for Quantum Information and Control, an NSF Focused Research Hub in Theoretical Physics. The system will serve as a critical resource for advancing understanding of the complex quantum phenomena underlying the computational design of new chemicals, biomolecules, reactions, and materials, and the development of novel quantum computing algorithms for simulating complex many-body systems. The broader societal impact of the instrument will be achieved via its use for education and training of the next generation of interdisciplinary chemistry, chemical biology, and materials researchers through the NSF Research Traineeship (NRT) Quantum Photonics and Quantum Technology (QPAQT) graduate program, the Quantum Undergraduate Research Experience at the Center for High Technology Materials (QU-REACH) summer program, and new computationally-driven courses.\r\n\r\nThe research enabled by the supercomputing cluster addresses the need to significantly deepen understanding of correlations and emergent quantum phenomena at both the electronic and interacting atomic length scales, using the tools and techniques of \u2018classical\u2019 molecular and materials modeling, intersecting with AI, machine learning (ML), and quantum information science (QIS) perspectives. The supported projects will span quantum chemistry applications to small molecules, molecular complexes, proteins, nucleic acids, and polymers; quantum dynamics; quantum information and entanglement; quantum computing; and quantum materials design. Concurrently, the instrument will foster development of significantly deeper circuit simulations incorporating new models of logical qubits for noise mitigation and quantum sensing; exploration of a new generation of many-body simulation methods for quantum computing on molecules and materials; and advancement of hybrid quantum-classical algorithms. The availability of this dedicated, high-performance computational resource serves as a focal point for encouraging new collaborations, new science, and algorithmic knowledge exchange to grow GPU-enabled AI/ML expertise within quantum-focused research.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "OAC",
+ "org_div_long_name": "Office of Advanced Cyberinfrastructure (OAC)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Susan",
+   "pi_last_name": "Atlas",
+   "pi_mid_init": "R",
+   "pi_sufx_name": "",
+   "pi_full_name": "Susan R Atlas",
+   "pi_email_addr": "susie@sapphire.phys.unm.edu",
+   "nsf_id": "000138748",
+   "pi_start_date": "2026-03-17",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Hua",
+   "pi_last_name": "Guo",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Hua Guo",
+   "pi_email_addr": "hguo@unm.edu",
+   "nsf_id": "000297487",
+   "pi_start_date": "2026-03-17",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Ivan",
+   "pi_last_name": "Deutsch",
+   "pi_mid_init": "H",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ivan H Deutsch",
+   "pi_email_addr": "ideutsch@unm.edu",
+   "nsf_id": "000164864",
+   "pi_start_date": "2026-03-17",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Patrick",
+   "pi_last_name": "Bridges",
+   "pi_mid_init": "G",
+   "pi_sufx_name": "",
+   "pi_full_name": "Patrick G Bridges",
+   "pi_email_addr": "patrickb@unm.edu",
+   "nsf_id": "000351181",
+   "pi_start_date": "2026-03-17",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Yi",
+   "pi_last_name": "He",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Yi He",
+   "pi_email_addr": "yihe@unm.edu",
+   "nsf_id": "000789475",
+   "pi_start_date": "2026-03-17",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of New Mexico",
+  "inst_street_address": "1 UNIVERSITY OF NEW MEXICO",
+  "inst_street_address_2": "",
+  "inst_city_name": "ALBUQUERQUE",
+  "inst_state_code": "NM",
+  "inst_state_name": "New Mexico",
+  "inst_phone_num": "5052774186",
+  "inst_zip_code": "871310001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "NM01",
+  "org_lgl_bus_name": "UNIVERSITY OF NEW MEXICO",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "F6XLTRUQJEN4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of New Mexico",
+  "perf_str_addr": "1 UNIVERSITY OF NEW MEXICO",
+  "perf_city_name": "ALBUQUERQUE",
+  "perf_st_code": "NM",
+  "perf_st_name": "New Mexico",
+  "perf_zip_code": "871310001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "NM01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "118900",
+   "pgm_ele_name": "Major Research Instrumentation"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1189",
+   "pgm_ref_txt": "MAJOR RESEARCH INSTRUMENTATION"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 1399999.0
+  }
+ ],
+ "por": null
+}

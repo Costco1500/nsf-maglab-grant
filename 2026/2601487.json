@@ -1,0 +1,114 @@
+{
+ "awd_id": "2601487",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Linking fold-thrust belt activity to foreland basin response in the Canadian Cordillera",
+ "cfda_num": "47.050",
+ "org_code": "06030000",
+ "po_phone": "7032924739",
+ "po_email": "jwade@nsf.gov",
+ "po_sign_block_name": "Jennifer Wade",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-08-31",
+ "tot_intn_awd_amt": 499709.0,
+ "awd_amount": 490176.0,
+ "awd_min_amd_letter_date": "2025-12-03",
+ "awd_max_amd_letter_date": "2026-02-19",
+ "awd_abstract_narration": "Sedimentary basins adjacent to convergent margin mountain belts host important economic resources and contain key records of past climatic and tectonic events. As such, basin archives are often used to reconstruct long-term variability in mountain building and climatic processes. New quantitative approaches provide direct links between signals of erosion in mountain belts and depositional processes preserved in basins, which can improve understanding of how to interpret these critical sedimentary archives. This project applies novel methodologies to the Alberta basin, next to the Canadian Rocky Mountains, which provides an excellent testing ground due to abundant subsurface datasets and constraints on the geometries of deformation within the mountain belt. This grant supports training of undergraduate and graduate students, collaborations between US and Canadian geoscientists, and development of training modules for the technical methods utilized in this proposal which will be made publicly available to other researchers.\r\n\r\nThis project couples bedrock low-temperature thermochronology and thermokinematic modeling within the fold-thrust belt, with detrital thermochronology, subsidence curves, and provenance analysis in the foreland basin to assess linkages between fold-thrust belt shortening in the Canadian Rocky Mountains and depositional pulses in the Alberta foreland basin system. Low-temperature thermochronology (zircon fission-track and zircon (U-Th)/He), applied in an orogen-perpendicular sampling transect across major thrust sheets, will constrain the timing and pathways of rock cooling. In the foreland basin, stratigraphic sections and maximum depositional ages from detrital zircon geochronology will facilitate construction of sediment accumulation curves. Detrital zircons dated for U-Pb geochronology will also be dated via low temperature thermochronology, which will allow calculation of lag times. Ultimately, constraints from the fold-thrust belt and subsidence histories from the foreland basin will be combined in a flexurally validated, thermokinematic model, which will provide sequential, temporally constrained reconstructions of shortening magnitude, thrust belt geometry, and size and location of the orogenic load. These datasets will resolve: (1) the timing and magnitude of shortening, and whether it was a protracted or pulsed process, and (2) the relationships between thrust loading, unconformity development, and coarse clastic deposition.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "EAR",
+ "org_div_long_name": "Division Of Earth Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Sarah",
+   "pi_last_name": "George",
+   "pi_mid_init": "W",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sarah W George",
+   "pi_email_addr": "sarahwmgeorge@unc.edu",
+   "nsf_id": "000787091",
+   "pi_start_date": "2025-12-03",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Gilby",
+   "pi_last_name": "Jepson",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Gilby Jepson",
+   "pi_email_addr": "gjepson@unc.edu",
+   "nsf_id": "000869709",
+   "pi_start_date": "2026-02-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of North Carolina at Chapel Hill",
+  "inst_street_address": "104 AIRPORT DR STE 2200",
+  "inst_street_address_2": "",
+  "inst_city_name": "CHAPEL HILL",
+  "inst_state_code": "NC",
+  "inst_state_name": "North Carolina",
+  "inst_phone_num": "9199663411",
+  "inst_zip_code": "275995023",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "NC04",
+  "org_lgl_bus_name": "UNIVERSITY OF NORTH CAROLINA AT CHAPEL HILL",
+  "org_prnt_uei_num": "NEYCH3CVBTR6",
+  "org_uei_num": "D3LHU66KBLD5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of North Carolina at Chapel Hill",
+  "perf_str_addr": "104 AIRPORT DR STE 2200",
+  "perf_city_name": "CHAPEL HILL",
+  "perf_st_code": "NC",
+  "perf_st_name": "North Carolina",
+  "perf_zip_code": "275995023",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "NC04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "157200",
+   "pgm_ele_name": "Tectonics"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "019Z",
+   "pgm_ref_txt": "Grad Prep APG:Enhan. Experience"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 490176.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,102 @@
+{
+ "awd_id": "2544127",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Smart Sensing of Nitrogen for Precision Agriculture",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032925394",
+ "po_email": "rnash@nsf.gov",
+ "po_sign_block_name": "Richard Nash",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 583047.0,
+ "awd_amount": 583047.0,
+ "awd_min_amd_letter_date": "2026-02-13",
+ "awd_max_amd_letter_date": "2026-02-19",
+ "awd_abstract_narration": "Efficient nitrogen management is critical for sustaining U.S. agricultural productivity while reducing environmental pollution and economic losses associated with fertilizer overuse. Despite widespread adoption of precision agriculture tools such as drones and satellite imagery, farmers still lack the ability to detect nitrogen deficiency before visible symptoms appear, when yield losses are often already unavoidable. Because nitrogen stress first manifests as molecular-level changes within plants, early diagnosis requires direct measurements rather than external observations. This CAREER project addresses this need by developing a low-cost, environmentally sustainable sensor system that can monitor molecular signals in plants, soils, and water in real time, enabling timely and precise nitrogen management decisions. By improving the synchronization between nitrogen supply and crop demand, the project aims to enhance nitrogen use efficiency, reduce nitrogen losses, and support smart agriculture processes. The project integrates research with education by engaging K-12 students, undergraduate students, and farmers in hands-on sensor deployment, data analysis, and entrepreneurship training, thereby strengthening workforce development for a future with smart and sustainable agriculture that advances the nation\u2019s health and prosperity. \r\n\r\nThe goal of this project is to develop and validate an integrated, miniaturized, circular sensor suite capable of real-time, multiparametric monitoring of molecular-level nitrogen dynamics driven by Genetics/Environment/Management interactions. The research will advance microneedle-structured, multiplexed electrochemical sensors for in-plant, soil, and water measurements, fabricated using biodegradable and bioresorbable materials to enable sensor recycling and eliminate electronic waste. Field-scale experiments will be conducted to capture spatiotemporal nitrogen responses across crops, environments, and management practices. Machine Learning/Artificial Intelligence models will be developed to analyze sensor data, quantify nitrogen dynamics, and generate data-driven nitrogen recommendations. Together, these innovations will overcome the limitations of conventional laboratory-based and discrete sensing technologies, provide new insights into nitrogen cycling under real field conditions, and establish a scalable platform for sensor-driven precision and sustainable agriculture.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Shawana",
+   "pi_last_name": "Tabassum",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Shawana Tabassum",
+   "pi_email_addr": "stabassum@uttyler.edu",
+   "nsf_id": "000829406",
+   "pi_start_date": "2026-02-13",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Texas at Tyler",
+  "inst_street_address": "3900 UNIVERSITY BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "TYLER",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "9035655670",
+  "inst_zip_code": "757996600",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "TX01",
+  "org_lgl_bus_name": "UNIVERSITY OF TEXAS AT TYLER, THE",
+  "org_prnt_uei_num": "L4XJEPDB3QJ9",
+  "org_uei_num": "L4XJEPDB3QJ9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Texas at Tyler",
+  "perf_str_addr": "3900 UNIVERSITY BLVD",
+  "perf_city_name": "TYLER",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "757996600",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "TX01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "756400",
+   "pgm_ele_name": "CSCS: Circuits and Systems for"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "8028",
+   "pgm_ref_txt": "Sensor Technology"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 583047.0
+  }
+ ],
+ "por": null
+}

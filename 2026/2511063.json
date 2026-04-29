@@ -1,0 +1,106 @@
+{
+ "awd_id": "2511063",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "MRI: Track 1: Acquisition of Commercial Compact Rack Mount Iodine Optical Clock",
+ "cfda_num": "47.049, 47.083",
+ "org_code": "03020000",
+ "po_phone": "7032922686",
+ "po_email": "mbershad@nsf.gov",
+ "po_sign_block_name": "Matthew Bershady",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2028-03-31",
+ "tot_intn_awd_amt": 579171.0,
+ "awd_amount": 579171.0,
+ "awd_min_amd_letter_date": "2026-04-07",
+ "awd_max_amd_letter_date": "2026-04-07",
+ "awd_abstract_narration": "Very-long-baseline interferometry (VLBI) uses many radio telescopes spread across the Earth.   It makes the sharpest possible astronomical images.  In 2019 the Event Horizon Telescope (EHT) used VLBI to take the first picture of a black hole at the center of a galaxy called M87.  A picture of the black hole in our own galaxy, the Milky Way, followed in 2022.  Synchronization of telescopes on different continents needs an extremely precise atomic clock. At the high frequencies needed to make the sharpest pictures the clock must be even more precise.  The EHT uses the highest radio frequencies. By  purchasing and installing  a new product, a  US designed and manufactured atomic clock, this program aims to improve the EHT.  The new product has better stability than the complex hydrogen-based atomic clocks now used.  It is also smaller, simpler, and more reliable.   The first unit purchased will be installed at the Submillimeter Array (SMA)  one of the main EHT telescopes. The SMA can be used by US scientists at no cost.  Additional benefits of this program include validation of a new technology by long term monitoring in VLBI operation. Students will learn about this new clock by helping to install and monitor it.\r\n\r\nThe VLBI frontier is pushing from 230 to 345 GHz but sensitivity is limited, in part, by the hydrogen maser (H-maser) devices used as frequency references, resulting in a 10% sensitivity loss at the higher frequency. A specialized commercial iodine optical clock, the EG-30 from the US company Vector Atomic, became available very recently. This device locks a laser\u2019s frequency to the stable and precise quantum transition of molecular iodine.  In addition to twofold superior stability compared to the H-maser the EG-30 is more compact, lighter weight and more reliable. This program proposes the acquisition of an EG-30 and then to integrate and to deploy it at the Submillimeter Array (SMA).  It will be used for collaborative VLBI with the Event Horizon Telescope (EHT) making images of black holes. Broader impacts of the program include student training;  students will be recruited for long term monitoring of the EG-30. The students will also benefit by experience operating the SMA, a science grade submillimeter interferometer. Also, long term field testing of the EG-30 will benefit both ground and space-based interferometry, setting the stage for the next generation of high-resolution movies of super-massive black hole event horizons in the center of the Milky Way and other galaxies.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "AST",
+ "org_div_long_name": "Division Of Astronomical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Jonathan",
+   "pi_last_name": "Weintroub",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jonathan Weintroub",
+   "pi_email_addr": "jweintroub@cfa.harvard.edu",
+   "nsf_id": "000081567",
+   "pi_start_date": "2026-04-07",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Smithsonian Institution Astrophysical Observatory",
+  "inst_street_address": "60 GARDEN ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "CAMBRIDGE",
+  "inst_state_code": "MA",
+  "inst_state_name": "Massachusetts",
+  "inst_phone_num": "6174967923",
+  "inst_zip_code": "02138",
+  "inst_country_name": "United States",
+  "cong_dist_code": "08",
+  "st_cong_dist_code": "MA08",
+  "org_lgl_bus_name": "SMITHSONIAN INSTITUTION",
+  "org_prnt_uei_num": "Q7N8CH7NR418",
+  "org_uei_num": "Q7N8CH7NR418"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Smithsonian Institution Astrophysical Observatory",
+  "perf_str_addr": "60 GARDEN ST",
+  "perf_city_name": "CAMBRIDGE",
+  "perf_st_code": "MA",
+  "perf_st_name": "Massachusetts",
+  "perf_zip_code": "021381516",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "MA05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "118900",
+   "pgm_ele_name": "Major Research Instrumentation"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1189",
+   "pgm_ref_txt": "MAJOR RESEARCH INSTRUMENTATION"
+  },
+  {
+   "pgm_ref_code": "1207",
+   "pgm_ref_txt": "OBSERVATIONAL ASTRONOMY"
+  },
+  {
+   "pgm_ref_code": "7697",
+   "pgm_ref_txt": "INSTRUMENTATION"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 579171.0
+  }
+ ],
+ "por": null
+}

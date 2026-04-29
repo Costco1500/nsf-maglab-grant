@@ -1,0 +1,114 @@
+{
+ "awd_id": "2538831",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Geometry-based Control of Nonlinear Distributed Energy Resources in Smart Grids",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032922303",
+ "po_email": "eabed@nsf.gov",
+ "po_sign_block_name": "Eyad Abed",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 533119.0,
+ "awd_amount": 533119.0,
+ "awd_min_amd_letter_date": "2026-04-14",
+ "awd_max_amd_letter_date": "2026-04-14",
+ "awd_abstract_narration": "This NSF CAREER project aims to develop a new way to control the growing number of distributed energy resources (DERs) such as solar panels, wind turbines, batteries, and small generators, that are transforming the nation\u2019s power grid. As these devices become more widespread, traditional model-based control methods struggle to keep pace with the grid\u2019s increasing complexity and data volume. The project will bring transformative change by introducing a geometry-based control paradigm that learns how these systems behave directly from data, rather than relying on detailed physical models that are often difficult to obtain and maintain. This will be achieved by identifying low-dimensional patterns, or \u201cmanifolds,\u201d hidden within system measurements and using them to design scalable, real-time control strategies. The intellectual merit of the project includes advancing fundamental knowledge at the intersection of nonlinear dynamics, machine learning, uncertainty quantification, and distributed control. This will enable resilient and adaptive operation of DER-rich power systems. The broader impacts of the project include improving grid reliability and energy resilience, integrating research into undergraduate and graduate education, offering industry internships and workforce training opportunities, and preparing U.S. students to lead in the modernization of electrified communities.\r\n\r\nThe project integrates nonlinear manifold learning with predictive control to regulate voltage, frequency, and power sharing in microgrids that can operate independently or connected to the main grid. Instead of building full mathematical models of each device, the research extracts governing dynamics from time-series measurements and constructs reduced-order representations in a learned latent space. These representations are used to design predictive control algorithms that compute optimal control actions in real time. To address noise, missing data, and limited sensor availability, the project develops probabilistic latent-space models that estimate uncertainty and incorporate it into control decisions through stochastic optimization. A distributed coordination layer enables multiple DERs to cooperate using only local communication, avoiding centralized computation and improving scalability and cyber resilience. The framework will be validated on device-level and microgrid testbeds and is designed to generalize to larger power networks. By combining geometry-based learning with real-time control, the project will establish a new data-centric foundation for managing complex electrified infrastructure systems.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Javad",
+   "pi_last_name": "Khazaei",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Javad Khazaei",
+   "pi_email_addr": "jak921@lehigh.edu",
+   "nsf_id": "000868751",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Lehigh University",
+  "inst_street_address": "526 BRODHEAD AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "BETHLEHEM",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "6107583021",
+  "inst_zip_code": "180153008",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "PA07",
+  "org_lgl_bus_name": "LEHIGH UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "E13MDBKHLDB5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Lehigh University",
+  "perf_str_addr": "526 BRODHEAD AVE",
+  "perf_city_name": "BETHLEHEM",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "180153008",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "PA07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "760700",
+   "pgm_ele_name": "EPCL: Energy, Power, Control,"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "092E",
+   "pgm_ref_txt": "Control systems & applications"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "155E",
+   "pgm_ref_txt": "Electric power networks"
+  },
+  {
+   "pgm_ref_code": "1632",
+   "pgm_ref_txt": "CONTROL SYSTEMS"
+  },
+  {
+   "pgm_ref_code": "8888",
+   "pgm_ref_txt": "LEARNING & INTELLIGENT SYSTEMS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 533119.0
+  }
+ ],
+ "por": null
+}

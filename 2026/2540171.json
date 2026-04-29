@@ -1,0 +1,118 @@
+{
+ "awd_id": "2540171",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: SQALE: Scalable Quantum Architectures with LDPC Error-correction",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032927049",
+ "po_email": "ebehrman@nsf.gov",
+ "po_sign_block_name": "Elizabeth Behrman",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 826210.0,
+ "awd_amount": 477555.0,
+ "awd_min_amd_letter_date": "2026-03-20",
+ "awd_max_amd_letter_date": "2026-03-20",
+ "awd_abstract_narration": "Qubits, or quantum bits, are the fundamental units of quantum computers and they can be built from a variety of technologies, e.g., neutral atoms, ions, superconducting circuits, photons. Irrespective of the technology used to build them, they are fragile and can retain their coherence (to preserve the stored information) only for a limited time, which typically ranges from microseconds to seconds. Besides, when the qubits are manipulated through external forces to perform useful computation, the application of these forces can also be faulty, leading to many errors in the computational process. The field of quantum error correction and fault tolerance tries to protect information from qubit decoherence and faulty processes by introducing a controlled amount of redundancy in the way the information is stored. A classical analogy would be to repeat, or clone, each bit of information so that if less than half of the repetitions are corrupted, then the majority vote will still recover the original bit. Since quantum mechanics forbids the cloning of qubits, the research community has developed very sophisticated codes and decoders to store and manipulate information in the presence of noise and faults. These codes work by checking parities of information stored in the qubits, which necessitates interactions between qubits that are far apart. But in many hardware technologies, engineering such long-range interactions is very challenging, so it is imperative to develop scalable methods to address this challenge. This project will develop such a scalable solution by networking multiple small quantum processors and using network-provided entanglement to circumvent long-range interactions. These networked quantum computers can then solve outstanding challenges in digital security, drug discovery, materials design, and other applications with a major positive impact on society. The research will advance knowledge by investigating both fundamental and translational aspects of a networked architecture for optimal quantum low-density parity-check (QLDPC) codes. The project will create new synergies between quantum computing and networking, e.g., through error correction-based entanglement purification protocols. The expected intellectual contributions of this project include: (1) network geometries needed to implement these codes; (2) a fundamental understanding of the challenges when performing encoded computation and error correction in a networked setting; (3) protocols to purify (potentially encoded) entangled states that enable these networked operations on the QLDPC codes under investigation; (4) detailed code-level and network-level simulations using tools such as Stim to evaluate the architecture; and (5) a detailed comparison of the proposed approach with the standard monolithic architecture for fault tolerant quantum computing. \r\n\r\n\r\nThe project\u2019s Education Plan will provide early exposure to linear algebra and its application in quantum research for STEM education. Undergraduate students will be mentored by Ph.D. students for a mutually beneficial experience. These activities integrate well with the investigator\u2019s work for the NSF Engineering Research Center for Quantum Networks and the Arizona Quantum Initiative, whose mechanisms can help scale the proposed education activities. The early exposure to linear algebra is also broadly beneficial for students interested in other fields such as artificial intelligence and data science.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Narayanan",
+   "pi_last_name": "Rengaswamy",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Narayanan Rengaswamy",
+   "pi_email_addr": "narayananr@arizona.edu",
+   "nsf_id": "000842344",
+   "pi_start_date": "2026-03-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Arizona",
+  "inst_street_address": "845 N PARK AVE RM 538",
+  "inst_street_address_2": "",
+  "inst_city_name": "TUCSON",
+  "inst_state_code": "AZ",
+  "inst_state_name": "Arizona",
+  "inst_phone_num": "5206266000",
+  "inst_zip_code": "85721",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "AZ07",
+  "org_lgl_bus_name": "UNIVERSITY OF ARIZONA",
+  "org_prnt_uei_num": "NKJGJQYQJKR3",
+  "org_uei_num": "ED44Y3W6P7B9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Arizona",
+  "perf_str_addr": "1230 E. Speedway Blvd.",
+  "perf_city_name": "TUCSON",
+  "perf_st_code": "AZ",
+  "perf_st_name": "Arizona",
+  "perf_zip_code": "857210104",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "AZ07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "089Y00",
+   "pgm_ele_name": "FET-Fndtns of Emerging Tech"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7928",
+   "pgm_ref_txt": "QUANTUM COMPUTING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 477555.0
+  }
+ ],
+ "por": null
+}

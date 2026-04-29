@@ -1,0 +1,126 @@
+{
+ "awd_id": "2542741",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Foundations of Memory-Constrained Machine Learning",
+ "cfda_num": "47.070",
+ "org_code": "05010000",
+ "po_phone": "7032922451",
+ "po_email": "acharyas@nsf.gov",
+ "po_sign_block_name": "Subrata Acharya",
+ "awd_eff_date": "2026-06-01",
+ "awd_exp_date": "2031-05-31",
+ "tot_intn_awd_amt": 595084.0,
+ "awd_amount": 344821.0,
+ "awd_min_amd_letter_date": "2026-04-07",
+ "awd_max_amd_letter_date": "2026-04-07",
+ "awd_abstract_narration": "Memory required to perform a computational task is one of the most fundamental measures used by theoretical computer scientists to assess how difficult a task is. Nevertheless, in practice, memory optimization received limited attention until the emergence of big data applications. More recently, the rapid growth of large-scale machine learning (ML) systems, including large language models (LLMs), has pushed model parameter counts far beyond improvements in memory hardware, raising concerns that memory may soon become the primary bottleneck in serving them. This growing need for memory-efficient alternatives is further amplified by interest in on-device learning, driven by concerns over data security, transmission costs, and the demand for personalized applications. The field of learning theory has already deeply explored the data and time required for various ML tasks; however, our understanding of their memory requirements remains limited. The goal of this project is to systematically address this gap and develop a foundational theory of the capabilities and limits of memory-constrained learning. The new approaches explored in the project aims to unconditionally answer whether the data and time requirements to learn drastically increase when using low-memory algorithms \u2013 which include the commonly used methods in practice such as stochastic gradient descent. This project draws tools from various mathematical areas such as complexity theory, learning theory and information theory. The educational plan of this project involves training of undergraduate and graduate students through (1) foundational courses in theoretical computer science (TCS), as well as advanced courses at the intersection of these mathematical areas, and (2) supervised undergraduate and graduate research aligned with the themes of this project.\r\n\r\nThe first two thrusts of this project will systematically characterize the memory requirements of fundamental supervised and unsupervised machine learning (ML) tasks in the streaming model \u2013 a setting that closely reflects the realities of large-scale data processing. Despite extensive work on streaming algorithms, quantifying the memory requirements of ML tasks in this model presents new challenges that this project aims to address. First, the streaming literature typically focuses on worst-case data streams, whereas learning theory commonly assumes that data are sampled independently and identically from an underlying distribution. Second, establishing memory requirements even when the learner has access to a super-polynomial amount of data requires going beyond the sample regimes considered in independently and identically streams. The third thrust of this project will establish memory requirements in learning paradigms beyond the sample-based model, such as machine unlearning and learning in the query model, with broader implications to LLM safety and computational complexity theory, respectively.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Sumegha",
+   "pi_last_name": "Garg",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sumegha Garg",
+   "pi_email_addr": "sumegha.garg@rutgers.edu",
+   "nsf_id": "0000A0R2D",
+   "pi_start_date": "2026-04-07",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Rutgers University New Brunswick",
+  "inst_street_address": "3 RUTGERS PLZ",
+  "inst_street_address_2": "",
+  "inst_city_name": "NEW BRUNSWICK",
+  "inst_state_code": "NJ",
+  "inst_state_name": "New Jersey",
+  "inst_phone_num": "8489320150",
+  "inst_zip_code": "089018559",
+  "inst_country_name": "United States",
+  "cong_dist_code": "12",
+  "st_cong_dist_code": "NJ12",
+  "org_lgl_bus_name": "RUTGERS, THE STATE UNIVERSITY",
+  "org_prnt_uei_num": "YHAYMDR5EXX7",
+  "org_uei_num": "M1LVPE5GLSD9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Rutgers University New Brunswick",
+  "perf_str_addr": "3 RUTGERS PLZ",
+  "perf_city_name": "NEW BRUNSWICK",
+  "perf_st_code": "NJ",
+  "perf_st_name": "New Jersey",
+  "perf_zip_code": "089018559",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "12",
+  "perf_st_cong_dist": "NJ12",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "779600",
+   "pgm_ele_name": "Algorithmic Foundations"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "079Z",
+   "pgm_ref_txt": "Machine Learning Theory"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7926",
+   "pgm_ref_txt": "ALGORITHMS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 344821.0
+  }
+ ],
+ "por": null
+}

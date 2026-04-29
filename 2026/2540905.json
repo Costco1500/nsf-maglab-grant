@@ -1,0 +1,110 @@
+{
+ "awd_id": "2540905",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Breaking Ground: Uncovering the Fate of Biocrust Microbiome in Arid and Semi-Arid Lands",
+ "cfda_num": "47.074",
+ "org_code": "08010000",
+ "po_phone": "7032927186",
+ "po_email": "mkane@nsf.gov",
+ "po_sign_block_name": "Matthew Kane",
+ "awd_eff_date": "2026-08-01",
+ "awd_exp_date": "2031-07-31",
+ "tot_intn_awd_amt": 1648028.0,
+ "awd_amount": 1482136.0,
+ "awd_min_amd_letter_date": "2026-04-20",
+ "awd_max_amd_letter_date": "2026-04-20",
+ "awd_abstract_narration": "Arid and semi-arid lands cover a large fraction of Earth\u2019s surface and support the livelihoods of hundreds of millions of people. Many of these landscapes are changing. A critical, but often overlooked, component of healthy drylands is biological soil crusts (\u201cbiocrusts\u201d), thin, living soils formed by communities of microorganisms. Biocrusts stabilize soil, support nutrient cycling, and regulate dust emissions, thereby protecting soil fertility and human health. Biocrusts are sensitive to environmental stress, particularly exposure to strong daily and seasonal temperature variations that characterize dryland environments. Recent research suggests that abrupt or extreme events may be more disruptive to biological systems than average conditions alone. This project seeks to improve understanding of how biocrust microorganisms respond to temperature volatility, knowledge that is essential for predicting biocrust persistence and guiding efforts to maintain and restore dryland soil function. By advancing soil microbiology research, supporting education and training, and informing land management practices, this project advances science and contributes to national priorities in biotechnology, agriculture and workforce development. \r\n\r\nThe project integrates laboratory experiments, global data analysis, and education-focused research to examine how biocrust microorganisms respond to temperature fluctuations. First, controlled mesocosm experiments will be used to define the thermal tolerance range of biocrust microbial communities and to identify thresholds at which community composition and metabolic function shift. Microbial activity and community structure will be characterized using genomic sequencing and functional assays. Results from these experiments will guide analyses of a global biocrust survey dataset spanning diverse dryland regions to evaluate whether similar microbial responses are observed across natural thermal gradients. Second, the project will focus on keystone cyanobacteria of the genus Microcoleus, which dominate biocrust biomass and drive carbon fixation and soil stabilization. Using microfluidic SoilChips that enable direct microscopic observation, the research will measure physiological, metabolic, and behavioral responses of these organisms to temperature variability, including tradeoffs between thermal tolerance and other cellular functions. Educational components are integrated throughout the project, including a hands-on SoilChip curriculum implemented in partnership with high schools in dryland regions, where student-generated data will contribute directly to research outcomes. An accompanying online gallery highlighting biocrust scientists will serve as a public-facing educational resource that increases awareness of biocrust research and careers in soil science. Together, these activities advance fundamental understanding of soil microbial resilience while strengthening education and research capacity in dryland systems.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "DEB",
+ "org_div_long_name": "Division Of Environmental Biology",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Estelle",
+   "pi_last_name": "Couradeau",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Estelle Couradeau",
+   "pi_email_addr": "efc5279@psu.edu",
+   "nsf_id": "000876197",
+   "pi_start_date": "2026-04-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Pennsylvania State Univ University Park",
+  "inst_street_address": "201 OLD MAIN",
+  "inst_street_address_2": "",
+  "inst_city_name": "UNIVERSITY PARK",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "8148651372",
+  "inst_zip_code": "16802",
+  "inst_country_name": "United States",
+  "cong_dist_code": "15",
+  "st_cong_dist_code": "PA15",
+  "org_lgl_bus_name": "THE PENNSYLVANIA STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NPM2J7MSCF61"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Pennsylvania State Univ University Park",
+  "perf_str_addr": "201 OLD MAIN",
+  "perf_city_name": "UNIVERSITY PARK",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "168021503",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "15",
+  "perf_st_cong_dist": "PA15",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "373Y00",
+   "pgm_ele_name": "Org Interaction & Ecology"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "8038",
+   "pgm_ref_txt": "Biotechnology"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 1482136.0
+  }
+ ],
+ "por": null
+}

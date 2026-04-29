@@ -1,0 +1,102 @@
+{
+ "awd_id": "2544396",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Trustworthy Learning-Enabled Autonomy: Safe, Robust, and Scalable Data-Driven Decision-Making",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032928126",
+ "po_email": "yhuang@nsf.gov",
+ "po_sign_block_name": "Yih-Fang Huang",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 659678.0,
+ "awd_amount": 659678.0,
+ "awd_min_amd_letter_date": "2026-03-19",
+ "awd_max_amd_letter_date": "2026-03-19",
+ "awd_abstract_narration": "This NSF CAREER project aims to develop foundations that allow autonomous systems to learn from data while reliably respecting safety constraints. AI-enabled vehicles, robots, and infrastructure controllers are moving into public spaces and critical services, where rare mistakes can cause injuries or cascading disruptions. Many modern learning components provide limited guarantees: they may violate constraints, fail when conditions differ from training data, or scale poorly when many decision makers must coordinate. The project will bring transformative change by making safety and reliability a built-in property of learning-enabled autonomy\u2014from individual neural networks, to learning-based controllers, to large multi-agent systems\u2014thereby promoting the progress of science and advancing the national health, prosperity, welfare, and security. This will be achieved by combining hard-constrained learning architectures, run-time uncertainty monitoring, and scalable decentralized decision-making tools. The intellectual merit of the project includes new mathematical theory and efficient algorithms for constraint-satisfying learning, uncertainty-aware and uncertainty-averse decision making, and safe coordination in multi-agent systems. The broader impacts of the project include safer autonomous transportation and robotics, more reliable and energy-efficient operation of engineered systems, open-source tools and datasets, and integrated education and outreach that strengthen K\u201312 through graduate training and engage the public through interactive demonstrations.\r\n\r\nTechnically, the research comprises three coupled thrusts. Thrust 1 will create Hard-Constrained Neural Networks (HardNet), which add a differentiable projection layer so input-dependent constraints are satisfied by construction during training and deployment. HardNet will be embedded in reinforcement learning (RL\u2014learning by trial and error) to produce certifiably safe policies, and in boundary control of partial differential equations (PDEs\u2014models of distributed physical processes) by enforcing Lyapunov stability conditions as hard constraints. Thrust 2 will develop model-agnostic run-time uncertainty metrics for pre-trained perception and representation models using neighborhood-consistency tests and scalable curvature \u201csketches\u201d (efficient sensitivity summaries), enabling detection of out-of-distribution inputs without costly retraining. These signals will guide adaptive \u201cuncertainty-aware\u201d and proactive \u201cuncertainty-averse\u201d policies, and robust adaptive safe RL that adjusts online rather than relying on pessimistic worst-case design. Thrust 3 will scale these guarantees to many agents via decentralized safe multi-agent RL that maintains controlled-invariant safe regions using Hamilton\u2013Jacobi reachability (computing safety envelopes), federated RL that personalizes collaboration under heterogeneous dynamics, and online incentive mechanisms that satisfy global constraints under incomplete information. The methods will be validated in robotics, transportation, and building-energy testbeds and disseminated through open educational materials.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Navid",
+   "pi_last_name": "Azizan Ruhi",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Navid Azizan Ruhi",
+   "pi_email_addr": "azizan@mit.edu",
+   "nsf_id": "000877352",
+   "pi_start_date": "2026-03-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Massachusetts Institute of Technology",
+  "inst_street_address": "77 MASSACHUSETTS AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "CAMBRIDGE",
+  "inst_state_code": "MA",
+  "inst_state_name": "Massachusetts",
+  "inst_phone_num": "6172531000",
+  "inst_zip_code": "021394301",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "MA07",
+  "org_lgl_bus_name": "MASSACHUSETTS INSTITUTE OF TECHNOLOGY",
+  "org_prnt_uei_num": "JDZ5RVF3Y9L9",
+  "org_uei_num": "E2NYLCDML6V1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Massachusetts Institute of Technology",
+  "perf_str_addr": "77 MASSACHUSETTS AVE",
+  "perf_city_name": "CAMBRIDGE",
+  "perf_st_code": "MA",
+  "perf_st_name": "Massachusetts",
+  "perf_zip_code": "021394301",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "MA07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "760700",
+   "pgm_ele_name": "EPCL: Energy, Power, Control,"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "8888",
+   "pgm_ref_txt": "LEARNING & INTELLIGENT SYSTEMS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 659678.0
+  }
+ ],
+ "por": null
+}

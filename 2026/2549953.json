@@ -1,0 +1,118 @@
+{
+ "awd_id": "2549953",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Blurring Boundaries Over Time: A Longitudinal Study of AI, Metacognitive Regulation, and Responsibility in Engineering Problem Solving",
+ "cfda_num": "47.041",
+ "org_code": "07050000",
+ "po_phone": "7032927286",
+ "po_email": "apawley@nsf.gov",
+ "po_sign_block_name": "Alice Pawley",
+ "awd_eff_date": "2026-09-01",
+ "awd_exp_date": "2030-08-31",
+ "tot_intn_awd_amt": 618387.0,
+ "awd_amount": 618387.0,
+ "awd_min_amd_letter_date": "2026-03-19",
+ "awd_max_amd_letter_date": "2026-03-19",
+ "awd_abstract_narration": "Artificial intelligence (AI) tools are rapidly transforming how undergraduate students learn, solve problems, and make decisions in educational and professional settings. On one hand, AI systems are increasingly able to generate solutions and explanations, and to offer students new opportunities to enhance their learning through reflection, exploration of their ideas, and a deeper understanding of technical content. On the other hand, students' use of these tools may also weaken their independent problem-solving abilities and decrease their accountability for decisions they have made. Such decreased accountability is a threat to the values of the engineering profession. This project will explore the ways that AI use in engineering education is changing the professional formation of engineers considering engineering students' abilities to regulate their own learning, exercise sound judgment, and take responsibility for complex decisions. Researchers will explore how undergraduate engineering students learn to balance human judgment with AI assistance over time, exploring how students develop trust in AI tools, determine when to rely on or challenge AI-generated outputs, and maintain responsibility for decisions in AI-supported problem-solving contexts. The project will generate evidence-based guidelines and policy recommendations to support the responsible integration of AI tools into engineering education to strengthen students\u2019 metacognitive awareness, ethical reasoning, and problem-solving autonomy. These outcomes will help educators, curriculum developers, and policymakers prepare engineers who can work effectively and responsibly with intelligent technologies. By modeling how students develop judgment, accountability, and cognitive flexibility in AI-augmented learning environments, the project will help prepare a technologically skilled and ethically grounded engineering workforce capable of addressing complex societal challenges, supporting the national interest and NSF's mission.\r\n\r\nThis project examines engineering students\u2019 use of AI learning tools over their second year through their fourth academic years, as they transition from foundational coursework to complex capstone design experiences. Researchers will study: (1) how AI use supports or hinders students\u2019 metacognitive regulation (including planning, monitoring, and reflection) during both routine and ill-structured engineering tasks; (2) how students\u2019 perceptions of trust, control, and risk change over time and influence their engagement with AI tools; and (3) how increasing the complexity of tasks shapes students\u2019 attribution of responsibility and agency between themselves and AI systems. The project will use a two-stage sequential mixed-methods longitudinal design. In Stage 1, about 100\u2013150 undergraduate engineering students will complete the revised Physics Metacognition Inventory.  During their second, third, and fourth academic years, they will then complete open-ended surveys on self-regulated learning across different types of engineering problems. In Stage 2, researchers will interview an intentional and small subsample of students during these academic years, and adding senior year, to understand how students' perceptions, decision-making processes, and regulatory behaviors have changed over time. Researchers will analyze data from both stages to develop a longitudinal model of student\u2013AI interaction. This model will explain how students' metacognitive regulation, trust calibration, and responsibility attribution develop over time and as they engage with AI tools. The project will share its results through open-access publications, workshops, and instructional resources that translate research insights into practical strategies for engineering instructors to integrate AI responsibly into the education of undergraduate engineers.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "EEC",
+ "org_div_long_name": "Division of Engineering Education and Centers",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Oenardi",
+   "pi_last_name": "Lawanto",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Oenardi Lawanto",
+   "pi_email_addr": "olawanto@usu.edu",
+   "nsf_id": "000530401",
+   "pi_start_date": "2026-03-19",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Yashin",
+   "pi_last_name": "Brijmohan",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Yashin Brijmohan",
+   "pi_email_addr": "yashin.brijmohan@gmail.com",
+   "nsf_id": "0000A2VNQ",
+   "pi_start_date": "2026-03-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Utah State University",
+  "inst_street_address": "1000 OLD MAIN HL",
+  "inst_street_address_2": "",
+  "inst_city_name": "LOGAN",
+  "inst_state_code": "UT",
+  "inst_state_name": "Utah",
+  "inst_phone_num": "4357971226",
+  "inst_zip_code": "843221000",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "UT01",
+  "org_lgl_bus_name": "UTAH STATE UNIVERSITY",
+  "org_prnt_uei_num": "SQG4D55W9LV4",
+  "org_uei_num": "SPE2YDWHDYU4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Utah State University",
+  "perf_str_addr": "1000 OLD MAIN HL",
+  "perf_city_name": "LOGAN",
+  "perf_st_code": "UT",
+  "perf_st_name": "Utah",
+  "perf_zip_code": "843221000",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "UT01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "134000",
+   "pgm_ele_name": "EngEd-Engineering Education"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "093Z",
+   "pgm_ref_txt": "AI Education/Workforce Develop"
+  },
+  {
+   "pgm_ref_code": "110E",
+   "pgm_ref_txt": "EDUCATION RESEARCH"
+  },
+  {
+   "pgm_ref_code": "1340",
+   "pgm_ref_txt": "ENGINEERING EDUCATION"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 618387.0
+  }
+ ],
+ "por": null
+}

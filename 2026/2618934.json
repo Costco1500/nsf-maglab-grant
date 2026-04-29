@@ -1,0 +1,93 @@
+{
+ "awd_id": "2618934",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Applications of Analytic Uniformity in Arithmetic Statistics",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032922467",
+ "po_email": "mdouglas@nsf.gov",
+ "po_sign_block_name": "James Matthew Douglass",
+ "awd_eff_date": "2025-11-01",
+ "awd_exp_date": "2026-08-31",
+ "tot_intn_awd_amt": 145260.0,
+ "awd_amount": 13988.0,
+ "awd_min_amd_letter_date": "2026-02-23",
+ "awd_max_amd_letter_date": "2026-02-23",
+ "awd_abstract_narration": "This project will investigate questions in arithmetic statistics, an area of mathematics concerned with determining the \"typical\" properties of objects in number theory.  In practice, many questions in arithmetic statistics can be fruitfully understood by studying how the underlying objects decompose into simpler objects.  Much of the research in this project will be aimed at studying these kinds of decompositions and, particularly, the process of assembling properties of these simpler objects to provide answers to complex questions.  The PI will also continue his established record of undergraduate and graduate mentorship.  He will also organize special sessions and workshops aimed at bringing together early career researchers in both analytic and algebraic number theory.\r\n\r\nMore technically, this project will focus on the development of uniform bounds (both upper and lower) on number fields and class groups.  It will consider the applications of these bounds to central problems in arithmetic statistics, like Malle's conjecture on the number of fields with a given Galois group and the ell-torsion conjecture on the size of the class group.  Another focus will be the development of zero density estimates for Artin L-functions.  These density estimates will play a role in the proofs of the uniform bounds and will have other applications, for example, to irreducibility in certain families of random polynomials, which the PI will explore.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Robert",
+   "pi_last_name": "Lemke Oliver",
+   "pi_mid_init": "J",
+   "pi_sufx_name": "",
+   "pi_full_name": "Robert J Lemke Oliver",
+   "pi_email_addr": "lemkeoliver@wisc.edu",
+   "nsf_id": "000628078",
+   "pi_start_date": "2026-02-23",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Wisconsin-Madison",
+  "inst_street_address": "21 N PARK ST STE 6301",
+  "inst_street_address_2": "",
+  "inst_city_name": "MADISON",
+  "inst_state_code": "WI",
+  "inst_state_name": "Wisconsin",
+  "inst_phone_num": "6082623822",
+  "inst_zip_code": "537151218",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "WI02",
+  "org_lgl_bus_name": "UNIVERSITY OF WISCONSIN SYSTEM",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "LCLSJAGTNZQ7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "",
+  "perf_str_addr": "",
+  "perf_city_name": "",
+  "perf_st_code": "",
+  "perf_st_name": "RI REQUIRED",
+  "perf_zip_code": "",
+  "perf_ctry_code": "",
+  "perf_cong_dist": "",
+  "perf_st_cong_dist": "",
+  "perf_ctry_name": "RI REQUIRED",
+  "perf_ctry_flag": "0"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126400",
+   "pgm_ele_name": "ALGEBRA,NUMBER THEORY,AND COM"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002223DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2022,
+   "fund_oblg_amt": 13988.0
+  }
+ ],
+ "por": null
+}

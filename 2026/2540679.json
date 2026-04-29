@@ -1,0 +1,102 @@
+{
+ "awd_id": "2540679",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Energy-efficient Magnetic Random Access Memory (MRAM) with All-Superconducting Operations",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032928103",
+ "po_email": "rlukasze@nsf.gov",
+ "po_sign_block_name": "Ale Lukaszew",
+ "awd_eff_date": "2026-06-01",
+ "awd_exp_date": "2031-05-31",
+ "tot_intn_awd_amt": 550000.0,
+ "awd_amount": 550000.0,
+ "awd_min_amd_letter_date": "2026-04-14",
+ "awd_max_amd_letter_date": "2026-04-14",
+ "awd_abstract_narration": "This project aims to develop a new energy-efficient memory device to address the rapidly growing energy demands of artificial intelligence (AI) and data centers. As AI models become larger and more powerful, the electricity required to train and operate these computational models is growing exponentially and is projected to consume up to 12% of total electricity in the U.S. by 2028. Within this current data-centric computing scheme, non-volatile memory devices that store and retrieve information are a major contributor to energy dissipation. To address this challenge, the project will demonstrate a new cryogenic memory technology - superconducting magnetic random-access memory (SC-MRAM), which can dramatically reduce energy consumption by several orders of magnitude, even when accounting for the refrigeration cost. The proposed SC-MRAM device leverages the zero-resistance, dissipation-less nature of superconducting currents to perform memory read and write operations. The research integrates materials development, investigation of underlying physical mechanisms, and device engineering to establish a scalable pathway toward high-performance cryogenic memory. Such devices could lead to a paradigm shift toward energy-efficient cryogenic data centers with superior computational performance. On the education front, the project also entails a Personalized Education with AI for Quantum Engineering (PEAQ) program to modernize cross-disciplinary workforce training at the intersection of electrical engineering and quantum technologies. The PEAQ effort includes AI-assisted personalized curriculum design, developing intelligent textbooks with interactive learning experiences, and community outreach to increase quantum literacy among the public.\r\n\r\nTechnically, the project seeks to understand and harness how spin-polarized supercurrents can control magnetization in superconductor/ferromagnet heterostructures. The research is organized into three coordinated thrusts. First, it will investigate spin transport and magnetization dynamics in various superconductor/ferromagnet device geometries through carefully designed magneto-transport measurements. Second, it will optimize material stacks and interfaces, with particular emphasis on strongly spin\u2013orbit-coupled superconducting nitrides such as tantalum nitride (TaN), to simultaneously maximize both the spin Hall angle and the superconducting critical current density required for supercurrent-driven switching. Third, peripheral superconducting devices and circuitry, including superconducting diodes and superconducting transistors, will be developed to achieve all-superconducting read and write operations. By combining material optimization, transport characterization, device modeling, and circuit-level validation, the project aims to establish the scientific foundation and technological feasibility of all-superconducting memory, advancing both fundamental knowledge in superconducting spintronics and practical pathways toward cryogenic, energy-efficient computing architectures.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Gang",
+   "pi_last_name": "Qiu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Gang Qiu",
+   "pi_email_addr": "gqiu@umn.edu",
+   "nsf_id": "0000A01SP",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Minnesota-Twin Cities",
+  "inst_street_address": "2221 UNIVERSITY AVE SE STE 100",
+  "inst_street_address_2": "",
+  "inst_city_name": "MINNEAPOLIS",
+  "inst_state_code": "MN",
+  "inst_state_name": "Minnesota",
+  "inst_phone_num": "6126245599",
+  "inst_zip_code": "554143074",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "MN05",
+  "org_lgl_bus_name": "REGENTS OF THE UNIVERSITY OF MINNESOTA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "KABJZBBJ4B54"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Minnesota-Twin Cities",
+  "perf_str_addr": "2221 UNIVERSITY AVE SE STE 100",
+  "perf_city_name": "MINNEAPOLIS",
+  "perf_st_code": "MN",
+  "perf_st_name": "Minnesota",
+  "perf_zip_code": "554143074",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "MN05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "151700",
+   "pgm_ele_name": "EPMQD: Electronic, Photonic, M"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 550000.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,93 @@
+{
+ "awd_id": "2536062",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Contrasting the Transient and Equilibrium Responses of Atlantic Tropical Cyclones to Pacific Sea Surface Temperature Patterns",
+ "cfda_num": "47.050",
+ "org_code": "06020000",
+ "po_phone": "7032928527",
+ "po_email": "edeweave@nsf.gov",
+ "po_sign_block_name": "Eric DeWeaver",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 541181.0,
+ "awd_amount": 541181.0,
+ "awd_min_amd_letter_date": "2026-04-09",
+ "awd_max_amd_letter_date": "2026-04-09",
+ "awd_abstract_narration": "Tropical cyclones are significant natural hazards that cause economic losses and loss of life through extreme winds and flooding, as evidenced most recently by the impacts of Hurricane Helene in 2024. While it is well-known that El Ni\u00f1o, a transient warming of the Pacific Ocean relative to other areas on Earth, typically suppresses Atlantic hurricane activity, it remains unclear if a long-term warming of the Pacific Ocean, relative to other areas on Earth, will have the same effect. This project seeks to bridge that knowledge gap and provide critical insights that will improve long-term hazard preparedness and risk management for impacted coastal communities. The project will also contribute to workforce development through graduate training and ensure broad accessibility of findings through open-source tools and collaboration with risk management stakeholders, advancing national resilience.\r\n\r\nThe primary technical objective of this research is to investigate how Atlantic tropical cyclone (TC) activity responds to reductions in the equatorial Pacific zonal sea-surface-temperature (SST) gradient across different timescales. The project focuses on disentangling the differences between the transient and equilibrium responses of Atlantic TCs to Pacific SST patterns. The research utilizes a hierarchical modeling approach to identify the specific physical mechanisms at play, ranging from single-column models and idealized general circulation models (GCMs) to the high-resolution physics-based downscaling of comprehensive Earth system models. By bridging these theoretical and applied frameworks, the study aims to determine whether the suppression of hurricanes observed during short-term El Ni\u00f1o events holds true for longer-term, forced SST shifts. These activities will provide a rigorous physical framework for understanding large-scale atmospheric controls on hurricane variability, leading to more accurate projections of TC activity in a changing climate.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "AGS",
+ "org_div_long_name": "Division of Atmospheric and Geospace Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Jonathan",
+   "pi_last_name": "Lin",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jonathan Lin",
+   "pi_email_addr": "jonathanlin@cornell.edu",
+   "nsf_id": "000863530",
+   "pi_start_date": "2026-04-09",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Cornell University",
+  "inst_street_address": "341 PINE TREE RD",
+  "inst_street_address_2": "",
+  "inst_city_name": "ITHACA",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "6072555014",
+  "inst_zip_code": "148502820",
+  "inst_country_name": "United States",
+  "cong_dist_code": "19",
+  "st_cong_dist_code": "NY19",
+  "org_lgl_bus_name": "CORNELL UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "G56PUALJ3KT5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Cornell University",
+  "perf_str_addr": "341 PINE TREE RD",
+  "perf_city_name": "ITHACA",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "148502820",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "19",
+  "perf_st_cong_dist": "NY19",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "574000",
+   "pgm_ele_name": "Coupled & Large-Scale Dynamics"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 541181.0
+  }
+ ],
+ "por": null
+}

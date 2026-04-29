@@ -1,0 +1,106 @@
+{
+ "awd_id": "2607343",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "LEAPS-MPS: Unveiling the Origin of Carbon Dot Fluorescence Using Density Functional Tight Binding",
+ "cfda_num": "47.049",
+ "org_code": "03090000",
+ "po_phone": "7032927416",
+ "po_email": "selshall@nsf.gov",
+ "po_sign_block_name": "Samy El-Shall",
+ "awd_eff_date": "2025-12-01",
+ "awd_exp_date": "2026-12-31",
+ "tot_intn_awd_amt": 250000.0,
+ "awd_amount": 192380.0,
+ "awd_min_amd_letter_date": "2025-11-20",
+ "awd_max_amd_letter_date": "2025-11-20",
+ "awd_abstract_narration": "In this project, managed by the Division of Chemistry at the NSF, Professor Duchimaza Heredia and students at Emmanuel College will use computer simulations to understand why carbon dots fluoresce. Carbon dots are formed by a polymerization reaction of small molecules at high temperatures, and they have been observed to glow in various colors. The multicolor fluorescence of carbon dots makes them useful in applications including drug delivery, biosensing, and imaging. Computational methods will be employed to investigate the reason for fluorescence, overcoming experimental challenges in determining the structure of the carbon dots. This project will create research positions that support training for undergraduate students of diverse backgrounds and establish partnerships with computational chemists around the Boston area to introduce students to a graduate-level research environment. The chemistry education pathway will be strengthened by involving high school teachers in this investigation and using aspects of this project to teach high school students how computers are used in chemistry research.\r\n\r\nProfessor Duchimaza Heredia and his computational chemistry research group will investigate the electronic nature of multicolor fluorescence in polymeric or amorphous carbon dots. Existing hypotheses include size-dependent emissions, surface-state derived emission, and fluorescence due to molecular fluorophores. While fluorescence across the visible spectrum is possible, experimental analysis supports only blue fluorescence. The project will use enhanced sampling methods to predict the structure of amorphous carbon dots. It will also leverage the chemical accuracy of density functional theory (DFT) and the speed of density functional-based tight-binding (DFTB). This project aims to determine whether fluorescence is possible solely due to the carbon dot structure, identify how the environment of a fluorophore influences its emission properties, and perform extensive benchmarking to compare the results of DFT and DFTB for accurate and fast prediction of carbon dot and fluorophore systems.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "CHE",
+ "org_div_long_name": "Division Of Chemistry",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Juan",
+   "pi_last_name": "Duchimaza Heredia",
+   "pi_mid_init": "J",
+   "pi_sufx_name": "",
+   "pi_full_name": "Juan J Duchimaza Heredia",
+   "pi_email_addr": "duchimazaherediaj@emmanuel.edu",
+   "nsf_id": "000992119",
+   "pi_start_date": "2025-11-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Muhlenberg College",
+  "inst_street_address": "2400 CHEW ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "ALLENTOWN",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "4846643673",
+  "inst_zip_code": "18104",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "PA07",
+  "org_lgl_bus_name": "MUHLENBERG COLLEGE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "M9J6WAGJ1SF3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Muhlenberg College",
+  "perf_str_addr": "2400 CHEW ST",
+  "perf_city_name": "ALLENTOWN",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "181045586",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "PA07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "217Y00",
+   "pgm_ele_name": "LEAPS-MPS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1253",
+   "pgm_ref_txt": "OFFICE OF MULTIDISCIPLINARY AC"
+  },
+  {
+   "pgm_ref_code": "7218",
+   "pgm_ref_txt": "RET SUPP-Res Exp for Tchr Supp"
+  },
+  {
+   "pgm_ref_code": "7487",
+   "pgm_ref_txt": "BROADENING PARTICIPATION"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 192380.0
+  }
+ ],
+ "por": null
+}

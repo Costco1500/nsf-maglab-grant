@@ -1,0 +1,118 @@
+{
+ "awd_id": "2510420",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "MRI Track 1:  Acquisition of an Advanced System for Real-time Measurement and Monitoring of Bioaerosols",
+ "cfda_num": "47.050, 47.083",
+ "org_code": "06020000",
+ "po_phone": "7032922220",
+ "po_email": "dwilmout@nsf.gov",
+ "po_sign_block_name": "David Wilmouth",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2029-02-28",
+ "tot_intn_awd_amt": 358749.0,
+ "awd_amount": 358749.0,
+ "awd_min_amd_letter_date": "2026-02-11",
+ "awd_max_amd_letter_date": "2026-02-11",
+ "awd_abstract_narration": "This project involves the purchase and setup of a field-deployable, continuous-flow instrument for real-time sampling and characterization of bioaerosols. Applications to potentially be advanced through the acquisition of this instrument are (1) bioaerosol, including pollen, lifecycle studies in grassland and forested ecosystems; (2) pathogen transport studies, including indoor settings, agricultural lands, and dusty regions; (3) biological ice-nucleating particle typing and identification; and (4) identification of airborne microplastics and other novel particles in lab and field studies. The project provides training opportunities for students and early career researchers, and a team of collaborators has been identified who will utilize the instrument. \r\n\r\nLack of adequate technology has been a limitation in characterizing atmospheric bioaerosols. It is anticipated that the acquisition of the SwisensPoleno Jupiter instrument will provide new insights in this underexplored area. The instrument combines state-of-the-art measurement methods with artificial intelligence databases for automatic particle identification. The sensor train includes optical sizing, fluorescence, polarization, and holography. The instrument operates at a high flow rate and is non-destructive, enabling its coupling to other continuous-flow devices for further single-particle characterization, or collection onto substrates for microscopy or bulk analyses.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "AGS",
+ "org_div_long_name": "Division of Atmospheric and Geospace Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Russell",
+   "pi_last_name": "Perkins",
+   "pi_mid_init": "J",
+   "pi_sufx_name": "",
+   "pi_full_name": "Russell J Perkins",
+   "pi_email_addr": "rperkins@colostate.edu",
+   "nsf_id": "000825012",
+   "pi_start_date": "2026-02-11",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Sonia",
+   "pi_last_name": "Kreidenweis",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sonia M Kreidenweis",
+   "pi_email_addr": "sonia@atmos.colostate.edu",
+   "nsf_id": "000161958",
+   "pi_start_date": "2026-02-11",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Colorado State University",
+  "inst_street_address": "601 S HOWES ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "FORT COLLINS",
+  "inst_state_code": "CO",
+  "inst_state_name": "Colorado",
+  "inst_phone_num": "9704916355",
+  "inst_zip_code": "80521",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "CO02",
+  "org_lgl_bus_name": "COLORADO STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "LT9CXX8L19G1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Colorado State University",
+  "perf_str_addr": "601 S HOWES ST",
+  "perf_city_name": "FORT COLLINS",
+  "perf_st_code": "CO",
+  "perf_st_name": "Colorado",
+  "perf_zip_code": "805212807",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "CO02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "118900",
+   "pgm_ele_name": "Major Research Instrumentation"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1189",
+   "pgm_ref_txt": "MAJOR RESEARCH INSTRUMENTATION"
+  },
+  {
+   "pgm_ref_code": "1524",
+   "pgm_ref_txt": "ATMOSPHERIC CHEMISTRY"
+  },
+  {
+   "pgm_ref_code": "4444",
+   "pgm_ref_txt": "INTERDISCIPLINARY PROPOSALS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 358749.0
+  }
+ ],
+ "por": null
+}

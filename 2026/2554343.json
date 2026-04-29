@@ -1,0 +1,102 @@
+{
+ "awd_id": "2554343",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: DMREF: Atomically precise catalyst design for selective bond activation",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927104",
+ "po_email": "bchandle@nsf.gov",
+ "po_sign_block_name": "Bert Chandler",
+ "awd_eff_date": "2025-11-15",
+ "awd_exp_date": "2027-12-31",
+ "tot_intn_awd_amt": 625184.0,
+ "awd_amount": 430297.0,
+ "awd_min_amd_letter_date": "2025-12-01",
+ "awd_max_amd_letter_date": "2025-12-01",
+ "awd_abstract_narration": "The project develops a design methodology for supported single-atom catalysts (SACs) \u2013 an emerging class of supported single metal-atom catalysts that offer exciting and emergent properties that can revolutionize many industrial applications. The realization of their full potential is hindered by limited understanding of how to control their stability and catalytic properties within the complex material design space extending across the properties of the metal atoms and supporting material, together with interactions between the two. To overcome this challenge, the project embraces a highly-integrated, computational-experimental methodology using machine learning techniques (ML) to leverage the support material as a ligand to regulate the geometric and electronic properties of the metal site and improve its stability. The model predictions will guide the synthesis, characterization and catalytic measurements to enable selective bond activation. The proposed methodology can profoundly impact the discovery of complex materials for challenging chemical reactions. The design of stable, active, and selective catalysts, while maximizing the metal utilization at the single-atom level, can significantly reduce capital costs and energy consumption, leading to lower CO2 emissions, reduced production of harmful byproducts, and more responsible utilization of hydrocarbon feedstocks. The interdisciplinary nature of this research and the integration of research and education plans between the three institutions will lead to a cadre of students obtaining a unique educational experience in heterogeneous catalysis, multiscale modeling, and advanced lab- and synchrotron-based characterization techniques.  Furthermore, the project will develop educational materials for outreach programs targeting K-12 students with focused efforts to increase the participation of underrepresented students in STEM fields.\r\n\r\nThe project incorporates a conceptual framework centered on artificial intelligence (AI) and multiscale modeling-based methodologies to build guiding principles that can be leveraged to predict highly active, stable, and selective metal-support compositions. The model predictions will guide the synthesis of single-metal atoms supported on novel, high-surface-area unconventional support materials (perovskites and spinels) by atomic layer deposition, followed by detailed characterization of their properties, catalyst evaluation, and model assessment and refinement (thus enabling an efficient catalyst discovery/design loop).  By uncovering physics-inspired descriptors and harnessing the capabilities of machine learning, the project aims to predict how the surface composition of the oxide support and the local cation environment at the metal site influence stability, activity, and selectivity. The developed methods and models will be evaluated with respect to two complex industrially relevant reactions: 1) water-gas shift, and 2) hydrodeoxygenation (HDO) of cresol to toluene. The former focuses primarily on maximizing reaction rate, while the latter addresses both activity and selectivity challenges.  The outcome of this research will serve as a foundational methodology for designing new materials in silico.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ayman",
+   "pi_last_name": "Karim",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ayman M Karim",
+   "pi_email_addr": "amkarim@vt.edu",
+   "nsf_id": "000683061",
+   "pi_start_date": "2025-12-01",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Virginia Main Campus",
+  "inst_street_address": "1001 EMMET ST N",
+  "inst_street_address_2": "",
+  "inst_city_name": "CHARLOTTESVILLE",
+  "inst_state_code": "VA",
+  "inst_state_name": "Virginia",
+  "inst_phone_num": "4349244270",
+  "inst_zip_code": "229034833",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "VA05",
+  "org_lgl_bus_name": "RECTOR & VISITORS OF THE UNIVERSITY OF VIRGINIA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "JJG6HU8PA4S5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Virginia Main Campus",
+  "perf_str_addr": "1001 EMMET ST N",
+  "perf_city_name": "CHARLOTTESVILLE",
+  "perf_st_code": "VA",
+  "perf_st_name": "Virginia",
+  "perf_zip_code": "229034833",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "VA05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "829200",
+   "pgm_ele_name": "DMREF"
+  },
+  {
+   "pgm_ele_code": "140100",
+   "pgm_ele_name": "Catalysis"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "8400",
+   "pgm_ref_txt": "DMREF"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 430296.0
+  }
+ ],
+ "por": null
+}

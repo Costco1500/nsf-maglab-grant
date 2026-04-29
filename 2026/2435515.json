@@ -1,0 +1,106 @@
+{
+ "awd_id": "2435515",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "RESEARCH-PGR: Genomic and Regulatory Processes Associated with Drought-stress and Environment in Oaks (The Stress Project)",
+ "cfda_num": "47.074",
+ "org_code": "08090000",
+ "po_phone": "7032924508",
+ "po_email": "dokamuro@nsf.gov",
+ "po_sign_block_name": "Diane Jofuku Okamuro",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2029-02-28",
+ "tot_intn_awd_amt": 300000.0,
+ "awd_amount": 300000.0,
+ "awd_min_amd_letter_date": "2026-02-23",
+ "awd_max_amd_letter_date": "2026-02-23",
+ "awd_abstract_narration": "In 2013\u20132015, 20% of California\u2019s forest cover was lost as a result of drought and wildfire. Because trees are ecologically crucial and economically valuable as timber for construction and furniture, forest management will benefit from knowledge of basic science about the epigenomic basis of tree response to drought. The overarching aims are to utilize natural populations of a widespread California oak, Quercus lobata (valley oak) to compare ecophysiological response to drought in trees adapted to wet, cool versus warm, dry environments to identify candidate genes underlying response to drought stress. This study will provide a unique exploration of the interaction of epigenetic processes with gene expression in response to stress in a foundational oak species endemic to California. Such information will generate valuable genomic resources for the national and international oak scientific communities. The project will have additional broader impacts. It will advance the frontiers of oak research by expanding tools and methods used in crop species and applying them to natural populations of trees. Such information will be impactful by moving us closer to new tools for management of tree populations. This research will benefit society by translating this new knowledge into solutions. Genomic research on oaks will generate foundational knowledge, which can be applied to other species, and inform management strategies in the pursuit of healthy tree populations. In addition, this project will create opportunities to encourage careers in STEM fields for K-12 and college students.\r\n\r\nPlants are firmly rooted to the ground and cannot escape an environment that becomes unfavorable. Consequently, drought is a major source of stress for all plant species, and exerts strong selective pressure on individual physiological responses that support survival and reproduction. Recent advances have made progress in identifying drought-resistant candidate genes, yet little is known about how epigenetic processes shape their expression. This project will address this significant knowledge gap by elucidating this overlooked biological process associated with proximate response to drought-stress. Utilizing natural populations of a well-studied California endemic oak, Quercus lobata (valley oak), the central aim is to investigate the role of genetics, DNA methylation, and physiological response in trees\u2019 response to drought stress. To do so, a seedling experiment will compare the response of two small groups of differently climate-adapted seedlings exposed to drought stress or well-watered treatments, resulting in two outcomes: 1) the production of methylomes and transcriptomes that will clarify patterns of gene expression in seedlings with different evolutionary histories of adaptation to drought stress; 2) the identification of drought resistant candidate genes. This crucial study will set a foundation for future work looking to the development of gene editing and trait selection, which could include a demonstration of how regulatory mechanisms (such as cis-regulatory elements, accessible chromatin regions, transposable elements, and DNA methylation) differ by genetic architecture and shape expression of drought response genes and physiological phenotypes.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "IOS",
+ "org_div_long_name": "Division Of Integrative Organismal Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Victoria",
+   "pi_last_name": "Sork",
+   "pi_mid_init": "L",
+   "pi_sufx_name": "",
+   "pi_full_name": "Victoria L Sork",
+   "pi_email_addr": "vlsork@ucla.edu",
+   "nsf_id": "000458868",
+   "pi_start_date": "2026-02-23",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Los Angeles",
+  "inst_street_address": "10889 WILSHIRE BLVD STE 700",
+  "inst_street_address_2": "",
+  "inst_city_name": "LOS ANGELES",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "3107940102",
+  "inst_zip_code": "900244200",
+  "inst_country_name": "United States",
+  "cong_dist_code": "36",
+  "st_cong_dist_code": "CA36",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA, LOS ANGELES",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "RN64EPNH8JC6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California-Los Angeles",
+  "perf_str_addr": "618 Charles E Young Dr S",
+  "perf_city_name": "LOS ANGELES",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "900958347",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "36",
+  "perf_st_cong_dist": "CA36",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "727500",
+   "pgm_ele_name": "Cross-BIO Activities"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7577",
+   "pgm_ref_txt": "PLANT GENOME RESEARCH RESOURCE"
+  },
+  {
+   "pgm_ref_code": "8038",
+   "pgm_ref_txt": "Biotechnology"
+  },
+  {
+   "pgm_ref_code": "9109",
+   "pgm_ref_txt": "AGRICULTURAL BIOTECHNOLOGY"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 300000.0
+  }
+ ],
+ "por": null
+}

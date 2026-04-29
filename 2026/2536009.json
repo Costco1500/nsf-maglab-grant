@@ -1,0 +1,110 @@
+{
+ "awd_id": "2536009",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Autonomous Reef Monitoring Structures Resilience: Strengthening coral reefs and food systems",
+ "cfda_num": "47.050",
+ "org_code": "06010000",
+ "po_phone": "7032922250",
+ "po_email": "muhle@nsf.gov",
+ "po_sign_block_name": "Maria Uhle",
+ "awd_eff_date": "2026-03-15",
+ "awd_exp_date": "2029-02-28",
+ "tot_intn_awd_amt": 1288526.0,
+ "awd_amount": 1288526.0,
+ "awd_min_amd_letter_date": "2026-03-09",
+ "awd_max_amd_letter_date": "2026-03-09",
+ "awd_abstract_narration": "Coral reefs are a critical nexus of many food systems, as a primary source of protein and micronutrients for ~1 billion people, and they are highly sensitive to changing ocean and land conditions, which can deplete their nutritional capacity. Agriculture production is also negatively impacted, particularly in areas experiencing higher levels of drought. Thus, when drought and reef decline occur in tandem, it signals a particularly grave threat to communities, making resilient food systems an immediate and critical challenge.  This project will investigate different approaches to addressing these shocks to food systems.\r\n\r\nThe project team will work with local communities to develop new food sources, systems to retain nutrients locally and a decision framework to enable communities to meet their nutritional needs. The project will rely on a continuous data collection program to assemble precise and up to date information. Temporal data will increase the resolution of the decision framework, thereby testing the ecosystem and food resource enhancement approaches on longer timescales. Data collection will leverage cutting-edge environmental monitoring techniques, including environmental DNA and image and video-based mapping and monitoring, to obtain a unique and holistic view on the functioning of the marine and terrestrial ecosystems. The project team will build on previous work in the test area of Southwest Madagascar, and the resulting framework with be directly transferable to other areas where drought and reef decline are impacting coastal communities in the United States such as Florida, Hawaii, the U.S. islands in the Caribbean and the Pacific. This project will enable U.S. communities to continually assess the health of the marine and terrestrial human-environment ecosystem and continually update the decision framework to bolster the food system and will be used as an early warning system for food shocks.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "RISE",
+ "org_div_long_name": "Integrative and Collaborative Education and Research (ICER)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Aaron",
+   "pi_last_name": "Hartmann",
+   "pi_mid_init": "C",
+   "pi_sufx_name": "",
+   "pi_full_name": "Aaron C Hartmann",
+   "pi_email_addr": "ahartmann@perryinstitute.org",
+   "nsf_id": "000655037",
+   "pi_start_date": "2026-03-09",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "PERRY INSTITUTE FOR MARINE SCIENCE, INC",
+  "inst_street_address": "5356 MAIN ST",
+  "inst_street_address_2": "STE 2",
+  "inst_city_name": "WAITSFIELD",
+  "inst_state_code": "VT",
+  "inst_state_name": "Vermont",
+  "inst_phone_num": "8024962700",
+  "inst_zip_code": "05673",
+  "inst_country_name": "United States",
+  "cong_dist_code": "00",
+  "st_cong_dist_code": "VT00",
+  "org_lgl_bus_name": "PERRY INSTITUTE FOR MARINE SCIENCE, INC",
+  "org_prnt_uei_num": "HNJHTMMU4878",
+  "org_uei_num": "HNJHTMMU4878"
+ },
+ "perf_inst": {
+  "perf_inst_name": "PERRY INSTITUTE FOR MARINE SCIENCE, INC",
+  "perf_str_addr": "5356 MAIN ST",
+  "perf_city_name": "WAITSFIELD",
+  "perf_st_code": "VT",
+  "perf_st_name": "Vermont",
+  "perf_zip_code": "056736003",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "00",
+  "perf_st_cong_dist": "VT00",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "722200",
+   "pgm_ele_name": "XC-Crosscutting Activities Pro"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1679",
+   "pgm_ref_txt": "INTERNATIONAL COORDINATION ACT"
+  },
+  {
+   "pgm_ref_code": "7313",
+   "pgm_ref_txt": "REGIONAL INST FOR GLOBAL CHANG"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  },
+  {
+   "pgm_ref_code": "EGCH",
+   "pgm_ref_txt": "ENVIRONMENT AND GLOBAL CHANGE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 1288526.0
+  }
+ ],
+ "por": null
+}

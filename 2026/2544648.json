@@ -1,0 +1,110 @@
+{
+ "awd_id": "2544648",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Enhanced Sensing and Spectral Analysis for Zero-to-Ultralow Field Nuclear Magnetic Resonance",
+ "cfda_num": "47.049",
+ "org_code": "03090000",
+ "po_phone": "7032922912",
+ "po_email": "twhitmer@nsf.gov",
+ "po_sign_block_name": "Tanya Whitmer",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2031-04-30",
+ "tot_intn_awd_amt": 575078.0,
+ "awd_amount": 575078.0,
+ "awd_min_amd_letter_date": "2026-04-16",
+ "awd_max_amd_letter_date": "2026-04-16",
+ "awd_abstract_narration": "This research will advance a form of zero-field nuclear magnetic resonance (ZF NMR) detection spectroscopy for high-information chemical analysis. While conventional, high-field NMR spectroscopy typically relies on expensive, homogenous, superconducting magnets, in this approach, samples would be briefly polarized and then measured in a shielded, near-zero-field environment using compact atomic quantum sensors, enabling a path toward low-cost instruments that could operate in parallel rather than one sample at a time. By overcoming sensitivity and analysis bottlenecks, the project would help unlock distributed chemical fingerprinting for applications such as faster reaction screening and quality control, and it could simplify measurements in water-rich samples where conventional NMR often requires complex suppression methods. The effort would also contribute to workforce development by training undergraduate and graduate researchers in research instrumentation, quantum sensing, and quantum information methods, and by engaging local high school and community college students through lab visits and hands-on exposure to modern chemical measurement science.\r\n\r\nTechnically, the research will focus on four complementary thrusts: (1) sensitivity improvements intrinsic to the laboratory ZF NMR instrument; (2) development of machine-learning tools for prediction of J-couplings and zero-field NMR spectra; (3) quantum-computing-assisted algorithms for scalable spectral inference (Hamiltonian learning); and (4) zero-field-compatible optical hyperpolarization. In the first thrust, the team will pursue a set of instrumentation advances to improve sensitivity, including increasing sample\u2013sensor coupling, deploying small arrays of optically pumped magnetometers (OPMs) to expand the effective detection volume and enable common-mode noise rejection, reducing environmental magnetic noise through improved shielding and low-noise electronics, and implementing compact high-field prepolarizers together with faster sample shuttling to minimize polarization loss. These improvements will be quantitatively benchmarked across representative small molecules using standardized sensitivity metrics. To enable scalable spectral interpretation, the project will build an experimental library of zero-field spectra for a broad range of small organic molecules and use these data to develop machine-learning models capable of predicting J-couplings and full ZF NMR spectra directly from molecular structure. In parallel, spectral analysis will be formulated as a parameter-estimation problem in which a candidate J-coupling Hamiltonian is iteratively refined to reproduce experimentally measured time-domain signals or spectra. Hybrid quantum\u2013classical algorithms will be developed to accelerate the simulation and observable estimation required for this refinement as the size of coupled spin networks grows beyond the regime where exact classical simulation is practical. Finally, the team will develop reproducible triplet-based optical polarization sources and engineer a rapid crush-and-dissolve transfer workflow that delivers enhanced nuclear polarization into liquid analytes. Integration of this workflow with ZF NMR detection will allow systematic characterization of polarization enhancement factors, polarization lifetimes, and their effects on spectral resolution and repeatability across a wide panel of analytes.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "CHE",
+ "org_div_long_name": "Division Of Chemistry",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ashok",
+   "pi_last_name": "Ajoy",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ashok Ajoy",
+   "pi_email_addr": "ashokaj@berkeley.edu",
+   "nsf_id": "000827575",
+   "pi_start_date": "2026-04-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Berkeley",
+  "inst_street_address": "119 CALIFORNIA HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "BERKELEY",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "5106433891",
+  "inst_zip_code": "947201509",
+  "inst_country_name": "United States",
+  "cong_dist_code": "12",
+  "st_cong_dist_code": "CA12",
+  "org_lgl_bus_name": "REGENTS OF THE UNIVERSITY OF CALIFORNIA, THE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "GS3YEVSS12N6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "The Regents of the University of California",
+  "perf_str_addr": "208 Stanley Hall",
+  "perf_city_name": "Berkeley",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "947201460",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "12",
+  "perf_st_cong_dist": "CA12",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "688000",
+   "pgm_ele_name": "Chemical Measurement & Imaging"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  },
+  {
+   "pgm_ref_code": "9177",
+   "pgm_ref_txt": "ELEMENTARY/SECONDARY EDUCATION"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 575078.0
+  }
+ ],
+ "por": null
+}

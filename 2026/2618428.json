@@ -1,0 +1,114 @@
+{
+ "awd_id": "2618428",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "Multiplex Next Generation Sequencing of Glycans and Nucleic Acids for Accelerating the Development of Cell Factories and Bioprocesses for Glycoprotein Biomanufacturing",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032924201",
+ "po_email": "speretti@nsf.gov",
+ "po_sign_block_name": "Steven Peretti",
+ "awd_eff_date": "2026-02-15",
+ "awd_exp_date": "2028-07-31",
+ "tot_intn_awd_amt": 609503.0,
+ "awd_amount": 449962.0,
+ "awd_min_amd_letter_date": "2026-02-24",
+ "awd_max_amd_letter_date": "2026-02-24",
+ "awd_abstract_narration": "Glycans consist of long branching chains of different sugars. They adorn proteins of all types. Some viruses use glycans to enhance the probability of infection. Some tumors hide from the immune system by using \u201cstealth\u201d glycoproteins on their surfaces. Most of the top drugs by revenue are glycoproteins, and their glycans affect drug safety and efficacy. This places a premium on making sure that their glycans are well-characterized and carefully managed. The complexity of glycan structures makes it difficult to control their structure on therapeutic drugs. Conventional glycan characterization methods have steadily advanced, but many challenges continue to hinder efforts to study and engineer these critical molecules. Here, an approach is being developed to rapidly and inexpensively sequence and quantify glycan structures. It will be first applied to accelerate the characterization and design of critical glycans required in biotherapeutics. A high-school outreach program on biological machine learning will introduce high school students to concepts underlying data science and its application to biological and biomedical questions.   \r\n\r\nState-of-the-art technologies for glycan sequencing remain limited in their throughput and accessibility. They rely on methods with expensive, specialized equipment (e.g., mass spectrometry, NMR) or complex biochemistry (e.g., lectin arrays, exoglycosidase treatment). This research project aims to develop Glycosequencing, a technology that determines glycan structures using Next-Generation Sequencing (NGS) technologies. Using NGS to sequence and quantify DNA-barcoded lectins, Glycosequencing will measure a wide array of glycan features. The mapping of lectin binding patterns to glycan structures will be predicted using AI, trained on a large panel of recombinant glycoproteins with well-defined glycosylation patterns. This project will first identify the optimal set of lectins and biochemically characterize them. The lectin barcoding will be prepared, and lectin pooling will be optimized for NGS. To improve the AI accuracy, a training dataset will be built using 5 different recombinant proteins, transiently produced in a panel of >30 glycoengineered Chinese hamster ovary cell lines. To demonstrate the power of this technology, it will first be deployed to rapidly determine the structure of glycans on recombinant protein drugs. It will also be used to simultaneously profile glycans and the mRNA of the mammalian production host cells when cultured on 92 different media. This will allow the rapid characterization of the impact of culture conditions on protein glycosylation of monoclonal antibody drugs and a candidate hepatitis C vaccine.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Nathan",
+   "pi_last_name": "Lewis",
+   "pi_mid_init": "E",
+   "pi_sufx_name": "",
+   "pi_full_name": "Nathan E Lewis",
+   "pi_email_addr": "natelewis@uga.edu",
+   "nsf_id": "000813728",
+   "pi_start_date": "2026-02-24",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Georgia Research Foundation Inc",
+  "inst_street_address": "310 E CAMPUS RD RM 409",
+  "inst_street_address_2": "",
+  "inst_city_name": "ATHENS",
+  "inst_state_code": "GA",
+  "inst_state_name": "Georgia",
+  "inst_phone_num": "7065425939",
+  "inst_zip_code": "306021589",
+  "inst_country_name": "United States",
+  "cong_dist_code": "10",
+  "st_cong_dist_code": "GA10",
+  "org_lgl_bus_name": "UNIVERSITY OF GEORGIA RESEARCH FOUNDATION, INC.",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NMJHD63STRC5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Georgia Research Foundation Inc",
+  "perf_str_addr": "310 E CAMPUS RD RM 409",
+  "perf_city_name": "ATHENS",
+  "perf_st_code": "GA",
+  "perf_st_name": "Georgia",
+  "perf_zip_code": "306021589",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "10",
+  "perf_st_cong_dist": "GA10",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "149100",
+   "pgm_ele_name": "Cellular & Biochem Engineering"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1491",
+   "pgm_ref_txt": "BIOTECH, BIOCHEM & BIOMASS ENG"
+  },
+  {
+   "pgm_ref_code": "1757",
+   "pgm_ref_txt": "Quantitative sys bio and biotech"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002526DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 248466.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2025,
+   "fund_oblg_amt": 201496.0
+  }
+ ],
+ "por": null
+}

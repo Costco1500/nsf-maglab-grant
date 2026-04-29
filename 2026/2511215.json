@@ -1,0 +1,178 @@
+{
+ "awd_id": "2511215",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "MRI: Track 1 Acquisition of a Multi-Material Vat Photopolymerization 3D Printer for Interdisciplinary Applications Including Energy Storage, Electronics, and Biomedical",
+ "cfda_num": "47.041, 47.083",
+ "org_code": "07030000",
+ "po_phone": "7032924322",
+ "po_email": "psoman@nsf.gov",
+ "po_sign_block_name": "Pranav Soman",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 715278.0,
+ "awd_amount": 715278.0,
+ "awd_min_amd_letter_date": "2026-04-20",
+ "awd_max_amd_letter_date": "2026-04-20",
+ "awd_abstract_narration": "This Major Research Instrumentation (MRI) grant provides funding for the University of Texas at El Paso to acquire a unique multi-material high-resolution 3D printer capable of fabricating complex composite structures from polymers, ceramics, and metals. This advanced 3D printer is the first of its kind in the region and only the third in North America. This advanced equipment will allow researchers and students to create complex structures that combine multiple materials, enabling innovative projects such as next-generation batteries and fuel cells, engineered protective materials for safety and defense, multi-material electronic circuits, and bio-inspired medical devices. By providing hands-on experience with cutting-edge technology, the project will train over 150 undergraduate and graduate students annually. The system will also foster collaborations with local industry, community colleges, and K-12 education programs, expanding access to advanced manufacturing technologies and strengthening the regional workforce. This project will strengthen United States leadership in advanced manufacturing and innovation and enhance UTEP\u2019s capacity to contribute to technological advancement, economic growth, and the development of a diverse and highly skilled STEM workforce. \r\n\r\nThe project will acquire a multi-material high-resolution 3D printer capable of fabricating complex composite structures from polymers, ceramics, and metals. The system enables free-form printing of multi-material designs using minimal material quantities, supporting iterative development of custom materials and graded composites. Research activities enabled by this printer include: (i) advanced 3D-printed energy storage devices, such as batteries and solid oxide fuel cells; (ii) metal-ceramic composites for automotive components, protective armor, and radiation-shielding structures; (iii) multi-material substrates and circuits for electronic and electromagnetic applications; (iv) graded shape memory polymer composites; and (v) biologically inspired multi-material structures for biomedical research. The printer will support interdisciplinary research across departments and institutions, enhance student training in additive manufacturing, and position UTEP as a regional and national leader in multi-material 3D printing. Its capabilities will also attract collaborative research partnerships, facilitate publications and proposals, and contribute to innovative solutions in energy, electronics, and biomedical fields.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Alexis",
+   "pi_last_name": "Maurel",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Alexis Maurel",
+   "pi_email_addr": "amaurel@utep.edu",
+   "nsf_id": "000925888",
+   "pi_start_date": "2026-04-20",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Eric",
+   "pi_last_name": "Macdonald",
+   "pi_mid_init": "W",
+   "pi_sufx_name": "",
+   "pi_full_name": "Eric W Macdonald",
+   "pi_email_addr": "emac@utep.edu",
+   "nsf_id": "000374630",
+   "pi_start_date": "2026-04-20",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Pedro",
+   "pi_last_name": "Cortes",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Pedro Cortes",
+   "pi_email_addr": "pcortes2@utep.edu",
+   "nsf_id": "000573775",
+   "pi_start_date": "2026-04-20",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Yirong",
+   "pi_last_name": "Lin",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Yirong Lin",
+   "pi_email_addr": "ylin3@utep.edu",
+   "nsf_id": "000599576",
+   "pi_start_date": "2026-04-20",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Ana",
+   "pi_last_name": "Martinez",
+   "pi_mid_init": "C",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ana C Martinez",
+   "pi_email_addr": "acmartinezm@utep.edu",
+   "nsf_id": "000925890",
+   "pi_start_date": "2026-04-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Texas at El Paso",
+  "inst_street_address": "500 W UNIVERSITY AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "EL PASO",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "9157475680",
+  "inst_zip_code": "799688900",
+  "inst_country_name": "United States",
+  "cong_dist_code": "16",
+  "st_cong_dist_code": "TX16",
+  "org_lgl_bus_name": "THE UNIVERSITY OF TEXAS AT EL PASO",
+  "org_prnt_uei_num": "C1DEGMMKC7W7",
+  "org_uei_num": "C1DEGMMKC7W7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Texas at El Paso",
+  "perf_str_addr": "500 W UNIVERSITY AVE",
+  "perf_city_name": "EL PASO",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "799688900",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "16",
+  "perf_st_cong_dist": "TX16",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "118900",
+   "pgm_ele_name": "Major Research Instrumentation"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1189",
+   "pgm_ref_txt": "MAJOR RESEARCH INSTRUMENTATION"
+  },
+  {
+   "pgm_ref_code": "1467",
+   "pgm_ref_txt": "MATERIALS PROCESSING AND MANFG"
+  },
+  {
+   "pgm_ref_code": "8021",
+   "pgm_ref_txt": "Materials Engineering"
+  },
+  {
+   "pgm_ref_code": "8025",
+   "pgm_ref_txt": "Advanced Materials Processing"
+  },
+  {
+   "pgm_ref_code": "8037",
+   "pgm_ref_txt": "Advanced Manufacturing"
+  },
+  {
+   "pgm_ref_code": "9102",
+   "pgm_ref_txt": "WOMEN, MINORITY, DISABLED, NEC"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  },
+  {
+   "pgm_ref_code": "MANU",
+   "pgm_ref_txt": "MANUFACTURING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 715278.0
+  }
+ ],
+ "por": null
+}

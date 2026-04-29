@@ -1,0 +1,102 @@
+{
+ "awd_id": "2553513",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "ERI: Data-Centric AI for Wearable Biosensors to Enhance Learning",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032925394",
+ "po_email": "rnash@nsf.gov",
+ "po_sign_block_name": "Richard Nash",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2028-04-30",
+ "tot_intn_awd_amt": 199999.0,
+ "awd_amount": 199999.0,
+ "awd_min_amd_letter_date": "2026-04-14",
+ "awd_max_amd_letter_date": "2026-04-14",
+ "awd_abstract_narration": "This project integrates wearable biosensors with an Artificial Intelligence framework to improve understanding of student engagement and stress in classroom environments. Physiological signals such as heart rate, electrodermal activity, and oxygen levels provide insights into cognitive load and emotional states during learning activities. Current approaches rarely translate these signals into practical guidance for instructors. The project investigates how biosignal data collected from wearable devices can support more responsive and effective teaching practices. By focusing on improving the reliability and interpretation of physiological data, the work seeks to provide instructors with meaningful feedback that can help them adjust course pacing, instructional strategies, and classroom activities.\r\n\r\nThe research develops an AI framework for multimodal physiological signals from wearable devices in real classroom settings. Volunteer students will wear selected devices during instructional sessions to collect biosignals under approved ethical and privacy safeguards. The project will investigate techniques for improving data quality, including signal cleaning, feature engineering, and data augmentation to address challenges associated with limited and noisy biosignal datasets. AI/Machine Learning models will be developed to analyze temporal patterns in the physiological signals and identify changes associated with engagement and stress during classroom activities. The resulting models will support the development of a prototype application that provides aggregated feedback to instructors, enabling informed adjustments to teaching strategies. The outcomes include new methods for analyzing classroom biosignals, validated datasets for educational research, and tools that demonstrate how wearable sensing and data-driven analysis can support improved learning environments.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Nadieh",
+   "pi_last_name": "Moghadam",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Nadieh Moghadam",
+   "pi_email_addr": "nmoghadam@sandiego.edu",
+   "nsf_id": "000905740",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of San Diego",
+  "inst_street_address": "5998 ALCALA PARK FRNT",
+  "inst_street_address_2": "",
+  "inst_city_name": "SAN DIEGO",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "6192606825",
+  "inst_zip_code": "921102476",
+  "inst_country_name": "United States",
+  "cong_dist_code": "51",
+  "st_cong_dist_code": "CA51",
+  "org_lgl_bus_name": "UNIVERSITY OF SAN DIEGO",
+  "org_prnt_uei_num": "V6S1GT51XD56",
+  "org_uei_num": "V6S1GT51XD56"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of San Diego",
+  "perf_str_addr": "5998 ALCALA PARK FRNT",
+  "perf_city_name": "SAN DIEGO",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "921102476",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "51",
+  "perf_st_cong_dist": "CA51",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "180Y00",
+   "pgm_ele_name": "ERI-Eng. Research Initiation"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "8028",
+   "pgm_ref_txt": "Sensor Technology"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 199999.0
+  }
+ ],
+ "por": null
+}

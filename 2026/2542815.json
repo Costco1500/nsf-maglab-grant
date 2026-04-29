@@ -1,0 +1,98 @@
+{
+ "awd_id": "2542815",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Uncovering Molecular Design Principles Linking Additive Chemistry to Zn Anode Structure and Interfacial Electrochemistry",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032922418",
+ "po_email": "cread@nsf.gov",
+ "po_sign_block_name": "Carole Read",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 695630.0,
+ "awd_amount": 695630.0,
+ "awd_min_amd_letter_date": "2026-04-14",
+ "awd_max_amd_letter_date": "2026-04-14",
+ "awd_abstract_narration": "Safe, affordable, and long-lasting batteries are essential to the U.S. energy infrastructure. Aqueous zinc batteries use a non-flammable electrolyte and earth-abundant materials, which makes them a strong candidate for grid storage. However, they have a relatively short lifetime. This CAREER project will conduct experiments to control metal growth at the battery\u2019s anode so that batteries remain stable over long periods. The research will yield design principles that explain how electrolyte additives delay battery degradation. Outcomes from the project will benefit other battery systems (e.g. Li, Na, Mg). The findings will impact related fields such as electrocatalysis and corrosion science. The project will integrate research with education by training students in advanced materials science and electrochemistry. Through research-driven mentoring and outreach activities (e.g. differentiated instruction, hands-on modules, and scaffolded mentoring pipelines), the project will help prepare a skilled workforce capable of addressing pressing energy challenges.\r\n\r\nThis project will establish a predictive mechanistic framework connecting additive chemistry, electrodeposited zinc structures, and their interfacial evolution during electrochemical cycling. The project will pursue three objectives: (1) determine how liquid-liquid and liquid-solid molecular interactions modify surface energies and direct growth pathways; (2) reveal how electric field strength governs ion diffusion and deposition kinetics; and (3) identify how atomic arrangement and defect populations influence dendrite initiation and interfacial reactions. Engineered zinc anodes will serve as model platforms to interrogate structure-property relationships. Operando characterization combined with cycle-resolved post-mortem analysis will track structural, morphological and chemical evolution from early to extended cycling, enabling identification of degradation onset and mechanisms. By correlating additive chemistry with growth behavior and long-term stability, the project will transform additive selection from empirical practice to mechanism-guided design. The resulting chemistry-structure-property relationships are expected to provide transferable principles for controlled electrodeposition across a broad class of metal systems, advancing the scientific foundation of next-generation rechargeable batteries.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Yuting",
+   "pi_last_name": "Luo",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Yuting Luo",
+   "pi_email_addr": "yutingl@jhu.edu",
+   "nsf_id": "000995988",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Johns Hopkins University",
+  "inst_street_address": "3400 N CHARLES ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "BALTIMORE",
+  "inst_state_code": "MD",
+  "inst_state_name": "Maryland",
+  "inst_phone_num": "4439971898",
+  "inst_zip_code": "212182608",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "MD07",
+  "org_lgl_bus_name": "THE JOHNS HOPKINS UNIVERSITY",
+  "org_prnt_uei_num": "GS4PNKTRNKL3",
+  "org_uei_num": "FTMTDMBR29C7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Johns Hopkins University",
+  "perf_str_addr": "3400 N CHARLES ST",
+  "perf_city_name": "BALTIMORE",
+  "perf_st_code": "MD",
+  "perf_st_name": "Maryland",
+  "perf_zip_code": "212182608",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "MD07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "764400",
+   "pgm_ele_name": "EchemS-Electrochemical Systems"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 695630.0
+  }
+ ],
+ "por": null
+}

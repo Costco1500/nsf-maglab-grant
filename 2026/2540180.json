@@ -1,0 +1,122 @@
+{
+ "awd_id": "2540180",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Mapping binary evolution across the Milky Way with Gaia",
+ "cfda_num": "47.049",
+ "org_code": "03020000",
+ "po_phone": "7032927203",
+ "po_email": "sschuler@nsf.gov",
+ "po_sign_block_name": "Simon Schuler",
+ "awd_eff_date": "2026-06-01",
+ "awd_exp_date": "2031-05-31",
+ "tot_intn_awd_amt": 886226.0,
+ "awd_amount": 518349.0,
+ "awd_min_amd_letter_date": "2026-04-07",
+ "awd_max_amd_letter_date": "2026-04-07",
+ "awd_abstract_narration": "Roughly half of all stars in the Universe are members of binary or other multiple-star systems. Interactions between the stars in these systems can lead to a wealth of stellar evolutionary outcomes, including black hole and neutron star binaries, and eventually be the source of gravitational waves resulting from black hole and neutron star merger events. Gaia\u2014a space telescope that has built the largest and most precise three-dimensional map of our Galaxy\u2014has provided unprecedented data for studying binary stars. A researcher at the California Institute of Technology (Caltech) has developed software to analyze Gaia data in order to characterize and catalog binary systems in the Galaxy, identify systems containing compact objects (i.e., black holes, neutron stars, white dwarfs), and study the physics of interacting stars. This project will support a graduate student, who will be involved with all aspects of the research, and it includes course development at Caltech and a workshop that will provide hands-on experience analyzing Gaia data for undergraduate and graduate students, as well as the broader astronomical community. The project also includes STEM training for K-12 teachers and high school students through a summer research program.\r\n\r\nBinary star systems play a critical role in understanding stellar evolution, particularly related to mass transfer and compact object formation. Gaia is transforming binary star science by detecting binary stars with separations that are largely inaccessible to other detection methods, thus opening up a whole new regime of binary systems. The principal investigator has produced an open-source software package (gaiamock) that models Gaia\u2019s binary selection function and will use it to constrain the Galactic population demographics of post-interaction binaries, constrain the mass distribution of black holes and neutron stars, test models for the formation of compact-object binaries, constrain the role of binary envelope stripping in producing RR Lyrae stars, and test whether long secondary periods in evolved giants are a result of binarity. The project will also result in an astrometric catalog that is more complete than the official catalog released by the Gaia collaboration, enabling a broad range of additional projects, such as detecting giant planet and brown dwarf companions to nearby stars, and studying massive stars in multiple-star systems.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "AST",
+ "org_div_long_name": "Division Of Astronomical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Kareem",
+   "pi_last_name": "El-Badry",
+   "pi_mid_init": "J",
+   "pi_sufx_name": "",
+   "pi_full_name": "Kareem J El-Badry",
+   "pi_email_addr": "kelbadry@caltech.edu",
+   "nsf_id": "000890697",
+   "pi_start_date": "2026-04-07",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "California Institute of Technology",
+  "inst_street_address": "1200 E CALIFORNIA BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "PASADENA",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "6263956219",
+  "inst_zip_code": "911250001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "28",
+  "st_cong_dist_code": "CA28",
+  "org_lgl_bus_name": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "U2JMKHNS5TG4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "California Institute of Technology",
+  "perf_str_addr": "1200 E CALIFORNIA BLVD",
+  "perf_city_name": "PASADENA",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "911250001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "28",
+  "perf_st_cong_dist": "CA28",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "104500",
+   "pgm_ele_name": "CAREER: FACULTY EARLY CAR DEV"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "1206",
+   "pgm_ref_txt": "THEORETICAL & COMPUTATIONAL ASTROPHYSICS"
+  },
+  {
+   "pgm_ref_code": "1207",
+   "pgm_ref_txt": "OBSERVATIONAL ASTRONOMY"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 518349.0
+  }
+ ],
+ "por": null
+}

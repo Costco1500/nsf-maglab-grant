@@ -1,0 +1,122 @@
+{
+ "awd_id": "2547979",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "REU Site: Artificial Intelligence in Modern Physics Research",
+ "cfda_num": "47.049",
+ "org_code": "03010000",
+ "po_phone": "7032928236",
+ "po_email": "kmccloud@nsf.gov",
+ "po_sign_block_name": "Kathleen McCloud",
+ "awd_eff_date": "2026-02-15",
+ "awd_exp_date": "2029-01-31",
+ "tot_intn_awd_amt": 333375.0,
+ "awd_amount": 333375.0,
+ "awd_min_amd_letter_date": "2026-02-02",
+ "awd_max_amd_letter_date": "2026-02-02",
+ "awd_abstract_narration": "The Physics Department at Washington University in St. Louis (WashU) addresses a fundamental challenge in modern physics education: preparing the next generation of scientists to combine traditional physics understanding with Artificial Intelligence (AI) methods. Through this Research Experiences for Undergraduates (REU) site, WashU provides a fully immersive 10-week experience for undergraduate students to perform cutting-edge research in fundamental physics. The participants, selected nationwide with particular focus on students in the Midwestern region, receive stipends, housing, and travel funds to ensure broad accessibility. The program begins with an AI boot camp providing hands-on machine learning training, after which participants join research groups and apply what they learn to analyze large datasets and address realistic physics problems. The REU program benefits society by preparing participants for multiple career paths, developing technical skills that are highly transferable across physics subfields and industries beyond academia.\r\n\r\nThis REU Site addresses fundamental challenges in modern physics through the innovative application of AI across multiple subfields including astrophysics, nuclear physics, atomic, molecular, and optical physics, condensed matter physics, and biophysics. The program advances the field by unifying physics research through the lens of AI, focusing on three transformative machine learning applications: image segmentation & recognition, time-series or spectral analysis, and reduced models & feature identification. These computational methods tackle crucial research questions ranging from identifying emergent properties in 2D materials and classifying meteorite characteristics to determining exoplanet atmospheric composition, analyzing X-ray emission from black hole binaries, uncovering features of nucleon-nucleon interactions, and reconstructing material magnetization maps. The program's methodological framework represents a significant advancement in physics research, developing machine learning tools that transcend specific subfields and establish a versatile approach applicable to physics and other scientific disciplines.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "PHY",
+ "org_div_long_name": "Division Of Physics",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Yuran",
+   "pi_last_name": "Chen",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Yuran Chen",
+   "pi_email_addr": "cyuran@wustl.edu",
+   "nsf_id": "000888212",
+   "pi_start_date": "2026-02-02",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Li",
+   "pi_last_name": "Yang",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Li Yang",
+   "pi_email_addr": "lyang@physics.wustl.edu",
+   "nsf_id": "000549232",
+   "pi_start_date": "2026-02-02",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Washington University",
+  "inst_street_address": "1 BROOKINGS DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "SAINT LOUIS",
+  "inst_state_code": "MO",
+  "inst_state_name": "Missouri",
+  "inst_phone_num": "3147474134",
+  "inst_zip_code": "631304862",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "MO01",
+  "org_lgl_bus_name": "WASHINGTON UNIVERSITY, THE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "L6NFUM28LQM5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Washington University",
+  "perf_str_addr": "MSC 1105-109-02",
+  "perf_city_name": "SAINT LOUIS",
+  "perf_st_code": "MO",
+  "perf_st_name": "Missouri",
+  "perf_zip_code": "631304899",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "MO01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "913400",
+   "pgm_ele_name": "Integrative Activities in Phys"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "9250",
+   "pgm_ref_txt": "REU SITE-Res Exp for Ugrd Site"
+  },
+  {
+   "pgm_ref_code": "SMET",
+   "pgm_ref_txt": "SCIENCE, MATH, ENG & TECH EDUCATION"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 333375.0
+  }
+ ],
+ "por": null
+}

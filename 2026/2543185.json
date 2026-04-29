@@ -1,0 +1,106 @@
+{
+ "awd_id": "2543185",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Uncovering the nature and impact of tumor cell clusters during metastatic migration through the circulatory system",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032922390",
+ "po_email": "rbardhan@nsf.gov",
+ "po_sign_block_name": "Rizia Bardhan",
+ "awd_eff_date": "2026-08-01",
+ "awd_exp_date": "2031-07-31",
+ "tot_intn_awd_amt": 538930.0,
+ "awd_amount": 538930.0,
+ "awd_min_amd_letter_date": "2026-04-14",
+ "awd_max_amd_letter_date": "2026-04-14",
+ "awd_abstract_narration": "Metastasis is the spread of tumor cells through blood or the lymph system to form new tumors in otherwise healthy organs. Circulating tumor cells (CTCs) in the bloodstream often form clusters of CTCs. Some evidence suggests that when CTCs form clusters, they become more resistant to the body\u2019s immune responses. However, other evidence suggests that cluster formation does not significantly affect metastasis. This CAREER project will use computer modeling and artificial intelligence (AI) to examine CTC clusters in the circulatory system.  Simulations will describe how CTC clusters move through the bloodstream, how they respond to challenges from the immune system, and how they differ in different types of cancer.  AI will be used to analyze large data sets, find patterns, and predict the behavior of CTC clusters.  The models will be integrated into user-friendly, open-source software. The project will develop interactive K-12 workshops that teach students about the structure of cells and, for advanced students, how to model them.  Research findings will be integrated into courses at the University of Alabama in Huntsville. The project outcomes may lead to better ways to diagnose and treat cancer, especially by targeting CTC clusters.\r\n\r\nThis CAREER project will provide insight into outstanding questions on CTC clusters from their entry to the circulatory system to their exit at a secondary location. The project will use a three-component computational modeling framework built on a comprehensive and continuously updated set of experimental data. The first component of the framework will be a new model of CTC cluster dynamics that combines mechanistic modeling of the clusters with environmental cues, interactions with other cells, intercellular communication, and the physiological state of clustered CTCs. The second component will result in a detailed kinetic model of CTC cluster metabolism that integrates multiple experimental datasets through advanced statistical methods, machine learning, and information theory. The third component will be a combination of the first two, leading to a new platform capable of executing realistic \u201cwhat-if\u201d scenarios. The framework will be used to examine CTC cluster formation and stability, understand how CTC clusters react to challenges encountered in the circulatory system, and compare the characteristics of CTC clusters from different primary cancers during that stage of their migration. Advanced machine learning techniques will be used to identify unknown parameters and missing components in kinetic models of cellular metabolism. Together, these efforts will direct experimental research, support the development of new therapeutic and diagnostic strategies, and pave the way toward computational predictions of metastasis and its targets from the state of primary cancer cells.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Agnieszka",
+   "pi_last_name": "Truszkowska",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Agnieszka Truszkowska",
+   "pi_email_addr": "at0175@uah.edu",
+   "nsf_id": "0000A0HF0",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Alabama in Huntsville",
+  "inst_street_address": "301 SPARKMAN DR NW",
+  "inst_street_address_2": "",
+  "inst_city_name": "HUNTSVILLE",
+  "inst_state_code": "AL",
+  "inst_state_name": "Alabama",
+  "inst_phone_num": "2568242657",
+  "inst_zip_code": "358051911",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "AL05",
+  "org_lgl_bus_name": "THE UNIVERSITY OF ALABAMA IN HUNTSVILLE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "HB6KNGVNJRU1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Alabama in Huntsville",
+  "perf_str_addr": "301 SPARKMAN DR NW",
+  "perf_city_name": "HUNTSVILLE",
+  "perf_st_code": "AL",
+  "perf_st_name": "Alabama",
+  "perf_zip_code": "358051911",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "AL05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "534500",
+   "pgm_ele_name": "Engineering of Biomed Systems"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "5345",
+   "pgm_ref_txt": "BIOMEDICAL ENGINEERING"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 538930.0
+  }
+ ],
+ "por": null
+}

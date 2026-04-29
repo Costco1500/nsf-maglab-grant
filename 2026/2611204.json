@@ -1,0 +1,106 @@
+{
+ "awd_id": "2611204",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Travel: NSF Student Travel Grant for the 2026 ACM/IEEE International Conference on Human-Robot Interaction (HRI)",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032928832",
+ "po_email": "dcosley@nsf.gov",
+ "po_sign_block_name": "Dan Cosley",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2027-01-31",
+ "tot_intn_awd_amt": 12190.0,
+ "awd_amount": 12190.0,
+ "awd_min_amd_letter_date": "2026-01-14",
+ "awd_max_amd_letter_date": "2026-01-14",
+ "awd_abstract_narration": "This grant will provide partial travel support to about 10 U.S.-based students to attend the Human-Robot Interaction (HRI) Pioneers Workshop, to be held in March 2026 conjunction with the ACM/IEEE International Conference on Human-Robot Interaction (HRI 2026). HRI is a selective venue that bridges robotics, human factors, artificial intelligence, behavioral sciences, and related fields to advance knowledge around designing effective interactions with robots. The HRI Pioneers Workshop provides a forum for undergraduate and graduate students to present their work, learn about the current state of HRI, and network with one another and with select senior researchers in a relaxed and interactive setting associated with the conference. Workshop participants will discuss important issues and open challenges in the field, encouraging the formation of collaborative relationships across disciplines and geographic boundaries. Alumni from prior years of the workshop will be invited to participate in a forum with current attendees to further develop these professional relationships.\r\n\r\nThe availability of travel funding will be widely advertised to bring in a large and pool of potential student awardees. Criteria for selection include having the need for funding, the timing in the student's career, the estimated benefit to the attendee and to the workshop as a whole, and the quality and fit of the application to conference topics. In alignment with the workshop's overall goal to bring together a variety of academic and industry researchers, the selection committee will also seek to fund students from a wide range of disciplinary, institutional, and topical backgrounds. Participation in the workshop will provide an opportunity for participants to increase their knowledge of the current state of the field of human-robot interaction and to encourage them to continue their career as HRI researchers in academia, government, or industry.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Michael",
+   "pi_last_name": "Hagenow",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Michael Hagenow",
+   "pi_email_addr": "hagenow@cs.wisc.edu",
+   "nsf_id": "0000A65MV",
+   "pi_start_date": "2026-01-14",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Wisconsin-Madison",
+  "inst_street_address": "21 N PARK ST STE 6301",
+  "inst_street_address_2": "",
+  "inst_city_name": "MADISON",
+  "inst_state_code": "WI",
+  "inst_state_name": "Wisconsin",
+  "inst_phone_num": "6082623822",
+  "inst_zip_code": "537151218",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "WI02",
+  "org_lgl_bus_name": "UNIVERSITY OF WISCONSIN SYSTEM",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "LCLSJAGTNZQ7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Wisconsin-Madison",
+  "perf_str_addr": "21 N PARK ST STE 6301",
+  "perf_city_name": "MADISON",
+  "perf_st_code": "WI",
+  "perf_st_name": "Wisconsin",
+  "perf_zip_code": "537151218",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "WI02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "736700",
+   "pgm_ele_name": "HCC-Human-Centered Computing"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "5946",
+   "pgm_ref_txt": "UNITED KINGDOM"
+  },
+  {
+   "pgm_ref_code": "7367",
+   "pgm_ref_txt": "Cyber-Human Systems"
+  },
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 12190.0
+  }
+ ],
+ "por": null
+}

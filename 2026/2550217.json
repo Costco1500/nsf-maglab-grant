@@ -1,0 +1,98 @@
+{
+ "awd_id": "2550217",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Catalyzing the Early Career STEM Workforce in Developmental Science",
+ "cfda_num": "47.075",
+ "org_code": "04010000",
+ "po_phone": "7032924973",
+ "po_email": "aajones@nsf.gov",
+ "po_sign_block_name": "Antwan Jones",
+ "awd_eff_date": "2025-12-01",
+ "awd_exp_date": "2026-08-31",
+ "tot_intn_awd_amt": 752402.0,
+ "awd_amount": 671098.0,
+ "awd_min_amd_letter_date": "2025-11-24",
+ "awd_max_amd_letter_date": "2025-11-24",
+ "awd_abstract_narration": "This project advances the scholarship of future developmental scientists by fostering connections between scholars in teaching-intensive and mentors appointed at research-intensive institutions. One strategy is to catalyze opportunities and resources to enhance research productivity of scholars appointed at teaching-intensive institutions. This includes access to library resources; access to statistical/survey software; and access to mentoring pertaining to research development, proposal writing, and grant management. Such access improves the STEM workforce and results in compelling research questions that help shape the future trajectory of scientific discovery.\r\n\r\nThis project pairs early-career faculty or postdoctoral fellows with tenured faculty who share similar areas of research. This pairing catalyzes cutting-edge developmental science research using projects focused on families at pivotal developmental transitions while considering the familial, financial, and other factors impacting those developmental stages. The project brings scholars together to enrich learning and awareness and build strategies for success. The project is designed to provide a supportive scholarly community and mentoring experience to encourage early-career faculty or postdoctoral fellows at teaching-intensive universities to acquire the skills needed to advance the discovery and innovation of future science.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "SBE",
+ "org_dir_long_name": "Directorate for Social, Behavioral and Economic Sciences",
+ "div_abbr": "SMA",
+ "org_div_long_name": "SBE Office of Multidisciplinary Activities",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Jennifer",
+   "pi_last_name": "Ross",
+   "pi_mid_init": "J",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jennifer J Ross",
+   "pi_email_addr": "jross7@ncat.edu",
+   "nsf_id": "000803539",
+   "pi_start_date": "2025-11-24",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "North Carolina Agricultural & Technical State University",
+  "inst_street_address": "1601 E MARKET ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "GREENSBORO",
+  "inst_state_code": "NC",
+  "inst_state_name": "North Carolina",
+  "inst_phone_num": "3363347995",
+  "inst_zip_code": "27411",
+  "inst_country_name": "United States",
+  "cong_dist_code": "06",
+  "st_cong_dist_code": "NC06",
+  "org_lgl_bus_name": "NORTH CAROLINA AGRICULTURAL AND TECHNICAL STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "SKH5GMBR9GL3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "North Carolina Agricultural and Technical State University",
+  "perf_str_addr": "1601 East MARKET ST",
+  "perf_city_name": "GREENSBORO",
+  "perf_st_code": "NC",
+  "perf_st_name": "North Carolina",
+  "perf_zip_code": "27411",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "06",
+  "perf_st_cong_dist": "NC06",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "146Y00",
+   "pgm_ele_name": "Build and Broaden"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 671098.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,101 @@
+{
+ "awd_id": "2619099",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "Collaborative Research: DASI Track 1--AUtonomous Remote geospace Observation and Research Array (AURORA)",
+ "cfda_num": "47.050",
+ "org_code": "06020000",
+ "po_phone": "7032927834",
+ "po_email": "akeiling@nsf.gov",
+ "po_sign_block_name": "Andreas Keiling",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2028-08-31",
+ "tot_intn_awd_amt": 1632000.0,
+ "awd_amount": 1027756.0,
+ "awd_min_amd_letter_date": "2026-04-08",
+ "awd_max_amd_letter_date": "2026-04-08",
+ "awd_abstract_narration": "High-latitude and polar regions present a unique set of challenges for continuous observations because of their remoteness and extreme and harsh environments. This project seeks to develop the next generation of small, low-power, autonomous, multi-instrument adaptive, ground-based geospace observation arrays, named AUtonomous Remote Geospace Observation and Research Array (AURORA). It is designed to fill large gaps in the currently existing ground-based instrument arrays in the high-latitude and polar regions. \r\n\r\nWith advanced technologies in solar panels, batteries, bidirectional satellite communication, low-power sensors (fluxgate and searchcoil magnetometers, radio receivers, etc.), and high-performance single-board computers, AURORA will enable year-round observations with cost-effective, multiple instruments in these remote logistically challenging locations. This will significantly improve the ability to study (1) interhemispheric asymmetries from the viewpoint of geomagnetic and ionospheric variability, (2) the mesoscale of solar-wind - magnetosphere - ionosphere coupling in high-latitude and polar regions, as well as other space weather phenomena. Deep-field autonomous observatories have the potential to co-locate instruments across disciplines in polar science and facilitate international collaborations. This project will also contribute to training the future workforce. It will support two early-career researchers including a female early-career scientist. Graduate and undergraduate students will participate in the research, assisting with instrumentation design and testing.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "AGS",
+ "org_div_long_name": "Division of Atmospheric and Geospace Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Zhonghua",
+   "pi_last_name": "Xu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Zhonghua Xu",
+   "pi_email_addr": "zhonghua.xu@uta.edu",
+   "nsf_id": "000661074",
+   "pi_start_date": "2026-04-08",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Texas at Arlington",
+  "inst_street_address": "701 S NEDDERMAN DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "ARLINGTON",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "8172722105",
+  "inst_zip_code": "760199800",
+  "inst_country_name": "United States",
+  "cong_dist_code": "25",
+  "st_cong_dist_code": "TX25",
+  "org_lgl_bus_name": "UNIVERSITY OF TEXAS AT ARLINGTON",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "LMLUKUPJJ9N3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Texas at Arlington",
+  "perf_str_addr": "701 S NEDDERMAN DR",
+  "perf_city_name": "ARLINGTON",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "760199800",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "25",
+  "perf_st_cong_dist": "TX25",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "420200",
+   "pgm_ele_name": "Upper Atmospheric Facilities"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002728DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 1027756.0
+  }
+ ],
+ "por": null
+}

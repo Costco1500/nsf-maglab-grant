@@ -1,0 +1,146 @@
+{
+ "awd_id": "2549969",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research:  AGS-FIRP Track 2--Phased Array Polarimetry for Electrification and Lightning (PAPEL)",
+ "cfda_num": "47.050",
+ "org_code": "06020000",
+ "po_phone": "7032924715",
+ "po_email": "nanderso@nsf.gov",
+ "po_sign_block_name": "Nicholas Anderson",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 971621.0,
+ "awd_amount": 971621.0,
+ "awd_min_amd_letter_date": "2026-02-10",
+ "awd_max_amd_letter_date": "2026-02-10",
+ "awd_abstract_narration": "This award supports the study of cloud electrification and lightning using phased-array weather radar.  The research team will deploy multiple mobile radars to the field to observe key aspects of thunderstorms. Phased-array radars provide extremely fast sampling compared to traditional radars, allowing measurement of lightning features that were previously difficult to observe. Improved knowledge of lightning processes supports better hazard prediction and helps reduce risks to people and infrastructure. Students will be trained at the intersection of meteorology, radar engineering, and data science.\r\n\r\nThe research in this award will focus on two core scientific uncertainties in lightning and atmospheric electricity: 1) flash-scale plasma physics, and 2) the meteorological setting of lightning initiation via electric-field changes. These topics will be studied using data collected during thunderstorms in the U.S. Great Plains from the University of Oklahoma\u2019s Horus S-band radar and the X-band RaXPol radar.  The research will provide new insight into when and where lightning channels heat and how they interact with the storm\u2019s electric field as observed through ice crystal alignment.  The study will also clarify how storm-scale microphysical and kinematic conditions relate to the probability of observing ice crystal alignment and direct plasma scattering.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "AGS",
+ "org_div_long_name": "Division of Atmospheric and Geospace Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "David",
+   "pi_last_name": "Schvartzman",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "David Schvartzman",
+   "pi_email_addr": "dschvart@ou.edu",
+   "nsf_id": "000846939",
+   "pi_start_date": "2026-02-10",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Tian-You",
+   "pi_last_name": "Yu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Tian-You Yu",
+   "pi_email_addr": "tyu@ou.edu",
+   "nsf_id": "000403396",
+   "pi_start_date": "2026-02-10",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "David",
+   "pi_last_name": "Bodine",
+   "pi_mid_init": "J",
+   "pi_sufx_name": "",
+   "pi_full_name": "David J Bodine",
+   "pi_email_addr": "bodine@ou.edu",
+   "nsf_id": "000603622",
+   "pi_start_date": "2026-02-10",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Vanna",
+   "pi_last_name": "Chmielewski",
+   "pi_mid_init": "C",
+   "pi_sufx_name": "",
+   "pi_full_name": "Vanna C Chmielewski",
+   "pi_email_addr": "vanna.c.chmielewski-1@ou.edu",
+   "nsf_id": "000854496",
+   "pi_start_date": "2026-02-10",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Michael",
+   "pi_last_name": "Stock",
+   "pi_mid_init": "G",
+   "pi_sufx_name": "",
+   "pi_full_name": "Michael G Stock",
+   "pi_email_addr": "michael.stock@ou.edu",
+   "nsf_id": "000879987",
+   "pi_start_date": "2026-02-10",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Oklahoma Norman Campus",
+  "inst_street_address": "660 PARRINGTON OVAL RM 301",
+  "inst_street_address_2": "",
+  "inst_city_name": "NORMAN",
+  "inst_state_code": "OK",
+  "inst_state_name": "Oklahoma",
+  "inst_phone_num": "4053254757",
+  "inst_zip_code": "730193003",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "OK04",
+  "org_lgl_bus_name": "UNIVERSITY OF OKLAHOMA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "EVTSTTLCEWS5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Oklahoma Norman Campus",
+  "perf_str_addr": "660 PARRINGTON OVAL RM 301",
+  "perf_city_name": "NORMAN",
+  "perf_st_code": "OK",
+  "perf_st_name": "Oklahoma",
+  "perf_zip_code": "730193003",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "OK04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "152500",
+   "pgm_ele_name": "Physical & Dynamic Meteorology"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 971621.0
+  }
+ ],
+ "por": null
+}

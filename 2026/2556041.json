@@ -1,0 +1,114 @@
+{
+ "awd_id": "2556041",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: The 9th International Conference on Computational Harmonic Analysis 2026",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032927212",
+ "po_email": "jmead@nsf.gov",
+ "po_sign_block_name": "Jodi Mead",
+ "awd_eff_date": "2026-03-15",
+ "awd_exp_date": "2027-02-28",
+ "tot_intn_awd_amt": 25000.0,
+ "awd_amount": 25000.0,
+ "awd_min_amd_letter_date": "2026-03-05",
+ "awd_max_amd_letter_date": "2026-03-05",
+ "awd_abstract_narration": "This project supports a five-day international conference on computational harmonic analysis and its applications, to be held at Vanderbilt University in May 2026 in conjunction with the Shanks Lecture. The meeting brings together researchers in mathematics, optimal transport, machine learning, signal and image processing, and data science to exchange ideas and accelerate progress on problems of national importance, including artificial intelligence, data analysis, and efficient algorithms for complex networks. The conference advances the national interest by promoting the progress of science and by developing a skilled workforce: it features plenary and main lectures, invited and contributed talks designed to engage students and early career researchers. The project broadens participation through open recruitment, travel and lodging support for students and early career researchers. Public benefits include cross-fertilization between theory and applications, open dissemination of slides and materials through the conference website, and community building around emerging techniques that are relevant to federal priorities in artificial intelligence and to the translation of research advances into practical tools.\r\n\r\nThe project organizes ICCHA 2026 as a focused forum on modern computational harmonic analysis, emphasizing fast transforms, sampling and reconstruction in space and time, frames and wavelets on graphs and manifolds, stability and robustness guarantees, and the interface with optimal transport and learning. The program highlights methods for scalable Wasserstein computations, spectral and multiresolution techniques on non-Euclidean domains, and analysis-informed architectures for deep and graph neural networks. The technical goals are to disseminate recent advances, identify unifying principles across these areas, and promote new collaborations that connect mathematical analysis with algorithm design and real-world applications such as imaging, geoscience, and networked systems. Activities include a one-hour Shanks lecture, 50-minute plenary lectures, 40-minute main talks, 30-minute invited talks, and contributed sessions. Participant support prioritizes approximately twenty students and early career researchers for travel and lodging to maximize impact and broaden participation. Materials are shared on the conference website to enable reuse in research and education and to support the translation of methods into practice.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Akram",
+   "pi_last_name": "Aldroubi",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Akram Aldroubi",
+   "pi_email_addr": "akram.aldroubi@vanderbilt.edu",
+   "nsf_id": "000211964",
+   "pi_start_date": "2026-03-05",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Alexander",
+   "pi_last_name": "Powell",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Alexander M Powell",
+   "pi_email_addr": "alexander.m.powell@vanderbilt.edu",
+   "nsf_id": "000202438",
+   "pi_start_date": "2026-03-05",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Vanderbilt University",
+  "inst_street_address": "110 21ST AVE S",
+  "inst_street_address_2": "",
+  "inst_city_name": "NASHVILLE",
+  "inst_state_code": "TN",
+  "inst_state_name": "Tennessee",
+  "inst_phone_num": "6153222631",
+  "inst_zip_code": "372032416",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "TN05",
+  "org_lgl_bus_name": "VANDERBILT UNIVERSITY",
+  "org_prnt_uei_num": "K9AHBDTKCB55",
+  "org_uei_num": "GTNBNWXJ12D5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Vanderbilt University",
+  "perf_str_addr": "110 21ST AVE S",
+  "perf_city_name": "NASHVILLE",
+  "perf_st_code": "TN",
+  "perf_st_name": "Tennessee",
+  "perf_zip_code": "372032416",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "TN05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "127100",
+   "pgm_ele_name": "COMPUTATIONAL MATHEMATICS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 25000.0
+  }
+ ],
+ "por": null
+}

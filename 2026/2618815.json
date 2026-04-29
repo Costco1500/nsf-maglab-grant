@@ -1,0 +1,110 @@
+{
+ "awd_id": "2618815",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: An Integrated Multiscale Reduced-Order Modeling and Experimental Framework for Lithium-ion Batteries under Mechanical Abuse Conditions",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7022924526",
+ "po_email": "ksolanki@nsf.gov",
+ "po_sign_block_name": "Kiran Solanki",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2026-11-30",
+ "tot_intn_awd_amt": 295808.0,
+ "awd_amount": 42628.0,
+ "awd_min_amd_letter_date": "2026-03-16",
+ "awd_max_amd_letter_date": "2026-03-16",
+ "awd_abstract_narration": "This grant will focus on developing an integrated computational modeling and experimental framework for simulating lithium-ion batteries (LIBs) under mechanical abuse conditions, such as impact loading. LIBs are the most used power source for electric vehicles, which leads to an ever-increasing need to improve the safety of LIBs so that they can be used in mechanical abuse conditions. To improve the safety design and ultimately reliability of advanced long life and high energy LIBs, a recent trend is to use numerical simulations as an alternative to expensive and time-consuming real-world testing for LIB response prediction under mechanical abuse conditions. However, due to the multiscale nature of LIBs and the nonlinear response of LIB components, it is computationally expensive to directly model the LIBs by accounting for the complex microstructures and nonlinear responses of different LIB components. To address this issue, the PIs plan to develop a multiscale modeling framework that better balances accuracy and efficiency for LIB modeling. The characterization and testing of LIB components at different loading conditions are also planned, which will facilitate the model development and eventually validate the computational framework. The research will also be complemented by establishing a responsive and flexible educational and outreach program based on curriculum development and summer research programs for undergraduate and high-school students with an engineering focus, as well as K-12 outreach through STEM education centers at both participating institutes.\r\n \r\nThe objective of this project is to develop an integrated multiscale reduced-order modeling and experimental framework for LIBs under mechanical abuse conditions by integrating physics\u00ad-based constitutive models for LIB components with a multiscale reduced order modeling technique. To achieve this goal, the research encompasses the following three aims and plans: 1) Determine the constitutive models of battery components with full coverage of low, intermediate, and high strain rates; 2) Develop a multiscale reduced-order computational model to predict the response of LIB cells by advancing the eigendeformation-based reduced \u00adorder homogenization model (EHM); 3) Conduct dynamic testing of battery cells to validate the developed multiscale models and exercise the validated model for LIB design and safety evaluation. The multiscale modeling framework will achieve reakthroughs in designing optimal LIB systems, which will expand the conventional boundaries of LIB performance. This project will allow the PIs to advance their current computational modeling and experimental testing expertise for LIB modeling and design, which could potentially accelerate the discovery, innovation, and certification of state-of-the-art battery technologies, and establish their long-term career in modeling and testing of complex material systems and structures.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Yanyu",
+   "pi_last_name": "Chen",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Yanyu Chen",
+   "pi_email_addr": "yanyuchen@uga.edu",
+   "nsf_id": "000827588",
+   "pi_start_date": "2026-03-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Georgia Research Foundation Inc",
+  "inst_street_address": "310 E CAMPUS RD RM 409",
+  "inst_street_address_2": "",
+  "inst_city_name": "ATHENS",
+  "inst_state_code": "GA",
+  "inst_state_name": "Georgia",
+  "inst_phone_num": "7065425939",
+  "inst_zip_code": "306021589",
+  "inst_country_name": "United States",
+  "cong_dist_code": "10",
+  "st_cong_dist_code": "GA10",
+  "org_lgl_bus_name": "UNIVERSITY OF GEORGIA RESEARCH FOUNDATION, INC.",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NMJHD63STRC5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Georgia",
+  "perf_str_addr": "310 E CAMPUS RD RM 409",
+  "perf_city_name": "ATHENS",
+  "perf_st_code": "GA",
+  "perf_st_name": "Georgia",
+  "perf_zip_code": "306021589",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "10",
+  "perf_st_cong_dist": "GA10",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "163000",
+   "pgm_ele_name": "Mechanics of Materials and Str"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "013E",
+   "pgm_ref_txt": "MULTI-SCALE MODELING"
+  },
+  {
+   "pgm_ref_code": "022E",
+   "pgm_ref_txt": "SOLID MECHANICS"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  },
+  {
+   "pgm_ref_code": "9263",
+   "pgm_ref_txt": "COMPUTATIONAL SCIENCE & ENGING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002223DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2022,
+   "fund_oblg_amt": 42628.0
+  }
+ ],
+ "por": null
+}

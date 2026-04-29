@@ -1,0 +1,114 @@
+{
+ "awd_id": "2546314",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Photoacoustic-Brillouin microscopy for multimodal mechanical imaging of tumor growth",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927014",
+ "po_email": "szehnder@nsf.gov",
+ "po_sign_block_name": "Steve Zehnder",
+ "awd_eff_date": "2025-11-15",
+ "awd_exp_date": "2029-10-31",
+ "tot_intn_awd_amt": 502132.0,
+ "awd_amount": 437093.0,
+ "awd_min_amd_letter_date": "2025-12-01",
+ "awd_max_amd_letter_date": "2025-12-01",
+ "awd_abstract_narration": "Tumor tissues are usually harder than surrounding healthy tissues, leading to a different microenvironment for cancer cells inside. Since the behaviors and functions of cells are regulated by physical cues from their microenvironment, emerging research has suggested that the altered mechanics of tumor tissue plays a crucial role in the progression of metastatic cancers. To understand the relationship between the properties of the microenvironment and tumor growth, it is essential to quantify these mechanical properties with high spatial resolution in three dimensions. However, existing mechanical testing tools are mostly contact-based and invasive, making such measurement highly challenging. This Faculty Early Career Development (CAREER) project aims to address the current technical challenge by developing an optical technology named photoacoustic-Brillouin microscopy (PABM), which can measure the mechanical properties of cancer cells and their microenvironment in a non-contact, non-invasive, and high-resolution manner. In concert with the research goal, this project will develop educational modules to promote the dissemination of the innovative Brillouin technology and to stimulate a lasting interest in biophotonics for high school, undergraduate, and graduate students.\r\n\r\nConfocal Brillouin microscopy has been recently demonstrated as a promising non-contact mechanical testing tool. However, due to the lack of knowledge on refractive index and density of the sample under test, existing Brillouin microscopy is mostly used to estimate the relative mechanical change, rather than to provide an absolute measurement of mechanical modulus, making it inapplicable for heterogeneous tumor microenvironment, benchmarking, and comparison across studies. In this project, a novel optical technique named PABM will be developed based on the colocalized excitation of scattered Brillouin light and time-resolved photoacoustic signals. In addition to directly quantifying mechanical modulus, the PABM can provide complementary contrast mechanisms, including stiffness, optical absorption, and acoustic speed. This capability will enable a comprehensive understanding of heterogeneous processes in tumor growth. Taken together, the PABM addresses a significant gap in current cancer research methodologies. The new data and insights gained from this technology holds a unique potential to advance a wide range of research in both biophotonics and cancer diseases.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Jitao",
+   "pi_last_name": "Zhang",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jitao Zhang",
+   "pi_email_addr": "zhan2399@msu.edu",
+   "nsf_id": "000924709",
+   "pi_start_date": "2025-12-01",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Michigan State University",
+  "inst_street_address": "426 AUDITORIUM RD RM 360",
+  "inst_street_address_2": "",
+  "inst_city_name": "EAST LANSING",
+  "inst_state_code": "MI",
+  "inst_state_name": "Michigan",
+  "inst_phone_num": "5173555040",
+  "inst_zip_code": "488242600",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "MI07",
+  "org_lgl_bus_name": "MICHIGAN STATE UNIVERSITY",
+  "org_prnt_uei_num": "SSUEDFDH4J36",
+  "org_uei_num": "R28EKN92ZTZ9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Michigan State University",
+  "perf_str_addr": "EAST LANSING, MI 488242600",
+  "perf_city_name": "EAST LANSING",
+  "perf_st_code": "MI",
+  "perf_st_name": "Michigan",
+  "perf_zip_code": "488242600",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "MI07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "723600",
+   "pgm_ele_name": "BioP-Biophotonics"
+  },
+  {
+   "pgm_ele_code": "747900",
+   "pgm_ele_name": "BMMB-Biomech & Mechanobiology"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7236",
+   "pgm_ref_txt": "BIOPHOTONICS, IMAGING &SENSING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002829DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 437093.0
+  }
+ ],
+ "por": null
+}

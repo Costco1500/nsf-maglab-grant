@@ -1,0 +1,118 @@
+{
+ "awd_id": "2542642",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Post-Quantum Security and Identity Foundations for Adaptive 6G Infrastructure",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032922935",
+ "po_email": "dmedhi@nsf.gov",
+ "po_sign_block_name": "Deepankar Medhi",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2031-04-30",
+ "tot_intn_awd_amt": 598956.0,
+ "awd_amount": 373253.0,
+ "awd_min_amd_letter_date": "2026-04-03",
+ "awd_max_amd_letter_date": "2026-04-03",
+ "awd_abstract_narration": "Today, wireless networks protect personal information using secret codes called encryption. Soon, a new type of computer called a quantum computer may become powerful enough to crack these codes, putting hospitals, emergency services, banks, and everyday communications at risk. This project aims to make future wireless networks safe from this threat. It builds new ways to lock and protect information that quantum computers cannot break. It also creates systems that can sense when a network is under attack and automatically switch to stronger protection, keeping wireless connections safe and working smoothly.\r\n \r\nThis project addresses three interconnected research thrusts. The first thrust designs and evaluates quantum resistant versions of next generation authentication and communication protocols by integrating National Institute of Standards and Technology standardized post quantum cryptography algorithms, including Module Lattice Key Encapsulation Mechanism and Module Lattice Digital Signature Algorithm, into wireless protocol stacks. The second thrust develops a decentralized digital identity framework using quantum resistant digital credentials for secure cross domain authentication. The third thrust builds an adaptive cryptographic agility engine powered by reinforcement learning that autonomously selects security configurations based on real time network conditions, device resources, and threat levels.\r\n \r\nThis project advances the national priority to transition critical digital infrastructure to quantum resistant protection before large scale quantum computers emerge. Graduate and undergraduate students will receive training in post quantum cryptography and wireless security through new curriculum, research experiences, and a hands on Quantum Defender Challenge competition. Laboratory modules will be shared nationwide through the National Science Foundation Platforms for Advanced Wireless Research program. Outreach activities will broaden awareness of quantum safe security among students across communities in Central Florida. Open source software tools and experimental datasets will be shared with the research and education community to accelerate innovation.\r\n \r\nAll software implementations, datasets, protocol emulators, and experimental artifacts developed in this project will be maintained in a public repository to support transparency and long term public reuse. The repository will include open source software, protocol reference implementations, testbed container images compatible with the National Science Foundation ARA Wireless Living Laboratory platform, and reproducible evaluation scripts. Documentation and instructional materials will also be provided to support research, teaching, and technology transfer in secure wireless systems. The project website will be maintained for at least five years after the award period ends.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Abdullah",
+   "pi_last_name": "Aydeger",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Abdullah Aydeger",
+   "pi_email_addr": "aaydeger@fit.edu",
+   "nsf_id": "000841365",
+   "pi_start_date": "2026-04-03",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Florida Institute of Technology",
+  "inst_street_address": "150 W UNIVERSITY BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "MELBOURNE",
+  "inst_state_code": "FL",
+  "inst_state_name": "Florida",
+  "inst_phone_num": "3216748000",
+  "inst_zip_code": "329018995",
+  "inst_country_name": "United States",
+  "cong_dist_code": "08",
+  "st_cong_dist_code": "FL08",
+  "org_lgl_bus_name": "FLORIDA INSTITUTE OF TECHNOLOGY INC",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "WNN6VH618X58"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Florida Institute of Technology",
+  "perf_str_addr": "150 W UNIVERSITY BLVD",
+  "perf_city_name": "MELBOURNE",
+  "perf_st_code": "FL",
+  "perf_st_name": "Florida",
+  "perf_zip_code": "329018995",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "08",
+  "perf_st_cong_dist": "FL08",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "736300",
+   "pgm_ele_name": "Networking Technology and Syst"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7928",
+   "pgm_ref_txt": "QUANTUM COMPUTING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 373253.0
+  }
+ ],
+ "por": null
+}

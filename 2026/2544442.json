@@ -1,0 +1,110 @@
+{
+ "awd_id": "2544442",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Accelerating Neutrino Physics into the Precision Era",
+ "cfda_num": "47.049",
+ "org_code": "03010000",
+ "po_phone": "7032928235",
+ "po_email": "bmihaila@nsf.gov",
+ "po_sign_block_name": "Bogdan Mihaila",
+ "awd_eff_date": "2026-07-01",
+ "awd_exp_date": "2031-06-30",
+ "tot_intn_awd_amt": 400000.0,
+ "awd_amount": 400000.0,
+ "awd_min_amd_letter_date": "2026-03-19",
+ "awd_max_amd_letter_date": "2026-03-19",
+ "awd_abstract_narration": "CAREER: Precision Theory for Interpreting Neutrino Experiments\r\n\r\nNeutrinos are among the most abundant particles in the universe, yet many of their fundamental properties remain unknown. Answering basic questions\u2014such as whether neutrinos violate fundamental symmetries or reveal new particles beyond our current knowledge\u2014requires a new level of precision in how neutrino experiments are interpreted. Over the next decade, major U.S.-led experiments will collect unprecedented data, but fully realizing their discovery potential requires reducing theoretical uncertainties in how neutrinos are produced, propagate, and interact with matter. This CAREER project aims to remove these barriers by developing precision theoretical tools that enable neutrino measurements to be interpreted with the same rigor as the data themselves. By combining modern computational methods with first-principles modeling, the research will enable more reliable tests of fundamental symmetries, sharpen searches for new physics, and maximize the scientific return of national investments in neutrino experiments. At the same time, the PI will develop immersive virtual-reality tools for public engagement, build quantum information science training opportunities that strengthen the STEM workforce, and create undergraduate-accessible research experiences that broaden participation in fundamental physics. By integrating theory with education and outreach, this CAREER project advances both scientific discovery and STEM workforce development.\r\n\r\nThe research program focuses on three interconnected challenges in precision neutrino physics. First, it develops machine-learning\u2013based frameworks to reduce dominant theoretical uncertainties in neutrino\u2013nucleus interaction modeling, a critical limitation for long-baseline experiments searching for leptonic charge-parity violation. Second, it establishes first-principles calculations of quantum decoherence effects in neutrino oscillations, enabling robust predictions of standard physics signals while preventing these effects from mimicking or obscuring new phenomena. Third, it constructs theoretically controlled observables for neutrinos from a future galactic supernova, with quantified uncertainties for probing neutrino properties and physics beyond the Standard Model. Together, these efforts establish a unified precision framework that connects neutrino sources, propagation, and detection. This unified approach enables precision tests of neutrino properties while strengthening the reliability of searches for physics beyond the Standard Model.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "PHY",
+ "org_div_long_name": "Division Of Physics",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Shirley",
+   "pi_last_name": "Li",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Shirley Li",
+   "pi_email_addr": "shirley.li@uci.edu",
+   "nsf_id": "000925396",
+   "pi_start_date": "2026-03-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Irvine",
+  "inst_street_address": "160 ALDRICH HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "IRVINE",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "9498247295",
+  "inst_zip_code": "926970001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "47",
+  "st_cong_dist_code": "CA47",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA IRVINE",
+  "org_prnt_uei_num": "GH98ZGGP6RR5",
+  "org_uei_num": "MJC5FCYQTPE6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California-Irvine",
+  "perf_str_addr": "160 ALDRICH HALL",
+  "perf_city_name": "IRVINE",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "926970001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "47",
+  "perf_st_cong_dist": "CA47",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "164300",
+   "pgm_ele_name": "Particle Astrophysics/Cosmic P"
+  },
+  {
+   "pgm_ele_code": "755300",
+   "pgm_ele_name": "PHYSICS AT THE INFO FRONTIER"
+  },
+  {
+   "pgm_ele_code": "128500",
+   "pgm_ele_name": "NUCLEAR THEORY"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 400000.0
+  }
+ ],
+ "por": null
+}

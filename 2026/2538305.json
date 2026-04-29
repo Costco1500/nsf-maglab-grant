@@ -1,0 +1,122 @@
+{
+ "awd_id": "2538305",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Trustworthy AI-Native Network Autonomy in Open Radio Access Networks",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032924624",
+ "po_email": "amatta@nsf.gov",
+ "po_sign_block_name": "Abraham Matta",
+ "awd_eff_date": "2026-07-01",
+ "awd_exp_date": "2031-06-30",
+ "tot_intn_awd_amt": 750000.0,
+ "awd_amount": 433609.0,
+ "awd_min_amd_letter_date": "2026-04-20",
+ "awd_max_amd_letter_date": "2026-04-20",
+ "awd_abstract_narration": "The open radio access networks (open RAN) initiative, e.g., O-RAN, shows sweeping momentum in shaping, revolutionizing, and defining next-generation 6G mobile networks. As the key focus of 6G, network autonomy is much anticipated to autonomously manage, operate, and optimize real-world networks, particularly leveraging Artificial Intelligence / Machine Learning (AI/ML) techniques. Existing domain-agnostic AI/ML techniques fail to safely adapt and generalize under unforeseeable, evolving network dynamics, which has become one of the foremost stumbling blocks for the telecommunication industry to fully embrace AI-assisted network automation toward next-generation networks. The research goal of this CAREER project is to achieve trustworthy network autonomy by optimizing for safety, generalizability, and interpretability. To this end, domain-informed AI/ML innovations will be developed to address generic online network control problems in ever-evolving real-world mobile networks. The education goal is to develop next-generation STEM workforce, cultivate and retain talents locally, and engage and inspire K-12 students. The integrated research and education will contribute to bridging the digital divide in Nebraska, rural America, and beyond.\r\n\r\nThe research program of this CAREER project will derive a novel systematic framework of trustworthy AI-native network autonomy in open RAN. First, new online task-oriented digital network twin (DNT) frameworks will be designed to derive DNTs with all the attributes of fidelity, synchronicity, and tractability.  Second, new safe deep reinforcement learning (DRL) frameworks will be designed to achieve verifiable safety for online resource allocation (e.g., dApps/xApps) in real-world networks. Third, new explanation-guided Bayesian optimization frameworks will be designed to achieve interpretable safety for online network configuration (e.g., rApps) under time-evolving dynamics. Moreover, the education program will develop a new campus-wide wireless educational platform based on Husker-Net, a private cellular edge network, to serve multiple courses and educate hundreds of students; establish a new graduate connect program to promote graduate student success and retain talent in Nebraska; and launch a new virtual Hour-of-Code event to engage, inspire, and educate K-12 students.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Qiang",
+   "pi_last_name": "Liu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Qiang Liu",
+   "pi_email_addr": "qiang.liu@unl.edu",
+   "nsf_id": "000862279",
+   "pi_start_date": "2026-04-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Nebraska-Lincoln",
+  "inst_street_address": "2200 VINE ST # 830861",
+  "inst_street_address_2": "",
+  "inst_city_name": "LINCOLN",
+  "inst_state_code": "NE",
+  "inst_state_name": "Nebraska",
+  "inst_phone_num": "4024723171",
+  "inst_zip_code": "68503",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "NE01",
+  "org_lgl_bus_name": "BOARD OF REGENTS OF THE UNIVERSITY OF NEBRASKA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "HTQ6K6NJFHA6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Nebraska-Lincoln",
+  "perf_str_addr": "2200 VINE ST # 830861",
+  "perf_city_name": "LINCOLN",
+  "perf_st_code": "NE",
+  "perf_st_name": "Nebraska",
+  "perf_zip_code": "685032427",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "NE01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "736300",
+   "pgm_ele_name": "Networking Technology and Syst"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 433609.0
+  }
+ ],
+ "por": null
+}

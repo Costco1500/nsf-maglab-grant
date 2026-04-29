@@ -1,0 +1,105 @@
+{
+ "awd_id": "2530170",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Explore novel fire-retardant additives for electrolyte  to enhance battery fire safety",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032924736",
+ "po_email": "fcao@nsf.gov",
+ "po_sign_block_name": "Fangyu Cao",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2028-12-31",
+ "tot_intn_awd_amt": 420988.0,
+ "awd_amount": 420988.0,
+ "awd_min_amd_letter_date": "2026-01-30",
+ "awd_max_amd_letter_date": "2026-01-30",
+ "awd_abstract_narration": "Lithium-ion batteries enable electric transportation, portable electronics, and grid storage, but fire safety remains a critical barrier to wider adoption. In rare but serious events, a battery can enter a self-accelerating heating process that drives rapid chemical breakdown and produces flammable gases, leading to ignition and cascading failures that threaten people, property, and critical infrastructure. This project advances a largely underexplored route to safer batteries: engineering non-flammable or low-flammability electrolytes using flame-retardant additives. The work will provide the scientific basis for electrolyte designs that raise the temperature at which decomposition begins and thereby reduce the likelihood of catastrophic failure, improving safety for applications spanning transportation, aerospace, consumer devices, renewable energy storage, and medical technologies. The project will also provide research opportunities for undergraduate and graduate researchers as well as for high school teachers.\r\n\r\nThe research will pursue three integrated objectives. First, it will quantify how flame-retardant additives affect electrochemical performance, including lithium-ion transport and the formation and composition of the protective surface layer that develops on battery electrodes during early cycling. Second, it will determine how these additives change thermal stability and ignition probability, and it will map the key reactions, rates, and heat-release processes that govern the onset and growth of runaway heating. Third, it will evaluate safety under abusive conditions and use the resulting mechanistic insights to develop and validate new electrolyte formulations that improve both safety and performance. A multidisciplinary, quantitative approach will link electrochemical testing with materials and surface characterization and thermal/ignition measurements to identify additive-electrolyte combinations that suppress flammability while maintaining efficient operation. Results will be disseminated through peer-reviewed publications, conference presentations, and open resources, while simultaneously providing training and mentorship that strengthens the future workforce in battery technology and energy storage.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Li",
+   "pi_last_name": "Qiao",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Li Qiao",
+   "pi_email_addr": "lqiao@purdue.edu",
+   "nsf_id": "000509399",
+   "pi_start_date": "2026-01-30",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Likun",
+   "pi_last_name": "Zhu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Likun Zhu",
+   "pi_email_addr": "zhu154@purdue.edu",
+   "nsf_id": "000572880",
+   "pi_start_date": "2026-01-30",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Purdue University",
+  "inst_street_address": "2550 NORTHWESTERN AVE # 1100",
+  "inst_street_address_2": "",
+  "inst_city_name": "WEST LAFAYETTE",
+  "inst_state_code": "IN",
+  "inst_state_name": "Indiana",
+  "inst_phone_num": "7654941055",
+  "inst_zip_code": "47906",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "IN04",
+  "org_lgl_bus_name": "PURDUE UNIVERSITY",
+  "org_prnt_uei_num": "YRXVL4JYCEF5",
+  "org_uei_num": "YRXVL4JYCEF5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Purdue University",
+  "perf_str_addr": "2550 NORTHWESTERN AVE # 1100",
+  "perf_city_name": "WEST LAFAYETTE",
+  "perf_st_code": "IN",
+  "perf_st_name": "Indiana",
+  "perf_zip_code": "479061332",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "IN04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "140700",
+   "pgm_ele_name": "CFS-Combustion & Fire Systems"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 420988.0
+  }
+ ],
+ "por": null
+}

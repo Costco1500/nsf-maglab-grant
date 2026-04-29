@@ -1,0 +1,114 @@
+{
+ "awd_id": "2544741",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Quantifying the effects of earthquake-induced landslides on mountain erosion and organic carbon mobilization",
+ "cfda_num": "47.050",
+ "org_code": "06030000",
+ "po_phone": "7032922425",
+ "po_email": "jlawrenc@nsf.gov",
+ "po_sign_block_name": "Justin Lawrence",
+ "awd_eff_date": "2026-10-01",
+ "awd_exp_date": "2031-09-30",
+ "tot_intn_awd_amt": 682771.0,
+ "awd_amount": 391160.0,
+ "awd_min_amd_letter_date": "2026-04-07",
+ "awd_max_amd_letter_date": "2026-04-07",
+ "awd_abstract_narration": "When large earthquakes strike mountainous regions, they often trigger widespread landslides that threaten communities, damage infrastructure, and disrupt water and sediment systems. These cascading hazards have far-reaching consequences, influencing river systems, water quality, and carbon transport. Understanding earthquake-induced landslides is therefore important not only for reducing disaster risks abroad, but also for improving hazard assessment and infrastructure resilience in the United States, where similar processes occur in regions such as Alaska, California, and the Pacific Northwest. However, major uncertainties remain in how frequently earthquakes generate landslides and how much carbon they mobilize. This project will address these gaps using the Himalayan Mountains as a natural laboratory.\r\n \r\nThis research will quantify the role of earthquake-induced landslides in erosion and carbon mobilization. It will (1) develop landslide inventories and models to estimate long-term seismic landslide fluxes, (2) measure field samples to quantify organic carbon mobilized by landslides, and (3) use geochemical analyses to determine the reactivity and fate of mobilized carbon. Results will advance understanding of interactions among tectonics, surface processes, and the carbon cycle.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "EAR",
+ "org_div_long_name": "Division Of Earth Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Gen",
+   "pi_last_name": "Li",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Gen Li",
+   "pi_email_addr": "ligen@ucsb.edu",
+   "nsf_id": "000882898",
+   "pi_start_date": "2026-04-07",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Santa Barbara",
+  "inst_street_address": "3227 CHEADLE HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "SANTA BARBARA",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "8058934188",
+  "inst_zip_code": "931060001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "24",
+  "st_cong_dist_code": "CA24",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA, SANTA BARBARA",
+  "org_prnt_uei_num": "GH98ZGGP6RR5",
+  "org_uei_num": "G9QBQDH39DF4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California-Santa Barbara",
+  "perf_str_addr": "3227 CHEADLE HALL",
+  "perf_city_name": "SANTA BARBARA",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "931060001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "24",
+  "perf_st_cong_dist": "CA24",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "333Y00",
+   "pgm_ele_name": "WaLCZ-Water, Land, & Crit Zone"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 391160.0
+  }
+ ],
+ "por": null
+}

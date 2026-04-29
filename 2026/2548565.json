@@ -1,0 +1,102 @@
+{
+ "awd_id": "2548565",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Machine Learning with Behavioral and Social Data",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032927347",
+ "po_email": "sspengle@nsf.gov",
+ "po_sign_block_name": "Sylvia Spengler",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-10-31",
+ "tot_intn_awd_amt": 599986.0,
+ "awd_amount": 339513.0,
+ "awd_min_amd_letter_date": "2026-04-01",
+ "awd_max_amd_letter_date": "2026-04-01",
+ "awd_abstract_narration": "Algorithms increasingly influence the decisions people make in their everyday lives, from what clothing to buy to what movie to watch to what healthcare plan to adopt. There is a pressing need to understand how algorithms interact with human behavior in these settings. This project will develop theoretical foundations and applications for new machine learning algorithms that learn and predict human decisions descriptively from data, as they are, rather than as behavioral theories prescribe them to be. These new algorithms build on recent interpretations of choices as driven predominantly by pairwise interactions, involving new tools from graph theory to modeling human decision making. The unique practical potential of this project stems from its goal to operationalize these behavioral theories within a machine learning framework, making it possible to employ the lessons of behavioral economics to improve the design of large-scale web systems.\r\n\r\nThe project builds on a set of key breakthroughs in the recent literature on machine learning for human decision making that model irrationality through interferences between alternatives in choice sets. The project aims to understand the theoretical limits of these interference-based approaches to modeling human choices, as well as to apply the methods to complex choice problems including ranking problems. The project also aims to adapt these new modeling tools to construct defensive tools capable of protecting people from malicious platform designs, measuring \"irrationality\" and developing a testing framework for identifying platform designs conducive to \"more rational\" decisions. The new tools for machine learning algorithms for modeling irrationality rely heavily on graph-theoretic pairwise analysis, and the project will therefore also build bridges between the literature on decision theory and the literature for the modeling and measurement of social networks, the birthplace of many of these graph-theoretic concepts.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Johan",
+   "pi_last_name": "Ugander",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Johan Ugander",
+   "pi_email_addr": "jugander@stanford.edu",
+   "nsf_id": "000704300",
+   "pi_start_date": "2026-04-01",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Yale University",
+  "inst_street_address": "150 MUNSON ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "NEW HAVEN",
+  "inst_state_code": "CT",
+  "inst_state_name": "Connecticut",
+  "inst_phone_num": "2037854689",
+  "inst_zip_code": "06511",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "CT03",
+  "org_lgl_bus_name": "YALE UNIV",
+  "org_prnt_uei_num": "FL6GV84CKN57",
+  "org_uei_num": "FL6GV84CKN57"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Yale University",
+  "perf_str_addr": "150 MUNSON ST",
+  "perf_city_name": "NEW HAVEN",
+  "perf_st_code": "CT",
+  "perf_st_name": "Connecticut",
+  "perf_zip_code": "065113572",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "CT03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "736400",
+   "pgm_ele_name": "Info Integration & Informatics"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7364",
+   "pgm_ref_txt": "INFO INTEGRATION & INFORMATICS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002223DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2022,
+   "fund_oblg_amt": 339513.0
+  }
+ ],
+ "por": null
+}

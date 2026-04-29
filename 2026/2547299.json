@@ -1,0 +1,118 @@
+{
+ "awd_id": "2547299",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "REU Site: Comparative Animal Model Approaches to Regeneration and Aging",
+ "cfda_num": "47.074",
+ "org_code": "08080000",
+ "po_phone": "7032928165",
+ "po_email": "asimcox@nsf.gov",
+ "po_sign_block_name": "Amanda Simcox",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 464952.0,
+ "awd_amount": 464952.0,
+ "awd_min_amd_letter_date": "2026-04-16",
+ "awd_max_amd_letter_date": "2026-04-16",
+ "awd_abstract_narration": "This REU Site award to the MDI Biological Laboratory, located in Bar Harbor, ME, will support the training of 10 students for 10 weeks during the summers of 2026\u20132028. Each summer, undergraduate students will conduct independent, mentored research projects focused on understanding how living things repair and renew themselves after injury and as they age. Students will work alongside experienced scientists using a diverse set of animal models. Comparitive studies using these animals provide students with a uniquely broad perspective on the biology of healing and aging across the animal kingdom. The program places special emphasis on recruiting students from primarily undergraduate institutions, community colleges, and campuses with limited research infrastructure, broadening participation in science and helping build and strengthen the STEM workforce. In addition to their laboratory research, students participate in workshops on bioinformatics, advanced microscopy, and science communication, as well as a Career Snapshot Series that exposes them to a wide range of scientific career paths in academia, industry, policy, and beyond. Students will learn how research is conducted, and present the results at a student symposium. Assessment of this program will be conducted through pre- and post-program surveys based on the BIO REU URSSA common assessment template, along with long-term tracking of student career outcomes. Students should apply to the REU site using NSF ETAP (Education and Training Application: https://etap.nsf.gov). The training students will receive is aligned with the NSF priority in Biotechnology.\r\n\r\nThe scientific focus of this REU site is comparative regenerative and aging biology, drawing on the complementary strengths of non-mammalian animal model systems. Research groups at MDIBL investigate questions spanning kidney regeneration in zebrafish, limb and heart regeneration in axolotls, stem cell regulation and aging in killifish, neuronal regeneration in zebrafish, nucleolar organization in neurons using C. elegans, tissue repair mediated by macrophages in salamanders, microRNA regulation of stem cell fate in Drosophila, and the role of cytoplasmic germ granules in germline immortality and pluripotency. Students receive individualized mentorship from thirteen faculty investigators and two core facility directors, with each project leveraging MDIBL's state-of-the-art Light Microscopy Facility \u2014 equipped with two-photon confocal, spinning disk, super-resolution, and lightsheet microscopes \u2014 and the Comparative Genomics and Data Science Core for bioinformatics support. Professional development is woven throughout the program via the Communicating Science course, which covers scientific writing, poster and oral presentation skills, and outreach communication, and via a Responsible Conduct of Research workshop covering data management, ethical authorship, and research integrity.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "DBI",
+ "org_div_long_name": "Division of Biological Infrastructure",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Dustin",
+   "pi_last_name": "Updike",
+   "pi_mid_init": "L",
+   "pi_sufx_name": "",
+   "pi_full_name": "Dustin L Updike",
+   "pi_email_addr": "dupdike@mdibl.org",
+   "nsf_id": "000785676",
+   "pi_start_date": "2026-04-16",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Hannah",
+   "pi_last_name": "Lust",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Hannah Lust",
+   "pi_email_addr": "hlust@mdibl.org",
+   "nsf_id": "000893483",
+   "pi_start_date": "2026-04-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Mount Desert Island Biological Laboratory",
+  "inst_street_address": "159 OLD BAR HARBOR RD",
+  "inst_street_address_2": "",
+  "inst_city_name": "BAR HARBOR",
+  "inst_state_code": "ME",
+  "inst_state_name": "Maine",
+  "inst_phone_num": "2072883605",
+  "inst_zip_code": "046097250",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "ME02",
+  "org_lgl_bus_name": "THE MOUNT DESERT ISLAND BIOLOGICAL LABORATORY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "U46RJM97ML83"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Mount Desert Island Biological Laboratory",
+  "perf_str_addr": "159 OLD BAR HARBOR RD",
+  "perf_city_name": "BAR HARBOR",
+  "perf_st_code": "ME",
+  "perf_st_name": "Maine",
+  "perf_zip_code": "046097250",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "ME02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "113900",
+   "pgm_ele_name": "RSCH EXPER FOR UNDERGRAD SITES"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "8038",
+   "pgm_ref_txt": "Biotechnology"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  },
+  {
+   "pgm_ref_code": "9250",
+   "pgm_ref_txt": "REU SITE-Res Exp for Ugrd Site"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 464952.0
+  }
+ ],
+ "por": null
+}

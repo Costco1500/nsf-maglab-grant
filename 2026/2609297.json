@@ -1,0 +1,114 @@
+{
+ "awd_id": "2609297",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Predictive design and control of the electrode/electrolyte interface for improved electrocatalysis",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927104",
+ "po_email": "bchandle@nsf.gov",
+ "po_sign_block_name": "Bert Chandler",
+ "awd_eff_date": "2025-12-01",
+ "awd_exp_date": "2029-05-31",
+ "tot_intn_awd_amt": 601366.0,
+ "awd_amount": 509627.0,
+ "awd_min_amd_letter_date": "2025-12-22",
+ "awd_max_amd_letter_date": "2025-12-22",
+ "awd_abstract_narration": "Electrocatalytic processes can satisfy the growing demand for sustainable fuels and chemicals by enabling the use of renewably generated electricity in industrial chemical production.  To that goal, the project explores fundamental aspects of electrocatalysis that can be deployed in electrochemical reactors (i.e., electrolyzers) to convert the waste product carbon dioxide (CO2), a greenhouse gas, into valuable ethylene, a precursor for plastics production.  Beyond CO2 emissions reduction, the electrochemical approach opens the door to using electricity from wind or solar power \u2013 thus helping to close the carbon cycle. Specifically, the project focuses on improving electrolyzer performance through better understanding of the complex chemistry occurring at the interface between the electrocatalyst and a liquid or polymer electrolyte containing mobile solvent molecules and ions.  The project will additionally enhance science and engineering education through demonstrations of solvent and ion effects in chemistry via the Horizons program and hands-on research experiences in both experiment and computational modeling through a yearly 2-day workshop for high-school students on sustainable chemical production at Clarkson University.\r\n \r\nThe structure and composition of the electrode/electrolyte interface are known to dictate the activity, selectivity, and mechanism of electrocatalytic reactions. The overarching goals of this work are to i) understand quantitatively the chemical and physical interactions that drive near-surface spectator ion and solvent effects in electrocatalysis, ii) refine and benchmark a computationally tractable density functional theory (DFT) based approach to predict these effects, and iii) advance a novel electrochemical technique, developed by the investigator, to tune the electrode/electrolyte interface for enhanced electrocatalysis. To achieve these goals, the project combines DFT modeling with experiments on both well-defined, single-crystal electrodes, and on industrially relevant nanoparticle catalysts, to quantify the cation surface concentration and the effects of solvent-cation-adsorbate/surface interactions during CO2 electroreduction. With this understanding, the investigators will use a technique \u2013 recently developed in their laboratory - to selectively \u201cdecorate\u201d the surface of industrially-relevant electrocatalysts with organic molecules allowing  predictive tailoring of the behavior of solvent and ions at this interface. This approach will not only yield fundamental insight into cation, pH, and solvent effects in electrocatalysis, but also generate a computationally tractable approach to accurately predict these effects. Together, those efforts will identify electrocatalyst-electrolyte combinations and organic modifiers which yield improved CO2 electroreduction performance.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ian",
+   "pi_last_name": "McCrum",
+   "pi_mid_init": "T",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ian T McCrum",
+   "pi_email_addr": "imccrum@ccny.cuny.edu",
+   "nsf_id": "000845508",
+   "pi_start_date": "2025-12-22",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "CUNY City College",
+  "inst_street_address": "160 CONVENT AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "NEW YORK",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "2126505418",
+  "inst_zip_code": "100319101",
+  "inst_country_name": "United States",
+  "cong_dist_code": "13",
+  "st_cong_dist_code": "NY13",
+  "org_lgl_bus_name": "RESEARCH FOUNDATION OF THE CITY UNIVERSITY OF NEW YORK",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "L952KGDMSLV5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "CUNY City College",
+  "perf_str_addr": "160 CONVENT AVE",
+  "perf_city_name": "NEW YORK",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "100319101",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "13",
+  "perf_st_cong_dist": "NY13",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "140100",
+   "pgm_ele_name": "Catalysis"
+  },
+  {
+   "pgm_ele_code": "764400",
+   "pgm_ele_name": "EchemS-Electrochemical Systems"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002526DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 361962.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2025,
+   "fund_oblg_amt": 147665.0
+  }
+ ],
+ "por": null
+}

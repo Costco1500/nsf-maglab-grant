@@ -1,0 +1,118 @@
+{
+ "awd_id": "2554204",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: 2026 Geologic Hydrogen Gordon Conference: Generation, Stimulation, Migration, Accumulation, Exploration, and Economic-Environmental Considerations of Geologic Hydrogen",
+ "cfda_num": "47.050",
+ "org_code": "06030000",
+ "po_phone": "7032924725",
+ "po_email": "jwynn@nsf.gov",
+ "po_sign_block_name": "Jonathan G Wynn",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2026-08-31",
+ "tot_intn_awd_amt": 49977.0,
+ "awd_amount": 49977.0,
+ "awd_min_amd_letter_date": "2026-02-09",
+ "awd_max_amd_letter_date": "2026-02-09",
+ "awd_abstract_narration": "This award supports the 2026 Gordon Research Conference on Geologic Hydrogen, an emerging field exploring naturally occurring hydrogen in Earth\u2019s subsurface and ways to enhance its production. Hydrogen is essential for producing commodity chemicals and meeting energy needs. As an alternative to manufacturing hydrogen, which requires energy-intensive processes, pathways to harness the subsurface environment to produce geologic hydrogen are emerging as economically viable and environmentally benign solutions. Early discoveries and rapidly growing industrial interest suggest that geologic hydrogen could become a vast source of affordable energy, but major uncertainties remain regarding the mechanisms underlying its formation, transport behavior and accumulation, and approaches to evaluate economic and environmental impacts. Consequently, the aim of this conference is to address these challenges and accelerate the creation of fundamental scientific insights and innovative technological development pathways for unlocking the potential of geologic hydrogen as a reliable and affordable energy source. This conference convenes leading experts with the intent to advance the field of geologic hydrogen and train the next generation of scientists and engineers. The project will broaden participation by prioritizing students and early-career researchers, strengthening the U.S. workforce, and fostering cross-disciplinary partnerships that can inform research, innovation, and decision making.\r\n\r\nThe 2026 Gordon Research Conference on Geologic Hydrogen will feature discussion-centered sessions across the full geologic hydrogen system. The technical program covers nine sessions including hydrogen as a potential primary energy source; hydrogen geobiochemistry; source rocks; migration and accumulation mechanisms; monitoring methods and detection; exploration; extraction; stimulated geologic hydrogen production, as well as critical considerations of safety, environment, economics, and ecosystem impacts. The conference is designed to synthesize insights from wide-ranging technology roadmap efforts and recent U.S. investments in stimulated geologic hydrogen production, while maintaining the Gordon Research Conference standard of presenting cutting-edge results. Poster and networking sessions will further promote knowledge exchange. A career development session and a mentor-mentee program led by the Association of Geological Hydrogen will foster workforce development and contribute to building a durable geologic hydrogen community. These efforts align with NSF priorities in empowering STEM talent to fully participate in the critical science and engineering needs, benefiting society by translating knowledge into solutions, and expanding and strengthening the speed and scale of emerging research and communities.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "EAR",
+ "org_div_long_name": "Division Of Earth Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Qingwang",
+   "pi_last_name": "Yuan",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Qingwang Yuan",
+   "pi_email_addr": "Qingwang.Yuan@ttu.edu",
+   "nsf_id": "000832111",
+   "pi_start_date": "2026-02-09",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Greeshma",
+   "pi_last_name": "Gadikota",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Greeshma Gadikota",
+   "pi_email_addr": "gg464@cornell.edu",
+   "nsf_id": "000754358",
+   "pi_start_date": "2026-02-09",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Gordon Research Conferences",
+  "inst_street_address": "5586 POST RD UNIT 2",
+  "inst_street_address_2": "",
+  "inst_city_name": "EAST GREENWICH",
+  "inst_state_code": "RI",
+  "inst_state_name": "Rhode Island",
+  "inst_phone_num": "4017834011",
+  "inst_zip_code": "028183454",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "RI02",
+  "org_lgl_bus_name": "GORDON RESEARCH CONFERENCES",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "XL5ANMKWN557"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Gordon Research Conferences",
+  "perf_str_addr": "5586 POST RD UNIT 2",
+  "perf_city_name": "EAST GREENWICH",
+  "perf_st_code": "RI",
+  "perf_st_name": "Rhode Island",
+  "perf_zip_code": "028183454",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "RI02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "332Y00",
+   "pgm_ele_name": "LET-Life & Enviro Through Time"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "4444",
+   "pgm_ref_txt": "INTERDISCIPLINARY PROPOSALS"
+  },
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 49977.0
+  }
+ ],
+ "por": null
+}

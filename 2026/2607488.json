@@ -1,0 +1,122 @@
+{
+ "awd_id": "2607488",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "RAPID: Organizational Decision-making and Restoration of Rural Healthcare Infrastructure and Access in Texas Smokehouse Creek Fire",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7032927328",
+ "po_email": "harkim@nsf.gov",
+ "po_sign_block_name": "Harrison Kim",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-04-30",
+ "tot_intn_awd_amt": 45000.0,
+ "awd_amount": 34610.0,
+ "awd_min_amd_letter_date": "2026-02-04",
+ "awd_max_amd_letter_date": "2026-02-04",
+ "awd_abstract_narration": "Wildfires are extremely destructive to critical infrastructure sectors, especially in rural communities. Among them, healthcare and public health systems are frequently disrupted or destroyed. Yet, little is known about the decision-making processes that lead to prioritization of resources and efforts as community transitions from response to recovery. This Rapid Response Research (RAPID) project supports research on theoretical and practical implications of organizational behavior and decision-making processes to restore healthcare access in the wake of wildfire disasters. A key focus is on examining differences between work as planned (stipulated in emergency management plans, incident action plans, recovery plans, etc.) and the work as done (implementation of these plans) as well as their effect on vulnerable populations (e.g., persons with physical and mental health vulnerabilities) within vulnerable communities (e.g., rural, low capacity). \r\n\r\nUsing the recent Texas Smokehouse Creek Fire as a case study, this project explores an emerging theme of research on how decisions are made and implemented with respect to prioritizing the restoration of healthcare access as incident operations transition from response to recovery. In February 2024, nearly 1.25 M acres of the rural Texas panhandle was consumed by fire in less than two weeks. It significantly disrupted healthcare operations, access, and services in affected communities. To better understand the phenomenon, the research team collects highly ephemeral data including participant observations in planning meetings and briefings within the Emergency Operation Centers, emergency management offices, local and regional health departments, hospitals, nursing homes, and other health care facilities as well as in-person semi-structured interviews with officials across public health, emergency management and relevant public safety leaders in the communities directly impacted by the fire. They are supplemented with secondary data including incident action plans, demobilization plans, operational briefings, recovery plans, and communications with the public and media immediately preceding, during, and after the fire. Deidentified data are shared and published via NHERI DesignSafe for research community use. Through analysis of the interviews, observations, and plans and other documents, the team develops transferable knowledge critical to informing planning and decision-making for restoration of essential health services, particularly for vulnerable communities affected by wildfires and other disasters.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Jordan",
+   "pi_last_name": "Purdum",
+   "pi_mid_init": "C",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jordan C Purdum",
+   "pi_email_addr": "jcpurdum@uh.edu",
+   "nsf_id": "000869999",
+   "pi_start_date": "2026-02-04",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Houston",
+  "inst_street_address": "4300 MARTIN LUTHER KING BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "HOUSTON",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "7137435773",
+  "inst_zip_code": "77204",
+  "inst_country_name": "United States",
+  "cong_dist_code": "18",
+  "st_cong_dist_code": "TX18",
+  "org_lgl_bus_name": "UNIVERSITY OF HOUSTON SYSTEM",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "QKWEF8XLMTT3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Houston",
+  "perf_str_addr": "4300 MARTIN LUTHER KING BLVD",
+  "perf_city_name": "HOUSTON",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "772043067",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "18",
+  "perf_st_cong_dist": "TX18",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "163800",
+   "pgm_ele_name": "HDBE-Humans, Disasters, and th"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "036E",
+   "pgm_ref_txt": "CIVIL INFRASTRUCTURE"
+  },
+  {
+   "pgm_ref_code": "041E",
+   "pgm_ref_txt": "HAZARD AND DISASTER REDUCTION"
+  },
+  {
+   "pgm_ref_code": "042E",
+   "pgm_ref_txt": "HAZARD AND DISASTER RESPONSE"
+  },
+  {
+   "pgm_ref_code": "132Z",
+   "pgm_ref_txt": "FIRE-Wildland Fire"
+  },
+  {
+   "pgm_ref_code": "7914",
+   "pgm_ref_txt": "RAPID"
+  },
+  {
+   "pgm_ref_code": "9102",
+   "pgm_ref_txt": "WOMEN, MINORITY, DISABLED, NEC"
+  },
+  {
+   "pgm_ref_code": "CVIS",
+   "pgm_ref_txt": "CIVIL INFRASTRUCTURE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 34610.0
+  }
+ ],
+ "por": null
+}

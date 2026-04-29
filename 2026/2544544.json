@@ -1,0 +1,118 @@
+{
+ "awd_id": "2544544",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Enabling Trustworthy Quantum Optimization through Software and Hardware Co-Design",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032927049",
+ "po_email": "ebehrman@nsf.gov",
+ "po_sign_block_name": "Elizabeth Behrman",
+ "awd_eff_date": "2026-09-15",
+ "awd_exp_date": "2031-08-31",
+ "tot_intn_awd_amt": 796539.0,
+ "awd_amount": 436255.0,
+ "awd_min_amd_letter_date": "2026-03-30",
+ "awd_max_amd_letter_date": "2026-03-30",
+ "awd_abstract_narration": "Quantum computers have the potential to transform critical sectors such as drug discovery, materials engineering, logistics, and energy infrastructure by solving complex decision-making and resource allocation problems, commonly known as optimization problems, that challenge even the most powerful classical supercomputers. Nations worldwide are investing heavily in the development of large-scale quantum systems capable of running increasingly sophisticated programs. However, realizing practical value from quantum computing requires more than advances in hardware; it demands new approaches that coordinate hardware and software so these systems can operate reliably, efficiently, and securely. Rather than viewing useful quantum computing as dependent solely on fully error-corrected, general-purpose quantum computers designed to run a wide range of tasks, this award advances a scalable and complementary path centered on quantum optimization as a unifying and strategically important application area. By establishing design principles that align software and hardware around optimization workloads, the project seeks to accelerate the transition of quantum technologies from experimental demonstrations to practical computing tools while helping shape the architecture of future scalable systems. The integrated education plan will prepare the next generation of quantum engineers through research-based undergraduate courses, partnerships with regional colleges that have historically had limited access to quantum research, and accessible training resources for industry. Through its educational and workforce development pathways, the project will expand who contributes to and benefits from the rapidly growing field of quantum technology.\r\n\r\n\r\nThis project redefines the quantum computing stack by aligning its layers around a single high-impact application: optimization workloads. A central innovation elevates the application layer into the system-level design process, enabling architecture-aware restructuring of computational problems at the application level prior to execution. This shift unlocks three capabilities: reducing quantum error-correction overhead by embedding partial resilience into problem instances, improving efficiency on modular and distributed architectures through topology-aligned mappings, and enabling privacy-preserving quantum optimization on shared or untrusted platforms. Because these transformations operate at the problem level, the resulting application-layer techniques remain adaptable to emerging quantum hardware technologies, computational models, and algorithms as quantum systems evolve. Building on this foundation, the project co-designs the full computing stack, spanning application transformations, compilation, error correction, and hardware, to enable reliable and scalable quantum optimization. At the device level, the project develops application-aware techniques that adapt hardware behavior to problem structure, reducing communication overhead, improving fidelity, and shortening execution time. Together, these efforts establish foundational system design principles for trustworthy and scalable quantum optimization and inform the architecture of next-generation quantum computing systems.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ramin",
+   "pi_last_name": "Ayanzadeh",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ramin Ayanzadeh",
+   "pi_email_addr": "ayanzadeh@colorado.edu",
+   "nsf_id": "000827953",
+   "pi_start_date": "2026-03-30",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Colorado at Boulder",
+  "inst_street_address": "3100 MARINE ST",
+  "inst_street_address_2": "STE 481 572 UCB",
+  "inst_city_name": "Boulder",
+  "inst_state_code": "CO",
+  "inst_state_name": "Colorado",
+  "inst_phone_num": "3034926221",
+  "inst_zip_code": "803090001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "CO02",
+  "org_lgl_bus_name": "THE REGENTS OF THE UNIVERSITY OF COLORADO",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "SPVKK1RC2MZ3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Colorado at Boulder",
+  "perf_str_addr": "3100 MARINE ST",
+  "perf_city_name": "Boulder",
+  "perf_st_code": "CO",
+  "perf_st_name": "Colorado",
+  "perf_zip_code": "803090001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "CO02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "089Y00",
+   "pgm_ele_name": "FET-Fndtns of Emerging Tech"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7928",
+   "pgm_ref_txt": "QUANTUM COMPUTING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 436255.0
+  }
+ ],
+ "por": null
+}

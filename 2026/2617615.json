@@ -1,0 +1,126 @@
+{
+ "awd_id": "2617615",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Well-posedness and long-time behavior of reaction-diffusion and kinetic equations",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032922948",
+ "po_email": "slevine@nsf.gov",
+ "po_sign_block_name": "Stacey Levine",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2029-05-31",
+ "tot_intn_awd_amt": 453932.0,
+ "awd_amount": 87716.0,
+ "awd_min_amd_letter_date": "2026-02-13",
+ "awd_max_amd_letter_date": "2026-02-13",
+ "awd_abstract_narration": "This project focuses on the behavior of physical, chemical, and biological systems that can be modelled by partial differential equations (PDEs).  The forces that determine the time-evolution of these systems are complex, making their analysis subtle and technical.  Two fundamental questions of interest are the qualitative behavior of these systems, e.g., whether solutions have large fluctuations, and their long-time behavior, e.g., by quantifying the speed with which an invasive species overruns a new environment.  These questions are interdependent, with the latter relying on an understanding of the former.  Our ability to understand the long-time behavior of PDE, including identifying the key quantities on which each long-time outcome depends, allows us to predict the behavior of real-world systems in a way that cannot be captured purely by numerical simulation, which, by necessity, is restricted to finite time scales.  This project will develop novel methods for these goals.  Graduate and undergraduate research will be integrated into the project, training the next generation of applied mathematicians and scientists. The project also involves a summer boot camp for entering applied mathematics PhD students transitioning from adjacent, but nonmathematical, fields that shore up their mathematical reasoning (logical thinking) and technical writing skills.  Their training is impactful because these students have diverse interests (mathematical biology, machine learning, data science, PDE and numerical analysis, etc.) and go on to careers in industry, academia, and national labs.\r\n\r\nThis project focuses on advances in reaction-diffusion equations and collisional kinetic equations.  In the former, the project will develop a novel \"Stein's method\" approach to PDE that is based on the observation that monotonic steady states of a given PDE satisfy first order autonomous ordinary differential equations (ODE) and that, to show convergence of a generic solution of the PDE to such a steady state, it is enough to show that the generic solution converges to a solution of the ODE.  The research will leverage new functional inequalities and ideas in the calculus of variations.  In the latter, the project will import techniques from parabolic theory and stochastic analysis to characterize when blow-up occurs in generic domains (both with and without boundaries).  This requires the precise and quantitative understanding of the regularity of solutions near the boundary in physical space and the decay of solutions at \"large\" velocities.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Christopher",
+   "pi_last_name": "Henderson",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Christopher Henderson",
+   "pi_email_addr": "ckhenderson@math.arizona.edu",
+   "nsf_id": "000679026",
+   "pi_start_date": "2026-02-13",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Maryland, College Park",
+  "inst_street_address": "3112 LEE BUILDING",
+  "inst_street_address_2": "",
+  "inst_city_name": "COLLEGE PARK",
+  "inst_state_code": "MD",
+  "inst_state_name": "Maryland",
+  "inst_phone_num": "3014056269",
+  "inst_zip_code": "207425100",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "MD04",
+  "org_lgl_bus_name": "UNIVERSITY OF MARYLAND, COLLEGE PARK",
+  "org_prnt_uei_num": "NPU8ULVAAS23",
+  "org_uei_num": "NPU8ULVAAS23"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Maryland, College Park",
+  "perf_str_addr": "3112 LEE BUILDING",
+  "perf_city_name": "COLLEGE PARK",
+  "perf_st_code": "MD",
+  "perf_st_name": "Maryland",
+  "perf_zip_code": "207425100",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "MD04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126600",
+   "pgm_ele_name": "APPLIED MATHEMATICS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "9251",
+   "pgm_ref_txt": "REU SUPP-Res Exp for Ugrd Supp"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002829DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002526DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002728DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2025,
+   "fund_oblg_amt": 87716.0
+  }
+ ],
+ "por": null
+}

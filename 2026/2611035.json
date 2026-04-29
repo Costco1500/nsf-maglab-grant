@@ -1,0 +1,154 @@
+{
+ "awd_id": "2611035",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: CASC-NSF Community Summit: Ensuring a Sustainable National Strategy for Computing Educational Transformation and Infrastructure",
+ "cfda_num": "47.070",
+ "org_code": "05090000",
+ "po_phone": "7032925184",
+ "po_email": "awapon@nsf.gov",
+ "po_sign_block_name": "Amy Apon",
+ "awd_eff_date": "2026-01-15",
+ "awd_exp_date": "2026-12-31",
+ "tot_intn_awd_amt": 199163.0,
+ "awd_amount": 199163.0,
+ "awd_min_amd_letter_date": "2026-01-27",
+ "awd_max_amd_letter_date": "2026-01-27",
+ "awd_abstract_narration": "This project led by the Coalition for Academic Scientific Computation (CASC) is for a one-day workshop in mid-March in the Washington DC area. The objective is to convene a meeting with leaders and representatives from academia and academic partners to strategize how to partner with industry, philanthropy, and federal and state governments to support educational transformation that leverages computing and data infrastructure. The infrastructure includes the resources, expertise, and people needed to provide for educational transformation and research that are critical for US competitiveness, and a world-class educated workforce both now and in the near future.\r\n\r\nThe intellectual merit of the workshop includes a unique formulation seeking national participation; the  workshop includes a set of five goals and outcomes resulting in a report to NSF. Broader Impact is tied directly to potential activities resulting from this workshop in strengthening access to national-scale distributed computing resources with regional and state-level engagement and coordination. The scale of investments by industry in AI and HPC computing infrastructure is expected to be significant, and will prepare the next generation of fundamental and applied research to drive economic growth and national competitiveness.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "OAC",
+ "org_div_long_name": "Office of Advanced Cyberinfrastructure (OAC)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Kathryn",
+   "pi_last_name": "Kelley",
+   "pi_mid_init": "L",
+   "pi_sufx_name": "",
+   "pi_full_name": "Kathryn L Kelley",
+   "pi_email_addr": "kelley@casc.org",
+   "nsf_id": "000849677",
+   "pi_start_date": "2026-01-27",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Jill",
+   "pi_last_name": "Gemmill",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jill Gemmill",
+   "pi_email_addr": "gemmill@clemson.edu",
+   "nsf_id": "000105287",
+   "pi_start_date": "2026-01-27",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "James",
+   "pi_last_name": "von Oehsen",
+   "pi_mid_init": "B",
+   "pi_sufx_name": "",
+   "pi_full_name": "James B von Oehsen",
+   "pi_email_addr": "jvonoehs@andrew.cmu.edu",
+   "nsf_id": "000193656",
+   "pi_start_date": "2026-01-27",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Richard",
+   "pi_last_name": "Knepper",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Richard Knepper",
+   "pi_email_addr": "rich.knepper@cornell.edu",
+   "nsf_id": "000596780",
+   "pi_start_date": "2026-01-27",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Preston",
+   "pi_last_name": "Smith",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Preston M Smith",
+   "pi_email_addr": "psmith@purdue.edu",
+   "nsf_id": "000674002",
+   "pi_start_date": "2026-01-27",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "COALITION FOR ACADEMIC SCIENTIFIC COMPUTATION, INC.",
+  "inst_street_address": "1420 GRAY ST S",
+  "inst_street_address_2": "",
+  "inst_city_name": "GULFPORT",
+  "inst_state_code": "FL",
+  "inst_state_name": "Florida",
+  "inst_phone_num": "2026705798",
+  "inst_zip_code": "337073335",
+  "inst_country_name": "United States",
+  "cong_dist_code": "13",
+  "st_cong_dist_code": "FL13",
+  "org_lgl_bus_name": "COALITION FOR ACADEMIC SCIENTIFIC COMPUTATION, INC.",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "ZTULLH6J6AD1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "COALITION FOR ACADEMIC SCIENTIFIC COMPUTATION, INC.",
+  "perf_str_addr": "1717 Pennsylvania Ave. NW, Suite 1025",
+  "perf_city_name": "Washington",
+  "perf_st_code": "DC",
+  "perf_st_name": "District of Columbia",
+  "perf_zip_code": "200063951",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "00",
+  "perf_st_cong_dist": "DC00",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "296Y00",
+   "pgm_ele_name": "NAIRR-Nat AI Research Resource"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "158Z",
+   "pgm_ref_txt": "Translational Research"
+  },
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 199163.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,98 @@
+{
+ "awd_id": "2514372",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Utilizing Industrial Waste for Sustainable Soil Restoration Post-wildfire",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032924539",
+ "po_email": "lcamacho@nsf.gov",
+ "po_sign_block_name": "Lucy Camacho",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 285308.0,
+ "awd_amount": 285308.0,
+ "awd_min_amd_letter_date": "2026-04-08",
+ "awd_max_amd_letter_date": "2026-04-08",
+ "awd_abstract_narration": "This collaborative project will address a major challenge in food manufacturing \u2013 the annual generation of millions of tons of waste. This waste is called food industry byproduct.  It cannot be recycled or used in agriculture due to possible contamination and its alkaline nature. This project will explore the possibility of using food industry byproduct to restore wildfire-impacted soils. Wildfires pose a growing threat to U.S. communities. They burn millions of acres annually and negatively influence soil, resulting in decreased soil nutrients, loss of vegetation, soil erosion, landslides, ash deposition, and soil and water contamination. The project will conduct experiments to determine conditions under which food industry byproducts can be used to stabilize and re-fertilize soils affected by wildfires.  Undergraduate and graduate students will participate in the research. The team will engage K-12 students and high school teachers and students with hands-on experiences to stimulate interest in STEM fields.\r\n\r\nThis project will develop a sustainable approach for wildfire-burned soil rehabilitation using waste from the food industry for soil stabilization and re-fertilization. The project will (i) characterize the physical-chemical-geotechnical, erosion, and leaching properties of food industry byproduct and wildfire-burned soil; (ii) evaluate the suitability and efficacy of food industry byproduct amendment for stabilization of burned soil under controlled lab conditions, simulating variable field conditions; (iii) evaluate the life cycle sustainability and develop a quantitative sustainability design framework for food industry byproduct amendment of wildfire-burned soil; and (iv) evaluate the feasibility and develop guidelines for field implementation. The outcomes from this project will be: (1) a comprehensive understanding of the fundamental mechanisms underlying the interaction between burned soils and the food industry byproduct and (2) a quantitative sustainable design framework and a decision-support matrix to recommend the required proportions of food industry byproduct under varying conditions such as fire intensity and burn severity, soil conditions, and climatic factors. Through comprehensive laboratory testing, statistical analyses, and life cycle resilience and sustainability assessment, the project will provide a comprehensive framework for sustainable wildfire recovery and an innovative waste management strategy for food industry byproducts.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Arvin",
+   "pi_last_name": "Farid",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Arvin Farid",
+   "pi_email_addr": "arvinfarid@boisestate.edu",
+   "nsf_id": "000509354",
+   "pi_start_date": "2026-04-08",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Boise State University",
+  "inst_street_address": "1910 UNIVERSITY DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "BOISE",
+  "inst_state_code": "ID",
+  "inst_state_name": "Idaho",
+  "inst_phone_num": "2084261574",
+  "inst_zip_code": "837250001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "ID02",
+  "org_lgl_bus_name": "BOISE STATE UNIVERSITY",
+  "org_prnt_uei_num": "HYWTVM5HNFM3",
+  "org_uei_num": "HYWTVM5HNFM3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Boise State University",
+  "perf_str_addr": "1910 UNIVERSITY DR",
+  "perf_city_name": "BOISE",
+  "perf_st_code": "ID",
+  "perf_st_name": "Idaho",
+  "perf_zip_code": "837250001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "ID02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "764300",
+   "pgm_ele_name": "EnvS-Environmtl Sustainability"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 285308.0
+  }
+ ],
+ "por": null
+}

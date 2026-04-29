@@ -1,0 +1,102 @@
+{
+ "awd_id": "2541246",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Influence of Microplastics on Aerosol Processes",
+ "cfda_num": "47.049",
+ "org_code": "03090000",
+ "po_phone": "7032927416",
+ "po_email": "selshall@nsf.gov",
+ "po_sign_block_name": "Samy El-Shall",
+ "awd_eff_date": "2026-03-15",
+ "awd_exp_date": "2031-02-28",
+ "tot_intn_awd_amt": 750000.0,
+ "awd_amount": 750000.0,
+ "awd_min_amd_letter_date": "2026-02-27",
+ "awd_max_amd_letter_date": "2026-02-27",
+ "awd_abstract_narration": "With support from the Environmental Chemical Sciences (ECS) program in the Chemistry Section, Professor Alison Bain at Oregon State University is investigating the impact of atmospheric micro- and nanoplastics on the physical properties of mixed-phase aerosol droplets. Field studies now routinely find micro- and nanoplastics in atmospheric aerosol samples. However, the impacts of these plastics on aerosol-phase properties and processes are not well understood. Professor Bain and her students will conduct macroscopic and aerosol droplet-scale experiments utilizing plastics of different chemical structures and morphologies to systematically study the impacts of the timescale of environmental aging on the surface morphology and chemistry of micro- and nanoplastics; the uptake of water and other chemical species; and the mixing of micro- and nanoplastics with existing aerosols. Their studies could establish a fundamental understanding of the impact of micro- and nanoplastics on aerosol physical properties, which could significantly contribute to the scientific understanding of the interactions between atmospheric plastics and other aerosols. The educational efforts of this project include training undergraduate students to efficiently handle large datasets common in analytical and environmental chemistry, and developing science lessons investigating microplastics for students in rural Oregon.\r\n\r\nThis project will investigate how plastic type and the changing surface chemistry and morphology during environmental aging impact aerosol properties and processes. Using a wide variety of plastics commonly found in the environment, such as polyethylene, polystyrene, and nylon, Professor Bain and her team will age plastics in the lab and investigate the sorption of water and surface-active organic molecules to and from plastic surfaces. Additionally, they will develop new instrumentation to investigate the physical processes of mixed plastic-aqueous aerosol at the single particle level. Specifically, this project will investigate where these nano- and microplastics are located in mixed-phase systems, and how they might alter aerosol hygroscopicity and the partitioning of surface-active molecules. The education efforts will integrate technical computing into undergraduate analytical chemistry, where students will learn to work with large datasets and leverage AI to efficiently develop code for data analysis. Additionally, in collaboration with the SMILE (Science & Math Investigative Learning Experiences) program, a hands-on science lesson characterizing microplastics will be developed for middle and high school students.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "CHE",
+ "org_div_long_name": "Division Of Chemistry",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Alison",
+   "pi_last_name": "Bain",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Alison Bain",
+   "pi_email_addr": "alison.bain@oregonstate.edu",
+   "nsf_id": "000967544",
+   "pi_start_date": "2026-02-27",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Oregon State University",
+  "inst_street_address": "1500 SW JEFFERSON AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "CORVALLIS",
+  "inst_state_code": "OR",
+  "inst_state_name": "Oregon",
+  "inst_phone_num": "5417374933",
+  "inst_zip_code": "973318655",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "OR04",
+  "org_lgl_bus_name": "OREGON STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "MZ4DYXE1SL98"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Oregon State University",
+  "perf_str_addr": "1500 SW JEFFERSON AVE",
+  "perf_city_name": "CORVALLIS",
+  "perf_st_code": "OR",
+  "perf_st_name": "Oregon",
+  "perf_zip_code": "973318655",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "OR04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "688200",
+   "pgm_ele_name": "Environmental Chemical Science"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 750000.0
+  }
+ ],
+ "por": null
+}

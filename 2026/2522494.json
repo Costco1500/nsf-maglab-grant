@@ -1,0 +1,122 @@
+{
+ "awd_id": "2522494",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: AIMing: Synergistic Advancement of AI and Mathematics",
+ "cfda_num": "47.049, 47.070",
+ "org_code": "03040000",
+ "po_phone": "7032924885",
+ "po_email": "tbartosz@nsf.gov",
+ "po_sign_block_name": "Tomek Bartoszynski",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2028-12-31",
+ "tot_intn_awd_amt": 400000.0,
+ "awd_amount": 400000.0,
+ "awd_min_amd_letter_date": "2025-12-30",
+ "awd_max_amd_letter_date": "2025-12-30",
+ "awd_abstract_narration": "This collaborative research project aims to synergize advancements in artificial intelligence (AI) and mathematics to enhance computational methods for mathematical reasoning and expedite mathematical discovery. The project brings together a team of experts from the mathematical sciences, computer science, and AI, leveraging their complementary skills to tackle complex problems in these intersecting fields. The research will focus on developing AI models that can reason constructively about complex mathematical problems, improving formal proof systems, and creating new AI tools that integrate mathematical intuition and creativity. Additionally, the project seeks to advance AI with mathematical foundations, aiming for more interpretable, controllable, and trustworthy AI models. By addressing both the advancement of mathematical research through AI and the enhancement of AI with mathematical insights, the project aims to create significant breakthroughs in both areas, ultimately contributing to broader societal impacts and scientific knowledge.\r\n\r\nMore specifically, this project investigates how to endow AI systems with the ability to reason constructively and intuitively about complex mathematical problems, using techniques from reinforcement learning, generative modeling, and formal proof verification. Central to the research is the modeling of theorem proving as a sequential decision-making process, where formal proofs are framed as trajectories through combinatorially structured state and action spaces. The team will develop scalable task embeddings to quantify the complexity and diversity of reasoning tasks, enabling curriculum learning strategies and improved training data generation. Ideas from intrinsic motivation such as novelty and surprise will guide proof-space exploration in settings where reward signals are sparse or delayed. The project also aims to construct interpretable and elegant proofs by identifying efficient trajectories through the reasoning space, aligned with human-interpretable landmarks, and to develop alignment metrics for selecting models suited to specific problem types. In parallel, the team will investigate the mathematical foundations of neural architectures, analyzing the representational power and optimization of transformer-based models in formal reasoning contexts. Generative models will be applied to construct counterexamples and structured mathematical objects, providing tools for discovery in mathematical domains such as knot theory, group theory, and algebraic geometry. Through these integrated efforts, the project seeks to advance both the development of mathematically grounded AI systems and the use of AI as a tool for mathematical research.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Sergei",
+   "pi_last_name": "Gukov",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sergei Gukov",
+   "pi_email_addr": "gukov@theory.caltech.edu",
+   "nsf_id": "000202528",
+   "pi_start_date": "2025-12-30",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Animashree",
+   "pi_last_name": "Anandkumar",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Animashree Anandkumar",
+   "pi_email_addr": "anima@caltech.edu",
+   "nsf_id": "000542748",
+   "pi_start_date": "2025-12-30",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "California Institute of Technology",
+  "inst_street_address": "1200 E CALIFORNIA BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "PASADENA",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "6263956219",
+  "inst_zip_code": "911250001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "28",
+  "st_cong_dist_code": "CA28",
+  "org_lgl_bus_name": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "U2JMKHNS5TG4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "California Institute of Technology",
+  "perf_str_addr": "1200 E CALIFORNIA BLVD",
+  "perf_city_name": "PASADENA",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "911250001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "28",
+  "perf_st_cong_dist": "CA28",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "745400",
+   "pgm_ele_name": "MSPA-INTERDISCIPLINARY"
+  },
+  {
+   "pgm_ele_code": "287800",
+   "pgm_ele_name": "Special Projects - CCF"
+  },
+  {
+   "pgm_ele_code": "748400",
+   "pgm_ele_name": "IIS Special Projects"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "079Z",
+   "pgm_ref_txt": "Machine Learning Theory"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 400000.0
+  }
+ ],
+ "por": null
+}

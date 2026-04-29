@@ -1,0 +1,98 @@
+{
+ "awd_id": "2611150",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: May Midwestern Microlocal Meeting 2026",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032922595",
+ "po_email": "mbocea@nsf.gov",
+ "po_sign_block_name": "Marian Bocea",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2027-04-30",
+ "tot_intn_awd_amt": 9600.0,
+ "awd_amount": 9600.0,
+ "awd_min_amd_letter_date": "2026-03-18",
+ "awd_max_amd_letter_date": "2026-03-18",
+ "awd_abstract_narration": "This award supports participation in the fourth May Midwestern Microlocal Meeting, held May 9-10, 2026 in Chicago. The propagation of waves, a ubiquitous phenomenon in the physical world, is described by a variety of interrelated partial differential equations. The study of the solutions of the equations of wave motion has been advanced by the use of the techniques of microlocal analysis, which allow mathematicians to make precise the notion of the distribution of a wave in both position and direction, and to study its evolution from this perspective. Applications of microlocal analysis in science and engineering include phenomena on both large and small scales, such as propagation of gravitational waves in general relativity, of seismic waves in the Earth, and the relationship between the wavelike motion of quantum particles and the motion of point particles that approximate them in Newtonian physics. The May Midwestern Microlocal Meeting is one in a series of meetings designed to disseminate recent progress in this field and to train students and postdoctoral researchers in its techniques.\r\n\r\nThe series of May Midwestern Microlocal Meetings was started in 2015. The meetings bring together experts in microlocal analysis and related fields, graduate students, and recent PhDs to exchange ideas and possibly begin new collaborations. This project partly covers the travel expenses of invited speakers and of graduate students and junior mathematicians who will be in attendance. The field of microlocal analysis started in the 1970s with the work of Kohn and Nirenberg, Maslov, H\u00f6rmander, Duistermaat and H\u00f6rmander, Duistermaat and Guillemin, mostly to construct parametrices of elliptic and hyperbolic problems and to study the spectra of pseudodifferential operators on compact manifolds and manifolds with boundary. This field has grown tremendously, and it has found applications in many areas of pure and applied mathematics including dynamical systems, general relativity, medical imaging, and oil prospecting. There will be seven lectures given by invited speakers. The areas of focus will include spectral and scattering theory, general relativity, inverse problems, and generalized Radon and X-ray transforms. The titles and abstracts of the talks will be posted on the conference homepage and will remain there for years to come. Information about the conference is at https://www.math.purdue.edu/~kdatchev/MMMM2026/.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Jared",
+   "pi_last_name": "Wunsch",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jared Wunsch",
+   "pi_email_addr": "jwunsch@math.northwestern.edu",
+   "nsf_id": "000518033",
+   "pi_start_date": "2026-03-18",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Northwestern University at Chicago",
+  "inst_street_address": "633 CLARK ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "EVANSTON",
+  "inst_state_code": "IL",
+  "inst_state_name": "Illinois",
+  "inst_phone_num": "3125037955",
+  "inst_zip_code": "602080001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "09",
+  "st_cong_dist_code": "IL09",
+  "org_lgl_bus_name": "NORTHWESTERN UNIVERSITY",
+  "org_prnt_uei_num": "KG76WYENL5K1",
+  "org_uei_num": "KG76WYENL5K1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Northwestern University at Chicago",
+  "perf_str_addr": "2033 Sheridan Road",
+  "perf_city_name": "EVANSTON",
+  "perf_st_code": "IL",
+  "perf_st_name": "Illinois",
+  "perf_zip_code": "602080830",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "09",
+  "perf_st_cong_dist": "IL09",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "128100",
+   "pgm_ele_name": "ANALYSIS PROGRAM"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 9600.0
+  }
+ ],
+ "por": null
+}

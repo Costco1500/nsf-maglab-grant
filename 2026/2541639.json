@@ -1,0 +1,118 @@
+{
+ "awd_id": "2541639",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Ultrapolar Molecules: New Opportunities for Quantum Simulation",
+ "cfda_num": "47.049",
+ "org_code": "03010000",
+ "po_phone": "7032924687",
+ "po_email": "jdwillia@nsf.gov",
+ "po_sign_block_name": "Jeremiah D. Williams",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2031-02-28",
+ "tot_intn_awd_amt": 822444.0,
+ "awd_amount": 504319.0,
+ "awd_min_amd_letter_date": "2026-02-25",
+ "awd_max_amd_letter_date": "2026-02-25",
+ "awd_abstract_narration": "Quantum mechanics shapes how systems behave at every scale, from the dynamics of neutron stars to the rearrangement of electrons during chemical reactions. The PI and her group will use ultracold quantum gases\u2014atoms or molecules cooled to nearly absolute zero temperature\u2014to study and simulate such systems. A major recent advance has been the use of ultracold polar molecules, whose strong, tunable interactions provide powerful control over their internal states and motion. The next step is to produce more strongly interacting types of polar molecules (silver-potassium), to reach the interaction strengths needed to explore exotic new states of matter.  With this leap in technology, the PI and students will advance ultracold polar molecules as a quantum platform for discovery on an equal footing to the successes of ultracold atoms, leading to better understanding of the microscopic origins behind exotic phases of matter. The work will train graduate and undergraduate students on quantum hardware and technologies.  Furthermore, the PI will develop a new graduate-level course on atomic physics to train PhD students and advanced undergraduates, incorporating modern elements of quantum information science with atomic systems.\r\n\r\nThe PI and her team will create and use a new molecule\u2014potassium-silver (KAg), which is predicted to have an 8.5 Debye electric dipole moment in its ground state.  Due to the multiple isotopes of potassium, KAg can be prepared either as a composite bosonic or fermionic molecule.  Compared to existing ultracold molecules assembled from alkali elements, KAg will also be created by preparing the individual atomic constituents to sub-microkelvin temperatures, transferring to a bound state via a magnetic Feshbach resonance, and forming the ground state molecule through two-photon coherent Raman transfer.  The molecule will inherit the ultracold temperature of the atoms.  The benefit of KAg lies in its exceedingly high dipole-dipole interaction strength, an order of magnitude or more compared to the dipolar fermionic molecules currently created.   A high dipole moment aids in (1) further evaporative cooling of the molecular gas to quantum degeneracy, requiring \u201cshielding\u201d techniques to prevent inelastic collisions, (2) higher critical temperatures for dipolar superfluid phases to be stabilized, and (3) novel mechanisms to load large, low-entropy molecular tweezer arrays.  The creation and control of \u201cultrapolar\u201d molecules represent a viable pathway for molecule-based quantum simulation to reveal microscopic details of the topological p+ip superfluid phase, dipolar supersolids, and dipolar quantum spin liquids.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "PHY",
+ "org_div_long_name": "Division Of Physics",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Zoe",
+   "pi_last_name": "Yan",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Zoe Yan",
+   "pi_email_addr": "zzyan@uchicago.edu",
+   "nsf_id": "0000A0DVL",
+   "pi_start_date": "2026-02-25",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Chicago",
+  "inst_street_address": "5801 S ELLIS AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "CHICAGO",
+  "inst_state_code": "IL",
+  "inst_state_name": "Illinois",
+  "inst_phone_num": "7737028669",
+  "inst_zip_code": "606375418",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "IL01",
+  "org_lgl_bus_name": "UNIVERSITY OF CHICAGO",
+  "org_prnt_uei_num": "ZUE9HKT2CLC9",
+  "org_uei_num": "ZUE9HKT2CLC9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Chicago",
+  "perf_str_addr": "5801 S ELLIS AVE",
+  "perf_city_name": "CHICAGO",
+  "perf_st_code": "IL",
+  "perf_st_name": "Illinois",
+  "perf_zip_code": "606375418",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "IL01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "124100",
+   "pgm_ele_name": "AMO Experiment/Atomic, Molecul"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 504319.0
+  }
+ ],
+ "por": null
+}

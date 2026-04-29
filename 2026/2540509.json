@@ -1,0 +1,102 @@
+{
+ "awd_id": "2540509",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: High-Precision Phototoxic Subtractive Engineering of Multicellular Tissues with Immune-Mediated Clearance",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032922390",
+ "po_email": "rbardhan@nsf.gov",
+ "po_sign_block_name": "Rizia Bardhan",
+ "awd_eff_date": "2026-06-01",
+ "awd_exp_date": "2031-05-31",
+ "tot_intn_awd_amt": 500001.0,
+ "awd_amount": 500001.0,
+ "awd_min_amd_letter_date": "2026-04-08",
+ "awd_max_amd_letter_date": "2026-04-08",
+ "awd_abstract_narration": "This CAREER project will develop new ways to reshape living tissues for tissue engineering and regenerative medicine.  Nature shapes organs and tissues by selectively removing cells in a process called apoptosis.  This project will use spatially patterned light to induce apoptosis selectively to shape tissues.  The high-resolution process will selectively remove cells while leaving neighboring cells intact. The team will test this approach in laboratory models of heart and liver tissue made from human induced pluripotent stem cells (iPSC).  The goals will be to open channels for blood flow, model scar-like lesions, and study how immune cells clean up dying cells to support healing.  The project will demonstrate how subtractive tissue engineering integrated with bioprinting can form a robust biomanufacturing platform.  The project will create biohybrid fish robot kits and tissue-engineering modules to help students at Georgia schools see how biology and engineering come together in regenerative medicine. Graduate and undergraduate students will serve as mentors.  The project will help connect local public schools, Georgia Tech, and Emory University to encourage students to enter the biomedical engineering workforce.\r\n\r\nThis project will utilize the dual inhibition of Serum- and Glucocorticoid-Inducible Kinase 1 (SGK1) and c-Jun N-terminal kinase (JNK) to create a digital, light-dependent \u201cswitch\u201d that toggles cells between survival (light off) and apoptosis (light on). Mechanistic studies will use pooled CRISPR screening and single-cell transcriptomics to map how this switch engages mitochondrial dysfunction, oxidative stress, and apoptotic signaling networks in engineered epithelial, cardiac, and hepatic tissues. The subtractive platform will be integrated with advanced bioprinting and digital micromirror\u2013based light patterning to shape perfusable vascular channels and disease-relevant micro-lesions with features down to approximately 100 micrometers. Macrophage-mediated efferocytosis will then be leveraged for debris clearance and regenerative remodeling. Functional validation will assess contractility and electrophysiology in cardiac constructs, metabolic activity and drug responses in liver constructs, and longer-term integration and vascularization after implantation in immunocompetent mouse models. Together, this work will deliver a scalable toolkit for dynamic, high-resolution editing of complex tissues, enabling realistic disease models and regenerative strategies while informing inquiry-based curricula that connect living systems, photonics, and biofabrication tools for students at multiple educational levels.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Sung Jin",
+   "pi_last_name": "Park",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sung Jin Park",
+   "pi_email_addr": "sung.jin.park@emory.edu",
+   "nsf_id": "000833318",
+   "pi_start_date": "2026-04-08",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Emory University",
+  "inst_street_address": "201 DOWMAN DR NE",
+  "inst_street_address_2": "",
+  "inst_city_name": "ATLANTA",
+  "inst_state_code": "GA",
+  "inst_state_name": "Georgia",
+  "inst_phone_num": "4047272503",
+  "inst_zip_code": "30322",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "GA05",
+  "org_lgl_bus_name": "EMORY UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "S352L5PJLMP8"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Emory University",
+  "perf_str_addr": "201 Downman Dr. NE",
+  "perf_city_name": "ATLANTA",
+  "perf_st_code": "GA",
+  "perf_st_name": "Georgia",
+  "perf_zip_code": "303221061",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "GA05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "534500",
+   "pgm_ele_name": "Engineering of Biomed Systems"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "5345",
+   "pgm_ref_txt": "BIOMEDICAL ENGINEERING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 500001.0
+  }
+ ],
+ "por": null
+}

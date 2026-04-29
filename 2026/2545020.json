@@ -1,0 +1,98 @@
+{
+ "awd_id": "2545020",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "EAGER: REDTEAM: Research Environment Defense Through Expert Attack Modeling",
+ "cfda_num": "47.070",
+ "org_code": "05090000",
+ "po_phone": "7032925147",
+ "po_email": "dmassey@nsf.gov",
+ "po_sign_block_name": "Daniel F. Massey",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2027-08-31",
+ "tot_intn_awd_amt": 199853.0,
+ "awd_amount": 199853.0,
+ "awd_min_amd_letter_date": "2026-02-05",
+ "awd_max_amd_letter_date": "2026-02-05",
+ "awd_abstract_narration": "There is a growing tension between the collaborative, open nature of academia and national security risks.  Current cybersecurity threat models fail to predict or prevent actions most likely to occur in research settings and don't account for the social challenges of research security. Research security frameworks such as NSPM-33 emphasize compliance and traditional risk assessment but often overlook the context-specific human behaviors that lead to security breaches. Effective research security requires an approach that accounts for the human factors that drive researcher decision making and distinguish between honest mistakes and genuine threats.\r\n\r\nThe REDTEAM project uses scenario-based tabletop exercises to conduct threat modeling for research security.  This approach builds on established red teaming traditions from military and intelligence communities while employing Role Playing Game (RPG) architectures proven effective for exploring novel strategic problems without predetermined solutions. Two facilitated workshops will use nuanced, realistic scenarios led by experts to uncover behavioral and contextual drivers of security vulnerabilities. Unlike traditional analytical methods that presume rationality, interactive workshops allow participants to explore real trade-offs between collaboration, loyalty, financial incentives, career success, and security obligations. The results are research security frameworks that preserve the openness essential to science while safeguarding research investments from foreign interference and provide evidence-based recommendations to enhance NSF's TRUST framework.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "OAC",
+ "org_div_long_name": "Office of Advanced Cyberinfrastructure (OAC)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Anita",
+   "pi_last_name": "Nikolich",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Anita Nikolich",
+   "pi_email_addr": "anitan@illinois.edu",
+   "nsf_id": "000797894",
+   "pi_start_date": "2026-02-05",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Illinois at Urbana-Champaign",
+  "inst_street_address": "506 S WRIGHT ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "URBANA",
+  "inst_state_code": "IL",
+  "inst_state_name": "Illinois",
+  "inst_phone_num": "2173332187",
+  "inst_zip_code": "618013620",
+  "inst_country_name": "United States",
+  "cong_dist_code": "13",
+  "st_cong_dist_code": "IL13",
+  "org_lgl_bus_name": "UNIVERSITY OF ILLINOIS",
+  "org_prnt_uei_num": "V2PHZ2CSCH63",
+  "org_uei_num": "Y8CWNJRCNN91"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Illinois",
+  "perf_str_addr": "506 S WRIGHT ST",
+  "perf_city_name": "URBANA",
+  "perf_st_code": "IL",
+  "perf_st_name": "Illinois",
+  "perf_zip_code": "618013620",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "13",
+  "perf_st_cong_dist": "IL13",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "802700",
+   "pgm_ele_name": "Cybersecurity Innovation"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "158Z",
+   "pgm_ref_txt": "Translational Research"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 199853.0
+  }
+ ],
+ "por": null
+}

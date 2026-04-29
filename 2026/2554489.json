@@ -1,0 +1,110 @@
+{
+ "awd_id": "2554489",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "NERC-NSFGEO: The impact of cohesive material on critical shear stress in gravel bed rivers",
+ "cfda_num": "47.050",
+ "org_code": "06030000",
+ "po_phone": "7032922425",
+ "po_email": "jlawrenc@nsf.gov",
+ "po_sign_block_name": "Justin Lawrence",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2029-01-31",
+ "tot_intn_awd_amt": 167470.0,
+ "awd_amount": 167470.0,
+ "awd_min_amd_letter_date": "2026-01-16",
+ "awd_max_amd_letter_date": "2026-01-16",
+ "awd_abstract_narration": "Accurately predicting sediment transport is critical for infrastructure management, flood-risk assessment, river restoration, and predictions of habitat for aquatic organisms. Sediment transport predictions are often inaccurate partly because of uncertainties in estimating the onset of gravel motion. Cohesive material such as clay, microbial biofilms, and biological silks from aquatic organisms can affect the onset of gravel motion but are often neglected.  A combination of laboratory experiments, river measurements, and modeling will be used to measure and predict the influence of cohesive material on gravel motion. This project will reduce uncertainty in sediment transport predictions, and produce tools that inform sustainable river management, flood mitigation, and restoration.  \r\n\r\nBedload transport in gravel-bed rivers is often predicted using the critical shear stress that causes the onset of gravel motion. Most practical applications select the critical shear stress for gravel from a nearly order-of-magnitude range or rely on simple functions, which can produce bedload transport predictions that have orders of magnitude in uncertainties. Cohesive materials found in riverbeds can affect gravel critical shear stresses but predictive equations for the effects of these materials are lacking.  As part of a NERC-NSF collaboration, this project will: 1) measure the amount of biological and non\u2010biological cohesion in gravel\u2010bed rivers, 2) use laboratory experiments to understand how cohesive material alters gravel resisting forces, riverbed structure, and near-bed flow conditions to control critical shear stresses, 3) use refractive-index-matching experiments to understand how changes in riverbed structure from cohesive material affect within-bed flow conditions and near-bed turbulence, and 4) use these results to develop, test, and validate a new mechanistic model for gravel critical shear stresses that includes cohesive effects of clay, microbial biofilms, and biological silks.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "EAR",
+ "org_div_long_name": "Division Of Earth Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Elowyn",
+   "pi_last_name": "Yager",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Elowyn Yager",
+   "pi_email_addr": "eyager@uidaho.edu",
+   "nsf_id": "000499330",
+   "pi_start_date": "2026-01-16",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Gianluca",
+   "pi_last_name": "Blois",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Gianluca Blois",
+   "pi_email_addr": "gblois@uidaho.edu",
+   "nsf_id": "0000A4Y08",
+   "pi_start_date": "2026-01-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Regents of the University of Idaho",
+  "inst_street_address": "875 PERIMETER DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "MOSCOW",
+  "inst_state_code": "ID",
+  "inst_state_name": "Idaho",
+  "inst_phone_num": "2088856651",
+  "inst_zip_code": "83844",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "ID01",
+  "org_lgl_bus_name": "REGENTS OF THE UNIVERSITY OF IDAHO",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "QWYKRJH5NNJ3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Regents of the University of Idaho",
+  "perf_str_addr": "875 PERIMETER DR",
+  "perf_city_name": "MOSCOW",
+  "perf_st_code": "ID",
+  "perf_st_name": "Idaho",
+  "perf_zip_code": "838449803",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "ID01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "333Y00",
+   "pgm_ele_name": "WaLCZ-Water, Land, & Crit Zone"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 167470.0
+  }
+ ],
+ "por": null
+}

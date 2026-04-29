@@ -1,0 +1,114 @@
+{
+ "awd_id": "2543219",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Optically Active Ensemble Defects in Monolayer Semiconductors for Magnetic Quantum Sensing",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032924986",
+ "po_email": "ykoshka@nsf.gov",
+ "po_sign_block_name": "Yaroslav Koshka",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2031-04-30",
+ "tot_intn_awd_amt": 499999.0,
+ "awd_amount": 401476.0,
+ "awd_min_amd_letter_date": "2026-03-17",
+ "awd_max_amd_letter_date": "2026-03-17",
+ "awd_abstract_narration": "Nontechnical description\r\nMagnetic field plays an important role in technologies ranging from electronic devices and medical diagnostics to emerging quantum technologies. Detecting magnetic signals at extremely small length scales is essential for understanding quantum materials and biological processes, yet many sensing technologies struggle to detect magnetic interactions that occur over only a few atoms. In many current solid-state quantum sensors, the sensing defects are embedded inside bulk materials and are separated from the target system by several nanometers, which reduced sensitivity to short-range magnetic interactions. This CAREER project will investigate a new approach to magnetic sensing using atomically thin semiconductor materials that contain light-emitting defects. Because these materials consist of only a single atomic layer, the defects can be positioned extremely close to nearby magnetic systems, enabling highly sensitive optical detection of nanoscale magnetic behavior. The research will establish fundamental principles for magnetic sensing at atomic length scales and will contribute to quantum sensing technologies relevant to quantum information science and quantum materials research. This project integrates research with education by training students in quantum materials and optical spectroscopy while advancing workforce development in quantum science and engineering. Research outcomes will be incorporated into the University of Delaware\u2019s Quantum Science and Engineering curriculum through the development of virtual demonstration modules that illustrate principles of quantum sensing. Simplified versions of the modules will be adapted for outreach activities with undergraduate and K-12 students. Students will also participate in structured science communication activities and a pilot industry training activity. \r\n\r\nTechnical description\r\nQuantum sensing using solid-state defects has enabled highly precise measurements of physical quantities such as temperature, pressure, strain and magnetic field. However, most existing sensing platforms rely on defects in bulk crystals that are embedded several nanometers below the material surface. This separation limits sensitivity to short-range magnetic interactions and restricts the ability to probe interfacial magnetic phenomenon. This project will investigate a fundamentally different sensing platform based on chalcogen vacancy defects in monolayer transition metal dichalcogenide semiconductors. Because these semiconductors are atomically thin, the defect states can be placed in direct proximity to target materials, enabling magnetic sensing at nanometer and sub-nanometer length scales. The research team will introduce defects into monolayer semiconductors through thermally driven processes and will systematically study their optical and spin behavior using magneto-optical spectroscopy. Measurements will be performed on both non-magnetic and magnetic substrates to isolate proximity-induced magnetic interactions. By assembling semiconductor and magnetic heterostructures using van der Waals stacking, the team will investigate tunable interfacial magnetic coupling while preserving optical addressability at practical operating temperatures. Optical spectroscopy techniques will probe changes in defect emission energy, polarization and recombination dynamics in response to magnetic interactions. These studies will establish fundamental principles governing proximity-based magnetic sensing in two-dimensional materials and will advance understanding of defect physics and interfacial magnetism in quantum materials. The research activities will be closely integrated with education and training initiatives that prepare students to work at the intersection of quantum materials, optical spectroscopy, and quantum sensing technologies.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Chitraeema",
+   "pi_last_name": "Chakraborty",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Chitraeema Chakraborty",
+   "pi_email_addr": "cchakrab@udel.edu",
+   "nsf_id": "000847396",
+   "pi_start_date": "2026-03-17",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Delaware",
+  "inst_street_address": "550 S COLLEGE AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "NEWARK",
+  "inst_state_code": "DE",
+  "inst_state_name": "Delaware",
+  "inst_phone_num": "3028312136",
+  "inst_zip_code": "197131324",
+  "inst_country_name": "United States",
+  "cong_dist_code": "00",
+  "st_cong_dist_code": "DE00",
+  "org_lgl_bus_name": "UNIVERSITY OF DELAWARE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "T72NHKM259N3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Delaware",
+  "perf_str_addr": "550 S COLLEGE AVE",
+  "perf_city_name": "NEWARK",
+  "perf_st_code": "DE",
+  "perf_st_name": "Delaware",
+  "perf_zip_code": "197131324",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "00",
+  "perf_st_cong_dist": "DE00",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "177500",
+   "pgm_ele_name": "ELECTRONIC/PHOTONIC MATERIALS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 401476.0
+  }
+ ],
+ "por": null
+}

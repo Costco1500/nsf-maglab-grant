@@ -1,0 +1,122 @@
+{
+ "awd_id": "2540138",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Mechanochemistry - Breaking Solution-Phase Barriers to Access Challenging Metal-Organic Frameworks",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032924771",
+ "po_email": "bschwenz@nsf.gov",
+ "po_sign_block_name": "Birgit Schwenzer",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2031-01-31",
+ "tot_intn_awd_amt": 875763.0,
+ "awd_amount": 586741.0,
+ "awd_min_amd_letter_date": "2026-01-20",
+ "awd_max_amd_letter_date": "2026-01-20",
+ "awd_abstract_narration": "PART 1: NON-TECHNICAL SUMMARY\r\n\r\nWith support from the Solid State and Materials Chemistry Program, this NSF CAREER project explores a new way to create advanced porous materials called metal-organic frameworks (MOFs). These materials are built from metal ions and organic molecules and can store gas, clean water, capture carbon dioxide, and support chemical reactions used in energy technologies. Traditionally, MOFs are made in hot liquid solutions that require high temperatures and large amounts of toxic solvents. These harsh conditions prevent scientists from using many delicate building blocks that could give the materials important new functions. This project uses a different strategy called mechanochemistry, in which chemical reactions are driven by mechanical force, such as grinding or milling, instead of heat and solvents. Working without solvent, also known as working in the solid state, allows reactions to take place quickly at room temperature and opens the door to new structures that cannot be formed using traditional liquid-based methods. The research aims to create new families of MOFs that include sensitive components, show unusual internal structures, or exhibit previously inaccessible properties. The project provides paid research opportunities for undergraduate students, creates a one-credit course focused on sustainable chemistry and scientific career development, and delivers hands-on workshops for K\u201312 students across Appalachian Ohio. All activities are designed to strengthen STEM workforce development. \r\n\r\nPART 2: TECHNICAL SUMMARY\r\n\r\nWith support from the Solid State and Materials Chemistry Program, this NSF CAREER project establishes mechanochemistry as a synthetic platform capable of producing metal-organic frameworks (MOFs) that are inaccessible through solvothermal chemistry. The research leverages key features of solid-state reactions, including restricted molecular mobility, solvent-free conditions, and rapid reaction kinetics, to expand the structural and functional landscape of MOFs. Three research directions define the core of the project. First, ambient mechanochemical conditions will be used to incorporate organic and inorganic motifs that degrade under conventional solvothermal conditions, enabling access to fragile or reactive linkers and nodes. Second, the project will exploit solid-state dynamics to favor kinetically preferred products, thereby generating new connectivity regimes, clustered defect architectures, non-equilibrium topologies, and hierarchical porosity. Third, neutron scattering methods will be applied to probe atomistic steps of mechanochemical MOF formation, providing insights into short-range order, amorphous intermediates, and bond rearrangements during milling. Together, these efforts will establish mechanochemistry as a precision-controlled synthetic regime and reveal fundamental principles that govern solid-state reactivity in framework materials. The project provides paid research opportunities for undergraduate students, creates a one-credit course focused on sustainable chemistry and scientific career development, and delivers hands-on workshops for K\u201312 students across Appalachian Ohio.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Wenyang",
+   "pi_last_name": "Gao",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Wenyang Gao",
+   "pi_email_addr": "gaow@ohio.edu",
+   "nsf_id": "000835749",
+   "pi_start_date": "2026-01-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Ohio University",
+  "inst_street_address": "1 OHIO UNIVERSITY",
+  "inst_street_address_2": "",
+  "inst_city_name": "ATHENS",
+  "inst_state_code": "OH",
+  "inst_state_name": "Ohio",
+  "inst_phone_num": "7405932857",
+  "inst_zip_code": "457012979",
+  "inst_country_name": "United States",
+  "cong_dist_code": "12",
+  "st_cong_dist_code": "OH12",
+  "org_lgl_bus_name": "OHIO UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "LXHMMWRKN5N8"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Ohio University",
+  "perf_str_addr": "1 OHIO UNIVERSITY",
+  "perf_city_name": "ATHENS",
+  "perf_st_code": "OH",
+  "perf_st_name": "Ohio",
+  "perf_zip_code": "457012979",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "12",
+  "perf_st_cong_dist": "OH12",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "176200",
+   "pgm_ele_name": "SOLID STATE & MATERIALS CHEMIS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "8249",
+   "pgm_ref_txt": "Sustainable Materials"
+  },
+  {
+   "pgm_ref_code": "8611",
+   "pgm_ref_txt": "Energy Efficiency and End Use"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 586741.0
+  }
+ ],
+ "por": null
+}

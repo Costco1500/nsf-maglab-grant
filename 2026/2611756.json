@@ -1,0 +1,102 @@
+{
+ "awd_id": "2611756",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "EMBRACE-EAR-Growth: Terrestrial geothermal features as a modern analog for Archaean ammonia flux: Research Experience to Enhance Geoscience Retention",
+ "cfda_num": "47.050",
+ "org_code": "06030000",
+ "po_phone": "7032924725",
+ "po_email": "jwynn@nsf.gov",
+ "po_sign_block_name": "Jonathan G Wynn",
+ "awd_eff_date": "2025-12-01",
+ "awd_exp_date": "2027-07-31",
+ "tot_intn_awd_amt": 399662.0,
+ "awd_amount": 336978.0,
+ "awd_min_amd_letter_date": "2026-02-26",
+ "awd_max_amd_letter_date": "2026-02-26",
+ "awd_abstract_narration": "Reactive nitrogen plays a pivotal role in understanding the origins of life and assessing the potential for life on other planets. Decades of research have been dedicated to unraveling the mysteries surrounding reactive nitrogen's origins and the magnitudes of its sources on early Earth. This research aims to provide evidence of the significance of hydrothermal air-water ammonia flux and characterize the chemical signatures of this process expected to appear in the rock record. Through field and laboratory experiences, the research has a broader aim of enhancing capacity and instigating transformative experiences for students and principal investigators at a Research-2 Institution. A key focus is to address the scarcity of hands-on research experiences available to these populations.\r\n\r\nIn contrast to contemporary environments where nitrate is a primary reactive nitrogen species, the reducing conditions of early Earth were characterized by the dominance of ammonia/ammonium (NH3/NH4+). Numerous hypotheses have been proposed regarding the abiotic production of ammonia. However, investigations into the potential magnitude of these abiotic mechanisms suggest their insufficiency to sustain the Archean biosphere, thereby implicating an early biotic source. Whether sourced abiotically or biotically, a continuous flux of reactive nitrogen to early habitats would have been indispensable for the origin and proliferation of life. Recent modeling efforts have suggested ammonia flux from hydrothermal features (e.g., hot springs) may have been a primary source of reactive nitrogen to the early Earth. This conceptual validation underscores the necessity for direct measurements to validate modeled ammonia flux accuracy. This research will quantify ammonia flux from hot springs, alkaline lakes, and fumaroles and determine the nitrogen isotopic composition (delta-15N) of ammonium (NH4+) and total nitrogen (N) in water and sediment sampled from these features along with the delta-15N of ammonia (NH3) in the associated atmosphere and fumaroles. This will be accomplished through developing direct and indirect NH3 flux measurement methods to sample hot springs in Yellowstone National Park and alkaline lakes in California. Flux measurements will be scaled to determine the portion of early Earth that would need to be covered by these features to produce significant NH3 flux. Nitrogen isotopic composition results from water, sediment and sediment samples will provide a foundation for exploring the existence of NH3 flux mechanisms vs. other abiotic and biotic processes documented in the delta-15N rock record and will help unravel the development of Earth\u2019s biogeochemical N cycle. This exploration not only enhances our comprehension of terrestrial processes but also extends its reach to potential biosignatures on extraterrestrial bodies.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "EAR",
+ "org_div_long_name": "Division Of Earth Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Joseph",
+   "pi_last_name": "Felix",
+   "pi_mid_init": "D",
+   "pi_sufx_name": "",
+   "pi_full_name": "Joseph D Felix",
+   "pi_email_addr": "felixj@uncw.edu",
+   "nsf_id": "000718182",
+   "pi_start_date": "2026-02-26",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of North Carolina at Wilmington",
+  "inst_street_address": "601 S COLLEGE RD",
+  "inst_street_address_2": "",
+  "inst_city_name": "WILMINGTON",
+  "inst_state_code": "NC",
+  "inst_state_name": "North Carolina",
+  "inst_phone_num": "9109623167",
+  "inst_zip_code": "28403",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "NC07",
+  "org_lgl_bus_name": "UNIVERSITY OF NORTH CAROLINA AT WILMINGTON",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "L1GPHS96MUE1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of North Carolina at Wilmington",
+  "perf_str_addr": "601 S COLLEGE RD",
+  "perf_city_name": "WILMINGTON",
+  "perf_st_code": "NC",
+  "perf_st_name": "North Carolina",
+  "perf_zip_code": "28403",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "NC07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "722200",
+   "pgm_ele_name": "XC-Crosscutting Activities Pro"
+  },
+  {
+   "pgm_ele_code": "729500",
+   "pgm_ele_name": "Geobiology & Low-Temp Geochem"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "133Z",
+   "pgm_ref_txt": "EMBRACE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 336978.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,93 @@
+{
+ "awd_id": "2552994",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "ERI: Engineering perivascular microphysiological systems to discover hydrodynamic signatures of neurodegeneration",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032922390",
+ "po_email": "rbardhan@nsf.gov",
+ "po_sign_block_name": "Rizia Bardhan",
+ "awd_eff_date": "2026-05-15",
+ "awd_exp_date": "2028-04-30",
+ "tot_intn_awd_amt": 199991.0,
+ "awd_amount": 199991.0,
+ "awd_min_amd_letter_date": "2026-03-13",
+ "awd_max_amd_letter_date": "2026-03-13",
+ "awd_abstract_narration": "Incurable brain diseases, including Alzheimer\u2019s, Parkinson\u2019s, and amyotrophic lateral sclerosis (ALS), are caused by an unhealthy buildup of normal brain waste proteins. Recent research has shown that the brain uses cerebrospinal fluid (CSF), a clear fluid that surrounds and cushions the brain, to flush out these wastes. Waste proteins often build up around arteries, where the fluid pulses with each heartbeat, but not around veins, where the flow is steady. This pattern is puzzling, because \"clean\" fluid enters near arteries while \u201cdirty\u201d waste-laden fluid empties near veins. This Engineering Research Initiation (ERI) project tests the hypothesis that pulsing flow, which becomes more vigorous with age and disease, may explain this pattern in two ways.  First, since flowing fluid puts physical forces on protein molecules, it can change how they fold and clump together, similar to plaque formation in heart disease.  Second, cells lining these tunnels may respond to these vigorous fluid forces and become depots of waste deposition. The project will test these ideas by building a device that mimics the brain\u2019s fluid and cellular environments, while enabling precise control over flow patterns. The device will measure how proteins clump under different CSF flows and how cells respond to these fluid forces. Understanding how disease-associated flow patterns may cause waste buildup will guide new treatments for brain disease that target restoration of healthy flow. The project will train graduate and undergraduate students in biotechnology research and engage high school students through hands-on bioengineering demonstrations.\r\n\r\nThis ERI project will develop a novel microphysiological system to systematically investigate how CSF hydrodynamics influences diseases like Alzheimer\u2019s through two complementary mechanisms: flow-induced protein aggregation and cellular mechanotransduction. Using a validated silicon-nitride membrane tissue-chip platform, the system will enable independent control of dual chamber flow to recreate, for the first time, the spectrum of perivascular flow conditions observed in the living brain. This ranges from healthy steady flows to pathological high-pulsatility conditions associated with aging and hypertension. Initially the project will quantify the aggregation kinetics of Amyloid-\u03b2-40 (a waste protein implicated in neurodegenerative disease) under physiologically relevant steady and pulsatile flow conditions. Using fluorescence-based assays and established kinetic modeling, rate constants for nucleation, elongation, and fibril fragmentation will be extracted and correlated with hydraulic power dissipation to capture energy available for protein misfolding. Next, human brain vascular smooth muscle cells and endothelial cells will be co-cultured within the platform to investigate flow-induced phenotypic switching. The project will determine whether pathological pulsatile flow activates specific mechanotransduction pathways that cause cells to transition from a healthy, contractile state to a dysfunctional, pro-inflammatory phenotype with reduced waste clearance capacity. Success will establish a quantitative framework linking CSF flow mechanics to the dual pathogenic mechanisms of protein aggregation and cellular dysfunction, revealing novel therapeutic targets that restore healthy brain fluid dynamics rather than biochemical pathways alone.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Aditya",
+   "pi_last_name": "Raghunandan",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Aditya Raghunandan",
+   "pi_email_addr": "adiraghu@umich.edu",
+   "nsf_id": "0000A5G8K",
+   "pi_start_date": "2026-03-13",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Regents of the University of Michigan - Dearborn",
+  "inst_street_address": "4901 EVERGREEN RD",
+  "inst_street_address_2": "",
+  "inst_city_name": "Dearborn",
+  "inst_state_code": "MI",
+  "inst_state_name": "Michigan",
+  "inst_phone_num": "7347636438",
+  "inst_zip_code": "481282406",
+  "inst_country_name": "United States",
+  "cong_dist_code": "12",
+  "st_cong_dist_code": "MI12",
+  "org_lgl_bus_name": "REGENTS OF THE UNIVERSITY OF MICHIGAN",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "RY78VSF6P4G3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Regents of the University of Michigan - Dearborn",
+  "perf_str_addr": "4901 EVERGREEN RD",
+  "perf_city_name": "Dearborn",
+  "perf_st_code": "MI",
+  "perf_st_name": "Michigan",
+  "perf_zip_code": "481282406",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "12",
+  "perf_st_cong_dist": "MI12",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "164200",
+   "pgm_ele_name": "Special Initiatives"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 199991.0
+  }
+ ],
+ "por": null
+}

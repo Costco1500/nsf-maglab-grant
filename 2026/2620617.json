@@ -1,0 +1,106 @@
+{
+ "awd_id": "2620617",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Postdoctoral Fellowship: OCE-PRF: Do diatoms use proton-pumping rhodopsins as an alternative energy source under high light",
+ "cfda_num": "47.050",
+ "org_code": "06040000",
+ "po_phone": "7032924344",
+ "po_email": "tjcrone@nsf.gov",
+ "po_sign_block_name": "Timothy Crone",
+ "awd_eff_date": "2026-01-15",
+ "awd_exp_date": "2026-11-30",
+ "tot_intn_awd_amt": 298228.0,
+ "awd_amount": 104898.0,
+ "awd_min_amd_letter_date": "2026-03-12",
+ "awd_max_amd_letter_date": "2026-03-12",
+ "awd_abstract_narration": "We are well aware that algae living in the global oceans play a critical role in the cycling of carbon and climate. Notably, algae called diatoms are responsible for a large proportion of carbon uptake and sequestration in the world\u2019s oceans. Due to this, diatoms are considered \u201cfirst responders\u201d to climate change. More specifically they offset increasing carbon dioxide in the Earth\u2019s atmosphere by transferring it to the deep ocean. However, climate change is altering the oceans and the ability of diatoms to survive. Specifically, climate change is increasing the intensity of light in the oceans via a process called \u201cshoaling\u201d and decreasing the amount of iron. Both conditions negatively affect diatoms by hindering photosynthesis. Recently it was discovered some diatoms possess proton pumping rhodopsins, which may serve as an alternative means to generate energy when photosynthesis is not feasible (for example during low iron and high light conditions). Yet while previous work found diatoms increase the use of proton pumping rhodopsins when they are iron-limited, it did not investigate the other condition which hinders photosynthesis, namely high light. The purpose of this project is to investigate how diatom proton pumping rhodopsins function under low iron and high light stress. Broadly, this work will extend to other algae and bacteria which use proton pumping rhodopsins to harvest light and generate energy. In turn, this work will provide insight on how diatoms will respond to the future oceans and how carbon cycling may be altered. This project will broaden diversity and engagement within the field of oceans science through various classroom and community outreach activities in addition to mentoring opportunities. Cumulatively, this work will enhance the ability to model and predict future climate scenarios across the global oceans. \r\n\r\nDiatoms are phototrophic protists responsible for ~40% of global marine primary production and organic carbon export. Recently, it was discovered some diatoms possess proton-pumping rhodopsins (PPRs), light-driven proton pumps that may contribute as much to cellular energy generation as photosynthesis. Prior data suggests PPR contributions to energy generation increase under iron-limitation, implying diatoms elicit a \u201cphototrophic trade-off\u201d by increasing PPR phototrophy when conditions for photosynthesis are unfavorable. While photosynthesis may become light-saturated at low light levels (e.g., 60-80\uf06dmol photons m-2 s-1 in polar diatoms), based on photocyclic turnover rates, PPRs become light saturated at ~2000 \uf06dmol photons m-2 s-1, suggesting PPRs are favored under high light. Yet, diatom PPR phototrophy has not been studied under high irradiance. Further, photosynthesis in iron-limited cells tends to become inhibited at lower light compared to iron-replete cells. This is of pertinence as ocean stratification serves to increase irradiance, and ~30% of marine primary production occurs under iron limitation. This proposal will investigate how high light levels + iron limitation alter the two major phototrophic strategies (and competitive fitness) of a diverse group of marine diatoms via a combination of in vitro laboratory analyses and biochemical assays. Photosynthetic phototrophy will be assessed via 14C isotope tracing, FIRe fluorometry, and photopigment extractions (HPLC). PPR phototrophy will be assessed via intracellular pH and calculations using retinal quantifications (LC-MS/MS). Ecological insights on how the presence vs. absence of PPRs alters diatom competitive fitness under high light + iron limitation will be assessed, with competitive fitness determined via growth dynamics and transcriptomics. Cumulatively, this work will characterize the present role of PPRs in diatom phototrophy and provide insight on the role of PPRs in a more stratified (and variable light) future. Classroom and community STEM engagement will be facilitated with local schools and the Morehead Planetarium and Science Center of UNC Chapel Hill. Broadly, this project will offer novel insights regarding the influence of iron limitation + irradiance on PPR phototrophy and competitive fitness, a strategy common to many marine protists. In addition to the biogeochemical and ecological implications of this project, our study will provide transformative insights into diatom evolution under changing ocean conditions.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "OCE",
+ "org_div_long_name": "Division Of Ocean Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Brittany",
+   "pi_last_name": "Zepernick",
+   "pi_mid_init": "N",
+   "pi_sufx_name": "",
+   "pi_full_name": "Brittany N Zepernick",
+   "pi_email_addr": "bzeperni@vols.utk.edu",
+   "nsf_id": "000890572",
+   "pi_start_date": "2026-03-12",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of North Carolina at Wilmington",
+  "inst_street_address": "601 S COLLEGE RD",
+  "inst_street_address_2": "",
+  "inst_city_name": "WILMINGTON",
+  "inst_state_code": "NC",
+  "inst_state_name": "North Carolina",
+  "inst_phone_num": "9109623167",
+  "inst_zip_code": "28403",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "NC07",
+  "org_lgl_bus_name": "UNIVERSITY OF NORTH CAROLINA AT WILMINGTON",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "L1GPHS96MUE1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of North Carolina at Wilmington",
+  "perf_str_addr": "601 S COLLEGE RD",
+  "perf_city_name": "WILMINGTON",
+  "perf_st_code": "NC",
+  "perf_st_name": "North Carolina",
+  "perf_zip_code": "28403",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "NC07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "820500",
+   "pgm_ele_name": "OCE Postdoctoral Fellowships"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1650",
+   "pgm_ref_txt": "BIOLOGICAL OCEANOGRAPHY"
+  },
+  {
+   "pgm_ref_code": "1670",
+   "pgm_ref_txt": "CHEMICAL OCEANOGRAPHY"
+  },
+  {
+   "pgm_ref_code": "8205",
+   "pgm_ref_txt": "OCE Postdoctoral Fellowships"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 104898.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,126 @@
+{
+ "awd_id": "2541289",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Laser-Assisted Hybrid Nanomanufacturing System to Scale up Qubit Array Fabrication for (i) Quantum Computing and (ii) In-space Manufacturing",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7032924322",
+ "po_email": "psoman@nsf.gov",
+ "po_sign_block_name": "Pranav Soman",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2031-04-30",
+ "tot_intn_awd_amt": 550000.0,
+ "awd_amount": 550000.0,
+ "awd_min_amd_letter_date": "2026-04-20",
+ "awd_max_amd_letter_date": "2026-04-20",
+ "awd_abstract_narration": "This Faculty Early Career Development Program (CAREER) award supports the investigation of a new hybrid nanomanufacturing platform to build quantum information devices with high precision and reliability. The project advances the national interest by promoting the progress of science for in-space manufacturing and quantum computing and strengthening the United States' leadership in next-generation space systems and quantum technologies. The work will lay the groundwork for scalable production of qubit arrays, enabling more powerful and energy-efficient computation and measurement. The research also prepares technologies suitable for future space-based manufacturing, where microgravity can improve material uniformity in quantum devices. The educational plan integrates research with hands-on learning through an immersive virtual reality teaching platform. The virtual reality enabled training will increase participation and open pathways for learners, especially those who typically do not have access to hardware or testing facilities, to participate in advanced manufacturing and quantum technology education.\r\n\r\nThe objective of this CAREER project is to establish a laser-assisted hybrid nanomanufacturing system that unifies three capabilities: electrically driven micro- and nano-scale printing of functional materials; coaxial femtosecond laser sintering to form dense, functional, and patterned three dimensional features; and dual-angle laser diffraction sensing for in situ quality monitoring and feedback control. The research will (1) model and measure coupled electric fields, droplet formation, and material transport during printing; (2) establish predictive models for laser-induced melting, neck growth, and microstructure evolution that govern device functionality; (3) design and implement the laser diffraction based sensing and control framework to enable nanoscale digital holographic microscopy; and (4) demonstrate optically addressable qubit arrays fabricated with the integrated platform. The project will also pilot scaffold-assisted growth strategies to program desired twist angles in stacked two-dimensional materials and integrate the resulting structures into device architectures. By addressing interactions among electric fields, fluid dynamics, and ultrafast laser energy deposition, the project is expected to deliver a scale-up pathway for fabricating high-quality qubit arrays and quantum devices and to provide a blueprint for adaptable production in microgravity environments. The resulting models, sensing methods, and process controls are anticipated to generalize across other additive manufacturing processes where precise patterning, defect mitigation, and closed-loop control are essential.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Hantang",
+   "pi_last_name": "Qin",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Hantang Qin",
+   "pi_email_addr": "hqin52@wisc.edu",
+   "nsf_id": "000766801",
+   "pi_start_date": "2026-04-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Wisconsin-Madison",
+  "inst_street_address": "21 N PARK ST STE 6301",
+  "inst_street_address_2": "",
+  "inst_city_name": "MADISON",
+  "inst_state_code": "WI",
+  "inst_state_name": "Wisconsin",
+  "inst_phone_num": "6082623822",
+  "inst_zip_code": "537151218",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "WI02",
+  "org_lgl_bus_name": "UNIVERSITY OF WISCONSIN SYSTEM",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "LCLSJAGTNZQ7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "The Board of Regents of the University of Wisconsin System",
+  "perf_str_addr": "21 N PARK ST STE 6301",
+  "perf_city_name": "MADISON",
+  "perf_st_code": "WI",
+  "perf_st_name": "Wisconsin",
+  "perf_zip_code": "537151218",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "WI02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "088Y00",
+   "pgm_ele_name": "AM-Advanced Manufacturing"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "1467",
+   "pgm_ref_txt": "MATERIALS PROCESSING AND MANFG"
+  },
+  {
+   "pgm_ref_code": "8021",
+   "pgm_ref_txt": "Materials Engineering"
+  },
+  {
+   "pgm_ref_code": "8025",
+   "pgm_ref_txt": "Advanced Materials Processing"
+  },
+  {
+   "pgm_ref_code": "8037",
+   "pgm_ref_txt": "Advanced Manufacturing"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  },
+  {
+   "pgm_ref_code": "MANU",
+   "pgm_ref_txt": "MANUFACTURING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 550000.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,149 @@
+{
+ "awd_id": "2602167",
+ "agcy_id": "NSF",
+ "tran_type": "CoopAgrmnt",
+ "awd_istr_txt": "Cooperative Agreement",
+ "awd_titl_txt": "Cybersecurity Program for the United States Academic Research Fleet",
+ "cfda_num": "47.050",
+ "org_code": "06040000",
+ "po_phone": "7032924248",
+ "po_email": "tmcgover@nsf.gov",
+ "po_sign_block_name": "Timothy McGovern",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 5096085.0,
+ "awd_amount": 993656.0,
+ "awd_min_amd_letter_date": "2026-04-15",
+ "awd_max_amd_letter_date": "2026-04-15",
+ "awd_abstract_narration": "This project provides funding for the Cybersecurity Program for the United States Academic Research Fleet (ARFSEC), which aims to enhance the cybersecurity infrastructure of the U.S. Academic Research Fleet (ARF). The ARF, operated by academic institutions within the University-National Oceanographic Laboratory System (UNOLS), supports critical scientific research in the oceans, Great Lakes, and polar regions. ARFSEC will help protect sensitive scientific data and support compliance with evolving cybersecurity regulations. By fostering collaboration among ship operators, providing training opportunities, and establishing standardized cybersecurity practices, the program will astrengthen the security and reliability of research operations that inform environmental stewardship, economic resilience, and national security.\r\n\r\nThe ARFSEC program is designed to address the unique cybersecurity challenges faced by the U.S. Academic Research Fleet. It focuses on three core areas: Cybersecurity Operations & Technical Support, Cybersecurity Awareness and Organizational Resilience, and Cybersecurity Governance, Risk, and Compliance. The program will deploy advanced tools including vulnerability management systems, and fleet-wide log monitoring to detect and mitigate cybersecurity threats. It will also provide ship operators with training in cyber-incident response, tabletop exercises, and compliance with regulatory requirements.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "OCE",
+ "org_div_long_name": "Division Of Ocean Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Michael",
+   "pi_last_name": "Simpson",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Michael M Simpson",
+   "pi_email_addr": "mmsimpso@iu.edu",
+   "nsf_id": "000880887",
+   "pi_start_date": "2026-04-15",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "William",
+   "pi_last_name": "Drake",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "William Drake",
+   "pi_email_addr": "wildrake@iu.edu",
+   "nsf_id": "0000A5LPW",
+   "pi_start_date": "2026-04-15",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Mikeal",
+   "pi_last_name": "Jones",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Mikeal Jones",
+   "pi_email_addr": "mikejone@iu.edu",
+   "nsf_id": "0000A5LPY",
+   "pi_start_date": "2026-04-15",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Indiana University",
+  "inst_street_address": "107 S INDIANA AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "BLOOMINGTON",
+  "inst_state_code": "IN",
+  "inst_state_name": "Indiana",
+  "inst_phone_num": "3172783473",
+  "inst_zip_code": "474057000",
+  "inst_country_name": "United States",
+  "cong_dist_code": "09",
+  "st_cong_dist_code": "IN09",
+  "org_lgl_bus_name": "TRUSTEES OF INDIANA UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "YH86RTW2YVJ4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Indiana University",
+  "perf_str_addr": "2719 E 10th Street",
+  "perf_city_name": "BLOOMINGTON",
+  "perf_st_code": "IN",
+  "perf_st_name": "Indiana",
+  "perf_zip_code": "474082671",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "09",
+  "perf_st_cong_dist": "IN09",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "344Y00",
+   "pgm_ele_name": "Oceanographic CybrinfraCybrsec"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002829DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002728DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 993656.0
+  }
+ ],
+ "por": null
+}

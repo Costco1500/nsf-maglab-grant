@@ -1,0 +1,106 @@
+{
+ "awd_id": "2602731",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "EAGER: TaskDCL: Collaborative Research: Dexterous In-Hand Telemanipulation with End-Effector-Based Control and Safety-Aware Perception Feedback for Human-Robot Collaborative Tasks",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7032927557",
+ "po_email": "amedinab@nsf.gov",
+ "po_sign_block_name": "Alexandra Medina-Borja",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2026-10-31",
+ "tot_intn_awd_amt": 160000.0,
+ "awd_amount": 89867.0,
+ "awd_min_amd_letter_date": "2025-12-30",
+ "awd_max_amd_letter_date": "2025-12-30",
+ "awd_abstract_narration": "This EArly-concept Grant for Exploratory Research (EAGER) project aims to revolutionize telemanipulation, a vital component of human-robot systems requiring precise, contact-intensive, and safety-critical manipulations. Traditional methods involve a human operator controlling a dexterous robot hand to interact with external objects, often mimicking human hand movements. These teleoperation approaches, however, need to adequately address the challenges arising from the physical interactions of the robotic hand with objects, resulting in indirect and counter-intuitive control challenges for human operators. This research incorporates the outcomes of robot-object physical interactions, potentially transforming human telemanipulation technology in essential societal sectors such as healthcare, disaster response, exploration, and manufacturing. Moreover, the project will incorporate advanced machine learning, sensor fusion, and human-computer interaction topics into curricula, promoting youth participation in STEM fields. Successful outcomes promise significant societal benefits, including enhanced efficiency and safety in critical operations, new standards for teleoperated systems, and fostering innovation in human-robot collaboration.\r\n\r\nThe research project aims to establish a framework for end effects-oriented dexterous telemanipulation centered on three primary research objectives. First, a learning-based robot control policy will be developed to interpret human commands using end-effect-based task features, improving task learning. Second, a safety-aware, multi-modal perception system will be created to optimize sensory inputs, ensuring intuitive and safe operation. Third, control and feedback mechanisms will be integrated within telemanipulation to provide precise and intuitive bi-directional interactions between the operator and the robot, reducing latency and enhancing task performance. The technical approach includes advanced machine learning techniques, such as Markov game modeling and learning-based control policies, to enable robots to learn and execute end-effect commands. Additionally, the project will enhance the understanding of manipulation interactions by developing a multi-modal perception system that fuses human sensory inputs, creating an intuitive and cohesive operator experience. By integrating principles from robotics, cognitive science, and artificial intelligence, the project aims to minimize latency and errors in human-robot collaboration. These results will significantly advance dexterous telemanipulation, human-robot systems, and safety-aware multi-modal sensing.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Lingfeng",
+   "pi_last_name": "Tao",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Lingfeng Tao",
+   "pi_email_addr": "ltao2@kennesaw.edu",
+   "nsf_id": "000956529",
+   "pi_start_date": "2025-12-30",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Kennesaw State University Research and Service Foundation",
+  "inst_street_address": "1000 CHASTAIN RD NW",
+  "inst_street_address_2": "",
+  "inst_city_name": "KENNESAW",
+  "inst_state_code": "GA",
+  "inst_state_name": "Georgia",
+  "inst_phone_num": "4705786381",
+  "inst_zip_code": "301445588",
+  "inst_country_name": "United States",
+  "cong_dist_code": "11",
+  "st_cong_dist_code": "GA11",
+  "org_lgl_bus_name": "KENNESAW STATE UNIVERSITY RESEARCH AND SERVICE FOUNDATION, INC",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "G8DZHNRKWTN3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Kennesaw State University Research and Service Foundation",
+  "perf_str_addr": "1000 CHASTAIN RD NW",
+  "perf_city_name": "KENNESAW",
+  "perf_st_code": "GA",
+  "perf_st_name": "Georgia",
+  "perf_zip_code": "301445588",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "11",
+  "perf_st_cong_dist": "GA11",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "164200",
+   "pgm_ele_name": "Special Initiatives"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7632",
+   "pgm_ref_txt": "HUMAN-ROBOT INTERACTION"
+  },
+  {
+   "pgm_ref_code": "7916",
+   "pgm_ref_txt": "EAGER"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 89867.0
+  }
+ ],
+ "por": null
+}

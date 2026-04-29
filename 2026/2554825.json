@@ -1,0 +1,102 @@
+{
+ "awd_id": "2554825",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Mechanics of Optimal Biomimetic Torene Plates and Shells with Ultra-high Genus",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7022924526",
+ "po_email": "ksolanki@nsf.gov",
+ "po_sign_block_name": "Kiran Solanki",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-05-31",
+ "tot_intn_awd_amt": 334569.0,
+ "awd_amount": 297685.0,
+ "awd_min_amd_letter_date": "2025-12-04",
+ "awd_max_amd_letter_date": "2025-12-04",
+ "awd_abstract_narration": "Plates and shells have been used in diverse fields such as civil, mechanical, aeronautical, and marine engineering. A hallmark feature of these structures is their ability to support large loads despite their thin architecture. One such shell structure, responsible for guarding the genome inside our cells, is the nuclear envelope (i.e., the boundary of the nucleus). This structure has a unique geometry comprised of two concentric hollow spherical shells fused at thousands of sites with torus-shaped holes, and exhibits one order of magnitude amplification in flexural stiffness. Inspired by this finding, this study investigates a new class of optimal biomimetic shell structures, termed torenes, comprising concentric shell layers fused with torus-shaped holes. The torene architecture could enable new designs in aircrafts, submarines, and rockets to achieve high resilience in countering extreme natural forces. The discovered principles can guide the design of lightweight prosthetics, and protective gear for defense personnel and athletes to counter high impact loads. The research findings will be disseminated by hands-on pedagogical demonstrations, scientoons (science-based cartoons), virtual mechanics labs, journal publications and guest lectures for high school students.   \r\n\r\nPoised at the interface of mechanics, geometry, and optimization, the research will investigate the mechanical properties and failure mechanisms of plate and shell structures with ultra-high genus. The study will perform finite element analyses to investigate force-deformation response and stability of torene structures under in-plane and out-of-plane loadings. This information will be used to construct proper objective functions and constraints to perform topology optimization of multilayer plates and shells. In particular, numerical optimization will be used to identify topologies that maximize performance of torene structures under different external loads and functional requirements. The study will apply the discovered geometric principles to design and experimentally test 3D torene architectures derived from 2D materials for achieving ultra-flexural stiffness. Overall, the work will disentangle the roles of differential geometry and associated geometric parameters in modulating the strength and stability of a new class of topological structures. This approach allows an investigation of structures at different length scales leading to the determination of scaling laws and scaling invariance.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ashutosh",
+   "pi_last_name": "Agrawal",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ashutosh Agrawal",
+   "pi_email_addr": "ashutosh.agrawal@tamu.edu",
+   "nsf_id": "000545326",
+   "pi_start_date": "2025-12-04",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Texas A&M University",
+  "inst_street_address": "400 HARVEY MITCHELL PKY S STE 300",
+  "inst_street_address_2": "",
+  "inst_city_name": "COLLEGE STATION",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "9798626777",
+  "inst_zip_code": "778454375",
+  "inst_country_name": "United States",
+  "cong_dist_code": "10",
+  "st_cong_dist_code": "TX10",
+  "org_lgl_bus_name": "TEXAS A & M UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "JF6XLNB4CDJ5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Texas A&M University",
+  "perf_str_addr": "1020 Holcombe Blvd",
+  "perf_city_name": "Houston",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "770302208",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "09",
+  "perf_st_cong_dist": "TX09",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "163000",
+   "pgm_ele_name": "Mechanics of Materials and Str"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "022E",
+   "pgm_ref_txt": "SOLID MECHANICS"
+  },
+  {
+   "pgm_ref_code": "026E",
+   "pgm_ref_txt": "STRUCTURAL MECHANICS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 297685.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,186 @@
+{
+ "awd_id": "2446222",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "RTG: Statistics and Data Theory - Engaging the Future of Data Science",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032927299",
+ "po_email": "yzeng@nsf.gov",
+ "po_sign_block_name": "Yong Zeng",
+ "awd_eff_date": "2026-09-01",
+ "awd_exp_date": "2031-08-31",
+ "tot_intn_awd_amt": 2000000.0,
+ "awd_amount": 1263600.0,
+ "awd_min_amd_letter_date": "2026-03-19",
+ "awd_max_amd_letter_date": "2026-03-19",
+ "awd_abstract_narration": "The growing reliance on data-driven technologies across industry, science, and society demands a workforce with both strong theoretical foundations and the ability to apply rigorous statistical and mathematical reasoning to real-world problems. This Research Training Group, based in UCLA\u2019s Department of Statistics & Data Science, will train the next generation of researchers in the mathematical and statistical foundations of data science, providing them with the tools to tackle emerging challenges in AI, biotechnology, and applied statistics. The Research Training Group will create an integrated ecosystem of research and training, engaging students at all academic levels, including high school, community college, undergraduate, graduate, and postdoctoral levels. Undergraduate students will participate in course-based research experiences and immersive summer research programs, working alongside graduate students and faculty. Graduate students and postdocs will receive comprehensive mentoring through specialized topic courses, working groups, seminars, workshops, and summer schools. A new seminar series will highlight connections between statistics, data theory, and applications across disciplines. These efforts will help build a mathematically trained workforce ready to engage with the demands of modern data science and its applications.\r\n\r\nThe research project focuses on advancing the mathematical and statistical foundations of modern data science, with an emphasis on theory, methodology, and applications. In deep learning, the project will develop theory for large-scale non-convex optimization, algorithmic regularization, generalization in neural networks, and emerging phenomena such as feature learning. Foundational work on generative AI models will address scaling laws, prompt tuning, and statistical principles for in-context learning and diffusion models. The project also develops rigorous statistical methods to support trustworthy and reliable AI, as well as tools for enhancing the accuracy and interpretability of genomics and single-cell technologies, data integration, and biological network inference. Additional efforts focus on statistical approaches for practical causal inference in observational studies, methodologies for studying hidden populations, epidemic modeling from limited data, and advanced change point detection. Across these areas, the project combines theoretical development with use-inspired applications in AI, biology, medicine, and other sciences.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Guido",
+   "pi_last_name": "Montufar Cuartas",
+   "pi_mid_init": "F",
+   "pi_sufx_name": "",
+   "pi_full_name": "Guido F Montufar Cuartas",
+   "pi_email_addr": "montufar@math.ucla.edu",
+   "nsf_id": "000792017",
+   "pi_start_date": "2026-03-19",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Mark",
+   "pi_last_name": "Handcock",
+   "pi_mid_init": "S",
+   "pi_sufx_name": "",
+   "pi_full_name": "Mark S Handcock",
+   "pi_email_addr": "handcock@ucla.edu",
+   "nsf_id": "000315714",
+   "pi_start_date": "2026-03-19",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "George",
+   "pi_last_name": "Michailidis",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "George Michailidis",
+   "pi_email_addr": "gmichail@ucla.edu",
+   "nsf_id": "000487374",
+   "pi_start_date": "2026-03-19",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Guang",
+   "pi_last_name": "Cheng",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Guang Cheng",
+   "pi_email_addr": "guangcheng@ucla.edu",
+   "nsf_id": "000512109",
+   "pi_start_date": "2026-03-19",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Jingyi Jessica",
+   "pi_last_name": "Li",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jingyi Jessica Li",
+   "pi_email_addr": "jli@stat.ucla.edu",
+   "nsf_id": "000656614",
+   "pi_start_date": "2026-03-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Los Angeles",
+  "inst_street_address": "10889 WILSHIRE BLVD STE 700",
+  "inst_street_address_2": "",
+  "inst_city_name": "LOS ANGELES",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "3107940102",
+  "inst_zip_code": "900244200",
+  "inst_country_name": "United States",
+  "cong_dist_code": "36",
+  "st_cong_dist_code": "CA36",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA, LOS ANGELES",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "RN64EPNH8JC6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California-Los Angeles",
+  "perf_str_addr": "Mathematical Sciences Building, 8125",
+  "perf_city_name": "LOS ANGELES",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "900951554",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "36",
+  "perf_st_cong_dist": "CA36",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126900",
+   "pgm_ele_name": "STATISTICS"
+  },
+  {
+   "pgm_ele_code": "126600",
+   "pgm_ele_name": "APPLIED MATHEMATICS"
+  },
+  {
+   "pgm_ele_code": "733500",
+   "pgm_ele_name": "WORKFORCE IN THE MATHEMAT SCI"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "079Z",
+   "pgm_ref_txt": "Machine Learning Theory"
+  },
+  {
+   "pgm_ref_code": "7301",
+   "pgm_ref_txt": "RES TRAINING GROUPS IN THE MATH SCIENCES"
+  },
+  {
+   "pgm_ref_code": "8038",
+   "pgm_ref_txt": "Biotechnology"
+  },
+  {
+   "pgm_ref_code": "9251",
+   "pgm_ref_txt": "REU SUPP-Res Exp for Ugrd Supp"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 1263600.0
+  }
+ ],
+ "por": null
+}

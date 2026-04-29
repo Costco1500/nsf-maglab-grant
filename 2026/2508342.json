@@ -1,0 +1,93 @@
+{
+ "awd_id": "2508342",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Impacts of Changing Environmental Conditions on Weather Systems over Africa",
+ "cfda_num": "47.050",
+ "org_code": "06020000",
+ "po_phone": "7032928527",
+ "po_email": "edeweave@nsf.gov",
+ "po_sign_block_name": "Eric DeWeaver",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 518229.0,
+ "awd_amount": 518229.0,
+ "awd_min_amd_letter_date": "2026-04-01",
+ "awd_max_amd_letter_date": "2026-04-01",
+ "awd_abstract_narration": "Africa and the surrounding Atlantic region are home to some of the most consequential weather systems on Earth. The West African Monsoon and the African Easterly Jet drive large-scale environmental conditions that generate tropical storms, flooding rains, and other high-impact weather events affecting millions of people across Africa, the Caribbean, and the United States. As the world warms, understanding how these systems will change is critical for protecting vulnerable communities and improving the tools that forecasters and policymakers rely on. This project directly addresses that need by producing more realistic projections of future weather patterns over Africa and the Atlantic, with findings to be shared openly with researchers, agencies, and communities most at risk through  conference talks and scientific publications. The work also supports the training of the next generation of atmospheric scientists, including students and postdoctoral researchers, contributing to workforce development in the geosciences.\r\n\r\nThis project investigates how warming will alter the African Easterly Jet (AEJ), the West African Monsoon (WAM), African Easterly Waves (AEWs), and mesoscale convective systems (MCSs) \u2014 the interconnected weather systems that seed tropical cyclones and drive high-impact precipitation events across Africa and the Atlantic basin. The research employs a novel convection-permitting regional configuration of the Model for Prediction Across Scales-Atmosphere (MPAS-A), applying the PGW method for the first time in long-term regional convection-permitting simulations. Multi-year control and PGW simulations will be conducted to assess future changes in the AEJ and WAM mean state, AEW activity, and tropical MCS behavior under simulated warmer conditions, including changes in interannual variability. Model outputs will be made publicly available through the NSF NCAR GDEX archive, supporting the broader international research community and advancing open science.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "AGS",
+ "org_div_long_name": "Division of Atmospheric and Geospace Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Kelly",
+   "pi_last_name": "N\u00fa\u00f1ez Ocasio",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Kelly M N\u00fa\u00f1ez Ocasio",
+   "pi_email_addr": "knunez.ocasio@tamu.edu",
+   "nsf_id": "0000A0VRZ",
+   "pi_start_date": "2026-04-01",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Texas A&M University",
+  "inst_street_address": "400 HARVEY MITCHELL PKY S STE 300",
+  "inst_street_address_2": "",
+  "inst_city_name": "COLLEGE STATION",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "9798626777",
+  "inst_zip_code": "778454375",
+  "inst_country_name": "United States",
+  "cong_dist_code": "10",
+  "st_cong_dist_code": "TX10",
+  "org_lgl_bus_name": "TEXAS A & M UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "JF6XLNB4CDJ5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Texas A&M University",
+  "perf_str_addr": "Eller O&M Building, 3150 TAMU",
+  "perf_city_name": "COLLEGE STATION",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "778433150",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "10",
+  "perf_st_cong_dist": "TX10",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "574000",
+   "pgm_ele_name": "Coupled & Large-Scale Dynamics"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 518229.0
+  }
+ ],
+ "por": null
+}

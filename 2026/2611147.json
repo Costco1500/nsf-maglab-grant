@@ -1,0 +1,122 @@
+{
+ "awd_id": "2611147",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference:Preparing High School Students for AI-Transformed Service Careers Through Hands-On Robotics and Entrepreneurship",
+ "cfda_num": "47.084",
+ "org_code": "15020000",
+ "po_phone": "7032920000",
+ "po_email": "srbird@nsf.gov",
+ "po_sign_block_name": "Sharon Bird",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2027-03-31",
+ "tot_intn_awd_amt": 49997.0,
+ "awd_amount": 49997.0,
+ "awd_min_amd_letter_date": "2026-04-02",
+ "awd_max_amd_letter_date": "2026-04-02",
+ "awd_abstract_narration": "As artificial intelligence (AI) reshapes industries, a pressing challenge is how to effectively prepare K-12 students for the future of work while nurturing human values and critical thinking. Despite AI's growing role in service sectors such as hospitality and healthcare, evidence-based models for teaching AI and robotics to high school students remain limited, particularly approaches integrating technical skills with entrepreneurship and ethical reasoning. This project addresses these gaps by piloting a five-day summer summit where Central Florida high school students explore AI, robotics, and Industry 5.0 Principles, emphasizing human-centered, sustainable technology integration. Participants will examine how AI enhances problem-solving and creativity while critically analyzing issues of ethics, privacy, and fairness. Working in teams, students will design mock business proposals and technical prototypes that respond to real-world societal challenges. This project serves the national interest by advancing AI skill training and strengthening the nation\u2019s capacity to develop a human-centered AI workforce. By engaging students from service-industry communities, it expands access to advanced technology learning and enhances workforce readiness in sectors vital to the US economy. Public benefits include the creation of open-access instructional materials, professional learning resources for educators, and scalable models for integrating AI education into informal STEM learning environments, thereby extending the project\u2019s impact beyond the pilot cohort.\r\nThis project integrates expert-led instruction, hands-on labs, and team-based entrepreneurial challenges. Students will (1) learn core concepts in agentic AI, robotics, and human-AI collaboration; (2) engage in hands-on coding and prototyping using platforms ranging from block-based tools to Python and robot operating systems; and (3) apply these skills to design AI-enabled service solutions with entrepreneurial thinking. The curriculum employs a four-pillar AI competency framework including awareness, interaction, application, and human-AI co-creation, structured across a three-level learning model addressing individual, team, and societal contexts. The project will generate empirical evidence on how high school students develop technical understanding, self-efficacy, and ethical awareness when engaged in human-centered artificial intelligence and robotics learning experiences. By systematically linking instructional design, project-based learning, and evaluation outcomes, this initiative will contribute actionable insights into effective pedagogical approaches for cultivating applied AI competencies and entrepreneurship. These findings will inform future curriculum design and support evidence-based integration of AI, robotics, ethics, and entrepreneurship into K-12 education nationwide.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "TIP",
+ "org_dir_long_name": "Directorate for Technology, Innovation, and Partnerships",
+ "div_abbr": "ITE",
+ "org_div_long_name": "Innovation and Technology Ecosystems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Yan",
+   "pi_last_name": "Huang",
+   "pi_mid_init": "A",
+   "pi_sufx_name": "",
+   "pi_full_name": "Yan A Huang",
+   "pi_email_addr": "Arthur.huang@ucf.edu",
+   "nsf_id": "000747097",
+   "pi_start_date": "2026-04-02",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Vishnunarayan",
+   "pi_last_name": "Girishan Prabhu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Vishnunarayan Girishan Prabhu",
+   "pi_email_addr": "vishnunarayan.girishanprabhu@ucf.edu",
+   "nsf_id": "000897064",
+   "pi_start_date": "2026-04-02",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Mehmet",
+   "pi_last_name": "Altin",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Mehmet M Altin",
+   "pi_email_addr": "mehmet.altin@ucf.edu",
+   "nsf_id": "0000A5MXS",
+   "pi_start_date": "2026-04-02",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "The University of Central Florida Board of Trustees",
+  "inst_street_address": "4000 CENTRAL FLORIDA BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "ORLANDO",
+  "inst_state_code": "FL",
+  "inst_state_name": "Florida",
+  "inst_phone_num": "4078230387",
+  "inst_zip_code": "328168005",
+  "inst_country_name": "United States",
+  "cong_dist_code": "10",
+  "st_cong_dist_code": "FL10",
+  "org_lgl_bus_name": "THE UNIVERSITY OF CENTRAL FLORIDA BOARD OF TRUSTEES",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "RD7MXJV7DKT9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "The University of Central Florida Board of Trustees",
+  "perf_str_addr": "4000 CENTRAL FLORIDA BLVD",
+  "perf_city_name": "ORLANDO",
+  "perf_st_code": "FL",
+  "perf_st_name": "Florida",
+  "perf_zip_code": "328168005",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "10",
+  "perf_st_cong_dist": "FL10",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "227Y00",
+   "pgm_ele_name": "ExLENT"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 49997.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,102 @@
+{
+ "awd_id": "2611363",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Creating the Federal Judicial Database and Research Agenda",
+ "cfda_num": "47.075",
+ "org_code": "04050000",
+ "po_phone": "7032922496",
+ "po_email": "jleighle@nsf.gov",
+ "po_sign_block_name": "Jan Leighley",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2026-11-30",
+ "tot_intn_awd_amt": 483086.0,
+ "awd_amount": 131234.0,
+ "awd_min_amd_letter_date": "2026-01-16",
+ "awd_max_amd_letter_date": "2026-01-16",
+ "awd_abstract_narration": "Federal district court and circuit court judges serve as the face of law and justice for many citizens in the United States. Because of their importance, there is interest among scholars, students, the media, the public, and policymakers to understand who these judges are and what decisions they make as judges. In aid of improving societal understanding and perceptions of the federal judiciary, this project will develop, make public, and use the Federal Judicial Database. When complete, these data will include detailed background information on all federal district and circuit judges serving from 1789 to the present selected to their positions through presidential nomination and Senate confirmation. The data will be presented to the public through an interactive website designed to facilitate broad user accessibility.\r\n\r\nThe Federal Judicial Database will provide detailed biographical, attribute, and background data on the thousands of federal district and circuit judges selected into their positions under Article III of the U.S. Constitution. Compiled from federal judges\u2019 nomination documentation presented to the Senate, along with other congressional, judicial, and biographical sources and updates of prior data collection efforts, the Federal Judicial Database will include extensive data on each federal judge, including information on nomination, confirmation, departure, demographics, biography, prior judicial and legal employment, and pre-appointment writings and speeches. The Investigator will design, develop, and produce a public website for the consumption and distribution of the Federal Judicial Database. The website design will accommodate information about the research project and data (project background, codebooks, data sources, citations, and publications), interactive search and display abilities, and access to pre-prepared datasets for download. The public web interface will be designed to make the data attractive and accessible to a broad set of non-scholar users and will highlight both individual judge profiles and cross-judge profiles based on interactive searches conducted by the user. Using the newly collected Federal Judicial Database, the Investigator will undertake two research applications. The first of these is an examination of whether district court judges with different legal backgrounds manage civil cases in distinct ways (such as in holding settlement conferences) and whether they vary in their successful encouragement of case settlements. Relevant judge factors from the Federal Judicial Database will include, for example, a district judge\u2019s prior experience as a civil litigator, arbitrator, or mediator and the number of cases she took to trial during her legal career. The second research project using the Federal Judicial Database will be a study of how much variation exists in federal courts of appeals judge professional backgrounds (for example, prior service as prosecutors, public defenders, and corporate lawyers) across time and whether these different judicial backgrounds affect decision making on the federal bench. Beyond these two research projects, the Federal Judicial Database will permit rigorous inquiry into the patterns and effects of judges\u2019 writing, trial experience, education and training, group membership, and more.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "SBE",
+ "org_dir_long_name": "Directorate for Social, Behavioral and Economic Sciences",
+ "div_abbr": "SES",
+ "org_div_long_name": "Division of Social and Economic Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Christina",
+   "pi_last_name": "Boyd",
+   "pi_mid_init": "L",
+   "pi_sufx_name": "",
+   "pi_full_name": "Christina L Boyd",
+   "pi_email_addr": "christina.leah.boyd@gmail.com",
+   "nsf_id": "000698134",
+   "pi_start_date": "2026-01-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Washington University",
+  "inst_street_address": "1 BROOKINGS DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "SAINT LOUIS",
+  "inst_state_code": "MO",
+  "inst_state_name": "Missouri",
+  "inst_phone_num": "3147474134",
+  "inst_zip_code": "631304862",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "MO01",
+  "org_lgl_bus_name": "WASHINGTON UNIVERSITY, THE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "L6NFUM28LQM5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Washington University",
+  "perf_str_addr": "1 BROOKINGS DR",
+  "perf_city_name": "SAINT LOUIS",
+  "perf_st_code": "MO",
+  "perf_st_name": "Missouri",
+  "perf_zip_code": "631304862",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "MO01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "128Y00",
+   "pgm_ele_name": "Law & Science"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002223DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2022,
+   "fund_oblg_amt": 131234.0
+  }
+ ],
+ "por": null
+}

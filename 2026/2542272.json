@@ -1,0 +1,122 @@
+{
+ "awd_id": "2542272",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: New Approaches to Analytical and Combinatorial Problems in Computer Science",
+ "cfda_num": "47.070",
+ "org_code": "05010000",
+ "po_phone": "7032922451",
+ "po_email": "acharyas@nsf.gov",
+ "po_sign_block_name": "Subrata Acharya",
+ "awd_eff_date": "2026-06-01",
+ "awd_exp_date": "2031-05-31",
+ "tot_intn_awd_amt": 561178.0,
+ "awd_amount": 331723.0,
+ "awd_min_amd_letter_date": "2026-03-25",
+ "awd_max_amd_letter_date": "2026-03-25",
+ "awd_abstract_narration": "Modern life depends on the ability to solve large and complicated problems involving networks, decisions, and hidden patterns in data. Examples include moving goods efficiently through supply chains, routing information across communication systems, and identifying meaningful structure in large collections of data. This project develops new mathematical tools for solving such problems more effectively. One part of the work focuses on improving methods for planning and optimization in networks, with possible long-term relevance for logistics, telecommunications, and artificial intelligence. Another part asks when weak or indirect patterns in complex data can still reveal useful underlying structure, a question that matters for the foundations of computing and data analysis. The project also supports education and workforce development through course design, student mentoring, workshops, summer schools, and outreach activities that help bring advanced ideas in mathematics and computer science to a broader group of learners.\r\n\r\nAt a technical level, the project studies how combinatorial and analytic techniques can be brought together to make progress on open problems in algorithms and complexity theory. On the optimization side, the research develops new interior point method frameworks for minimum-cost flow and related graph problems, with the goals of lowering iteration complexity, extending nearly linear-time methods to broader graph settings, and designing dynamic data structures for tasks such as incremental and decremental shortest paths and cycle detection. These dynamic tools may also lead to faster algorithms for static problems, including matching and flow problems. On the analytic side, the project investigates correlations in high-dimensional functions and constraint satisfaction problems, aiming to prove new inverse theorems for larger-arity settings and to apply them in areas such as property testing, approximation, multiplayer games, communication complexity, and additive combinatorics. A further direction studies combinatorial patterns such as longer combinatorial lines, seeking stronger bounds through new structural and higher-order analytic methods.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Yang",
+   "pi_last_name": "Liu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Yang Liu",
+   "pi_email_addr": "yangl7@andrew.cmu.edu",
+   "nsf_id": "0000A55NK",
+   "pi_start_date": "2026-03-25",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Carnegie Mellon University",
+  "inst_street_address": "5000 FORBES AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "PITTSBURGH",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "4122688746",
+  "inst_zip_code": "152133890",
+  "inst_country_name": "United States",
+  "cong_dist_code": "12",
+  "st_cong_dist_code": "PA12",
+  "org_lgl_bus_name": "CARNEGIE MELLON UNIVERSITY",
+  "org_prnt_uei_num": "EJ96GJK37C27",
+  "org_uei_num": "U3NKNFLNQ613"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Carnegie-Mellon University",
+  "perf_str_addr": "5000 FORBES AVE",
+  "perf_city_name": "PITTSBURGH",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "152133890",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "12",
+  "perf_st_cong_dist": "PA12",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "779600",
+   "pgm_ele_name": "Algorithmic Foundations"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7926",
+   "pgm_ref_txt": "ALGORITHMS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 331723.0
+  }
+ ],
+ "por": null
+}

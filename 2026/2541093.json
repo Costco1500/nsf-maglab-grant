@@ -1,0 +1,102 @@
+{
+ "awd_id": "2541093",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: pi-Conjugated Allene Polymers as Conformationally and Electronically Switchable Chiral Materials",
+ "cfda_num": "47.049",
+ "org_code": "03090000",
+ "po_phone": "7032928684",
+ "po_email": "stamchan@nsf.gov",
+ "po_sign_block_name": "Suk-Wah Tam-Chang",
+ "awd_eff_date": "2026-03-15",
+ "awd_exp_date": "2031-02-28",
+ "tot_intn_awd_amt": 687371.0,
+ "awd_amount": 687371.0,
+ "awd_min_amd_letter_date": "2026-02-11",
+ "awd_max_amd_letter_date": "2026-02-11",
+ "awd_abstract_narration": "With the support of the Macromolecular, Supramolecular and Nanochemistry Program in the Chemistry Section, Professor Cedric Schaack of Wake Forest University will develop a new class of smart plastics that can controllably change color and electrical properties. These materials will respond to chemical signals by shifting from transparent to deeply colored, while also switching from electrical insulators to conductors. The key innovation lies in incorporating special building blocks called allenes: these twisted molecular units reorganize their structure when triggered by acids. This shape-shifting ability may enable applications ranging from chemical sensors to semiconductors and medicine. Beyond the research training of students in the laboratory to prepare a workforce for STEM fields, this project will strengthen the general public\u2019s engagement with science through \"Sip-posiums\". These casual science talks at breweries and coffee shops in the Winston-Salem area will feature researchers who explain their work to community members. Furthermore, a separate initiative will partner local high school students with Wake Forest University students to create public art installations that visually communicate scientific concepts, helping to inspire the next generation of scientists and engineers while building trust between researchers and the communities they serve.\r\n\r\nProfessor Schaack's team will focus on developing a largely unexplored class of conjugated polymers by embedding axially chiral allene units within the pi-conjugated backbone. Specifically, a library of functionalized allene monomers will be prepared and polymerized to establish how substituent effects control helical secondary structure, bandgap, and chiroptical properties. The team will probe how protonation transforms electronically isolated repeat units into conjugated polymers, triggering dramatic color changes and substantial conductivity increases. Furthermore, modified monomers will be designed to suppress racemization in the protonated state, enabling the creation of persistent helical polymers that undergo reversible expansion and contraction, analogous to a molecular spring. The goal is to establish the reversibility of this acid/base switching and probe how the helical structure is recovered after deprotonation. These stimuli-responsive helical polymers will be applied to explore chirality-induced spin selectivity and develop materials for chiral sensing, adaptive optics, and future quantum information technologies.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "CHE",
+ "org_div_long_name": "Division Of Chemistry",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Cedric",
+   "pi_last_name": "Schaack",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Cedric Schaack",
+   "pi_email_addr": "schaacc@wfu.edu",
+   "nsf_id": "000981752",
+   "pi_start_date": "2026-02-11",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Wake Forest University",
+  "inst_street_address": "1834 WAKE FOREST RD",
+  "inst_street_address_2": "",
+  "inst_city_name": "WINSTON SALEM",
+  "inst_state_code": "NC",
+  "inst_state_name": "North Carolina",
+  "inst_phone_num": "3367585888",
+  "inst_zip_code": "271096000",
+  "inst_country_name": "United States",
+  "cong_dist_code": "10",
+  "st_cong_dist_code": "NC10",
+  "org_lgl_bus_name": "WAKE FOREST UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "MBU6HCLNZ431"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Wake Forest University",
+  "perf_str_addr": "1834 WAKE FOREST RD",
+  "perf_city_name": "WINSTON SALEM",
+  "perf_st_code": "NC",
+  "perf_st_name": "North Carolina",
+  "perf_zip_code": "271096000",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "10",
+  "perf_st_cong_dist": "NC10",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "688500",
+   "pgm_ele_name": "Macromolec/Supramolec/Nano"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "9251",
+   "pgm_ref_txt": "REU SUPP-Res Exp for Ugrd Supp"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 687371.0
+  }
+ ],
+ "por": null
+}

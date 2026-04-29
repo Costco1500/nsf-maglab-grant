@@ -1,0 +1,126 @@
+{
+ "awd_id": "2541809",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Toward Physical Security for Privacy-preserving Neural Networks at the Edge",
+ "cfda_num": "47.070",
+ "org_code": "05050000",
+ "po_phone": "7032920000",
+ "po_email": "qyu@nsf.gov",
+ "po_sign_block_name": "Qiaoyan Yu",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2031-04-30",
+ "tot_intn_awd_amt": 624083.0,
+ "awd_amount": 369231.0,
+ "awd_min_amd_letter_date": "2026-04-17",
+ "awd_max_amd_letter_date": "2026-04-17",
+ "awd_abstract_narration": "Neural networks learn patterns from labeled data to output accurate predictions on new inputs. They are increasingly embedded in critical real-world systems, from healthcare wearables and smart homes to autonomous vehicles. These systems often rely on privacy-preserving implementations that keep user inputs and model details hidden from other parties. However, both the model provider and the user face privacy and security risks. A malicious model provider can insert backdoors during training, while a malicious user can attempt intellectual property theft by reverse-engineering model parameters and architecture. Physical attacks intensify these risks by exploiting device-level observables (e.g., power usage) and faults to bypass conventional security boundaries. The rapid adoption of privacy-preserving neural networks leaves limited time to identify and fix such critical threats. The project's novelties are physical-security-first approaches to privacy-preserving neural network deployments that combat backdoors, leakage of security-critical information, and fault injection within a single system. The project's broader significance and importance are enhancing national security and improving trust in sensitive applications through measurable advances that reduce the risk of model manipulation and theft, as well as violation of users' data privacy. This project offers community dissemination through a public issue database and vulnerability-discovery competitions that train next-generation engineers to build and evaluate secure, privacy-preserving neural network systems.\r\n\r\nThe project develops a vulnerability assessment methodology that characterizes (1) backdoor insertion during training, (2) susceptibility to non-invasive and semi-invasive information leakage during inference, and (3) fault injection combined with machine learning to infer secret parameters and architecture. The technical approach derives threat-specific tests and metrics, then designs low-overhead countermeasures that are native to privacy-preserving implementation and require minimal hardware change. Cross-cutting defenses include hardware-aware randomness generation with provable, composable leakage resistance across modules, and fault-resilient computation structures that limit fault propagation while preserving correctness. The research establishes theoretical and empirical bounds on fault tolerance and validates findings through real implementations on field-programmable gate arrays. This project produces practical guidelines, open toolkits, and datasets.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CNS",
+ "org_div_long_name": "Division Of Computer and Network Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Fatemeh",
+   "pi_last_name": "Ganji",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Fatemeh Ganji",
+   "pi_email_addr": "fganji@wpi.edu",
+   "nsf_id": "000846721",
+   "pi_start_date": "2026-04-17",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Worcester Polytechnic Institute",
+  "inst_street_address": "100 INSTITUTE RD",
+  "inst_street_address_2": "",
+  "inst_city_name": "WORCESTER",
+  "inst_state_code": "MA",
+  "inst_state_name": "Massachusetts",
+  "inst_phone_num": "5088315000",
+  "inst_zip_code": "01609",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "MA02",
+  "org_lgl_bus_name": "WORCESTER POLYTECHNIC INSTITUTE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "HJNQME41NBU4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Worcester Polytechnic Institute",
+  "perf_str_addr": "100 INSTITUTE RD",
+  "perf_city_name": "WORCESTER",
+  "perf_st_code": "MA",
+  "perf_st_name": "Massachusetts",
+  "perf_zip_code": "016092280",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "MA02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "806000",
+   "pgm_ele_name": "Secure &Trustworthy Cyberspace"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "025Z",
+   "pgm_ref_txt": "SaTC: Secure and Trustworthy Cyberspace"
+  },
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "157Z",
+   "pgm_ref_txt": "Nat Security, Secure Border & Pub Safety"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 369231.0
+  }
+ ],
+ "por": null
+}

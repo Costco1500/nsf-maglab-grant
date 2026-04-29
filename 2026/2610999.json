@@ -1,0 +1,106 @@
+{
+ "awd_id": "2610999",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Travel: NSF Student Travel Grant for the 2026 IEEE North American School of Information Theory (NASIT 2026)",
+ "cfda_num": "47.070",
+ "org_code": "05010000",
+ "po_phone": "7032922981",
+ "po_email": "pregalia@nsf.gov",
+ "po_sign_block_name": "Phillip Regalia",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2027-03-31",
+ "tot_intn_awd_amt": 10000.0,
+ "awd_amount": 10000.0,
+ "awd_min_amd_letter_date": "2026-03-26",
+ "awd_max_amd_letter_date": "2026-03-26",
+ "awd_abstract_narration": "The 2026 IEEE North American School for Information Theory (NASIT 2026) will be held at Brigham Young University from June 21-26, 2025. This grant provides support for the expenses of school participants from the United States such as graduate students and postdoctoral fellows. Attendees will benefit by learning from senior colleagues, presenting their own research in poster sessions, and expanding their network with the research community. This award will cover accommodation and travel for students.\r\n\r\nThe IEEE North American School for Information Theory is an annual event of the IEEE Information Theory Society; 2026 will be the 18th year the school will have held the event. The school provides a supportive environment where foundations for learning and long-term future scientific collaborations are established. The event delivers interactive education for graduate students in mathematics, engineering, and computer sciences. It presents students the opportunity to meet and learn from senior researchers in academia and industry who present long-format tutorials. Student and postdoctoral participants present their research results in poster sessions.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Willie",
+   "pi_last_name": "Harrison",
+   "pi_mid_init": "K",
+   "pi_sufx_name": "",
+   "pi_full_name": "Willie K Harrison",
+   "pi_email_addr": "willie.harrison@byu.edu",
+   "nsf_id": "000643260",
+   "pi_start_date": "2026-03-26",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Brigham Young University",
+  "inst_street_address": "A-153 ASB",
+  "inst_street_address_2": "",
+  "inst_city_name": "PROVO",
+  "inst_state_code": "UT",
+  "inst_state_name": "Utah",
+  "inst_phone_num": "8014223360",
+  "inst_zip_code": "846021128",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "UT03",
+  "org_lgl_bus_name": "BRIGHAM YOUNG UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "JWSYC7RUMJD1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Brigham Young University",
+  "perf_str_addr": "A-153 ASB",
+  "perf_city_name": "PROVO",
+  "perf_st_code": "UT",
+  "perf_st_name": "Utah",
+  "perf_zip_code": "846021128",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "UT03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "779700",
+   "pgm_ele_name": "Comm & Information Foundations"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  },
+  {
+   "pgm_ref_code": "7935",
+   "pgm_ref_txt": "COMM & INFORMATION THEORY"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 10000.0
+  }
+ ],
+ "por": null
+}

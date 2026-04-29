@@ -1,0 +1,98 @@
+{
+ "awd_id": "2436097",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Novel Full Switching and Photo-galvanic effect in PT-invariant Quantum Antiferromagnets",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032924892",
+ "po_email": "tdurakie@nsf.gov",
+ "po_sign_block_name": "Tomasz Durakiewicz",
+ "awd_eff_date": "2026-02-15",
+ "awd_exp_date": "2029-01-31",
+ "tot_intn_awd_amt": 566139.0,
+ "awd_amount": 566139.0,
+ "awd_min_amd_letter_date": "2026-02-10",
+ "awd_max_amd_letter_date": "2026-02-10",
+ "awd_abstract_narration": "Non-technical Abstract: \r\nThe current memory technology in the commonly used hard drives is based on ferromagnetic materials that contain Cobalt or Iron. The operating speed limit for these materials is often in the gigahertz (1,000,000,000 Hz) regime. Another class of magnetic material known as antiferromagnets can support memory operation in the much higher terahertz (1,000,000,000,000 Hz) frequency. This project is to designed to realize the switching between the bit 1 and bit 0 memory states in antiferromagnets, and to measure how light converts into electric current in these two-bit states, to enable novel materials for future fast hard drives. Studying these systems will answer fundamental questions about the nature of the memory switching and the photocurrent, and enable their practical use in future faster memory and more efficient light-harvesting applications. Educational work in this project includes outreach activities on a broad introduction of quantum technology to the STEM students and to the general public. \r\n\t\r\nTechnical Abstract:\r\nSince the discovery of giant magnetoresistance, the community has been pursuing more energy-efficient spintronic devices. Antiferromagnets are promising new pathways for developing next-generation low-dissipation technologies. Antiferromagnets, with the advantages of absence of a stray field and terahertz spin waves, are emerging as a new route to control magnetism and engineer memory devices. Antiferromagnets can have smaller independent devices to increase the storage density and faster dynamics in terahertz regime than the traditional ferromagnetic materials. Despite these promising advantages, how to directly detect and control the full switching have been challenging in the bulk materials without a canted moment.  Secondly, the photocurrents in antiferromagnets have not been studied extensively due to the domain averaging effect but also exhibit new and poorly understood mechanisms.  In this project the research team uses scanning second harmonic generation microcopy to directly detect antiferromagnetic full domain switching. Secondly, the research team detects the photocurrents in antiferromagnets and investigates the light-to-current conversion mechanisms.  This project helps to establish the comprehensive fundamental understandings of various aspects of antiferromagnets and the domain switching mechanism and new photocurrent to establish them as new platforms for the spintronic and light-harvesting devices. In the education part, this project raises the awareness of the STEM fields involved for K-12 students.  These activities include mentoring graduate and undergraduate students and performing electromagnetism demos onsite for K-12 students and the general public.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Liang",
+   "pi_last_name": "Wu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Liang Wu",
+   "pi_email_addr": "liangwu@sas.upenn.edu",
+   "nsf_id": "000784041",
+   "pi_start_date": "2026-02-10",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Pennsylvania",
+  "inst_street_address": "3451 WALNUT ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "PHILADELPHIA",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "2158987293",
+  "inst_zip_code": "191046205",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "PA03",
+  "org_lgl_bus_name": "TRUSTEES OF THE UNIVERSITY OF PENNSYLVANIA, THE",
+  "org_prnt_uei_num": "GM1XX56LEP58",
+  "org_uei_num": "GM1XX56LEP58"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Pennsylvania",
+  "perf_str_addr": "DRL 2N4",
+  "perf_city_name": "PHILADELPHIA",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "191046205",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "PA03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "171000",
+   "pgm_ele_name": "CONDENSED MATTER PHYSICS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 566139.0
+  }
+ ],
+ "por": null
+}

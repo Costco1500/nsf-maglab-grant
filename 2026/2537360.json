@@ -1,0 +1,126 @@
+{
+ "awd_id": "2537360",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Bridging the gap between NISQ and FTQC",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032922948",
+ "po_email": "slevine@nsf.gov",
+ "po_sign_block_name": "Stacey Levine",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2027-01-31",
+ "tot_intn_awd_amt": 61800.0,
+ "awd_amount": 61800.0,
+ "awd_min_amd_letter_date": "2026-01-16",
+ "awd_max_amd_letter_date": "2026-01-16",
+ "awd_abstract_narration": "This award provides support for participants in the workshop \"Bridging the gap between NISQ and FTQC\", to be held February 17-20, 2026 at the Institute for Pure and Applied Mathematics, UCLA. Quantum computing is a rapidly developing fields that aims to utilize quantum effects to perform complex computations efficiently. Modern day quantum computers can manipulate thousands of qubits (quantum analogs of bits, the elementary units of data storage). Currently available quantum computers are noisy and errors occur during computation \u2014 this is the era of so-called \u201cnoisy intermediate-scale quantum\u201d computers (NISQ). As noise suppression techniques and quantum error correction algorithms mature, we are entering the stage of so-called Fault Tolerant Quantum Computation (FTQC). The aim of the conference is to discuss this transition and plot a course towards useful quantum computation at scale.\r\n\r\nIncreasingly sophisticated experimental demonstrations of the primitives associated FTQC have made it clear that the field is beginning to move out of the NISQ era first described by Preskill in 2018. The evident technical challenges of continuing to scale quantum computers are further complicated by the sometimes conflicting approaches associated with these two paradigms. Everything from software, to error suppression, to algorithm development, and prospective applications, seems to have distinct NISQ and FTQC perspectives. To continue towards the goal of utility-scale quantum computation, it will be essential to bridge this dichotomy.  This workshop aims to understand the current state of the art in this period of transition and how to best prepare for early fault-tolerant quantum computers and beyond. Experts in a wide range of topics, including (but not limited to) quantum algorithms and applications, quantum architecture and error correction, and quantum hardware will be invited to contribute their perspective on the latest challenges facing the field. The worksop will focus particularly on the role that pure and applied mathematics can play in bridging the NISQ-FTQC gap, and better understanding when utility-scale quantum computation will be possible. More information on the workshop is available at https://www.ipam.ucla.edu/programs/workshops/bridging-the-gap-between-nisq-and-ftqc/\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Dimitri",
+   "pi_last_name": "Shlyakhtenko",
+   "pi_mid_init": "Y",
+   "pi_sufx_name": "",
+   "pi_full_name": "Dimitri Y Shlyakhtenko",
+   "pi_email_addr": "shlyakht@ipam.ucla.edu",
+   "nsf_id": "000426634",
+   "pi_start_date": "2026-01-16",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Christian",
+   "pi_last_name": "Ratsch",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Christian Ratsch",
+   "pi_email_addr": "cratsch@math.ucla.edu",
+   "nsf_id": "000258178",
+   "pi_start_date": "2026-01-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Los Angeles",
+  "inst_street_address": "10889 WILSHIRE BLVD STE 700",
+  "inst_street_address_2": "",
+  "inst_city_name": "LOS ANGELES",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "3107940102",
+  "inst_zip_code": "900244200",
+  "inst_country_name": "United States",
+  "cong_dist_code": "36",
+  "st_cong_dist_code": "CA36",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA, LOS ANGELES",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "RN64EPNH8JC6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California-Los Angeles",
+  "perf_str_addr": "460 Portola Plaza",
+  "perf_city_name": "LOS ANGELES",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "900951406",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "36",
+  "perf_st_cong_dist": "CA36",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126600",
+   "pgm_ele_name": "APPLIED MATHEMATICS"
+  },
+  {
+   "pgm_ele_code": "128100",
+   "pgm_ele_name": "ANALYSIS PROGRAM"
+  },
+  {
+   "pgm_ele_code": "755300",
+   "pgm_ele_name": "PHYSICS AT THE INFO FRONTIER"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  },
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  },
+  {
+   "pgm_ref_code": "7928",
+   "pgm_ref_txt": "QUANTUM COMPUTING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 61800.0
+  }
+ ],
+ "por": null
+}

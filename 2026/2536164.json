@@ -1,0 +1,93 @@
+{
+ "awd_id": "2536164",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Exploring Radiation's Spectral Dimension",
+ "cfda_num": "47.050",
+ "org_code": "06020000",
+ "po_phone": "7032928527",
+ "po_email": "edeweave@nsf.gov",
+ "po_sign_block_name": "Eric DeWeaver",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 823336.0,
+ "awd_amount": 823336.0,
+ "awd_min_amd_letter_date": "2026-04-01",
+ "awd_max_amd_letter_date": "2026-04-01",
+ "awd_abstract_narration": "The flow of electromagnetic energy through the atmosphere and its interaction with Earth's surface underly an enormous range of weather and climate phenomena. Fluxes of radiation almost entirely determine Earth's temperature, act as a strong constraint on global precipitation and the height of the tropopause, and shape atmospheric motions from the global scale to the cloud scale. The laws of physics for electromagnetic radiation are very well known, particularly for the visible and infrared radiation relevant to Earth, but the application of these laws to the Earth's atmosphere and surface requires complex and intensive calculations, thus the field has relied heavily on computer simulations which are not easy to understand.  The last eight years, however, have seen a resurgence of efforts to use the laws of physics in simplified form to build understanding of the influence of radiation on atmospheric phenomena. These advances in understanding have been achieved by embracing the spectral variation, or wavelength dependence, of the flow of radiation through the atmosphere: the world is not black-and-white, nor even grey, but shaped by radiation in all the colors of the rainbow and beyond.  In addition to its contributions to the basic science of radiative transfer the project will enrich the workforce by providing support and training to a postdoc or PhD student.\r\n\r\nThis project seeks to build on these recent insights to develop theories and conceptual models in two distinct areas. One set of questions will focus on problems in atmospheric physics: why does the stratosphere cool when carbon dioxide concentrations are increased but warm slightly when the concentration of water vapor increases?  How do the tight links between temperature and water vapor mediate the impact of clouds on the radiation leaving the atmosphere at the upper or lower boundaries? How can insights obtained by dramatically simplifying the spectral opacity of greenhouse gases be applied to the absorption of solar radiation? The second set of questions will concern how radiation sculpts atmospheric circulations at all scales by developing a richer hierarchy of simplifications for radiation for dynamical models. The spectroscopy of gases will be replaced by few-parameter idealizations; clouds will be spectrally-uniform and scatter solar radiation in simplified ways; radiative transfer itself may be approximated by focusing on the dominant terms in the relevant equations. These idealized treatments of radiation will be coupled to dynamical models of the atmosphere and used to explore the essential elements of radiation-circulation coupling in a range of increasing complex circumstances.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "AGS",
+ "org_div_long_name": "Division of Atmospheric and Geospace Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Robert",
+   "pi_last_name": "Pincus",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Robert M Pincus",
+   "pi_email_addr": "rp2863@columbia.edu",
+   "nsf_id": "000453871",
+   "pi_start_date": "2026-04-01",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Columbia University",
+  "inst_street_address": "615 W 131ST ST",
+  "inst_street_address_2": "MC 8741",
+  "inst_city_name": "NEW YORK",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "2128546851",
+  "inst_zip_code": "100277922",
+  "inst_country_name": "United States",
+  "cong_dist_code": "13",
+  "st_cong_dist_code": "NY13",
+  "org_lgl_bus_name": "THE TRUSTEES OF COLUMBIA UNIVERSITY IN THE CITY OF NEW YORK",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "F4N1QNPB95M4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Lamont-Doherty Earth Observatory Columbia University",
+  "perf_str_addr": "61 Route 9W, P.O. Box 1000",
+  "perf_city_name": "Palisades",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "109641707",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "17",
+  "perf_st_cong_dist": "NY17",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "574000",
+   "pgm_ele_name": "Coupled & Large-Scale Dynamics"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 823336.0
+  }
+ ],
+ "por": null
+}

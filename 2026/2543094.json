@@ -1,0 +1,106 @@
+{
+ "awd_id": "2543094",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Improving Peer Interactions in Engineering: An Exploration of Peer Behaviors in Engineering Classrooms",
+ "cfda_num": "47.041",
+ "org_code": "07050000",
+ "po_phone": "7032922961",
+ "po_email": "mverlege@nsf.gov",
+ "po_sign_block_name": "Matthew A. Verleger",
+ "awd_eff_date": "2026-09-01",
+ "awd_exp_date": "2031-08-31",
+ "tot_intn_awd_amt": 500000.0,
+ "awd_amount": 500000.0,
+ "awd_min_amd_letter_date": "2026-01-29",
+ "awd_max_amd_letter_date": "2026-01-29",
+ "awd_abstract_narration": "Engineers need to create robust solutions for society through technological, infrastructural, and medical advancements.  To accomplish such tasks requires that they effectively work on teams with people from a variety of backgrounds. Effective teamwork involves skills to promote positive collaboration such as addressing challenging interpersonal situations. This project will identify the ways engineering undergraduate peers interact with each other in the classroom and whether or not they have self-awareness about their behaviors toward others. The project also aims to determine whether certain teaching practices positively influence peer interactions in engineering. The findings of the study will help instructors across engineering disciplines, through their teaching practices, help their students learn how to prevent negative peer interactions so they can effectively work on teams, a key skill needed for productivity in the engineering workforce. By focusing on peer interaction during undergraduate education, the domestic engineering workforce will be better equipped with the relational skills, including collaboration and cooperation, necessary to promote advancements in engineering at a more efficient pace. Overall, this study will improve teaching and learning practices and foster positive peer interactions in engineering classrooms, which will contribute to a more effective engineering workforce, which will in turn support the United States in achieving global competitiveness. This study aligns with the goals of NSF (1) to develop an innovative and inclusive technical workforce and (2) to improve inclusion and participation in engineering by addressing structural issues within educational systems.\r\n\r\nThe goal of this CAREER grant is to advance research on peer interaction in engineering classrooms and how instructors may mitigate negative interactions to enhance student\u2019s abilities to work on teams to improve classroom learning experiences. This study examines (1) why and how peers develop their cultural beliefs about engineering; (2) whether or not peers are aware of negative behaviors they witness or enact themselves; and (3) whether faculty instructional practices focused on positive peer behaviors can mitigate negative peer behaviors. In Year 1, an intake survey will be sent to a broad array of engineering networks to determine eligibility for participating in the preliminary research. The initial part of the study will involve instructor interviews, undergraduate peer interviews, and a peer survey. In Year 2 & 3, 2-3 courses will be selected from four case study sites, representative of R1s and R2 universities, to conduct observations of labs and/or classrooms and interview both instructors and students. During Years 3 & 4, data will be analyzed and developed into scenario-based learning videos and a toolkit for instructors that would include resources and strategies to help facilitate positive peer cooperation. In Year 5, integration of research and education activities will include a video campaign utilizing various STEM and engineering networks and the case study institutions. Podcasts as well as workshops, online and in-person trainings, webinars, and presentations at local and national engineering conferences will promote the research and educational activities. This research will advance knowledge in engineering education by contributing to the scholarship on teaching and learning (SoTL) and will provide practical tools and resources to support instructors in enhancing the classroom learning experience of all engineering students. The research overall will contribute to societal well-being, improvements in STEM education and the STEM workforce, and foster the inclusive participation of all students in engineering.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "EEC",
+ "org_div_long_name": "Division of Engineering Education and Centers",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Selyna",
+   "pi_last_name": "Beverly",
+   "pi_mid_init": "P",
+   "pi_sufx_name": "",
+   "pi_full_name": "Selyna P Beverly",
+   "pi_email_addr": "sbeverl2@emich.edu",
+   "nsf_id": "000940433",
+   "pi_start_date": "2026-01-29",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Eastern Michigan University",
+  "inst_street_address": "203 PIERCE HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "YPSILANTI",
+  "inst_state_code": "MI",
+  "inst_state_name": "Michigan",
+  "inst_phone_num": "7344873090",
+  "inst_zip_code": "481972264",
+  "inst_country_name": "United States",
+  "cong_dist_code": "06",
+  "st_cong_dist_code": "MI06",
+  "org_lgl_bus_name": "EASTERN MICHIGAN UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "STFNT4KCCDU3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Eastern Michigan University",
+  "perf_str_addr": "203 PIERCE HALL",
+  "perf_city_name": "YPSILANTI",
+  "perf_st_code": "MI",
+  "perf_st_name": "Michigan",
+  "perf_zip_code": "481972264",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "06",
+  "perf_st_cong_dist": "MI06",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "134000",
+   "pgm_ele_name": "EngEd-Engineering Education"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "110E",
+   "pgm_ref_txt": "EDUCATION RESEARCH"
+  },
+  {
+   "pgm_ref_code": "1340",
+   "pgm_ref_txt": "ENGINEERING EDUCATION"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 500000.0
+  }
+ ],
+ "por": null
+}

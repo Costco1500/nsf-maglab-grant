@@ -1,0 +1,122 @@
+{
+ "awd_id": "2541910",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Paths in Graphs: Structural Primitives and Algorithmic Advances",
+ "cfda_num": "47.070",
+ "org_code": "05010000",
+ "po_phone": "7032922451",
+ "po_email": "acharyas@nsf.gov",
+ "po_sign_block_name": "Subrata Acharya",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2031-04-30",
+ "tot_intn_awd_amt": 875551.0,
+ "awd_amount": 530283.0,
+ "awd_min_amd_letter_date": "2026-03-25",
+ "awd_max_amd_letter_date": "2026-03-25",
+ "awd_abstract_narration": "Graphs, or networks, are a ubiquitous way of representing data. Paths in graphs can represent, for instance, transportation routes, chemical reaction pathways, or information movement through a digital or social network. To efficiently compute meaningful information about paths in graphs it is important to have efficient algorithms with strong theoretical foundations, i.e., proofs of correctness and efficiency. This project addresses the theoretical foundations of algorithmic problems regarding paths in graphs. This research should enhance future artificial intelligence research through providing a better understanding of paths in graphs and the simplification and processing of large graphs that are common in modern applications. \r\n\r\nAlthough algorithms for computing paths in graphs have been studied since the dawn of computer science, many foundational algorithmic problems remain poorly understood. Lack of understanding often comes down to structural aspects of paths in graphs. The research objective of this project is to advance structural understanding of paths in graphs, and leverage this to advance algorithms for foundational problems, ultimately in settings with massive and evolving graphs. The research plan has three central aims: (1) Advance graph simplification, i.e., representing a graph by a simpler graph that preserves important properties of paths in the original graph, (2) Address algorithmic complications inherent to directed graphs by overcoming a common structural bottleneck, and (3) Develop algorithms for the practically and theoretically relevant dynamic and query models, where data is revealed over time and the algorithm must efficiently adapt.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Nicole",
+   "pi_last_name": "Wein",
+   "pi_mid_init": "S",
+   "pi_sufx_name": "",
+   "pi_full_name": "Nicole S Wein",
+   "pi_email_addr": "nswein@umich.edu",
+   "nsf_id": "000862602",
+   "pi_start_date": "2026-03-25",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Regents of the University of Michigan - Ann Arbor",
+  "inst_street_address": "1109 GEDDES AVE STE 3300",
+  "inst_street_address_2": "",
+  "inst_city_name": "ANN ARBOR",
+  "inst_state_code": "MI",
+  "inst_state_name": "Michigan",
+  "inst_phone_num": "7347636438",
+  "inst_zip_code": "481091015",
+  "inst_country_name": "United States",
+  "cong_dist_code": "06",
+  "st_cong_dist_code": "MI06",
+  "org_lgl_bus_name": "REGENTS OF THE UNIVERSITY OF MICHIGAN",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "GNJ7BBP73WE9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Regents of the University of Michigan - Ann Arbor",
+  "perf_str_addr": "1109 GEDDES AVE STE 3300",
+  "perf_city_name": "ANN ARBOR",
+  "perf_st_code": "MI",
+  "perf_st_name": "Michigan",
+  "perf_zip_code": "481091015",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "06",
+  "perf_st_cong_dist": "MI06",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "779600",
+   "pgm_ele_name": "Algorithmic Foundations"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7926",
+   "pgm_ref_txt": "ALGORITHMS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 530283.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,93 @@
+{
+ "awd_id": "2553258",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "ERI: Engineering Bioactive Metallo-Elastomer Vascular Grafts with Integrated Piezoelectric Stimulation",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032922390",
+ "po_email": "rbardhan@nsf.gov",
+ "po_sign_block_name": "Rizia Bardhan",
+ "awd_eff_date": "2026-07-01",
+ "awd_exp_date": "2028-06-30",
+ "tot_intn_awd_amt": 200000.0,
+ "awd_amount": 200000.0,
+ "awd_min_amd_letter_date": "2026-03-13",
+ "awd_max_amd_letter_date": "2026-03-13",
+ "awd_abstract_narration": "Heart and blood vessel diseases are among the leading causes of death in the United States. Many patients require surgery to replace damaged blood vessels, but reliable artificial options for small vessels do not currently exist. Existing synthetic grafts frequently fail because they heal poorly and can cause blood clots. Surgeons often must use a patient\u2019s own veins, increasing pain, risk, and recovery times. This Engineering Research Initiation (ERI) project will develop a biodegradable blood vessel graft that actively supports healing. Rather than act as a passive tube, the graft will be designed to transform into a living blood vessel over time. The graft material will contain beneficial metal ions such as magnesium and zinc that support healthy tissue growth as the graft gradually breaks down and is replaced by natural tissue. A unique feature is the use of piezoelectric materials which generate small electrical signals when they are stretched or compressed. Heartbeats naturally cause blood vessels to expand and contract. The graft is designed to use this motion to create electrical signals that encourage growth of healthy cells along the inner surface of the vessel. These cells are essential for preventing blood clots and keeping blood flowing smoothly. This project includes strong educational and outreach activities. Graduate, undergraduate, and high school students will participate in hands-on research and learning experiences. Outreach programs will introduce students to biomedical engineering to inspire interest in biotechnology and engineering careers. Overall, this research seeks to improve patient care while training the next generation of engineers.\r\n\r\nThis ERI project will develop bioactive, biodegradable vascular grafts integrating piezoelectric stimulation to address the long-standing problem of failure of synthetic, small-diameter blood vessel replacements. The grafts will employ a hybrid architecture combining piezoelectric poly(L-lactic acid) (PLLA) fibers with a dual-crosslinked metallo-elastomer scaffold made from poly(1,3-propylene itaconate-co-2,2\u2032-bipyridine-5,5\u2032-dicarboxylate-co-succinate-co-sebacate) elastomers. The elastomeric scaffold will provide mechanical compliance, resistance to long-term deformation, controlled degradation, and structural support during vascular remodeling. The central innovation will be the incorporation of piezoelectric PLLA fibers within the blood-contacting region of the graft. Electrical signals generated in response to mechanical deformation will enable the graft to convert natural pulsatile blood flow into localized bioelectric stimulation. The electrical cues will be designed to actively promote endothelial cell alignment, maturation, and anti-thrombotic function, directly addressing incomplete endothelialization. By delivering adaptive electrical stimulation during early remodeling, this strategy will move beyond passive scaffold designs toward self-powered regulation of vascular healing. Grafts will be fabricated using solution electrowriting, which enables precise control over fiber architecture, porosity, and mechanical compliance while allowing spatial localization of piezoelectric fibers. Material properties, degradation behavior, and piezoelectric output will be optimized through in vitro testing under physiologically relevant conditions. In vivo validation will be performed using a rat carotid artery interposition model to evaluate graft patency, structural integrity, degradation, and tissue regeneration over time. The results will establish new design principles for adaptive, energy-harvesting biomaterials and advance the development of next-generation vascular grafts.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ying",
+   "pi_last_name": "Chen",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ying Chen",
+   "pi_email_addr": "chenyin@rowan.edu",
+   "nsf_id": "0000A02SJ",
+   "pi_start_date": "2026-03-13",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Rowan University",
+  "inst_street_address": "201 MULLICA HILL RD",
+  "inst_street_address_2": "",
+  "inst_city_name": "GLASSBORO",
+  "inst_state_code": "NJ",
+  "inst_state_name": "New Jersey",
+  "inst_phone_num": "8562564057",
+  "inst_zip_code": "08028",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "NJ01",
+  "org_lgl_bus_name": "ROWAN UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "DMDEQP66JL85"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Rowan University",
+  "perf_str_addr": "201 MULLICA HILL RD",
+  "perf_city_name": "GLASSBORO",
+  "perf_st_code": "NJ",
+  "perf_st_name": "New Jersey",
+  "perf_zip_code": "08028",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "NJ01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "534500",
+   "pgm_ele_name": "Engineering of Biomed Systems"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 200000.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,110 @@
+{
+ "awd_id": "2608243",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "MCA Pilot PUI: From glomeruli to pollination: vertical integration of neural encoding through ecologically-relevant behavior",
+ "cfda_num": "47.074",
+ "org_code": "08090000",
+ "po_phone": "7032924611",
+ "po_email": "pforlano@nsf.gov",
+ "po_sign_block_name": "Paul Forlano",
+ "awd_eff_date": "2025-12-01",
+ "awd_exp_date": "2027-03-31",
+ "tot_intn_awd_amt": 292118.0,
+ "awd_amount": 173877.0,
+ "awd_min_amd_letter_date": "2025-12-03",
+ "awd_max_amd_letter_date": "2025-12-19",
+ "awd_abstract_narration": "Ecological degradation driven by human behavior and the resultant disruptions to sensory processing is a major focus of conservation neuroscience.  The impacts of odor pollution have come under increasing scrutiny in recent decades. Agrochemical scent pollution has been found to disrupt bumblebee behavior, a particularly alarming finding in light of their critical role as pollinators in agricultural and natural ecosystems. These findings imply that neural processing of floral odors is impacted by odor pollution. One barrier for understanding these impacts of agrochemicals on bumblebee foraging behavior is that there are no concrete computational structures for representing and exploring odor perception, as current methods are statistical in nature. This means pollution cannot be easily measured, or quantified; which makes it challenging to develop agricultural recommendations. This project is building upon earlier work that established a quantification mechanism for complex odors (i.e. odors made up of many molecules) to establish an algorithm for representing bumblebee odor perception. The established \u201cCompounds with Borders\u201d (CWB) method allows the difference between any two odors to be represented as an angular distance, and has been used to establish a \u2018safe zone\u2019 of odor pollution for complex odors: polluted-odors within a  20-30 degree range are generalized. Next steps include expanding CWB into a more comprehensive geometry that can accurately account for simpler odors as well.  This work will be performed at a \u2018primarily undergraduate institution\u2019, incorporating valuable research experiences for the next generation of STEM professionals.\r\n\r\n\r\nGiven the neurophysiological organization of odor processing, the relative importance of molecular-identity versus -feature of odorants is linked to stimulus complexity, with encoding of simpler odors correlating with identity and more complex odors correlating with features. \u201cCompounds with Borders\u201d is particularly effective for complex blends because it quantifies the amount of sensory energy that is distributed across molecular features in an odor using a Euclidean approach where \u2018dimensions\u2019 in odor space represent those features. The next hurdle  is to expand the geometry of this odor-space to incorporate molecular identity. This is not logistically tractable without data that delineate what level of odor complexity  shifts the primary-processing output from \u2018identity\u2019 to \u2018feature\u2019 correlation.  This project aims to develop a more comprehensive geometry using associative odor learning paradigms combined with recording neural activity at both the input (antennae) and output (antennal lobe tracts) from primary olfactory processing. Gas Chromatography-Electroantennographic recordings will establish a species specific odor-salience across molecular identities and features. Spike-resolved multi-unit recordings from the antennal lobe tracts will assay odor information as it moves forward to integration and action centers.  Comparing the point at which odor responses shift from correlating with molecular identity to molecular feature at a neurophysiological and behavioral level will inform an expanded geometry that utilizes stimulus complexity to shape dimensional weighting. Thus, this work aims to establish a novel paradigm for vertical integration of neural encoding through behavior in olfaction.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "IOS",
+ "org_div_long_name": "Division Of Integrative Organismal Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Jordanna",
+   "pi_last_name": "Sprayberry",
+   "pi_mid_init": "D",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jordanna D Sprayberry",
+   "pi_email_addr": "jsprayberry@muhlenberg.edu",
+   "nsf_id": "000539199",
+   "pi_start_date": "2025-12-03",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "SUNY at Stony Brook",
+  "inst_street_address": "W5510 FRANKS MELVILLE MEMORIAL LIBRARY",
+  "inst_street_address_2": "",
+  "inst_city_name": "STONY BROOK",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "6316329949",
+  "inst_zip_code": "11794",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "NY01",
+  "org_lgl_bus_name": "THE RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK",
+  "org_prnt_uei_num": "GMZUKXFDJMA9",
+  "org_uei_num": "M746VC6XMNH9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "SUNY at Stony Brook",
+  "perf_str_addr": "W5510 FRANKS MELVILLE MEMORIAL L",
+  "perf_city_name": "STONY BROOK",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "11794",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "NY01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "771300",
+   "pgm_ele_name": "Activation"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "101Z",
+   "pgm_ref_txt": "MCA-Mid-Career Advancement"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002526DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 195.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2025,
+   "fund_oblg_amt": 173682.0
+  }
+ ],
+ "por": null
+}

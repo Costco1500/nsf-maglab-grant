@@ -1,0 +1,102 @@
+{
+ "awd_id": "2525868",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: CBET-EPSRC: Investigation of Coherent Structures in Elastic and Elasto-inertial Turbulence",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927030",
+ "po_email": "rjoslin@nsf.gov",
+ "po_sign_block_name": "Ron Joslin",
+ "awd_eff_date": "2026-02-15",
+ "awd_exp_date": "2029-01-31",
+ "tot_intn_awd_amt": 396789.0,
+ "awd_amount": 396789.0,
+ "awd_min_amd_letter_date": "2026-04-14",
+ "awd_max_amd_letter_date": "2026-04-14",
+ "awd_abstract_narration": "Liquids composed of polymers exhibit unusual flow properties.  These liquids contain long, flexible molecular chains that induce surprising behaviors in flow.  Even when flowing slowly, they can generate a chaotic motion called elastic turbulence.  When flowing rapidly, they can generate another chaotic state called elasto-inertial turbulence.  These unusual flow behaviors are seen in common materials such as saliva, mucus and tree sap.  They also are observed in advanced manufacturing processes, inkjet printing, energy production, and food manufacturing. Most mathematical models of these flows do not reproduce what experiments show, which limits their use in predicting and controlling polymer liquid flows. This joint project between NSF and UK's EPSRC will combine laboratory experiments, computer simulations, and machine-learning tools to construct models that capture the flow behaviors of polymeric fluids. Results will improve understanding of complex flows, support the development of more energy- and cost-efficient processing technologies, and improve the design of new materials. Undergraduate and graduate students will be trained in fluid mechanics and data science. Computational and data-analysis tools developed in the project will be shared with the scientific community. The proposal aligns with NSF priorities by supporting artificial intelligence/machine learning tools for advanced manufacturing. \r\n\r\nThis project will close long-standing gaps between theoretical predictions and experimental observations of viscoelastic flows. The project will focus on three interconnected goals. First, the team will integrate two-dimensional experiments and simulations to achieve quantitative agreement in statistics, flow structures, and dynamical features. Machine-learning methods will be developed to infer optimal model parameters and to reconstruct polymer stress fields directly from experiments \u2013 an essential but historically inaccessible quantity that limits the accuracy of constitutive models. Second, the project will investigate the differences and universality of elastic-turbulent states in flows with streamline curvature and in parallel shear configurations, spanning both 2D and 3D geometries. Third, the project will explore how increasing inertia leads to the transition from elastic turbulence to elasto-inertial turbulence to examine whether these states share underlying mechanisms. Together, these efforts will expand the fundamental understanding of viscoelastic flows, delineate the parameter space in which chaotic flow arises, and generate high-fidelity datasets and modeling approaches that can be applied broadly. The project\u2019s outcomes, including computational tools, improved models, and interdisciplinary training, will strengthen U.S. research capacity in fluid mechanics and support technological advancement in polymer processing and material design.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Paulo",
+   "pi_last_name": "Arratia",
+   "pi_mid_init": "E",
+   "pi_sufx_name": "",
+   "pi_full_name": "Paulo E Arratia",
+   "pi_email_addr": "parratia@seas.upenn.edu",
+   "nsf_id": "000502016",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Pennsylvania",
+  "inst_street_address": "3451 WALNUT ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "PHILADELPHIA",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "2158987293",
+  "inst_zip_code": "191046205",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "PA03",
+  "org_lgl_bus_name": "TRUSTEES OF THE UNIVERSITY OF PENNSYLVANIA, THE",
+  "org_prnt_uei_num": "GM1XX56LEP58",
+  "org_uei_num": "GM1XX56LEP58"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Pennsylvania",
+  "perf_str_addr": "M60 and M34 Towne Hall 220 S. 33rd Street",
+  "perf_city_name": "PHILADELPHIA",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "191046205",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "PA03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "144300",
+   "pgm_ele_name": "FD-Fluid Dynamics"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "022Z",
+   "pgm_ref_txt": "International Partnerships"
+  },
+  {
+   "pgm_ref_code": "5946",
+   "pgm_ref_txt": "UNITED KINGDOM"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 396789.0
+  }
+ ],
+ "por": null
+}

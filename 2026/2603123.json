@@ -1,0 +1,114 @@
+{
+ "awd_id": "2603123",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "RAPID: Field Survey of the 10 August 2025, Tracy Arm, Alaska, Landslide-Generated Tsunami",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7032922339",
+ "po_email": "gibiscon@nsf.gov",
+ "po_sign_block_name": "Giovanna Biscontin",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2026-12-31",
+ "tot_intn_awd_amt": 50194.0,
+ "awd_amount": 50194.0,
+ "awd_min_amd_letter_date": "2026-01-09",
+ "awd_max_amd_letter_date": "2026-01-09",
+ "awd_abstract_narration": "The objective of this NSF Rapid Response Research (RAPID) grant is to document and quantify the impacts of an extraordinary landslide-generated mega-tsunami that occurred on August 10, 2025, when an estimated ~65 million m\u00b3 of a mountainside collapsed into Tracy Arm, a fjord in southeast Alaska. Preliminary satellite and Digital Elevation Model (DEM) analyses suggest near-field runup of ~470\u2013500 m, potentially the second-largest tsunami ever observed, creating an urgent need for ground-truth measurements before winter snow, freeze\u2013thaw processes, and vegetation obscure or destroy fragile high-water marks and other ephemeral evidence. A small team of 3\u20134 experienced tsunami researchers will conduct a rapid-response field survey in early-to-mid October 2025 (prior to winter closures) to capture perishable data in the near-source region. \r\n\r\nThis project will produce the first high-precision, field-validated dataset for a mega-tsunami of this magnitude and directly address key scientific gaps in the near-field behavior of extreme, short-period landslide tsunamis, where wave heights, velocities, and forces are most intense and existing models are least validated. Field activities will integrate geotechnical, hydraulic, and remote sensing approaches, including: (1) centimeter-level surveys of runup elevations using Real-Time Kinematic (RTK) GPS and drone-derived DEMs to refine preliminary runup estimates; (2) documentation of indicators of extreme turbulence and inertia (e.g., intense scour, embedded debris, and erosional signatures) to constrain near-field hydrodynamics; and (3) mapping of boulder transport and impact signatures as proxies for the event\u2019s high-energy flow regime. All survey points, imagery, and derived products will be archived with open access via the NHERI DesignSafe cyberinfrastructure, enabling broad community use for model validation, comparative event analysis, and education. Results will be communicated to agencies including the USGS and the National Tsunami Hazard Mitigation Program to support improved tsunami modeling and hazard planning, including implications for vessels and operations in Alaska\u2019s glacial fjords.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Patrick",
+   "pi_last_name": "Lynett",
+   "pi_mid_init": "J",
+   "pi_sufx_name": "",
+   "pi_full_name": "Patrick J Lynett",
+   "pi_email_addr": "plynett@usc.edu",
+   "nsf_id": "000606235",
+   "pi_start_date": "2026-01-09",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Southern California",
+  "inst_street_address": "3720 S FLOWER ST FL 3",
+  "inst_street_address_2": "",
+  "inst_city_name": "LOS ANGELES",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "2137407762",
+  "inst_zip_code": "90033",
+  "inst_country_name": "United States",
+  "cong_dist_code": "34",
+  "st_cong_dist_code": "CA34",
+  "org_lgl_bus_name": "UNIVERSITY OF SOUTHERN CALIFORNIA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "G88KLJR3KYT5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Southern California",
+  "perf_str_addr": "3620 S Vermont Ave",
+  "perf_city_name": "LOS ANGELES",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "900892531",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "37",
+  "perf_st_cong_dist": "CA37",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "073Y00",
+   "pgm_ele_name": "ECI-Engineering for Civil Infr"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "037E",
+   "pgm_ref_txt": "GEOTECHNICAL ENGINEERING"
+  },
+  {
+   "pgm_ref_code": "041E",
+   "pgm_ref_txt": "HAZARD AND DISASTER REDUCTION"
+  },
+  {
+   "pgm_ref_code": "151E",
+   "pgm_ref_txt": "Tsunami Research"
+  },
+  {
+   "pgm_ref_code": "7592",
+   "pgm_ref_txt": "COASTAL OCEAN PROCESSES"
+  },
+  {
+   "pgm_ref_code": "7914",
+   "pgm_ref_txt": "RAPID"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 50194.0
+  }
+ ],
+ "por": null
+}

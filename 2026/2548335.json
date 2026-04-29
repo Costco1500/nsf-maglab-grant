@@ -1,0 +1,118 @@
+{
+ "awd_id": "2548335",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "REU Site: Integrative Challenges in Cybersecurity-Deception, Remediation, and Resilient Systems",
+ "cfda_num": "47.070",
+ "org_code": "05010000",
+ "po_phone": "7032928104",
+ "po_email": "shabagch@nsf.gov",
+ "po_sign_block_name": "Sharmistha Bagchi-Sen",
+ "awd_eff_date": "2026-10-01",
+ "awd_exp_date": "2029-09-30",
+ "tot_intn_awd_amt": 464622.0,
+ "awd_amount": 464622.0,
+ "awd_min_amd_letter_date": "2026-04-14",
+ "awd_max_amd_letter_date": "2026-04-14",
+ "awd_abstract_narration": "Cybersecurity threats increasingly disrupt critical services such as healthcare, energy, and financial systems, affecting everyday life and national stability. These threats are no longer isolated technical problems; they involve complex interactions among digital systems, human decisions, and organizational responses. This project addresses these challenges by advancing a unified approach to understanding and improving how systems detect, respond to, and recover from cyber incidents. The project's novelties are the integration of intelligent deception techniques, automated system recovery, and human-centered decision analysis into a single, coordinated framework. The project's broader significance and importance are in strengthening the resilience of essential infrastructure, supporting national security, and expanding opportunities for undergraduate students to participate in advanced research. As a Research Experiences for Undergraduates (REU) Site hosted at the University at Albany, State University of New York, the project combines education with hands-on discovery, contributing to workforce development and promoting scientific progress that benefits society at large.\r\n\r\nThe project develops an interconnected set of research activities that examine cybersecurity from multiple perspectives. It creates adaptive digital environments that interact with attackers and collect detailed behavioral data, enabling deeper understanding of evolving threats. It constructs realistic simulated attack scenarios for industrial control systems to generate high-quality datasets for experimentation and evaluation. It incorporates methods to ensure that artificial intelligence systems used in defense are reliable, transparent, and resistant to misuse. In addition, it analyzes how decisions made by organizations and leaders influence the outcomes of cyber incidents, linking technical events with broader social and strategic factors.These activities are integrated through complementary research components and consistent evaluation frameworks across the project. The project advances knowledge of how intelligent and adaptive defense systems improve resilience, while producing open datasets, reusable tools, and trained participants who contribute to a stronger and more secure digital infrastructure.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "M Abdullah",
+   "pi_last_name": "Canbaz",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "M Abdullah Canbaz",
+   "pi_email_addr": "mcanbaz@albany.edu",
+   "nsf_id": "000796935",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Omer",
+   "pi_last_name": "Keskin",
+   "pi_mid_init": "F",
+   "pi_sufx_name": "",
+   "pi_full_name": "Omer F Keskin",
+   "pi_email_addr": "okeskin@albany.edu",
+   "nsf_id": "000896032",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "SUNY at Albany",
+  "inst_street_address": "1400 WASHINGTON AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "ALBANY",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "5184374974",
+  "inst_zip_code": "122220100",
+  "inst_country_name": "United States",
+  "cong_dist_code": "20",
+  "st_cong_dist_code": "NY20",
+  "org_lgl_bus_name": "RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK, THE",
+  "org_prnt_uei_num": "GMZUKXFDJMA9",
+  "org_uei_num": "NHH3T1Z96H29"
+ },
+ "perf_inst": {
+  "perf_inst_name": "SUNY at Albany",
+  "perf_str_addr": "1400 WASHINGTON AVE",
+  "perf_city_name": "ALBANY",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "122220100",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "20",
+  "perf_st_cong_dist": "NY20",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "113900",
+   "pgm_ele_name": "RSCH EXPER FOR UNDERGRAD SITES"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  },
+  {
+   "pgm_ref_code": "9250",
+   "pgm_ref_txt": "REU SITE-Res Exp for Ugrd Site"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 464622.0
+  }
+ ],
+ "por": null
+}

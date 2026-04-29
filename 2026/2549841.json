@@ -1,0 +1,93 @@
+{
+ "awd_id": "2549841",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Low-Dimensional Materials and Electronics Conference",
+ "cfda_num": "47.084",
+ "org_code": "15020000",
+ "po_phone": "7032922286",
+ "po_email": "mahuff@nsf.gov",
+ "po_sign_block_name": "Michael A. Huff",
+ "awd_eff_date": "2026-02-15",
+ "awd_exp_date": "2026-07-31",
+ "tot_intn_awd_amt": 299596.0,
+ "awd_amount": 299596.0,
+ "awd_min_amd_letter_date": "2026-02-02",
+ "awd_max_amd_letter_date": "2026-02-02",
+ "awd_abstract_narration": "The semiconductor industry is rapidly approaching the fundamental limits of conventional scaling, creating an urgent need for transformative materials and integration strategies that can sustain progress in electronics and advanced artificial intelligence (AI) hardware. Low-dimensional (low-D) materials\u2014metals, semiconductors, and insulators with one-dimensional features such as carbon nanotubes or atomically thin two-dimensional layers like molybdenum disulfide\u2014offer a compelling pathway forward. With thicknesses of only a few atoms, these materials represent the ultimate size limit of electronic components and provide unique electrical, optical, and mechanical properties that surpass those of traditional semiconductor materials. However, while global investment in low-D technologies is accelerating, the United States is at risk of falling behind in both research leadership and commercialization. Addressing this challenge requires coordinated action across academia, industry, and government to identify critical scientific barriers, manufacturing needs, and integration opportunities. To catalyze this effort, a national conference will convene leading experts from universities, semiconductor companies, and national laboratories to establish a shared roadmap for accelerating and translating these materials from research labs into real technologies used by industry, thereby enabling the U.S. to secure leadership in next-generation semiconductor innovation and the hardware that will power future AI systems.\r\n\r\nLow-dimensional materials such as carbon nanotubes (CNTs) and two-dimensional (2D) transition-metal dichalcogenides (TMDs), represent the fundamental physical limits of electronic materials, with characteristic thicknesses of only a few atomic layers. These systems exhibit several advantages over conventional semiconductors: (1) high electron and hole mobilities at thicknesses below the scaling limits of bulk silicon, which suffers mobility degradation below ~3 nm; (2) compatibility with heterogeneous integration approaches, as many 2D materials can be synthesized via van der Waals epitaxy directly on amorphous substrates or transferred as isolated layers or heterostructures; and (3) an exceptionally large design space, with over a thousand known 2D compounds, hundreds of which possess electronic bandgaps between ~0.5\u20133 eV. Despite recent academic progress, major barriers remain in synthesis scalability, defect and doping control, interface engineering, metrology at atomic length scales, and device architectures that provide clear performance, energy-efficiency, or manufacturability advantages relative to advanced silicon electronics. These gaps must be addressed for effective lab-to-fab translation. The 2026 NSF Low-Dimensional Semiconductor Conference aims to define a national strategic roadmap by convening U.S. leaders across academia, industry, and government laboratories. The agenda will focus on synthesis challenges, stability of dopants and defects, 3D integration pathways, metrology methods compatible with industry toolsets, emerging quantum and transport phenomena relevant to device engineering, and benchmarks for evaluating system-level competitiveness. Outcomes will include a report identifying critical research directions, estimated timelines and investments required for commercialization, and recommendations for structuring a coordinated national effort to ensure U.S. leadership in low-D materials and their semiconductor applications.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "TIP",
+ "org_dir_long_name": "Directorate for Technology, Innovation, and Partnerships",
+ "div_abbr": "ITE",
+ "org_div_long_name": "Innovation and Technology Ecosystems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Eric",
+   "pi_last_name": "Pop",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Eric Pop",
+   "pi_email_addr": "epop@stanford.edu",
+   "nsf_id": "000489543",
+   "pi_start_date": "2026-02-02",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Stanford University",
+  "inst_street_address": "450 JANE STANFORD WAY",
+  "inst_street_address_2": "",
+  "inst_city_name": "STANFORD",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "6507232300",
+  "inst_zip_code": "943052004",
+  "inst_country_name": "United States",
+  "cong_dist_code": "16",
+  "st_cong_dist_code": "CA16",
+  "org_lgl_bus_name": "THE LELAND STANFORD JUNIOR UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "HJD6G4D6TJY5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Board of Trustees of the Leland Stanford Junior University",
+  "perf_str_addr": "450 JANE STANFORD WAY",
+  "perf_city_name": "STANFORD",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "943052004",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "16",
+  "perf_st_cong_dist": "CA16",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "314Y00",
+   "pgm_ele_name": "TIP-CHIPS KTA-2 Semi-HPC"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 299596.0
+  }
+ ],
+ "por": null
+}

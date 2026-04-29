@@ -1,0 +1,98 @@
+{
+ "awd_id": "2553186",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Travel: Young Topologists Meeting 2026",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032927972",
+ "po_email": "plimafil@nsf.gov",
+ "po_sign_block_name": "Paulo Lima Filho",
+ "awd_eff_date": "2026-06-01",
+ "awd_exp_date": "2027-05-31",
+ "tot_intn_awd_amt": 20000.0,
+ "awd_amount": 20000.0,
+ "awd_min_amd_letter_date": "2026-04-06",
+ "awd_max_amd_letter_date": "2026-04-06",
+ "awd_abstract_narration": "The Young Topologists Meeting (YTM) will take place at the University of Copenhagen, Denmark, from June 29 to July 3, 2026. This is an annual international conference and the largest European meeting designed specifically for graduate students and early-career researchers in the field of Topology. The conference provides a structured environment for junior participants to gain professional experience through presenting their research, attending accessible lectures, and engaging with areas of topology beyond those represented at their home institutions. By fostering early integration into the international research community, YTM supports the development of long-term professional networks that are critical for sustained research collaboration. For US graduate students in particular, participation facilitates direct engagement with European peers and senior mathematicians, thereby promoting international research partnerships and enhancing the global visibility of their work. The conference typically gathers more than 150 participants from a wide range of countries and academic backgrounds. The program is centered on graduate student talks, giving young researchers valuable experience presenting their work to peers. Complementing these, leading experts deliver short lecture series designed to introduce participants to major recent developments, current research directions, and open problems across different branches of topology. \r\n \r\nThe meeting rotates among several European institutions, including the University of Copenhagen in Denmark, EPFL in Switzerland, and KTH Royal Institute of Technology together with Stockholm University in Sweden. In 2025, the conference was jointly organized by KTH and Stockholm University. More information on the 2026 edition is available at the website: https://www.math.ku.dk/english/calendar/events/ytm26/\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Mikael",
+   "pi_last_name": "Vejdemo-Johansson",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Mikael Vejdemo-Johansson",
+   "pi_email_addr": "mvejdemojohansson@gc.cuny.edu",
+   "nsf_id": "000716675",
+   "pi_start_date": "2026-04-06",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "CUNY Graduate School University Center",
+  "inst_street_address": "365 5TH AVE STE 8113",
+  "inst_street_address_2": "",
+  "inst_city_name": "NEW YORK",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "2128177526",
+  "inst_zip_code": "100164309",
+  "inst_country_name": "United States",
+  "cong_dist_code": "12",
+  "st_cong_dist_code": "NY12",
+  "org_lgl_bus_name": "RESEARCH FOUNDATION OF THE CITY UNIVERSITY OF NEW YORK",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "QVW9TFAZJFE7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "CUNY Graduate School University Center",
+  "perf_str_addr": "365 5TH AVE STE 8113",
+  "perf_city_name": "NEW YORK",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "100164309",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "12",
+  "perf_st_cong_dist": "NY12",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126700",
+   "pgm_ele_name": "TOPOLOGY"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 20000.0
+  }
+ ],
+ "por": null
+}

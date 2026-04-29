@@ -1,0 +1,118 @@
+{
+ "awd_id": "2601435",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Vapor-Liquid Separation for Sustainable Condensation Heat Transfer",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032924736",
+ "po_email": "fcao@nsf.gov",
+ "po_sign_block_name": "Fangyu Cao",
+ "awd_eff_date": "2025-11-15",
+ "awd_exp_date": "2026-08-31",
+ "tot_intn_awd_amt": 517072.0,
+ "awd_amount": 204636.0,
+ "awd_min_amd_letter_date": "2025-11-25",
+ "awd_max_amd_letter_date": "2025-11-25",
+ "awd_abstract_narration": "Improving the performance of condensation heat transfer reduces size, weight, and cost in refrigeration, air conditioning, heat exchangers, and thermal management systems. To achieve a large heat transfer coefficient, condensates on a surface must be rapidly removed to provide liquid-free areas for vapor-liquid phase change to occur.  The ideal surface is one that provides a large heat transfer area and rapidly removes condensates for sustainable condensation. Present challenges include the removal of ultralow surface tension refrigerants and the lack of long-term durability of engineered surfaces. The goal of this CAREER project is to address those challenges by developing a vapor-liquid separation process to advance condensation heat transfer of ultralow surface tension fluids, and integrate the new knowledge into education to train the next generation of heat transfer leaders.\r\n\r\nThe objective of this project is to achieve: (1) dropwise condensation of ultralow surface tension fluids (e.g., R134a), and (2) sustainable vapor-liquid separation that provides large liquid-free areas for rapid condensation. The proposed approach will use the newly developed durable quasi-liquid surface to achieve dropwise condensation and rapid removal of ultralow surface tension condensates. The super slippery quasi-liquid surface will prevent the dropwise to filmwise transition. To achieve a high heat transfer performance, the vapor and liquid will be separated on a slippery rough surface with quasi-liquid lubrication which will provide a large surface area for condensation. X-ray nano-imaging will be used to investigate the nucleation and liquid removal inside microstructures of the slippery rough surfaces. The surface durability and sustainable condensation performance of quasi-liquid lubricated microstructures will be studied under various subcooling and shear stress conditions. The preliminary results in heat transfer and materials fabrication provide a solid foundation to execute those activities. The proposed project is in line with the PI\u2019s long-term career goal to address heat transfer challenges by incorporating learning from multidisciplinary areas.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Xianming",
+   "pi_last_name": "Dai",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Xianming Dai",
+   "pi_email_addr": "Dai@utdallas.edu",
+   "nsf_id": "000736194",
+   "pi_start_date": "2025-11-25",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Texas A&M Engineering Experiment Station",
+  "inst_street_address": "3124 TAMU",
+  "inst_street_address_2": "",
+  "inst_city_name": "COLLEGE STATION",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "9798626777",
+  "inst_zip_code": "778433124",
+  "inst_country_name": "United States",
+  "cong_dist_code": "10",
+  "st_cong_dist_code": "TX10",
+  "org_lgl_bus_name": "TEXAS A&M ENGINEERING EXPERIMENT STATION",
+  "org_prnt_uei_num": "QD1MX6N5YTN4",
+  "org_uei_num": "QD1MX6N5YTN4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Texas A&M Engineering Experiment Station",
+  "perf_str_addr": "3124 TAMU",
+  "perf_city_name": "COLLEGE STATION",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "778433124",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "10",
+  "perf_st_cong_dist": "TX10",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "140600",
+   "pgm_ele_name": "TTP-Thermal Transport Process"
+  },
+  {
+   "pgm_ele_code": "164200",
+   "pgm_ele_name": "Special Initiatives"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "102Z",
+   "pgm_ref_txt": "COVID-Disproportionate Impcts Inst-Indiv"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002122DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2021,
+   "fund_oblg_amt": 97390.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 107245.0
+  }
+ ],
+ "por": null
+}

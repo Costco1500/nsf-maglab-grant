@@ -1,0 +1,130 @@
+{
+ "awd_id": "2603524",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Frameworks: Quakeworx - An extensible software framework for earthquake simulations",
+ "cfda_num": "47.050, 47.070",
+ "org_code": "05090000",
+ "po_phone": "7032927743",
+ "po_email": "mpierce@nsf.gov",
+ "po_sign_block_name": "Marlon Pierce",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2028-10-31",
+ "tot_intn_awd_amt": 1480000.0,
+ "awd_amount": 868627.0,
+ "awd_min_amd_letter_date": "2025-11-21",
+ "awd_max_amd_letter_date": "2026-01-22",
+ "awd_abstract_narration": "Physics-based forecasts of seismic hazard from future earthquakes are important for developing plans for land use, building codes, transportation and communication infrastructure, power and water systems, and many other aspects that are integral to society. The Quakeworx framework is a new multi-disciplinary collaboration to enable a wide community of users to access state-of-the-art physics-based models of rupture forecasts, further improve existing tools, and validate model results. Quakeworx also helps advance the science of rupture forecasts, obtain new insights on earthquake physics, improve seismic hazard estimates, and create new opportunities for STEM education and engagement. Quakeworx enables rapid immersion of students, post-docs, and early career scientists with state-of-the-art simulation and analysis tools that aid in modernizing education and training in earthquake physics, computational modeling, software engineering, and related fields. The project contributes to the national interest by supporting a more resilient society with improved capabilities for forecasting earthquakes and assessing seismic hazard, which are foundational for mitigation of seismic risk, contributing to STEM workforce development, and facilitating translation of results to the society at large.\r\n\r\nA core element of Quakeworx is a new science gateway, which provides access to state-of-the-art methods that combine novel physics-based modeling frameworks with standardized pipelines for simulations, data-based assimilation to inform and validate models on-demand, and machine-learning pattern recognition on big datasets. The project enables simulations of coupled evolution of earthquakes and faults producing diverse outputs (seismicity, ground motion, fault network configuration, strain rates, topography), and facilitates the development, validation, application, and reproducibility of improved rupture forecasts for research and education. Quakeworx curates and seeds many leading tools and data products that leverage existing community data models describing fault and rock properties as simulation input. Additionally, the gateway enables the research and education community to contribute, curate and share tools for simulations, data analysis and visualization, data products and knowledge base. The project provides a foundation that eliminates barriers due to lack of expertise and lack of access to compute resources, and it delivers an innovative service-oriented and easy-to-use cyberinfrastructure to a large user community.\r\n\r\nThis award by the NSF Office of Advanced Cyberinfrastructure is jointly supported by the Division of Research, Innovation, Synergies, and Education (RISE), the Division of Earth Sciences (EAR), and the Geophysics Program within the NSF Directorate for Geosciences.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "OAC",
+ "org_div_long_name": "Office of Advanced Cyberinfrastructure (OAC)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Former Principal Investigator",
+   "pi_first_name": "Amit",
+   "pi_last_name": "Chourasia",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Amit Chourasia",
+   "pi_email_addr": "achourasia@oarc.ucla.edu",
+   "nsf_id": "000555246",
+   "pi_start_date": "2025-11-21",
+   "pi_end_date": "2025-12-08"
+  },
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Alice-Agnes",
+   "pi_last_name": "Gabriel",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Alice-Agnes Gabriel",
+   "pi_email_addr": "algabriel@ucsd.edu",
+   "nsf_id": "000820217",
+   "pi_start_date": "2025-12-08",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-San Diego Scripps Inst of Oceanography",
+  "inst_street_address": "8622 DISCOVERY WAY # 116",
+  "inst_street_address_2": "",
+  "inst_city_name": "LA JOLLA",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "8585341293",
+  "inst_zip_code": "92093",
+  "inst_country_name": "United States",
+  "cong_dist_code": "50",
+  "st_cong_dist_code": "CA50",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA SAN DIEGO",
+  "org_prnt_uei_num": "QJ8HMDK7MRM3",
+  "org_uei_num": "QJ8HMDK7MRM3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California-San Diego Scripps Inst of Oceanography",
+  "perf_str_addr": "8622 DISCOVERY WAY # 116",
+  "perf_city_name": "LA JOLLA",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "920931500",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "50",
+  "perf_st_cong_dist": "CA50",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "722200",
+   "pgm_ele_name": "XC-Crosscutting Activities Pro"
+  },
+  {
+   "pgm_ele_code": "157400",
+   "pgm_ele_name": "Geophysics"
+  },
+  {
+   "pgm_ele_code": "243Y00",
+   "pgm_ele_name": "GEO CI - GEO Cyberinfrastrctre"
+  },
+  {
+   "pgm_ele_code": "800400",
+   "pgm_ele_name": "Software Institutes"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "077Z",
+   "pgm_ref_txt": "CSSI-1: Cyberinfr for Sustained Scientif"
+  },
+  {
+   "pgm_ref_code": "4444",
+   "pgm_ref_txt": "INTERDISCIPLINARY PROPOSALS"
+  },
+  {
+   "pgm_ref_code": "8004",
+   "pgm_ref_txt": "Software Institutes"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 868625.0
+  }
+ ],
+ "por": null
+}

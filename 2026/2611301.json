@@ -1,0 +1,134 @@
+{
+ "awd_id": "2611301",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Student Support Program for the 2026 Modeling, Estimation, and Control Conference (MECC 2026); Phoenix, Arizona; 25-28 October 2026",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7032922576",
+ "po_email": "mcanova@nsf.gov",
+ "po_sign_block_name": "Marcello Canova",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2027-03-31",
+ "tot_intn_awd_amt": 30100.0,
+ "awd_amount": 30100.0,
+ "awd_min_amd_letter_date": "2026-01-29",
+ "awd_max_amd_letter_date": "2026-01-29",
+ "awd_abstract_narration": "This grant provides funding to support student participation in the 2026 Modeling, Estimation, and Control Conference (MECC 2026), which will be held 25\u201328 October 2026 in Phoenix, Arizona. MECC is a premier conference held annually and serves the scientific and engineering communities in the cross-disciplinary areas of modeling, estimation, and control of dynamical systems. The conference provides a platform for the dissemination and discussion of state-of-the-art research in dynamics and control and creates opportunities for networking and collaboration among researchers from academia, industry, and government laboratories. The conference features contributed sessions, invited sessions, workshops, special sessions, plenary talks, keynote speeches, student and young professional programs, industry programs, and conference awards ceremonies. Funding will empower students with high academic potential in the early stages of their research development by providing opportunities to attend the conference and engage directly with researchers at the forefront of dynamical systems and control. Such early engagement is expected to help build a strong pipeline of future researchers and leaders in modeling, estimation, and control. The award will also support educational activities for high school students by introducing them to the fields of dynamical systems, control, and robotics. Ultimately, this grant will significantly expand the horizon and impact of MECC 2026 on both the scientific community and society at large.\r\n\r\nStudent participation support focuses on reaching a broadened student body by enabling high school, undergraduate, and early-stage graduate students with high academic potential to observe first-hand outcomes from state-of-the-art research and to develop professional networks with researchers and practitioners in their fields. Multiple events and activities will be supported as part of this grant, including: i) outreach activities in systems, control, and robotics for high school students, developed in collaboration with academic and industry partners; ii) professional networking lunches and panel sessions that coach participants on building professional networks and identifying pathways for academic and industry careers; and iii) special poster sessions that provide students with opportunities to present research interests and receive personalized feedback and mentoring to help shape their research trajectories and enhance their technical and professional development. Participant support is expected to strengthen students\u2019 scientific, technical, and professional preparation. Broadening access to MECC 2026 will have a lasting impact on the future development of the modeling, estimation, and control community and will help foster a culture for future conferences that better connect education, research, and technology development.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Juan",
+   "pi_last_name": "Ren",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Juan Ren",
+   "pi_email_addr": "juanren@iastate.edu",
+   "nsf_id": "000717932",
+   "pi_start_date": "2026-01-29",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Iowa State University",
+  "inst_street_address": "1350 BEARDSHEAR HALL",
+  "inst_street_address_2": "515 MORRILL ROAD",
+  "inst_city_name": "AMES",
+  "inst_state_code": "IA",
+  "inst_state_name": "Iowa",
+  "inst_phone_num": "5152945225",
+  "inst_zip_code": "500112103",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "IA04",
+  "org_lgl_bus_name": "IOWA STATE UNIVERSITY OF SCIENCE AND TECHNOLOGY",
+  "org_prnt_uei_num": "DQDBM7FGJPC5",
+  "org_uei_num": "DQDBM7FGJPC5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Iowa State University",
+  "perf_str_addr": "1350 BEARDSHEAR HALL",
+  "perf_city_name": "AMES",
+  "perf_st_code": "IA",
+  "perf_st_name": "Iowa",
+  "perf_zip_code": "500112103",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "IA04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "756900",
+   "pgm_ele_name": "Dynamics, Control and System D"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "030E",
+   "pgm_ref_txt": "CONTROL SYSTEMS"
+  },
+  {
+   "pgm_ref_code": "034E",
+   "pgm_ref_txt": "Dynamical systems"
+  },
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "152E",
+   "pgm_ref_txt": "Cyber-Physical Systems"
+  },
+  {
+   "pgm_ref_code": "6840",
+   "pgm_ref_txt": "ROBOTICS"
+  },
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  },
+  {
+   "pgm_ref_code": "7928",
+   "pgm_ref_txt": "QUANTUM COMPUTING"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 30100.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,102 @@
+{
+ "awd_id": "2531787",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "EPSCoR Research Fellows: NSF: Proteomic-Environmental Applications for Contaminant Eradication",
+ "cfda_num": "47.083",
+ "org_code": "01060100",
+ "po_phone": "7032925164",
+ "po_email": "andjohns@nsf.gov",
+ "po_sign_block_name": "Andrea Johnson",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2028-04-30",
+ "tot_intn_awd_amt": 286131.0,
+ "awd_amount": 286131.0,
+ "awd_min_amd_letter_date": "2026-03-31",
+ "awd_max_amd_letter_date": "2026-03-31",
+ "awd_abstract_narration": "This Research Infrastructure Improvement (RII) EPSCoR Research Fellows project provides a fellowship to an Associate Professor and training for a graduate student at the University of Kansas Center for Research Inc. This work is conducted in collaboration with Professor Rick Edmondson at the National Resource for Quantitative Proteomics at the University of Arkansas for Medical Sciences. Through the fellowship, the PI will advance the use of proteomic analysis to better understand how soil microbes degrade contaminants of emerging concern, including persistent \u201cforever chemicals.\u201d The proposed research will adapt advanced protein-based approaches, widely used in biomedical research, to environmental soil systems. This transdisciplinary approach integrates biochemistry and environmental engineering to accelerate discovery of biological pathways capable of degrading persistent contaminants. The knowledge gained about these natural degradation mechanisms may be of use in efforts to ensure access to safe, clean drinking water. Further, the project will promote partnerships between academic institutions, increasing Kansas\u2019 research competitiveness.\r\n\r\nThis project will develop alternative strategies deployed in biomedical research to advance proteomic analysis of environmental soil samples to better understand how microbes degrade contaminants of emerging concern. The project will expand the scientific frontier by introducing protein-centered approaches to environmental remediation research. The project provides training and access to state-of-the-art proteomic equipment to enable bottom-up proteomic approaches, including differential peptide analysis to identify proteins from environmental samples that interact with contaminants of emerging concern. Bioinformatical training will leverage open-access proteomic workflows to create aggregated databases necessary to identify novel, contaminant degrading proteins. The research will be integrated with the PI\u2019s current leadership role in the Center for Undergraduate Research to boost STEM student engagement and workforce development. This project is supported by the EPSCoR Research Infrastructure Improvement Program: EPSCoR Research Fellows, which supports early- and mid-career investigators in eligible jurisdictions to develop collaborations at the nation\u2019s private, government or academic research institutions.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "O/D",
+ "org_dir_long_name": "Office Of The Director",
+ "div_abbr": "OIA",
+ "org_div_long_name": "OIA-Office of Integrative Activities",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Justin",
+   "pi_last_name": "Hutchison",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Justin M Hutchison",
+   "pi_email_addr": "jhutch@ku.edu",
+   "nsf_id": "000795116",
+   "pi_start_date": "2026-03-31",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Kansas Center for Research Inc",
+  "inst_street_address": "2385 IRVING HILL RD",
+  "inst_street_address_2": "",
+  "inst_city_name": "LAWRENCE",
+  "inst_state_code": "KS",
+  "inst_state_name": "Kansas",
+  "inst_phone_num": "7858643441",
+  "inst_zip_code": "660457563",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "KS01",
+  "org_lgl_bus_name": "UNIVERSITY OF KANSAS CENTER FOR RESEARCH INC",
+  "org_prnt_uei_num": "SSUJB3GSH8A5",
+  "org_uei_num": "SSUJB3GSH8A5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "National Resource for Quantitative Proteomics - UAMS",
+  "perf_str_addr": "4301 West Markham",
+  "perf_city_name": "Little Rock",
+  "perf_st_code": "AR",
+  "perf_st_name": "Arkansas",
+  "perf_zip_code": "722057101",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "AR02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "196Y00",
+   "pgm_ele_name": "EPSCoR RII: EPSCoR Research Fe"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "8038",
+   "pgm_ref_txt": "Biotechnology"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 286131.0
+  }
+ ],
+ "por": null
+}

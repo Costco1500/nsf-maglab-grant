@@ -1,0 +1,98 @@
+{
+ "awd_id": "2603186",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Characterizing and quantifying carbon sequestration processes across the Andean Convergent Margin",
+ "cfda_num": "47.050",
+ "org_code": "06030000",
+ "po_phone": "7032920000",
+ "po_email": "mfraiser@nsf.gov",
+ "po_sign_block_name": "Margaret Fraiser",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2026-06-30",
+ "tot_intn_awd_amt": 500761.0,
+ "awd_amount": 130832.0,
+ "awd_min_amd_letter_date": "2025-12-08",
+ "awd_max_amd_letter_date": "2025-12-08",
+ "awd_abstract_narration": "Subduction zones are the interface between Earth\u2019s interior (crust and mantle) and exterior (atmosphere and oceans), where carbon and other volatile elements are actively moved between terrestrial reservoirs by plate tectonics. The efficiency of volatile transfer controls the chemical state of Earth\u2019s interior and exterior, including the atmospheric composition. In turn, the distribution of carbon and other volatiles in Earth\u2019s surface reservoirs has enabled conditions favorable for life on Earth. Despite the importance of carbon, its fluxes, sources, and sinks remain under-constrained in subduction-related fluids, with an almost complete absence of studies linking it to underground biological processes. The deep carbon mass balance has previously been estimated by comparing subducting slab inputs to arc volcano degassing outputs, with the difference representing the amount of carbon that is transported into Earth\u2019s deep mantle. However, slab and mantle-derived carbon can also be sequestered in the form of hydrothermal minerals (e.g., calcite, aragonite) and by microbial uptake in the crust of the overriding plate, effectively masking an unknown portion of the carbon output from the subduction zone. The lack of constraints on these key processes, however, limits the understanding of the overall efficiency of the deep carbon cycle. This project involves substantive collaboration with colleagues in Chile, including an international workshop, and the work of several U.S. students will be supported.\r\n\r\nThis project will characterize the extent of mineralogical and biological carbon sequestration along the geologically well-studied Andean Convergent Margin (ACM). The PIs hypothesize that calcite precipitation sequesters significant amounts of carbon in the ACM, particularly where the crust is thickest in the Central Volcanic Zone (CVZ). Furthermore, this project will test if subsurface microbial communities sequester carbon into biomass through chemosynthesis, forming an additional sink for carbon. Finally, the PIs will systematically assess how geochemical transformations and microbial communities vary as a function of subduction parameters (i.e., carbon input from the slab, upper plate thickness and lithology, as well as slab dip angle), which can then be used to compare results to a range of global convergent margins. To accomplish these goals, the PIs will conduct a field expedition to the CVZ in 2022 to collect fluid and gas samples from ~15 natural springs, seeps and fumaroles in the forearc and arc. They will measure helium and carbon isotopes, microbial chemosynthesis rates, and contributions of chemosynthesis to total microbial biomass in all samples. CVZ results will be interpreted alongside published and unpublished datasets from the ACM and other convergent margins globally (i.e., Central America). If subsurface geochemical and biological carbon sinks are found to be substantial in the ACM, it will add to growing evidence that carbon sequestration is widespread in the overlying crust of convergent margins. Such a finding could fundamentally alter the canonical understanding of deep carbon cycling between Earth\u2019s surface and mantle. This project involves substantive collaboration with colleagues in Chile, including an international workshop, and the work of several U.S. students will be supported.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "EAR",
+ "org_div_long_name": "Division Of Earth Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Karen",
+   "pi_last_name": "Lloyd",
+   "pi_mid_init": "G",
+   "pi_sufx_name": "",
+   "pi_full_name": "Karen G Lloyd",
+   "pi_email_addr": "lloydk@usc.edu",
+   "nsf_id": "000605689",
+   "pi_start_date": "2025-12-08",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Southern California",
+  "inst_street_address": "3720 S FLOWER ST FL 3",
+  "inst_street_address_2": "",
+  "inst_city_name": "LOS ANGELES",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "2137407762",
+  "inst_zip_code": "90033",
+  "inst_country_name": "United States",
+  "cong_dist_code": "34",
+  "st_cong_dist_code": "CA34",
+  "org_lgl_bus_name": "UNIVERSITY OF SOUTHERN CALIFORNIA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "G88KLJR3KYT5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Southern California",
+  "perf_str_addr": "3720 S FLOWER ST FL 3",
+  "perf_city_name": "LOS ANGELES",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "90033",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "34",
+  "perf_st_cong_dist": "CA34",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "111Y00",
+   "pgm_ele_name": "FRES-Frontier Rsrch Earth Sci"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "102Z",
+   "pgm_ref_txt": "COVID-Disproportionate Impcts Inst-Indiv"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002122DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2021,
+   "fund_oblg_amt": 130832.0
+  }
+ ],
+ "por": null
+}

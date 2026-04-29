@@ -1,0 +1,114 @@
+{
+ "awd_id": "2544427",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Optimization-Based Methods for State Estimation",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7032922576",
+ "po_email": "mcanova@nsf.gov",
+ "po_sign_block_name": "Marcello Canova",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2029-04-30",
+ "tot_intn_awd_amt": 374187.0,
+ "awd_amount": 374187.0,
+ "awd_min_amd_letter_date": "2026-04-20",
+ "awd_max_amd_letter_date": "2026-04-20",
+ "awd_abstract_narration": "State estimation, a foundational problem in modern science and engineering, is the process of determining the internal state of a system when only indirect, noisy, or incomplete measurements are available. Nearly every intelligent technology depends on this capability, including autonomous vehicles, robotics, medical imaging, advanced manufacturing, energy networks and financial analytics. In artificial intelligence and data-driven decision systems, state estimation underlies the ability of machines to interpret data and make reliable predictions in real time. However, real-world systems often violate the ideal mathematical assumptions on which classical estimation methods are built. Measurements may contain frequent outliers or unexpected disturbances, and system dynamics may be nonlinear or poorly modeled. In these settings, existing approaches can become unreliable or computationally burdensome. This award supports research that develops a new mathematical framework that reformulates state estimation as a structured optimization problem, enabling more accurate and computationally efficient estimation even under complex and non-ideal conditions. By strengthening the reliability of intelligent technologies that depend on accurate state information, this research supports innovation, economic competitiveness, and public safety. The project will also contribute to education and workforce development by training graduate and undergraduate students, integrating research results into advanced coursework, and engaging students in hands-on research experiences.\r\n\r\nThis research reformulates state estimation as a problem of maximum a posteriori optimization problem and develops a dynamic programming recursion analogous to that used in optimal control. In the classical linear Gaussian case, this framework recovers the standard Kalman filter, providing a unified perspective. For systems with non-Gaussian noise (Aim I), the research will develop new recursive estimators by locally approximating log-likelihood functions and solving the resulting optimization problems using Newton-type and online optimization methods. The research will analyze robustness to heavy-tailed and multimodal noise distributions, develop algorithmic modifications to enhance numerical stability, and establish theoretical guarantees of convergence and stability using tools from convex optimization and nonlinear control. For systems with nonlinear dynamics (Aim II), the research aims to generalize the optimization-based recursion to nonlinear state and measurement models, exploring both perturbation-based analyses and higher-order or polynomial approximations that trade computational effort for improved accuracy. Throughout, the estimators will be evaluated on a comprehensive suite of numerical benchmarks involving nonlinear dynamical systems that arise in manufacturing and medical applications. Anticipated outcomes include computationally efficient state estimation algorithms with provable properties, stronger theoretical connections between estimation and control, and a unified optimization framework for nonlinear and non-Gaussian filtering.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Laurent",
+   "pi_last_name": "Lessard",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Laurent Lessard",
+   "pi_email_addr": "l.lessard@northeastern.edu",
+   "nsf_id": "000718272",
+   "pi_start_date": "2026-04-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Northeastern University",
+  "inst_street_address": "360 HUNTINGTON AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "BOSTON",
+  "inst_state_code": "MA",
+  "inst_state_name": "Massachusetts",
+  "inst_phone_num": "6173735600",
+  "inst_zip_code": "021155005",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "MA07",
+  "org_lgl_bus_name": "NORTHEASTERN UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "HLTMVS2JZBS6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Northeastern University",
+  "perf_str_addr": "360 HUNTINGTON AVE",
+  "perf_city_name": "BOSTON",
+  "perf_st_code": "MA",
+  "perf_st_name": "Massachusetts",
+  "perf_zip_code": "021155005",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "MA07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "756900",
+   "pgm_ele_name": "Dynamics, Control and System D"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "030E",
+   "pgm_ref_txt": "CONTROL SYSTEMS"
+  },
+  {
+   "pgm_ref_code": "034E",
+   "pgm_ref_txt": "Dynamical systems"
+  },
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "092E",
+   "pgm_ref_txt": "Control systems & applications"
+  },
+  {
+   "pgm_ref_code": "8024",
+   "pgm_ref_txt": "Complex Systems"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 374187.0
+  }
+ ],
+ "por": null
+}

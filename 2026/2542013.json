@@ -1,0 +1,102 @@
+{
+ "awd_id": "2542013",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Deciphering T Cell Reprogramming - Toward Biomanufacturing of Regulatory T Cells",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032924201",
+ "po_email": "speretti@nsf.gov",
+ "po_sign_block_name": "Steven Peretti",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2031-04-30",
+ "tot_intn_awd_amt": 605420.0,
+ "awd_amount": 605420.0,
+ "awd_min_amd_letter_date": "2026-04-08",
+ "awd_max_amd_letter_date": "2026-04-08",
+ "awd_abstract_narration": "Infections challenge the human immune system to balance two competing responses. The immediate response is acute inflammation. This targets the damaged or infected area with immune cells. The second response is to reduce inflammation as antibodies are produced and transported to the infection site. This is accomplished by producing T cells that defend against foreign entities and regulatory T cells (Tregs) that mitigate runaway inflammation. Tregs can also be effective in treating diseases associated with chronic inflammation such as diabetes, Alzheimer's, asthma, and heart disease. They are, however, difficult to produce outside the body. This CAREER project will employ an engineered three-dimensional culture system to investigate how Tregs form inside the body. An integrated education and outreach program emphasizing scientific communication skills will also be developed and delivered.\r\n\r\nThe complex balance between inflammation and self-tolerance is fundamental to immune system function. Administration of therapeutic regulatory T cells (Tregs) to restore this balance holds tremendous potential to treat inflammatory conditions. Manufacturing these cells is a challenge, because how they are naturally generated is poorly understood. Although T cells can be reprogrammed to Tregs in vivo, a mechanistic understanding of this process is lacking. Current induced Tregs generated in vitro lack the stability and epigenetic signatures of naturally occurring peripheral Tregs, limiting their therapeutic potential.  Assessing T cell reprogramming into Treg using engineered microenvironments that replicate natural cellular communication will be employed to address this knowledge gap. The primary project goal will be to understand how conventional T cells are reprogrammed into Treg through choreographed cell-cell communication. The central hypothesis is that in vitro T cell reprogramming on plastic surfaces fails due to missing microenvironmental signals, including molecular cues, mechanical forces, and metabolic factors. The project will focus on three integrated aims. First is optimizing hydrogel-based synthetic tertiary lymphoid structures (synTLS) that mimic natural lymphoid microenvironments. Second is assessing how factors including T cell receptor engagement, tissue stiffness, and metabolic cues affect T cell reprogramming stability within synTLS. Third is evaluating the effects of Thetis cells, immune checkpoint signaling, and co-stimulation blockade on induced Treg stability and suppressive function.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Aaron",
+   "pi_last_name": "Morris",
+   "pi_mid_init": "H",
+   "pi_sufx_name": "",
+   "pi_full_name": "Aaron H Morris",
+   "pi_email_addr": "aharmorr@umich.edu",
+   "nsf_id": "000951176",
+   "pi_start_date": "2026-04-08",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Regents of the University of Michigan - Ann Arbor",
+  "inst_street_address": "1109 GEDDES AVE STE 3300",
+  "inst_street_address_2": "",
+  "inst_city_name": "ANN ARBOR",
+  "inst_state_code": "MI",
+  "inst_state_name": "Michigan",
+  "inst_phone_num": "7347636438",
+  "inst_zip_code": "481091015",
+  "inst_country_name": "United States",
+  "cong_dist_code": "06",
+  "st_cong_dist_code": "MI06",
+  "org_lgl_bus_name": "REGENTS OF THE UNIVERSITY OF MICHIGAN",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "GNJ7BBP73WE9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Regents of the University of Michigan - Ann Arbor",
+  "perf_str_addr": "1109 GEDDES AVE STE 3300",
+  "perf_city_name": "ANN ARBOR",
+  "perf_st_code": "MI",
+  "perf_st_name": "Michigan",
+  "perf_zip_code": "481091015",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "06",
+  "perf_st_cong_dist": "MI06",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "149100",
+   "pgm_ele_name": "Cellular & Biochem Engineering"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "1757",
+   "pgm_ref_txt": "Quantitative sys bio and biotech"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 605420.0
+  }
+ ],
+ "por": null
+}

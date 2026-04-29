@@ -1,0 +1,93 @@
+{
+ "awd_id": "2618220",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "Collaborative Research: GCR:Can improved ecological forecasting accelerate sustainability transformation in urban lighting?",
+ "cfda_num": "47.074, 47.083",
+ "org_code": "08090000",
+ "po_phone": "7032924332",
+ "po_email": "cstmary@nsf.gov",
+ "po_sign_block_name": "Colette St. Mary",
+ "awd_eff_date": "2026-02-15",
+ "awd_exp_date": "2026-09-30",
+ "tot_intn_awd_amt": 1547064.0,
+ "awd_amount": 50324.0,
+ "awd_min_amd_letter_date": "2026-02-17",
+ "awd_max_amd_letter_date": "2026-02-17",
+ "awd_abstract_narration": "Achieving national sustainability goals will require rapid adoption of more sustainable practices in many areas of society but transitions to sustainable practices are often slow. This project tests whether these transitions can be accelerated by (1) creating innovative ecological forecasts that predict where and when more sustainable practices would have the greatest benefits and (2) engaging impacted communities in the process of co-implementing forecasts and advocating for sustainability transitions. The study system is the proliferation of artificial lights at night (ALAN) and its impacts on migrant birds. ALAN is increasing rapidly worldwide, and its benefits are countered by pervasive negative consequences for biodiversity, ecosystems, and human health. A major ecological consequence of ALAN is disruption of bird migration \u2013 millions of birds die annually in collisions with well-lit buildings \u2013 which contributes to widespread bird population declines. The ALAN-bird migration system is ideal for this study because, like many wicked environmental problems, environmental concerns emerge as a product of complex social and cultural processes that have proven difficult to resolve using traditional approaches. This project employs a transdisciplinary convergence approach to integrating advances in ecological forecasting with those in the social and political science of community engaged scholarship. Experiments testing sustainability impacts of innovations in ecological forecasting will be co-designed and implemented with a coalition of convergence research partners. The project will generate an understanding of pathways by which sustainable practices are adopted for ALAN, this new knowledge can be used to help address other societal-environmental conflicts.\r\n\r\nThe project focuses on testing a key prediction of sustainability transformations science theory \u2013 that innovations originate within advocacy coalitions then accumulate at the subsystem level to drive sustainability transformations (e.g., new policies). During phase one the investigation gathers detailed national survey information on the ALAN system and creates transformational technological improvements in existing bird migration forecasts specific to impacts of ALAN. This new social and ecological knowledge will then be used to engage with advocacy coalitions in specific urban testbed sites to co-implement sustainability transformation experiments during phase two. These experiments will use targeted messaging campaigns to foster ALAN mitigation. Experiments will be focused on sustainability-oriented coalitions because these advocates are predicted to have high leverage to affect radical transformation toward sustainability across the ALAN subsystem. Impacts of the experiments on ALAN, impacts of ALAN on migrant birds, and human behaviors and attitudes toward ALAN will be quantified. Through this two-phase approach this project will produce a new understanding of how innovations derived from a convergence research approach can be employed in a sustainability science and policy framework to accelerate transformations. These outcomes will contribute understanding of how communities and researchers can co-engage with wicked environmental problems more broadly to drive transformations toward sustainability. Results will create new, and potentially transformative, understanding of how ecological forecasting contributes to sustainability transformations.  This project is jointly funded by the Growing Convergence Research Program and the Established Program to Stimulate Competitive Research (EPSCoR).\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "IOS",
+ "org_div_long_name": "Division Of Integrative Organismal Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Kyle",
+   "pi_last_name": "Horton",
+   "pi_mid_init": "G",
+   "pi_sufx_name": "",
+   "pi_full_name": "Kyle G Horton",
+   "pi_email_addr": "kyle.horton@colostate.edu",
+   "nsf_id": "000795072",
+   "pi_start_date": "2026-02-17",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Purdue University",
+  "inst_street_address": "2550 NORTHWESTERN AVE # 1100",
+  "inst_street_address_2": "",
+  "inst_city_name": "WEST LAFAYETTE",
+  "inst_state_code": "IN",
+  "inst_state_name": "Indiana",
+  "inst_phone_num": "7654941055",
+  "inst_zip_code": "47906",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "IN04",
+  "org_lgl_bus_name": "PURDUE UNIVERSITY",
+  "org_prnt_uei_num": "YRXVL4JYCEF5",
+  "org_uei_num": "YRXVL4JYCEF5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Purdue University",
+  "perf_str_addr": "195 Marsteller Street",
+  "perf_city_name": "WEST LAFAYETTE",
+  "perf_st_code": "IN",
+  "perf_st_name": "Indiana",
+  "perf_zip_code": "479072003",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "IN04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "062Y00",
+   "pgm_ele_name": "GCR-Growing Convergence Resear"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002122DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2021,
+   "fund_oblg_amt": 50324.0
+  }
+ ],
+ "por": null
+}

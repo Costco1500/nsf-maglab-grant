@@ -1,0 +1,102 @@
+{
+ "awd_id": "2531855",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "EPSCoR Research Fellows: NSF: Securing Next-Generation Advanced Driver Assistance Systems Through Multi-Phase Safety Assurance: From Design to Runtime",
+ "cfda_num": "47.083",
+ "org_code": "01060100",
+ "po_phone": "7032928458",
+ "po_email": "cwhitley@nsf.gov",
+ "po_sign_block_name": "Chinonye Nnakwe",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2028-04-30",
+ "tot_intn_awd_amt": 298950.0,
+ "awd_amount": 298950.0,
+ "awd_min_amd_letter_date": "2026-04-17",
+ "awd_max_amd_letter_date": "2026-04-17",
+ "awd_abstract_narration": "This Research Infrastructure Improvement (RII) EPSCoR Research Fellows project provides a fellowship to an Assistant Professor and training for a graduate student at Louisiana State University. This work is conducted in collaboration with experts at the University of California, Los Angeles. Through the fellowship, the PI will address the critical challenge of detecting and preventing hidden system failures in advanced vehicle technologies before they lead to roadway accidents. Using computer science and engineering approaches, the research will develop new methods to help vehicles respond safely to complex and unpredictable driving situations. The project will strengthen vehicle safety and reliability, potentially reducing crashes and property damage affecting millions of drivers. It will also expand Louisiana's technical workforce by training students in artificial intelligence, transportation safety, and cyber-physical systems.\r\n\r\nThis project will develop a multi-phase safety assurance framework for advanced driver assistance systems that integrates design-time validation with runtime monitoring. The research will advance the state of the art by combining formal verification techniques with machine learning to improve the transparency and verifiability of autonomous driving systems. The methodology will employ program analysis and natural language processing to identify critical fault-related variables and guide targeted fault injection through reinforcement learning. At runtime, domain-informed predictive models will detect emerging hazards and enable early mitigation of unsafe behaviors. The fellowship will strengthen research infrastructure at Louisiana State University by advancing faculty expertise in cyber-physical systems and providing specialized student training in artificial intelligence safety. The project will also establish a sustained research collaboration with UCLA and release open-source software and datasets to advance reproducibility and support workforce development.\r\n\r\nThis project is supported by the EPSCoR Research Infrastructure Improvement Program: EPSCoR Research Fellows (ERF). The ERF program supports early- and mid-career investigators in eligible jurisdictions to develop collaborations at the nation\u2019s private, government or academic research institutions.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "O/D",
+ "org_dir_long_name": "Office Of The Director",
+ "div_abbr": "OIA",
+ "org_div_long_name": "OIA-Office of Integrative Activities",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Xugui",
+   "pi_last_name": "Zhou",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Xugui Zhou",
+   "pi_email_addr": "xuguizhou@lsu.edu",
+   "nsf_id": "0000A10YB",
+   "pi_start_date": "2026-04-17",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Louisiana State University",
+  "inst_street_address": "202 HIMES HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "BATON ROUGE",
+  "inst_state_code": "LA",
+  "inst_state_name": "Louisiana",
+  "inst_phone_num": "2255782760",
+  "inst_zip_code": "708030001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "LA05",
+  "org_lgl_bus_name": "LOUISIANA STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "ECQEYCHRNKJ4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California, Los Angeles",
+  "perf_str_addr": "Engineering VI, 295D",
+  "perf_city_name": "Los Angeles",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "900958357",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "36",
+  "perf_st_cong_dist": "CA36",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "196Y00",
+   "pgm_ele_name": "EPSCoR RII: EPSCoR Research Fe"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 298950.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,98 @@
+{
+ "awd_id": "2555541",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "FRG: Collaborative Research: Non-Perturbative Analysis for Multi-Dimensional Quasiperiodic Systems",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032922595",
+ "po_email": "mbocea@nsf.gov",
+ "po_sign_block_name": "Marian Bocea",
+ "awd_eff_date": "2025-11-01",
+ "awd_exp_date": "2027-06-30",
+ "tot_intn_awd_amt": 566385.0,
+ "awd_amount": 304917.0,
+ "awd_min_amd_letter_date": "2025-11-25",
+ "awd_max_amd_letter_date": "2025-11-25",
+ "awd_abstract_narration": "Small denominator problems and quasiperiodic motion appear naturally in classical and quantum systems that have multiple incommensurate frequencies of periodic motion. Examples of such systems exist in celestial mechanics (planetary orbits), biology (population dynamics), solid state physics (quasicrystals), mathematical physics (quasiperiodic Schrodinger operators, or, more generally, time-dependent dynamics in systems with localization), and partial differential equations (non-linear Schrodinger and wave equations with periodic coefficients). The analysis of such problems requires dealing with small denominators; in other words, understanding how often and in what pattern would the system return to a state that is very close to the initial state. Traditionally, these problems have been approached by Kolmogorov-Arnold-Moser (KAM)-type techniques. In the setting of quasiperiodic operators, the main limitations of KAM methods is that they are very difficult to apply to truly multi-dimensional systems, due to the complicated structure of resonances. Alternative approaches (methods based on estimates of Green's functions) do not have these dimensional restrictions. Until recently, those methods have not been as flexible as KAM in the direction of parameter removal. However, this is currently changing largely due to the recent works of the principal investigators (PIs) of this project. The project involves research and training activities towards developing and refining these new methods and applying them to the study of problems involving quasiperiodic Schrodinger operators and nonlinear partial differential equations, obtaining previously inaccessible multi-dimensional and arithmetic results. These have potential applications in all the fields mentioned above.\r\n\r\nThe technical heart of the proposal is the development of non-perturbative methods for Green\u2019s function estimates for lattice quasiperiodic operators, assuming that the frequency parameter is restricted to a submanifold of a torus. Such problems appear naturally in the analysis of multi-particle quasiperiodic operators as well as nonlinear Schrodinger (NLS) and nonlinear wave (NLW) equations, and have been inaccessible until the work of Bourgain\u2013Kachkovskiy which, however, is only the first step since it significantly relies on the two-dimensional setting. These methods will be applied to constructing new classes of spacetime quasiperiodic solutions of the NLS and NLW equations, by lifting the current dimensional and arithmetic restrictions of the Craig\u2013Wayne\u2013Bourgain approach. It is also expected that these methods will allow to construct full-dimensional KAM tori. Recent advances by the PIs from multiple directions also allow, for the first time, to consider arithmetic localization results for multi-dimensional quasiperiodic operators, motivated by recent sharp results obtained by Jitomirskaya and Liu.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Svetlana",
+   "pi_last_name": "Jitomirskaya",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Svetlana Jitomirskaya",
+   "pi_email_addr": "szhitomi@math.uci.edu",
+   "nsf_id": "000491196",
+   "pi_start_date": "2025-11-25",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Berkeley",
+  "inst_street_address": "119 CALIFORNIA HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "BERKELEY",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "5106433891",
+  "inst_zip_code": "947201509",
+  "inst_country_name": "United States",
+  "cong_dist_code": "12",
+  "st_cong_dist_code": "CA12",
+  "org_lgl_bus_name": "REGENTS OF THE UNIVERSITY OF CALIFORNIA, THE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "GS3YEVSS12N6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California-Berkeley",
+  "perf_str_addr": "1608 4TH ST STE 201",
+  "perf_city_name": "BERKELEY",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "947101749",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "12",
+  "perf_st_cong_dist": "CA12",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "128100",
+   "pgm_ele_name": "ANALYSIS PROGRAM"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1616",
+   "pgm_ref_txt": "FOCUSED RESEARCH GROUPS IN MATH SCIENCES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002122DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2021,
+   "fund_oblg_amt": 304917.0
+  }
+ ],
+ "por": null
+}

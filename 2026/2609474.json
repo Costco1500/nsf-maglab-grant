@@ -1,0 +1,106 @@
+{
+ "awd_id": "2609474",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Formation Mechanisms of Micro and Nanoplastics",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032928719",
+ "po_email": "cober@nsf.gov",
+ "po_sign_block_name": "Christopher Ober",
+ "awd_eff_date": "2026-07-01",
+ "awd_exp_date": "2029-06-30",
+ "tot_intn_awd_amt": 500000.0,
+ "awd_amount": 500000.0,
+ "awd_min_amd_letter_date": "2026-04-21",
+ "awd_max_amd_letter_date": "2026-04-21",
+ "awd_abstract_narration": "Non-technical Description\r\nPolymers are widely used but may have unintended negative consequences, e.g., they form microplastics (sizes between 1\u03bcm and 3 mm) and nanoplastics (sizes between 10nm and 1\u03bcm), collectively termed MNPL. It is well-known that MNPL formation is triggered by (rare) bond-breaking events caused by exposure to air, water/solvent or to UV radiation, or by small external forces (e.g., polymers stretched for packaging). However, a thorough understanding of how such \u212b-scale bond-breaking events lead to much larger-sized fragments remains elusive. Filling the critical knowledge gap of the factors affecting MNPL formation, which could yield optimal pathways to their mitigation, is the focus of the PIs work in this area. An essential tool in this study will be the generation of data on MPNL formation and its analysis using AI and machine learning to look for hidden connections between polymer structure and ambient exposure. Such information will help to improve advanced manufacturing using these kinds of polymers. The PI will educate K-12 students, and in particular their teachers, on MNPL, and their formation mechanisms. The PI has already taught a group of 17 K-12 NYC teachers) who themselves will teach other teachers. Continuing these interactions, the PI now proposes to develop educational modules, in collaboration with K-12 teachers, to illustrate how MNPLs are created by ubiquitous processes such as shaking water in a plastic bottle, flowing water through PVC pipes, or through tire wear.\r\n\r\nTechnical Description\r\nBased on available evidence, it is postulated that polymer morphology, i.e., amorphous, semicrystalline, or rubbers, is a critical variable in the creation of MNPL under quiescent conditions. Ambient exposure, e.g., oxygen, water, help to weaken and remove the amorphous polymer (mortar) \u2013 the crystalline portions (bricks) are then freed from each other and can go into the surroundings as MNPL. The PI hypothesizes that tailoring the mechanically key stress carriers in the mortar phase through a multipronged experimental and machine learning (ML) approach will provide several, complementary means to understand and hence mitigate MNPL release. Specifically, it is postulated that the length and number density of these stress carriers, and their ability to re-form, are central to polymer failure and hence MNPL creation. It is thus posited that increasing the number of stress carriers, reducing their lengths and/or in situ crosslinking them can result in slower MNPL release. The second key focus area is on polymers under (constant) stress, which will speed-up polymer failure and hence MNPL release. Critically delineating these two topics is the central emphasis. The experimental results from this work will be input into a ML formalism, coupled to a SHAP analysis, to enunciate the critical variables for MNPL formation; in parallel, the optimal conditions to minimize them will be determined by using the genetic algorithm. The PI has a strong track record of creating pipelines for students into STEM futures, and the PI will continue such career development for junior researchers. Finally, a center on Polymers at the end of life has been created in collaboration with NYU and other NY city schools.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Sanat",
+   "pi_last_name": "Kumar",
+   "pi_mid_init": "K",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sanat K Kumar",
+   "pi_email_addr": "sk2794@columbia.edu",
+   "nsf_id": "000101049",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Columbia University",
+  "inst_street_address": "615 W 131ST ST",
+  "inst_street_address_2": "MC 8741",
+  "inst_city_name": "NEW YORK",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "2128546851",
+  "inst_zip_code": "100277922",
+  "inst_country_name": "United States",
+  "cong_dist_code": "13",
+  "st_cong_dist_code": "NY13",
+  "org_lgl_bus_name": "THE TRUSTEES OF COLUMBIA UNIVERSITY IN THE CITY OF NEW YORK",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "F4N1QNPB95M4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Columbia University",
+  "perf_str_addr": "615 W 131ST ST",
+  "perf_city_name": "NEW YORK",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "100277922",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "13",
+  "perf_st_cong_dist": "NY13",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "177300",
+   "pgm_ele_name": "POLYMERS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "094Z",
+   "pgm_ref_txt": "Materials Data"
+  },
+  {
+   "pgm_ref_code": "095Z",
+   "pgm_ref_txt": "Materials AI"
+  },
+  {
+   "pgm_ref_code": "8037",
+   "pgm_ref_txt": "Advanced Manufacturing"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 500000.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,118 @@
+{
+ "awd_id": "2544160",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Aggregated WBG Multi-Chip Power Module for High-Voltage Conversion",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032922303",
+ "po_email": "eabed@nsf.gov",
+ "po_sign_block_name": "Eyad Abed",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 500000.0,
+ "awd_amount": 500000.0,
+ "awd_min_amd_letter_date": "2026-04-08",
+ "awd_max_amd_letter_date": "2026-04-08",
+ "awd_abstract_narration": "This NSF CAREER project aims to overcome critical barriers limiting the deployment of wide bandgap (WBG) semiconductors in medium to high voltage power conversion that support the modern electric grid. Rapid growth in electricity demand, driven by artificial intelligence infrastructure and transportation electrification, requires more efficient and compact power conversion technologies. However, existing high voltage (>10 kV) WBG modules remain immature and offer limited current capability, restricting practical adoption. This project introduces a transformative Aggregated WBG Multi-Chip (AWMC) module paradigm that combines mature, lower-voltage chips in series and parallel to achieve both high voltage and high current in a scalable, cost-effective manner. By integrating advanced control, innovative circuitry, and new packaging architectures, the project ensures reliable operation under extreme electrical and thermal stress. The intellectual merit of the project includes: 1) a systematic framework for simultaneous voltage, current, and thermal balancing in multi-chip high voltage modules; 2) an active gate driving scheme with integrated sensing and real-time balancing control; and 3) a scalable packaging architecture featuring symmetric gate paths, integrated control circuitry, and reduced parasitics and partial discharge risk. The broader impacts of the project include accelerating the transition from legacy silicon-based systems to efficient WBG infrastructure, supporting grid modernization and domestic manufacturing, and preparing a highly skilled workforce through interdisciplinary education, open-access design tools, and outreach to K\u201312 and university students.\r\n\r\nTo advance WBG adoption in high voltage power conversion, the project develops AWMC modules formed by series\u2013parallel interconnection of mature WBG chips to achieve high current (>100 A) capability, scalable to high voltage (>10 kV) operation. Realizing this vision requires addressing three fundamental challenges: achieving simultaneous voltage, current, and thermal balancing (SVCTB); overcoming the incompatibility of conventional silicon-based packaging with multi-chip high-voltage WBG modules; and establishing modeling and design methodologies for large-scale AWMC modules. The research program is organized around three synergistic thrusts: 1) Develop fundamental understanding of SVCTB mechanisms in multi-chip interconnections; 2) Design and validate real-time SVCTB control strategies using active gate driving and integrated sensing; and 3) Establish a reliable, scalable packaging architecture and systematic design methodology for high voltage, high current WBG modules. Educational objectives include establishing a multidisciplinary training platform spanning semiconductor devices, packaging, and power electronics systems; developing an open-access high-voltage module packaging design tool; and building a STEM pathway from pre-college to graduate education to cultivate the next generation of power electronics engineers.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Xiaoqing",
+   "pi_last_name": "Song",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Xiaoqing Song",
+   "pi_email_addr": "songx@uark.edu",
+   "nsf_id": "000930453",
+   "pi_start_date": "2026-04-08",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Arkansas",
+  "inst_street_address": "1125 W MAPLE ST STE 316",
+  "inst_street_address_2": "",
+  "inst_city_name": "FAYETTEVILLE",
+  "inst_state_code": "AR",
+  "inst_state_name": "Arkansas",
+  "inst_phone_num": "4795753845",
+  "inst_zip_code": "727013124",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "AR03",
+  "org_lgl_bus_name": "UNIVERSITY OF ARKANSAS",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "MECEHTM8DB17"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Arkansas",
+  "perf_str_addr": "800 W. Dickson St.",
+  "perf_city_name": "FAYETTEVILLE",
+  "perf_st_code": "AR",
+  "perf_st_name": "Arkansas",
+  "perf_zip_code": "727011201",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "AR03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "760700",
+   "pgm_ele_name": "EPCL: Energy, Power, Control,"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "092E",
+   "pgm_ref_txt": "Control systems & applications"
+  },
+  {
+   "pgm_ref_code": "103E",
+   "pgm_ref_txt": "Energy efficient electronics"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "155E",
+   "pgm_ref_txt": "Electric power networks"
+  },
+  {
+   "pgm_ref_code": "1632",
+   "pgm_ref_txt": "CONTROL SYSTEMS"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 500000.0
+  }
+ ],
+ "por": null
+}

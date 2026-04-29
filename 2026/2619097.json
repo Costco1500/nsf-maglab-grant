@@ -1,0 +1,110 @@
+{
+ "awd_id": "2619097",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: 2026 BIO-REU Principal Investigator Virtual Meeting",
+ "cfda_num": "47.074",
+ "org_code": "08080000",
+ "po_phone": "7032928165",
+ "po_email": "asimcox@nsf.gov",
+ "po_sign_block_name": "Amanda Simcox",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2026-09-30",
+ "tot_intn_awd_amt": 35394.0,
+ "awd_amount": 35394.0,
+ "awd_min_amd_letter_date": "2026-04-10",
+ "awd_max_amd_letter_date": "2026-04-10",
+ "awd_abstract_narration": "The conference will convene directors of Biology Research Experiences for Undergraduates (BIO-REU) sites for a one day virtual workshop hosted by the University of Wyoming. BIO-REU sites promote STEM workforce development by training cohorts of undergraduates in a summer program of research and professional development. The goal is to strengthen the quality and impact of BIO-REU sites by bringing together site directors to share experiences. The workshop, organized by the BIO-REU Leadership Council, will facilitate sharing of best practices for all aspects of a successful BIO-REU site from student recruitment to research and cohort professional development. Participants will engage in interactive sessions and breakout discussions that highlight effective practices for training students from all backgrounds and regions, including those with limited or no prior research experience. A post event summary synthesizing best practices will be disseminated to the BIO-REU community, extending the workshop\u2019s reach and supporting continuous improvement across REU Sites. The conference is expected to contribute to the training of the future US STEM workforce by identifying ways in which site directors can enhance the effectiveness of BIO-REU sites. This project advances NSF\u2019s priority in Biotechnology.\r\n\r\nThis virtual workshop aims to enhance the implementation and assessment of NSF funded Biology REU Sites by providing Program Directors with updated guidance, shared resources, and structured opportunities for peer exchange. The workshop\u2019s technical goals include refining strategies for recruiting and selecting cohorts of undergraduate researchers; strengthening mentoring frameworks that support student learning, research skill development, and STEM identity formation; improving approaches to teaching quantitative reasoning and data driven biological inquiry; reinforcing best practices in responsible conduct of research; and advancing effective communication of scientific results to varied audiences. The workshop will employ a combination of plenary presentations, facilitated breakout groups, case study discussions, and collaborative problem solving sessions. Content will draw on current research in undergraduate biology education and STEM workforce development. The BIO-REU Leadership Council will lead sessions that integrate program evaluation data, emerging trends in biological research training, and community identified needs. Expected outcomes include a synthesized set of best practices, a curated resource list, and recommendations for strengthening program coherence and student support across BIO-REU Sites. By improving the design and delivery of undergraduate research experiences, the workshop will contribute to national efforts to expand participation in STEM and to prepare students for graduate training and careers in biological research, biotechnology, and related fields.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "DBI",
+ "org_div_long_name": "Division of Biological Infrastructure",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Camellia",
+   "pi_last_name": "Okpodu",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Camellia M Okpodu",
+   "pi_email_addr": "cokpodu@uwyo.edu",
+   "nsf_id": "000251604",
+   "pi_start_date": "2026-04-10",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Wyoming",
+  "inst_street_address": "1000 E UNIVERSITY AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "LARAMIE",
+  "inst_state_code": "WY",
+  "inst_state_name": "Wyoming",
+  "inst_phone_num": "3077665320",
+  "inst_zip_code": "820712000",
+  "inst_country_name": "United States",
+  "cong_dist_code": "00",
+  "st_cong_dist_code": "WY00",
+  "org_lgl_bus_name": "UNIVERSITY OF WYOMING",
+  "org_prnt_uei_num": "FDR5YF2K32X5",
+  "org_uei_num": "FDR5YF2K32X5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Wyoming",
+  "perf_str_addr": "1000 E UNIVERSITY AVE",
+  "perf_city_name": "LARAMIE",
+  "perf_st_code": "WY",
+  "perf_st_name": "Wyoming",
+  "perf_zip_code": "820712000",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "00",
+  "perf_st_cong_dist": "WY00",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "113900",
+   "pgm_ele_name": "RSCH EXPER FOR UNDERGRAD SITES"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  },
+  {
+   "pgm_ref_code": "8038",
+   "pgm_ref_txt": "Biotechnology"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  },
+  {
+   "pgm_ref_code": "9250",
+   "pgm_ref_txt": "REU SITE-Res Exp for Ugrd Site"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 35394.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,110 @@
+{
+ "awd_id": "2554966",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Invention to Innovation: A Workshop Series on Testbed Models for Technology Translation",
+ "cfda_num": "47.084",
+ "org_code": "15030000",
+ "po_phone": "7032928808",
+ "po_email": "frabanal@nsf.gov",
+ "po_sign_block_name": "Florence Rabanal",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2026-12-31",
+ "tot_intn_awd_amt": 59995.0,
+ "awd_amount": 59995.0,
+ "awd_min_amd_letter_date": "2025-12-19",
+ "awd_max_amd_letter_date": "2025-12-19",
+ "awd_abstract_narration": "Technology translation is the process of converting scientific research and technical innovations to practice.  In order to move basic and use-inspired research into society most effectively, it is imperative that innovators and entrepreneurs have access to facilities that enable testing and validation of their new technologies under real world conditions. Such testing requires a safe and controlled environment to ensure the technology is robust, reliable, and ready for use.  National \u201ctest beds\u201d could include fabrication facilities and cyberinfrastructure to advance the development, operation, integration, testing, deployment, and, as appropriate, demonstration.  This effort supports a workshop series facilitating conversations among critical test bed stakeholders from academia, industry, government, and non-profits.  The stakeholders offer their unique perspectives on strategies and models for designing and using test beds to scale up technologies and accelerate the translation of innovations into the marketplace. \r\n\r\nThis workshop series will provide opportunities for open dialogue about opportunities and challenges of bringing emergent technologies to practice using test bed facilities. Topics include lessons learned from existing test bed efforts, novel operational models, gaps in existing infrastructure, and how to expand access to physical and virtual resources, investment, and multisector collaboration. The workshop series brings together stakeholders to share community-wide perspectives in a large number of technology fields \u2013 from advanced communications to biotechnology and materials development. The workshop deliverables will include at least one white paper that will capture the conversations at the sessions. The workshop series includes virtual events and in-person sessions hosted by Iowa State University, the University of Alabama, and the University of Michigan in Spring 2026.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "TIP",
+ "org_dir_long_name": "Directorate for Technology, Innovation, and Partnerships",
+ "div_abbr": "TI",
+ "org_div_long_name": "Translational Impacts",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Cosima",
+   "pi_last_name": "Boswell-Koller",
+   "pi_mid_init": "N",
+   "pi_sufx_name": "",
+   "pi_full_name": "Cosima N Boswell-Koller",
+   "pi_email_addr": "cboswellkoller@ua.edu",
+   "nsf_id": "0000A31Y9",
+   "pi_start_date": "2025-12-19",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Bryan",
+   "pi_last_name": "Boudouris",
+   "pi_mid_init": "W",
+   "pi_sufx_name": "",
+   "pi_full_name": "Bryan W Boudouris",
+   "pi_email_addr": "boudouris@ua.edu",
+   "nsf_id": "000598117",
+   "pi_start_date": "2025-12-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Alabama Tuscaloosa",
+  "inst_street_address": "801 UNIVERSITY BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "TUSCALOOSA",
+  "inst_state_code": "AL",
+  "inst_state_name": "Alabama",
+  "inst_phone_num": "2053485152",
+  "inst_zip_code": "35401",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "AL07",
+  "org_lgl_bus_name": "UNIVERSITY OF ALABAMA",
+  "org_prnt_uei_num": "GRXEUMHZY2C3",
+  "org_uei_num": "RCNJEHZ83EV6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Alabama Tuscaloosa",
+  "perf_str_addr": "801 UNIVERSITY BLVD",
+  "perf_city_name": "TUSCALOOSA",
+  "perf_st_code": "AL",
+  "perf_st_name": "Alabama",
+  "perf_zip_code": "35401",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "AL07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "226Y00",
+   "pgm_ele_name": "Special Projects"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 59995.0
+  }
+ ],
+ "por": null
+}

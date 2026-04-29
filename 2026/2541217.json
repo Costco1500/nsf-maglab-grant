@@ -1,0 +1,114 @@
+{
+ "awd_id": "2541217",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Understanding Traumatic Brain Injury Through Cross Species Brain Biomechanics",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7032924204",
+ "po_email": "shisharm@nsf.gov",
+ "po_sign_block_name": "Shivani Sharma",
+ "awd_eff_date": "2026-07-01",
+ "awd_exp_date": "2031-06-30",
+ "tot_intn_awd_amt": 600000.0,
+ "awd_amount": 600000.0,
+ "awd_min_amd_letter_date": "2026-02-11",
+ "awd_max_amd_letter_date": "2026-02-11",
+ "awd_abstract_narration": "This Faculty Early Career Development Program (CAREER) award supports a research and education program that improves the understanding of how head impacts and traumatic events cause brain injury in humans and animals. Traumatic brain injury is a major cause of long-term disability and economic burden in the United States. However, brain injuries often occur at microscopic scales that cannot be seen in living humans, limiting efforts to understand and prevent them. This project will develop detailed digital models of human and animal brains to examine how features such as brain shape, folding patterns, and nerve fiber pathways influence where injuries occur and how they spread through the brain. The project will advance scientific understanding of brain injury and help inform the development of more effective protective strategies for the general population. It will also support the design of animal studies that better reflect human injury, reducing the need for new animal testing in alignment with current efforts by United States science agencies and regulators. The project includes educational activities that use brain models, public exhibits, and teacher training to engage learners, support workforce development in science and engineering, and promote broad access to scientific knowledge.\r\n\r\nThe goal of this project is to determine how structural differences in brains across species, influence mechanical responses and injury thresholds under head loading. The research advances fundamental biomechanics and mechanobiology by explicitly linking brain structure to tissue-level deformation and injury mechanisms. The project will develop high-resolution, species-specific computational brain models that capture regional anatomy, cortical folding, and white-matter fiber architecture derived from medical imaging data. These models will be validated and used to simulate head impacts from controlled animal experiments as well as reconstructed or recorded human head impacts. The simulations will resolve brain deformation patterns, enabling direct comparison of mechanical responses across species. By relating predicted tissue deformation metrics to observed injury patterns, the research will establish mechanically grounded injury criteria comparable across species. The project will develop a predictive framework that integrates machine learning with biomechanical modeling to map head motion to brain deformation and injury risk, supporting translational studies while contributing to fundamental advances in biomechanics and mechanobiology.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Marzieh",
+   "pi_last_name": "Memar",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Marzieh Memar",
+   "pi_email_addr": "marzieh.memar@utsa.edu",
+   "nsf_id": "000858285",
+   "pi_start_date": "2026-02-11",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Texas at San Antonio",
+  "inst_street_address": "1 UTSA CIR",
+  "inst_street_address_2": "",
+  "inst_city_name": "SAN ANTONIO",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "2104584340",
+  "inst_zip_code": "782491644",
+  "inst_country_name": "United States",
+  "cong_dist_code": "20",
+  "st_cong_dist_code": "TX20",
+  "org_lgl_bus_name": "THE UNIVERSITY OF TEXAS AT SAN ANTONIO",
+  "org_prnt_uei_num": "X5NKD2NFF2V3",
+  "org_uei_num": "U44ZMVYU52U6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Texas at San Antonio",
+  "perf_str_addr": "1 UTSA CIR",
+  "perf_city_name": "SAN ANTONIO",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "782491644",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "20",
+  "perf_st_cong_dist": "TX20",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "747900",
+   "pgm_ele_name": "BMMB-Biomech & Mechanobiology"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "028E",
+   "pgm_ref_txt": "BIOMECHANICS"
+  },
+  {
+   "pgm_ref_code": "070Z",
+   "pgm_ref_txt": "MB-Mechanobiology"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "9102",
+   "pgm_ref_txt": "WOMEN, MINORITY, DISABLED, NEC"
+  },
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 600000.0
+  }
+ ],
+ "por": null
+}

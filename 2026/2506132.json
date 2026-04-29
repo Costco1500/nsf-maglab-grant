@@ -1,0 +1,105 @@
+{
+ "awd_id": "2506132",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Engineering Cyanine Aggregation and Self-assembly to Access Exceptionally Red-shifted Organic Chromophores",
+ "cfda_num": "47.049",
+ "org_code": "03090000",
+ "po_phone": "7032928684",
+ "po_email": "stamchan@nsf.gov",
+ "po_sign_block_name": "Suk-Wah Tam-Chang",
+ "awd_eff_date": "2026-02-15",
+ "awd_exp_date": "2029-01-31",
+ "tot_intn_awd_amt": 848097.0,
+ "awd_amount": 848097.0,
+ "awd_min_amd_letter_date": "2026-01-30",
+ "awd_max_amd_letter_date": "2026-01-30",
+ "awd_abstract_narration": "With the support of the Macromolecular, Supramolecular and Nanochemistry program in the Division of Chemistry, Professors Ellen M. Sletten and Justin R. Caram of the University of California-Los Angeles are developing new fluorescent chemical compounds that emit light in the shortwave infrared region of the electromagnetic spectrum. Shortwave infrared waves are invisible to the human eye but can be detected by special cameras. A major advantage of these waves is that they can pass through tissue and be used for imaging in mammals.  Additional opportunities are also seen in improving long-haul telecommunications of fiber optical networks. This research aims to provide important fundamental insights to developing design principles for short wavelength infrared emission compounds and expanding the potential of these materials in optical and photonic technologies. This project will provide a rich training ground for undergraduate students, graduate students and postdoctoral researchers. Students in grade school will benefit from PHOTONbooth and Illuminating the World of Molecules activities, which provide attractive strategies to generate public interest in science. \r\n\r\nSpecifically, this research will focus on cyanine aggregation and self-assembly to access exceptionally red-shifted organic chromophores for the shortwave infrared region (SWIR) of the electromagnetic spectrum. While theory suggests J-aggregates are superradiant, this has remained elusive for shortwave infrared aggregates.  In the first objective, the research team will perform structure-property relationship studies on known superradiant trimethine dyes to understand the functionality needed for superradiance. The team will then apply these findings to trimethines with heterocycles that induce red-shifts or the heptamethine dyes. In the second objective, the team will focus on the effects of structure and disorder in controlling superradiance. Novel spectroscopies, models, and molecules will be pursued. In the final objective, the team will explore alternative paths to enhance the emission of J-aggregates via coupling light and matter interactions.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "CHE",
+ "org_div_long_name": "Division Of Chemistry",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ellen",
+   "pi_last_name": "Sletten",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ellen M Sletten",
+   "pi_email_addr": "sletten@chem.ucla.edu",
+   "nsf_id": "000735762",
+   "pi_start_date": "2026-01-30",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Justin",
+   "pi_last_name": "Caram",
+   "pi_mid_init": "R",
+   "pi_sufx_name": "",
+   "pi_full_name": "Justin R Caram",
+   "pi_email_addr": "jcaram@chem.ucla.edu",
+   "nsf_id": "000761708",
+   "pi_start_date": "2026-01-30",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Los Angeles",
+  "inst_street_address": "10889 WILSHIRE BLVD STE 700",
+  "inst_street_address_2": "",
+  "inst_city_name": "LOS ANGELES",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "3107940102",
+  "inst_zip_code": "900244200",
+  "inst_country_name": "United States",
+  "cong_dist_code": "36",
+  "st_cong_dist_code": "CA36",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA, LOS ANGELES",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "RN64EPNH8JC6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California-Los Angeles",
+  "perf_str_addr": "4505A Molecular Science",
+  "perf_city_name": "LOS ANGELES",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "900951569",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "36",
+  "perf_st_cong_dist": "CA36",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "688500",
+   "pgm_ele_name": "Macromolec/Supramolec/Nano"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 848097.0
+  }
+ ],
+ "por": null
+}

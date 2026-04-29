@@ -1,0 +1,106 @@
+{
+ "awd_id": "2548268",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "REU Site: Wetlands in the modern world",
+ "cfda_num": "47.074",
+ "org_code": "08080000",
+ "po_phone": "7032924152",
+ "po_email": "mpilgrim@nsf.gov",
+ "po_sign_block_name": "Melissa A. Pilgrim",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2029-04-30",
+ "tot_intn_awd_amt": 321169.0,
+ "awd_amount": 321169.0,
+ "awd_min_amd_letter_date": "2026-04-21",
+ "awd_max_amd_letter_date": "2026-04-21",
+ "awd_abstract_narration": "This REU Site award to Lewis and Clark Community College, located in Godfrey, IL, will support the training of 8 students for 10 weeks during the summers of 2026-2028. Research is conducted at the National Great Rivers Research and Education Center in East Alton, IL. Wetlands are essential ecosystems that support diverse wildlife, clean water, protect against floods, and provide recreational opportunities, yet they face many growing threats (e.g., land development and pollution). This award advances scientific knowledge by bringing together biology, chemistry, hydrology, and other fields to better understand how wetlands function and respond to these modern challenges, helping to develop effective conservation strategies. It also broadens participation in science by recruiting and training students with limited access to research,  including those from community colleges and first-generation backgrounds, fostering their transitions to four-year programs and careers in wetland management, ecology, and policy. The program strengthens the institution's role in providing hands-on research access at a two-year college, empowering faculty to mentor early career stage students and enabling participants to build skills for STEM success. Students will learn how research is conducted, and many will present the results of their work at scientific conferences. Students should apply to the REU site using NSF ETAP (Education and Training Application: https://etap.nsf.gov). The training students will receive is aligned with NSF priorities in Artificial Intelligence and Biotechnology.\r\n\r\nThe project emphasizes multidisciplinary wetland science at the confluence of major rivers, focusing on ecosystem structure, function, and responses to global change. It involves fields such as community ecology, hydrology, soil science, plant ecology, vertebrate ecology, restoration ecology, and policy. Students, paired with experienced mentors, develop independent hypothesis-driven projects using facilities like mesocosms, tracking labs, and water quality labs; examples include examining reforestation's effects on invasive species in floodplains through field sampling and GIS analysis, and evaluating carbon storage in constructed wetlands via analytical chemistry. Professional development encompasses literature reviews, research technique training, data analysis, statistical methods, and scientific communication, supplemented by weekly lab meetings, field trips, seminars on career paths, and media training for press releases. Responsible conduct of research is addressed through full-day mentor workshops and mid-program check-ins. Program assessment includes real-time feedback via Microsoft Teams surveys for 100% completion and longitudinal biannual alumni surveys to track outcomes like publications, presentations, and career progression.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "DBI",
+ "org_div_long_name": "Division of Biological Infrastructure",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Anthony",
+   "pi_last_name": "Dell",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Anthony Dell",
+   "pi_email_addr": "adell@lc.edu",
+   "nsf_id": "000716810",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Lewis and Clark Community College",
+  "inst_street_address": "5800 GODFREY RD",
+  "inst_street_address_2": "",
+  "inst_city_name": "GODFREY",
+  "inst_state_code": "IL",
+  "inst_state_name": "Illinois",
+  "inst_phone_num": "6184667000",
+  "inst_zip_code": "620352466",
+  "inst_country_name": "United States",
+  "cong_dist_code": "15",
+  "st_cong_dist_code": "IL15",
+  "org_lgl_bus_name": "LEWIS & CLARK COMMUNITY COLLEGE",
+  "org_prnt_uei_num": "T4D9QU2LW2N5",
+  "org_uei_num": "WZVXKJBE3L84"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Lewis and Clark Community College",
+  "perf_str_addr": "5800 GODFREY RD",
+  "perf_city_name": "GODFREY",
+  "perf_st_code": "IL",
+  "perf_st_name": "Illinois",
+  "perf_zip_code": "620352466",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "15",
+  "perf_st_cong_dist": "IL15",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "113900",
+   "pgm_ele_name": "RSCH EXPER FOR UNDERGRAD SITES"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "8038",
+   "pgm_ref_txt": "Biotechnology"
+  },
+  {
+   "pgm_ref_code": "9250",
+   "pgm_ref_txt": "REU SITE-Res Exp for Ugrd Site"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 321169.0
+  }
+ ],
+ "por": null
+}

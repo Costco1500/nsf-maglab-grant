@@ -1,0 +1,110 @@
+{
+ "awd_id": "2618935",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Travel: NSF Student Travel Grant for 2026 IEEE VLSI Test Symposium (IEEE VTS)",
+ "cfda_num": "47.070",
+ "org_code": "05010000",
+ "po_phone": "7032927843",
+ "po_email": "sabasu@nsf.gov",
+ "po_sign_block_name": "Sankar Basu",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2027-03-31",
+ "tot_intn_awd_amt": 12000.0,
+ "awd_amount": 12000.0,
+ "awd_min_amd_letter_date": "2026-03-19",
+ "awd_max_amd_letter_date": "2026-03-19",
+ "awd_abstract_narration": "This award is to assist in funding a number of US-based graduate students for attending the 44-th IEEE VLSI Test Symposium with the intention of exposing them to the discipline and to encourage them to pursue careers in microelectronics. Participation in this symposium is considered an important part of the graduate school experience of students in the field of VLSI design, providing the opportunity to interact with senior researchers and to be exposed to leading edge work in the field. The support will enable dissemination of scientific knowledge to students who would otherwise not have the experience. This student travel support will also facilitate the development of promising graduate students and will thus indirectly also help train the future workforce in the important area of microelectronics. \r\n\r\nThe IEEE VLSI Test Symposium (VTS) for the past 43 years has been the premier academic forum where emerging trends and novel concepts in testing, debug and repair of microelectronic circuits and systems are explored. The 44-th edition of this symposium will addresses key trends and challenges in the semiconductor design and manufacturing industries through a program that includes Keynote and Plenary Talks, Technical Paper Sessions, Embedded Tutorials, Panels, Hot Topic Sessions, Half-day Tutorials, and the Innovative Practices Track. The conference committee has set up an adequate evaluation criterion to select the qualified students from a pool of applicants formed via open advertisement. The committee also plans to consider a small number of undergraduate applicants to better reach a broad population of potential researchers in this field.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Naghmeh",
+   "pi_last_name": "Karimi",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Naghmeh Karimi",
+   "pi_email_addr": "nkarimi@umbc.edu",
+   "nsf_id": "000638248",
+   "pi_start_date": "2026-03-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Maryland Baltimore County",
+  "inst_street_address": "1000 HILLTOP CIR",
+  "inst_street_address_2": "",
+  "inst_city_name": "BALTIMORE",
+  "inst_state_code": "MD",
+  "inst_state_name": "Maryland",
+  "inst_phone_num": "4104553140",
+  "inst_zip_code": "212500001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "MD07",
+  "org_lgl_bus_name": "UNIVERSITY OF MARYLAND BALTIMORE COUNTY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "RNKYWXURFRL5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Maryland Baltimore County",
+  "perf_str_addr": "1000 HILLTOP CIR",
+  "perf_city_name": "BALTIMORE",
+  "perf_st_code": "MD",
+  "perf_st_name": "Maryland",
+  "perf_zip_code": "212500001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "MD07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "779800",
+   "pgm_ele_name": "Software & Hardware Foundation"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "106Z",
+   "pgm_ref_txt": "Microelectronics and Semiconductors"
+  },
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  },
+  {
+   "pgm_ref_code": "7798",
+   "pgm_ref_txt": "SOFTWARE & HARDWARE FOUNDATION"
+  },
+  {
+   "pgm_ref_code": "7945",
+   "pgm_ref_txt": "DES AUTO FOR MICRO & NANO SYST"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 12000.0
+  }
+ ],
+ "por": null
+}

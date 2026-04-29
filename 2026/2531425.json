@@ -1,0 +1,98 @@
+{
+ "awd_id": "2531425",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Interacting States of Low Dimensional Electrons",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032924940",
+ "po_email": "mkukla@nsf.gov",
+ "po_sign_block_name": "Maija Kukla",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2028-12-31",
+ "tot_intn_awd_amt": 450000.0,
+ "awd_amount": 450000.0,
+ "awd_min_amd_letter_date": "2025-12-16",
+ "awd_max_amd_letter_date": "2025-12-16",
+ "awd_abstract_narration": "NONTECHNICAL SUMMARY\r\n \r\nQuantum physics plays a determining role in the behavior of electrons in materials. Beyond the impact of the crystal lattice of atoms within which electrons move, the interactions among them help pick out particular collective electron states that determine a materials conduction, magnetic, and thermal properties. In principle, these states and their associated properties may be modified, manipulated, or probed by the coupling of the electrons to other degrees of freedom, such as a magnetic field. This project focuses on the properties of materials in which coupling to electromagnetic fields is important. This is particularly relevant due to the recent development of material structures that host electromagnetic modes \u2013-essentially confined light/photons-- that can strongly couple to the electrons in a material. Both the photons and electrons have intrinsically quantum natures. Moreover, the mathematical descriptions of such systems involve geometric and topological properties of the quantum states themselves, which have profound implications for how the electronic states may evolve with time. \r\n\r\nThis project will uncover novel physics that emerges when quantum cavity modes, electron-electron interactions, and quantum geometry and topology come together. The materials of focus are low-dimensional electron systems, which can be found in materials that can be thinned to single layers such as graphene, or may be created within semiconductor structures. The work will identify how strongly coupled photon fields modify the states and properties of the electrons, and, conversely, how the electrons impact the states and properties of the photons.  Novel probes of the electron system via detection of the photons to which they are coupled will also be developed, with potential relevance for quantum information processing.\r\n\r\nIn addition to elucidation of this novel physics, this project will have broader significance, by providing valuable training for young physicists in methods for analyzing quantum materials, helping them to participate in our nation's ever-evolving STEM economy.  The PI will also mentor students in the IU Physics Department Bridge Program. Through the IU SynergySci program, K-12 outreach will be undertaken by partnering with high-school teachers, to develop lesson plans and activities that expose students to important themes in modern physics.\r\n\r\n\r\nTECHNICAL SUMMARY\r\n\r\nThe specific systems to be investigated in this research will involve both van der Waals and semiconductor materials hosting two-dimensional electron gases, with and without magnetic fields. Part of the work will focus on semiconductor excitations known as excitons, in particular a quantum geometric dipole (QGD). The accompanying electric dipole moment changes with time when excitons are dynamical; the studies will focus on the implications of this for exciton modes with a band structure. Exciton transport models will be developed and used to understand how they may radiate into free space or couple to cavity modes. Situations where the excitons follow classical statistics or Bose-condense will be considered.  \r\n\r\nStudies of transport properties, cavity photon statistics, and their correlations will be undertaken to learn what information they reveal about the internal structure and quantum geometry of low-lying excitations. An important focus of these studies will involve identifying situations where the QGD dynamics produces high harmonics of a fundamental frequency that can be detected in free radiation, or harvested when coupled to a cavity. A second set of studies will focus on quantum Hall systems coupled to a cavity, for which recent studies suggest the Hall conductivity may have its usual topological quantization weakened or even breached.  The PI will consider edge state physics in such systems, using this to model coupling between electron reservoirs exterior to the cavity and current carrying states within the cavity, to develop a Buttiker-Landauer formulation for transport in these types of systems.\r\n\r\nAnother thrust of the project will focus on collective modes when the system is in a waveguide or a cavity, to understand its thermal properties as well as transport activation gaps, which have shown surprising behaviors in experiment. The project will also consider the impact of a cavity on quantum Hall plateau transitions, and how cavities may modify coherent states such as those of a quantum Hall bilayer at or near integer filling factors.\r\n\r\nIn addition to elucidation of this novel physics, this project will have broader significance, by providing valuable training for young physicists in methods for analyzing quantum materials, helping them to participate in our nation's ever-evolving STEM economy.  The PI will also mentor students in the IU Physics Department Bridge Program. Through the IU SynergySci program, K-12 outreach will be undertaken by partnering with high-school teachers, to develop lesson plans and activities that expose students to important themes in modern physics.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Herbert",
+   "pi_last_name": "Fertig",
+   "pi_mid_init": "A",
+   "pi_sufx_name": "",
+   "pi_full_name": "Herbert A Fertig",
+   "pi_email_addr": "hfertig@iu.edu",
+   "nsf_id": "000159107",
+   "pi_start_date": "2025-12-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Indiana University",
+  "inst_street_address": "107 S INDIANA AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "BLOOMINGTON",
+  "inst_state_code": "IN",
+  "inst_state_name": "Indiana",
+  "inst_phone_num": "3172783473",
+  "inst_zip_code": "474057000",
+  "inst_country_name": "United States",
+  "cong_dist_code": "09",
+  "st_cong_dist_code": "IN09",
+  "org_lgl_bus_name": "TRUSTEES OF INDIANA UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "YH86RTW2YVJ4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Indiana University",
+  "perf_str_addr": "727 E 3rd St",
+  "perf_city_name": "Bloomington",
+  "perf_st_code": "IN",
+  "perf_st_name": "Indiana",
+  "perf_zip_code": "474057105",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "09",
+  "perf_st_cong_dist": "IN09",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "176500",
+   "pgm_ele_name": "CONDENSED MATTER & MAT THEORY"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 450000.0
+  }
+ ],
+ "por": null
+}

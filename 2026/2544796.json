@@ -1,0 +1,93 @@
+{
+ "awd_id": "2544796",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "The Interactions of Glacial Isostatic Adjustment and Plate Tectonic Processes",
+ "cfda_num": "47.050",
+ "org_code": "06030000",
+ "po_phone": "7032925058",
+ "po_email": "wpanero@nsf.gov",
+ "po_sign_block_name": "Wendy Panero",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 414127.0,
+ "awd_amount": 414127.0,
+ "awd_min_amd_letter_date": "2026-04-10",
+ "awd_max_amd_letter_date": "2026-04-10",
+ "awd_abstract_narration": "The weight of thick ice sheets from the last ice age depressed the land surface and pushed the underlying mantle away. Since the melting of these ice sheets, the land has been rebounding upwards as the underlying mantle returns. This process affects plate motions and seafloor spreading rates. This project will determine how glacial forcing affects the San Andreas fault and earthquake hazards. The project will also assess how ongoing rapid deglaciation in Greenland affects volcanic eruptions in Iceland. Project results will determine how glacial uplift and mantle convection processes interact with each other. This project will promote society's understanding of Earth hazards and computing for geoscience research. It will also build the STEM workforce of the future. \r\n\r\nDynamic processes determine Earth\u2019s long-term thermal history and large-scale plate tectonics on timescales of many millions of years, while glaciation cycles operate on timescales of 40,000 to 100,000 years. These competing processes represent significant mass movement on Earth\u2019s surface in the past few million years. Glacial isostatic adjustment (GIA) due to glacial cycles affects global sea-level change, erosional and depositional processes, tectonics, and Earth\u2019s rotation. Recent research established an interplay between tectonic processes and GIA, as regulated by mantle viscosity. This project will develop a mantle viscosity model that is consistent with the observations of sea level, GIA-induced crustal motion and gravity change, structures of subducted slabs, and geoid anomalies above subduction zones. Mantle convection and GIA models will be computed to predict the present-day geoid, convective slab structures, relative sea level, and crustal motions. This will lead to a unified mantle viscosity structure to examine the effects of GIA on plate motions at mid-ocean ridges and across the San Andreas fault system. This project will further develop the open-source software packages for modeling mantle convection, viscoelastic deformation, and tidal deformation on global and regional scales.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "EAR",
+ "org_div_long_name": "Division Of Earth Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Shijie",
+   "pi_last_name": "Zhong",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Shijie Zhong",
+   "pi_email_addr": "szhong@colorado.edu",
+   "nsf_id": "000326893",
+   "pi_start_date": "2026-04-10",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Colorado at Boulder",
+  "inst_street_address": "3100 MARINE ST",
+  "inst_street_address_2": "STE 481 572 UCB",
+  "inst_city_name": "Boulder",
+  "inst_state_code": "CO",
+  "inst_state_name": "Colorado",
+  "inst_phone_num": "3034926221",
+  "inst_zip_code": "803090001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "CO02",
+  "org_lgl_bus_name": "THE REGENTS OF THE UNIVERSITY OF COLORADO",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "SPVKK1RC2MZ3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Colorado at Boulder",
+  "perf_str_addr": "3100 MARINE ST",
+  "perf_city_name": "Boulder",
+  "perf_st_code": "CO",
+  "perf_st_name": "Colorado",
+  "perf_zip_code": "803090001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "CO02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "331Y00",
+   "pgm_ele_name": "SPSE-Study of Physics of Earth"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 414127.0
+  }
+ ],
+ "por": null
+}

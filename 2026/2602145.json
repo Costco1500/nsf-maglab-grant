@@ -1,0 +1,98 @@
+{
+ "awd_id": "2602145",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Excellence in Research: Investigation of novel spin textures in non-centrosymmetric magnetic materials",
+ "cfda_num": "47.049, 47.083",
+ "org_code": "03070000",
+ "po_phone": "7032924644",
+ "po_email": "dsavin@nsf.gov",
+ "po_sign_block_name": "Daniel Savin",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2026-09-30",
+ "tot_intn_awd_amt": 950566.0,
+ "awd_amount": 519949.0,
+ "awd_min_amd_letter_date": "2025-12-17",
+ "awd_max_amd_letter_date": "2025-12-17",
+ "awd_abstract_narration": "Non-Technical abstract  \r\nIn most solids, for every atom within the unit cell at position (x,y,z) there is an indistinguishable atom at (-x,-y,-z). These materials are called centrosymmetric materials. However, magnetic materials where the centrosymmetry is broken, termed noncentrosymmetric materials, have attracted considerable attention in recent years owing to their potential for future nanometer-scale quantum-information technology applications. The aim of this project is to study the fundamental spin and lattice properties of noncentrosymmetric magnets using neutron scattering technique.  Neutron scattering is a powerful probe that can determine the spin arrangements of the noncentrosymmetric materials, which will allow their potential use for future applications. The planned research will also train the next generation of graduate and undergraduate students at Prairie View A&M University (PVAMU) for neutron scattering measurements and data analysis. In addition, students will learn how to grow single crystals and basic laboratory skills in low-temperature physics. The joint efforts by combining the strength of PVAMU, Norfolk State University, and Rice University will develop an internationally competitive program involving both the growth of novel complex materials and neutron scattering.\r\n\r\nTechnical abstract  \r\nThis project focuses on the synthesis and characterization of non-centrosymmetric magnetic materials such as ScTMGe (TM = Fe, Mn, Co, Ni, Cu), Mn-doped ScFeGe, and chiral magnetic oxides. Both end members ScFeGe and ScMnGe crystallize in hexagonal crystal structure having P-62m space group. ScFeGe is an itinerant helimagnetic system below ~36 K with wavevector k = (0 0 0.193) and a magnetic moment \u2248 0.53 \u03bcB confined to the ab plane. A metamagnetic transition is observed with a threshold field of \u2248 6.6 T when H is parallel to the ab plane. The main element of this research plan is the preparation of the above listed materials in polycrystalline form and high-quality single crystals, followed by characterization of their physical properties, including determination of structure, phase purity and the measurement of their electronic, and magnetic properties. The experimental results obtained from this research will unveil the interrelationships between structural and magnetic properties of materials.  The samples are synthesized at Prairie View, Rice, and Norfolk State University, followed by characterization of their physical properties, including determination of structure, and the measurement of their electronic, and magnetic properties.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Sunil",
+   "pi_last_name": "Karna",
+   "pi_mid_init": "K",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sunil K Karna",
+   "pi_email_addr": "skkarna@pvamu.edu",
+   "nsf_id": "000839089",
+   "pi_start_date": "2025-12-17",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Norfolk State University",
+  "inst_street_address": "700 PARK AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "NORFOLK",
+  "inst_state_code": "VA",
+  "inst_state_name": "Virginia",
+  "inst_phone_num": "7578239053",
+  "inst_zip_code": "235048050",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "VA03",
+  "org_lgl_bus_name": "NORFOLK STATE UNIVERSITY",
+  "org_prnt_uei_num": "X6KEFGLHSJX7",
+  "org_uei_num": "XAHKEJAWL1N6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Norfolk State University",
+  "perf_str_addr": "700 PARK AVE",
+  "perf_city_name": "NORFOLK",
+  "perf_st_code": "VA",
+  "perf_st_name": "Virginia",
+  "perf_zip_code": "235048050",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "VA03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "070Y00",
+   "pgm_ele_name": "HBCU-EiR - HBCU-Excellence in"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 519949.0
+  }
+ ],
+ "por": null
+}

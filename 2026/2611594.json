@@ -1,0 +1,110 @@
+{
+ "awd_id": "2611594",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "RAPID: Increased activity and risk for volcanic hazard at the Laguna del Maule volcanic field, Chile",
+ "cfda_num": "47.050",
+ "org_code": "06030000",
+ "po_phone": "7032924739",
+ "po_email": "jwade@nsf.gov",
+ "po_sign_block_name": "Jennifer Wade",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2027-01-31",
+ "tot_intn_awd_amt": 99402.0,
+ "awd_amount": 99402.0,
+ "awd_min_amd_letter_date": "2026-01-20",
+ "awd_max_amd_letter_date": "2026-01-20",
+ "awd_abstract_narration": "The project investigates the cause of a recent increase in volcanic activity at the\u00a0Laguna del Maule volcanic field, Chile, which has in the past produced voluminous and explosive volcanic eruptions.\u00a0\u00a0Starting in September 2025, the ground surface has been rising ~4.5 cm per month, double the rate observed there over the last 15 years.\u00a0\u00a0The number of earthquakes has also increased and appear clustered above or near a growing magma body.\u00a0\u00a0This volcano has a series of 31 marked stations where gravity measurements have been repeatedly measured since their installation in 2013, with the most recent measurements taken in 2024.\u00a0\u00a0Changes in the gravity measurements in this case are likely caused by addition of magma below the ground surface.\u00a0\u00a0By repeating gravity measurements in 2026, the team can determine the amount of magma added in the last two years. The team will also deploy seismometers for two weeks to determine the precise location of the earthquakes, which likely occur at the edges of the growing magma body.\u00a0\u00a0Together, these data will reveal if there was a recent influx of magma and if so, provide information on the size, shape, and chemistry of the growing magma body.\u00a0\u00a0The team will evaluate the present volcanic hazard at\u00a0the\u00a0Laguna del Maule volcanic field.\u00a0\u00a0Then, they and others can apply new insights to other similar volcanoes, including the Cascades volcanoes in the western United States.\r\n\r\nThis team is investigating the cause of recent unrest at the Laguna del Maule volcanic field (LdMvf), which hosts extensive rhyolitic lava flows.\u00a0Uplift rates of ~2.6 cm/month since 2007 are interpreted to be caused by addition of magma ~5 km below the volcanic field. Starting in September 2025, uplift rates have nearly doubled to ~4.5 cm/mo.\u00a0Also, several swarms of seismic events have been detected, including some of the largest earthquakes recorded at LdMvf.\u00a0\u00a0Together, these data suggest magma addition to the magma body beneath the lake.\u00a0\u00a0A network of gravity stations designed to measure microgravity will be remeasured. Those results will be compared to the last measurements taken in January 2024.\u00a0The gravity work will be complemented by a short (2 week) deployment of seismic nodes, installed at a subset of stations.\u00a0\u00a0The seismic data will provide insight into the extent to which faults are accommodating this intrusion of magma and constrain near-surface velocity changes that will improve gravity modelling.\u00a0Modelling will constrain the composition of the intruding magma, which impacts the projected eruption style.\u00a0This work will improve understanding of the mechanisms that control magma emplacement, and their impacts on hazards, at silicic volcanoes on human timescales.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "EAR",
+ "org_div_long_name": "Division Of Earth Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Basil",
+   "pi_last_name": "Tikoff",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Basil Tikoff",
+   "pi_email_addr": "basil@geology.wisc.edu",
+   "nsf_id": "000424404",
+   "pi_start_date": "2026-01-20",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Eva",
+   "pi_last_name": "Golos",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Eva Golos",
+   "pi_email_addr": "golos@wisc.edu",
+   "nsf_id": "000808775",
+   "pi_start_date": "2026-01-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Wisconsin-Madison",
+  "inst_street_address": "21 N PARK ST STE 6301",
+  "inst_street_address_2": "",
+  "inst_city_name": "MADISON",
+  "inst_state_code": "WI",
+  "inst_state_name": "Wisconsin",
+  "inst_phone_num": "6082623822",
+  "inst_zip_code": "537151218",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "WI02",
+  "org_lgl_bus_name": "UNIVERSITY OF WISCONSIN SYSTEM",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "LCLSJAGTNZQ7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Wisconsin-Madison",
+  "perf_str_addr": "21 N PARK ST STE 6301",
+  "perf_city_name": "MADISON",
+  "perf_st_code": "WI",
+  "perf_st_name": "Wisconsin",
+  "perf_zip_code": "537151218",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "WI02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "330Y00",
+   "pgm_ele_name": "CESEV-Chem Evo of Earth & Volc"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7914",
+   "pgm_ref_txt": "RAPID"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 99402.0
+  }
+ ],
+ "por": null
+}

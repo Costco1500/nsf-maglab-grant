@@ -1,0 +1,106 @@
+{
+ "awd_id": "2541066",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Robust Learning via Optimal Transport",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032928126",
+ "po_email": "yhuang@nsf.gov",
+ "po_sign_block_name": "Yih-Fang Huang",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 670000.0,
+ "awd_amount": 670000.0,
+ "awd_min_amd_letter_date": "2026-03-19",
+ "awd_max_amd_letter_date": "2026-03-19",
+ "awd_abstract_narration": "This NSF CAREER project aims to develop the mathematical tools required to build robust Artificial Intelligence (AI) systems that remain reliable in unpredictable, real-world conditions. While current AI models are highly effective in controlled settings, they can be fragile when faced with unexpected data shifts or adversarial attacks where data is geometrically manipulated to cause errors. The project will advance the state-of-the-arts by shifting from defensive methods that only patch specific vulnerabilities to a more universal approach that provides transferable certificates of robustness. This is achieved by training AI models against a generative adversary, a strategy that uses AI to identify the most realistic and challenging data variations a system might encounter. By preparing for these sophisticated challenges, the project ensures that a model\u2019s safety guarantees remain valid even when it is deployed in a new environment. The intellectual merit of the project includes the establishment of new mathematical links between data geometry and robust learning. The broader impacts of the project include the release of an open-source software library called \u201cskDRO,\u201d the creation of new educational materials for students, and the development of more reliable AI technologies that support the national prosperity and security.\r\n\r\nThe technical goal of this project is to resolve the trade-off between computational tractability and certified robustness in Distributionally Robust Optimization (DRO). A major limitation of current adversarial training is that it often produces models robust only to specific, local perturbations, which lack transferability to broader distribution shifts. This project addresses this by using Optimal Transport (OT) to construct ambiguity sets around smooth data manifolds learned by generative models. The research frames the interaction as a game between a learner and a generative adversary, allowing for the discovery of a Nash Equilibrium that reflects the geometric nature of distributional uncertainty. This approach enables the PI to overcome the curse of dimensionality and establish tight, dimension-free generalization bounds. Furthermore, the project addresses dynamical problems by extending these static concepts to sequential settings. Inspired by the control systems community, the research incorporates Causal OT to ensure that robust policies are time-consistent. The final contribution is a unified set of Robust Bellman Equations that provide a rigorous path for learning policies that are provably resilient to misspecifications in the environment\u2019s transition dynamics.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Soroosh",
+   "pi_last_name": "Shafiee",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Soroosh Shafiee",
+   "pi_email_addr": "shafiee@cornell.edu",
+   "nsf_id": "0000A59PY",
+   "pi_start_date": "2026-03-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Cornell University",
+  "inst_street_address": "341 PINE TREE RD",
+  "inst_street_address_2": "",
+  "inst_city_name": "ITHACA",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "6072555014",
+  "inst_zip_code": "148502820",
+  "inst_country_name": "United States",
+  "cong_dist_code": "19",
+  "st_cong_dist_code": "NY19",
+  "org_lgl_bus_name": "CORNELL UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "G56PUALJ3KT5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Cornell University",
+  "perf_str_addr": "341 PINE TREE RD",
+  "perf_city_name": "ITHACA",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "148502820",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "19",
+  "perf_st_cong_dist": "NY19",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "760700",
+   "pgm_ele_name": "EPCL: Energy, Power, Control,"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "8888",
+   "pgm_ref_txt": "LEARNING & INTELLIGENT SYSTEMS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 670000.0
+  }
+ ],
+ "por": null
+}

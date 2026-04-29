@@ -1,0 +1,98 @@
+{
+ "awd_id": "2540176",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Bioengineering of a Human Blood-Spinal Cord Barrier-on-a-Chip",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032922390",
+ "po_email": "rbardhan@nsf.gov",
+ "po_sign_block_name": "Rizia Bardhan",
+ "awd_eff_date": "2026-07-01",
+ "awd_exp_date": "2031-06-30",
+ "tot_intn_awd_amt": 600000.0,
+ "awd_amount": 600000.0,
+ "awd_min_amd_letter_date": "2026-02-19",
+ "awd_max_amd_letter_date": "2026-02-19",
+ "awd_abstract_narration": "The human body has a protective shield between the bloodstream and the central nervous system (CNS). This shield includes the blood-spinal cord barrier (BSCB). The BSCB strictly controls which molecules enter the spinal cord. A damaged or compromised BSCB can contribute to neurological disorders, including spinal cord injuries and Amyotrophic Lateral Sclerosis (ALS). Studying these diseases or testing new treatments is challenging, because researchers do not have laboratory models that accurately mimic the BSCB. This CAREER project will bioengineer a \"BSCB-on-a-chip.\" The project will use advanced stem cell technology and micro-engineering tools to create a three-dimensional (3D) model that replicates complex interactions between human spinal cord tissue and blood vessels. The BSCB-on-a-chip will help researchers understand how the spinal cord barrier develops and screen new drugs without extensive animal testing. The project will also provide interdisciplinary training for college students and early-career researchers in bioengineering and neuroscience. Additionally, the project team will lead outreach programs to spark interest in STEM fields among elementary and middle school students, as well as pediatric patients and their families.\r\n\r\nThe blood-spinal cord barrier (BSCB) is distinct from the blood-brain barrier (BBB) in its molecular composition, permeability, and susceptibility to pathological insults. Despite its critical role in the progression of neurodegenerative disorders, physiologically relevant in vitro models that capture the regional diversity of the BSCB remain undeveloped. This project will integrate microfluidic engineering with stem cell-based tissue assembly to develop a human BSCB assembloid-on-a-chip. The project will: (1) leverage microfluidics to generate a 3D spinal cord model with physiological rostral-caudal and dorsal-ventral organization and engineer a functional BSCB assembloid-on-a-chip that integrates vascular and neural tissues to faithfully recapitulate molecular, cellular, and transcriptomic signatures; and (2) elucidate the signaling mechanisms by which spinal cord tissues instruct endothelial cells to acquire BSCB identity. Additionally, the project will establish a bio-inspired, chemically defined approach for generating scalable BSCB organoids to facilitate high-throughput drug screening. This research will provide the first biomimetic platform to study the distinct regulatory mechanisms of the spinal cord barrier, offering transformative tools for neurovascular research, precision medicine, and the development of therapeutics for CNS disorders.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ziyuan",
+   "pi_last_name": "Guo",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ziyuan Guo",
+   "pi_email_addr": "Ziyuan.Guo@cchmc.org",
+   "nsf_id": "000870620",
+   "pi_start_date": "2026-02-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Children's Hospital Medical Center",
+  "inst_street_address": "3333 BURNET AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "CINCINNATI",
+  "inst_state_code": "OH",
+  "inst_state_name": "Ohio",
+  "inst_phone_num": "5136361363",
+  "inst_zip_code": "452293039",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "OH01",
+  "org_lgl_bus_name": "CHILDRENS HOSPITAL MEDICAL CENTER",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "JZD1HLM2ZU83"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Children's Hospital Medical Center",
+  "perf_str_addr": "3333 BURNET AVE",
+  "perf_city_name": "CINCINNATI",
+  "perf_st_code": "OH",
+  "perf_st_name": "Ohio",
+  "perf_zip_code": "452293039",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "OH01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "534500",
+   "pgm_ele_name": "Engineering of Biomed Systems"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 600000.0
+  }
+ ],
+ "por": null
+}

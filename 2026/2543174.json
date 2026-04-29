@@ -1,0 +1,122 @@
+{
+ "awd_id": "2543174",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Algorithmic Advances in Structure-aware Learning",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032928318",
+ "po_email": "vpavlovi@nsf.gov",
+ "po_sign_block_name": "Vladimir Pavlovic",
+ "awd_eff_date": "2026-07-01",
+ "awd_exp_date": "2031-06-30",
+ "tot_intn_awd_amt": 599627.0,
+ "awd_amount": 357921.0,
+ "awd_min_amd_letter_date": "2026-04-19",
+ "awd_max_amd_letter_date": "2026-04-19",
+ "awd_abstract_narration": "This project promotes the development of new methods that make artificial intelligence systems more reliable, more data efficient, and easier to correct. Modern systems for language, images, and scientific data often require enormous training sets and computing resources, can become unstable during training, and are difficult to update when information must be removed for privacy or safety reasons. These limitations can hinder scientific discovery and make advanced computing less accessible. This project addresses these challenges by learning how the structure of data shapes the behavior of modern learning systems, with the goal of reducing computational cost, improving reliability, and supporting safer curation of learnt models. The project will also strengthen the future computing workforce through undergraduate and graduate research training, course-based projects, open software and educational materials, and hands-on outreach for school students and teachers on data, algorithms, and responsible artificial intelligence.\r\n\r\nThe research studies how individual training examples shape the local geometry of the loss function in modern machine learning. It has three connected aims. First, it will characterize and improve optimization stability in deep neural networks, including modern predictive and generative models, by developing diagnostics and training methods based on curvature alignment across data. Second, it will design small data summaries and synthetic training sets that preserve the structure of the full learning problem, thereby reducing data and computational cost while maintaining performance. Third, it will develop efficient methods for removing the influence of selected training examples with minimal damage to the rest of the model. The project will evaluate these ideas on image, language, continual learning, and modern text and image generation benchmarks, and will release benchmarks and instructional modules to support reproducible research and education.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Rajiv",
+   "pi_last_name": "Khanna",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Rajiv Khanna",
+   "pi_email_addr": "rajivak@purdue.edu",
+   "nsf_id": "000881743",
+   "pi_start_date": "2026-04-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Purdue University",
+  "inst_street_address": "2550 NORTHWESTERN AVE # 1100",
+  "inst_street_address_2": "",
+  "inst_city_name": "WEST LAFAYETTE",
+  "inst_state_code": "IN",
+  "inst_state_name": "Indiana",
+  "inst_phone_num": "7654941055",
+  "inst_zip_code": "47906",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "IN04",
+  "org_lgl_bus_name": "PURDUE UNIVERSITY",
+  "org_prnt_uei_num": "YRXVL4JYCEF5",
+  "org_uei_num": "YRXVL4JYCEF5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Purdue University",
+  "perf_str_addr": "2550 NORTHWESTERN AVE # 1100",
+  "perf_city_name": "WEST LAFAYETTE",
+  "perf_st_code": "IN",
+  "perf_st_name": "Indiana",
+  "perf_zip_code": "479061332",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "IN04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "749500",
+   "pgm_ele_name": "Robust Intelligence"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7495",
+   "pgm_ref_txt": "ROBUST INTELLIGENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 357921.0
+  }
+ ],
+ "por": null
+}

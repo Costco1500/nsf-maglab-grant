@@ -1,0 +1,130 @@
+{
+ "awd_id": "2617966",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Advanced Surface Coating of Metallic Powders by Vibration-Enhanced High-Power Impulse Magnetron Sputtering for Sintering-Based Manufacturing",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7032924322",
+ "po_email": "psoman@nsf.gov",
+ "po_sign_block_name": "Pranav Soman",
+ "awd_eff_date": "2025-12-01",
+ "awd_exp_date": "2027-01-31",
+ "tot_intn_awd_amt": 525854.0,
+ "awd_amount": 9117.0,
+ "awd_min_amd_letter_date": "2026-03-13",
+ "awd_max_amd_letter_date": "2026-03-13",
+ "awd_abstract_narration": "Sintering is one of the most practical manufacturing processes in producing density-controlled materials from powder feedstock. However, producing industrially applicable powder alloy precursors is challenging. Although pre-mixing pure metal powders have allowed a wide range of compositions by conventional sintering, rapid heating and cooling in modern sintering techniques inevitably results in new but unwanted chemical gradients, as well as microstructural and property anisotropy. This Faculty Early Career Development (CAREER) award will investigate a high-power impulse magnetron sputtering process as an advanced technology to modify the surface of metallic powders. The deposition of thin films on the powders forming core/shell systems can provide solutions to make different alloys with more homogeneous and controlled microstructures when used as powder feedstock. This new class of powders will enable a reliable supply of raw materials for cost-effective sintering of reproducible components in the aerospace, automotive, energy, and healthcare industries. The integrated educational and outreach activities of this project will broadly concentrate on: 1) educating and training women and underrepresented minorities as the future generation of highly-skilled leaders in advanced manufacturing, 2) establishing a pipeline of diverse undergraduate students to pursue graduate studies in collaboration with James Madison University in Virginia through special summer programs, and 3) implementing an online set of virtual laboratories in advanced materials characterization of core/shell structures as well as materials processing. \r\n\r\nThe overall research objective of this project is to establish the scientific underpinnings for the surface modification of micro- and nano-powders into core/shell systems that promote three-phase transformations in sintering-based processes. The core/shell of various combinations (e.g., aluminum-copper, titanium-copper, copper-chromium and nickel-chromium, etc.) will be the eutectic compositions for modeling because of their industrial relevance, an ability to form precipitation hardening alloys, and excellent high-temperature properties. It is hypothesized that high-power impulse magnetron sputtering combined with the vibrational motions of powder holders can achieve conformal thin films on powders, which are desired to produce favorable microstructures. To test the hypothesis, the project will study sputtering discharges to understand the nucleation and growth mechanism of thin films on complex geometries such as spherical powders when including vibrations. This research also aims to understand the role of powder-film interface in the two-phase core/shell diffusion couple and its effect on the final part microstructure from sintering. The combined strategy of the project will lead to a new method of manufacturing core/shell materials suitable for modern sintering processes.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Carlos",
+   "pi_last_name": "Castano",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Carlos Castano",
+   "pi_email_addr": "cecastano@ksu.edu",
+   "nsf_id": "000717344",
+   "pi_start_date": "2026-03-13",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Kansas State University",
+  "inst_street_address": "1601 VATTIER STREET",
+  "inst_street_address_2": "103 FAIRCHILD HALL",
+  "inst_city_name": "MANHATTAN",
+  "inst_state_code": "KS",
+  "inst_state_name": "Kansas",
+  "inst_phone_num": "7855326804",
+  "inst_zip_code": "66506",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "KS01",
+  "org_lgl_bus_name": "KANSAS STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "CFMMM5JM7HJ9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Kansas State University",
+  "perf_str_addr": "1601 VATTIER STREET",
+  "perf_city_name": "MANHATTAN",
+  "perf_st_code": "KS",
+  "perf_st_name": "Kansas",
+  "perf_zip_code": "66506",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "KS01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "104500",
+   "pgm_ele_name": "CAREER: FACULTY EARLY CAR DEV"
+  },
+  {
+   "pgm_ele_code": "088Y00",
+   "pgm_ele_name": "AM-Advanced Manufacturing"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "1444",
+   "pgm_ref_txt": "SURFACE ENGINEERING"
+  },
+  {
+   "pgm_ref_code": "7237",
+   "pgm_ref_txt": "NANO NON-SOLIC SCI & ENG AWD"
+  },
+  {
+   "pgm_ref_code": "8021",
+   "pgm_ref_txt": "Materials Engineering"
+  },
+  {
+   "pgm_ref_code": "8025",
+   "pgm_ref_txt": "Advanced Materials Processing"
+  },
+  {
+   "pgm_ref_code": "8037",
+   "pgm_ref_txt": "Advanced Manufacturing"
+  },
+  {
+   "pgm_ref_code": "9102",
+   "pgm_ref_txt": "WOMEN, MINORITY, DISABLED, NEC"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002122DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2021,
+   "fund_oblg_amt": 9116.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,114 @@
+{
+ "awd_id": "2536605",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Dating Ancient Shorelines Using Amino Acid Geochronology to Reconstruct Past High Sea Levels",
+ "cfda_num": "47.050",
+ "org_code": "06040000",
+ "po_phone": "7032925081",
+ "po_email": "emestes@nsf.gov",
+ "po_sign_block_name": "Emily Estes",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 48545.0,
+ "awd_amount": 48545.0,
+ "awd_min_amd_letter_date": "2026-04-13",
+ "awd_max_amd_letter_date": "2026-04-13",
+ "awd_abstract_narration": "Global sea level has fluctuated throughout Earth history. To understand sea level changes, it is important to identify and date ancient marine shorelines. This study focuses on the Last Interglacial period about 125,000 years ago, when global sea levels were roughly 20 feet higher than today. The project improves a dating method based on chemical changes in fossil shells and applies it to a range of global sites. A publicly accessible framework and interactive tools will make it easier to determine shoreline ages in other regions. The project strengthens access to specialized research facilities and trains students in STEM fields. Improved shoreline dating will support better models of ice-sheet stability, coastal change, land uplift, and related natural hazards.\r\n\r\nThis research will calibrate and standardize amino acid racemization (AAR) geochronology for marine mollusk shells by analyzing D/L ratios from approximately 100 globally distributed, independently dated Last Interglacial sites. These data will be used to establish temperature-dependent isochrons, with a primary focus on Marine Isotope Stage 5e (~125,000 years old). A complementary isochron for ~40,000 years will be derived by interpolating between Last Interglacial benchmarks and radiocarbon-dated Holocene shells, providing a tool for identifying samples beyond the effective range of radiocarbon dating. Post-depositional temperature histories will be estimated using existing climate model simulations on a ~200 km global grid to quantify spatial variation in racemization rates. Taxonomic effects will be evaluated through analyses of co-occurring taxa subjected to similar thermal histories. The study will emphasize measurements of the intra-crystalline amino acid fraction to enhance reliability and remove effects from contamination. The resulting empirical D/L\u2013temperature relationships will underpin an interactive world map that provides predicted values and uncertainties, thereby delivering a standardized and transferable framework for shoreline AAR geochronology worldwide.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "OCE",
+ "org_div_long_name": "Division Of Ocean Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Michael",
+   "pi_last_name": "Erb",
+   "pi_mid_init": "P",
+   "pi_sufx_name": "",
+   "pi_full_name": "Michael P Erb",
+   "pi_email_addr": "erbm@appstate.edu",
+   "nsf_id": "000680340",
+   "pi_start_date": "2026-04-13",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Appalachian State University",
+  "inst_street_address": "438 ACADEMY ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "BOONE",
+  "inst_state_code": "NC",
+  "inst_state_name": "North Carolina",
+  "inst_phone_num": "8282627459",
+  "inst_zip_code": "286080001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "NC05",
+  "org_lgl_bus_name": "APPALACHIAN STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "F1NAKY5L1425"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Appalachian State University",
+  "perf_str_addr": "438 ACADEMY ST",
+  "perf_city_name": "BOONE",
+  "perf_st_code": "NC",
+  "perf_st_name": "North Carolina",
+  "perf_zip_code": "286080001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "NC05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "162000",
+   "pgm_ele_name": "Marine Geology and Geophysics"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1304",
+   "pgm_ref_txt": "EARTH SYSTEM HISTORY"
+  },
+  {
+   "pgm_ref_code": "1322",
+   "pgm_ref_txt": "SEA LEVEL CHANGES"
+  },
+  {
+   "pgm_ref_code": "1580",
+   "pgm_ref_txt": "INSTRUMENTATION & FACILITIES"
+  },
+  {
+   "pgm_ref_code": "1620",
+   "pgm_ref_txt": "MARINE GEOLOGY AND GEOPHYSICS"
+  },
+  {
+   "pgm_ref_code": "4444",
+   "pgm_ref_txt": "INTERDISCIPLINARY PROPOSALS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 48545.0
+  }
+ ],
+ "por": null
+}

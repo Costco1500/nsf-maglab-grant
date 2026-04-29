@@ -1,0 +1,118 @@
+{
+ "awd_id": "2540313",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Topological quantum devices as a window into strongly correlated matter",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032924940",
+ "po_email": "mkukla@nsf.gov",
+ "po_sign_block_name": "Maija Kukla",
+ "awd_eff_date": "2026-08-01",
+ "awd_exp_date": "2031-07-31",
+ "tot_intn_awd_amt": 547905.0,
+ "awd_amount": 360000.0,
+ "awd_min_amd_letter_date": "2025-12-22",
+ "awd_max_amd_letter_date": "2025-12-22",
+ "awd_abstract_narration": "NONTECHNICAL SUMMARY\r\n\r\nA central challenge for quantum materials is understanding how large numbers of electrons interact and organize themselves into collective quantum states. These interactions often lead to emergent behavior, where the system exhibits new properties that are more than those of the sum of its parts. Well-known examples include superconductivity, which enables electric current to flow without resistance, and magnetism, which enables materials to generate magnetic fields. These phenomena have led to mature applications in technologies such as medical imaging and magnetic storage. Even more exotic is the phenomenon of charge fractionalization, where the material behaves as if its electrons have split up and carry a fraction of the electron charge. Such effects could potentially be harnessed to enable noise-resilient quantum information processing.\r\n\r\nRecent advances in experimental techniques have made it possible to fabricate and measure mesoscopic-scale quantum devices that serve as simplified yet powerful platforms for studying these interactions. This project seeks to deepen our understanding of theoretical models and to bridge the gap between theory and experiment by making testable predictions using advanced analytical and numerical techniques. By predicting signatures of complex electron interactions in relatively simple quantum devices, the research will propose new approaches to create and probe electronic states that go beyond conventional theories.\r\n\r\nThe project also emphasizes education and workforce development. Graduate and undergraduate students will receive training in advanced theoretical and computational methods and will participate in research at the frontiers of quantum science. Outreach and classroom activities will include hands-on demonstrations of quantum entanglement and the development of a modern course on superconductivity, both available to the general public. These efforts aim to broaden public understanding of quantum physics and prepare a highly skilled quantum workforce, strengthening U.S. leadership in quantum information science.\r\n\r\n\r\nTECHNICAL SUMMARY\r\n\r\nThis project investigates strongly correlated quantum systems through the theoretical study of quantum impurity models where both the impurity and its environment can be topologically nontrivial. These systems are perhaps the simplest examples that exhibit rich physics including non-Fermi liquid behavior, emergent anyonic excitations, and unconventional symmetry structures beyond SU(2). Recent advances in mesoscopic device fabrication and materials development have made it possible to probe these paradigmatic models experimentally, while theoretical progress has revealed new opportunities to explore the interplay of topology, symmetry, and electron correlations. The project aims to bridge the gap between theory and experiment by making testable predictions using analytical and numerical techniques. \r\n\r\nThe research will focus on elucidating electron correlations and topology through quantum transport in mesoscopic devices, probing topological boundary excitations using quantum impurities, and developing new tools to study correlated multi-impurity states. \r\nThe work combines quantum many-body and linear response theory, conformal field theory techniques, as well as numerical methods such as density matrix renormalization group. A key goal is to clarify the properties of emergent anyons in quantum impurity models, including Kondo anyons that arise in gapless systems and exhibit nontrivial impurity entropy, and to determine how their behavior compared to anyons in gapped topologically ordered phases. \r\n\r\nThe project also emphasizes education and workforce development. Graduate and undergraduate students will receive training in advanced theoretical and computational methods and will participate in research at the frontiers of quantum science. Outreach and classroom activities will include hands-on demonstrations of quantum entanglement and the development of a modern course on superconductivity, both available to the general public. These efforts aim to broaden public understanding of quantum physics and prepare a highly skilled quantum workforce, strengthening U.S. leadership in quantum information science.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Jukka",
+   "pi_last_name": "Vayrynen",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jukka Vayrynen",
+   "pi_email_addr": "vayrynen@purdue.edu",
+   "nsf_id": "000917267",
+   "pi_start_date": "2025-12-22",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Purdue University",
+  "inst_street_address": "2550 NORTHWESTERN AVE # 1100",
+  "inst_street_address_2": "",
+  "inst_city_name": "WEST LAFAYETTE",
+  "inst_state_code": "IN",
+  "inst_state_name": "Indiana",
+  "inst_phone_num": "7654941055",
+  "inst_zip_code": "47906",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "IN04",
+  "org_lgl_bus_name": "PURDUE UNIVERSITY",
+  "org_prnt_uei_num": "YRXVL4JYCEF5",
+  "org_uei_num": "YRXVL4JYCEF5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Purdue University",
+  "perf_str_addr": "2550 NORTHWESTERN AVE # 1100",
+  "perf_city_name": "WEST LAFAYETTE",
+  "perf_st_code": "IN",
+  "perf_st_name": "Indiana",
+  "perf_zip_code": "479061332",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "IN04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "176500",
+   "pgm_ele_name": "CONDENSED MATTER & MAT THEORY"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 360000.0
+  }
+ ],
+ "por": null
+}

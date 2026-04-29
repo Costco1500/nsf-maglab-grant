@@ -1,0 +1,122 @@
+{
+ "awd_id": "2542328",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Shaping Embodied Intelligence Through Language-Guided Introspection",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032928318",
+ "po_email": "vpavlovi@nsf.gov",
+ "po_sign_block_name": "Vladimir Pavlovic",
+ "awd_eff_date": "2026-07-15",
+ "awd_exp_date": "2031-06-30",
+ "tot_intn_awd_amt": 600000.0,
+ "awd_amount": 356787.0,
+ "awd_min_amd_letter_date": "2026-04-19",
+ "awd_max_amd_letter_date": "2026-04-19",
+ "awd_abstract_narration": "Artificial intelligence (AI) systems are increasingly deployed in real-world physical environments to assist in factories, hospitals, warehouses, and other dynamic settings, where safety, reliability, and effective human-AI collaboration are essential. Yet current AI agents still fail in ways that are difficult to detect, explain, and correct. They often misinterpret instructions, fail to recognize when their own reasoning is flawed, struggle to recover from errors, and persist in unsafe or ineffective behavior. This project addresses these limitations by developing a new generation of AI agents that can monitor their reasoning, draw on past experience to evaluate and explain their decisions, and adapt their internal understanding of the world based on corrective feedback. Such self-regulating AI agents will be more reliable, more transparent, and safer to deploy in complex physical environments. Beyond advancing the science of AI, this project translates research into learning experiences, student mentoring, interactive demonstrations, and community engagement activities that expand AI literacy and strengthen AI workforce readiness.\r\n\r\nThis project develops a unified framework for embodied intelligence in which language serves as a cognitive mechanism for self-monitoring, self-evaluation, and self-regulation. First, the research develops introspective reasoning methods that enable agents to detect, attribute, and mitigate perceptual and reasoning failures during task execution. Second, the research develops reflective explanation mechanisms grounded in episodic memory, enabling agents to retrieve relevant past experiences and their associated reasoning to assess ongoing decisions and proactively seek targeted human feedback. Third, the research develops language-guided self-organizing world models that enable agents to revise their internal beliefs and dynamically adapt decision-making in response to evolving feedback and introspective diagnostics. The project will produce new algorithms, benchmarks, evaluation protocols, and openly shared resources for reliable embodied AI. By advancing our scientific understanding of the fundamental principles underlying intelligent embodied behavior, this work establishes new foundations for how language enables self-regulation and adaptive decision-making in physical environments.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ismini",
+   "pi_last_name": "Lourentzou",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ismini Lourentzou",
+   "pi_email_addr": "lourent2@illinois.edu",
+   "nsf_id": "000868454",
+   "pi_start_date": "2026-04-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Illinois at Urbana-Champaign",
+  "inst_street_address": "506 S WRIGHT ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "URBANA",
+  "inst_state_code": "IL",
+  "inst_state_name": "Illinois",
+  "inst_phone_num": "2173332187",
+  "inst_zip_code": "618013620",
+  "inst_country_name": "United States",
+  "cong_dist_code": "13",
+  "st_cong_dist_code": "IL13",
+  "org_lgl_bus_name": "UNIVERSITY OF ILLINOIS",
+  "org_prnt_uei_num": "V2PHZ2CSCH63",
+  "org_uei_num": "Y8CWNJRCNN91"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Illinois Urbana-Champaign",
+  "perf_str_addr": "506 S WRIGHT ST",
+  "perf_city_name": "URBANA",
+  "perf_st_code": "IL",
+  "perf_st_name": "Illinois",
+  "perf_zip_code": "618013620",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "13",
+  "perf_st_cong_dist": "IL13",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "749500",
+   "pgm_ele_name": "Robust Intelligence"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7495",
+   "pgm_ref_txt": "ROBUST INTELLIGENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 356787.0
+  }
+ ],
+ "por": null
+}

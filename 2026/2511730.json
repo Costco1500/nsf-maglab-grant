@@ -1,0 +1,158 @@
+{
+ "awd_id": "2511730",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "MRI: Track # 1 Acquisition of an Atomic Layer Deposition System for Research and Training at Binghamton University",
+ "cfda_num": "47.041, 47.083",
+ "org_code": "07010000",
+ "po_phone": "7032922967",
+ "po_email": "sekim@nsf.gov",
+ "po_sign_block_name": "Margaret Kim",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 805036.0,
+ "awd_amount": 805036.0,
+ "awd_min_amd_letter_date": "2026-04-14",
+ "awd_max_amd_letter_date": "2026-04-14",
+ "awd_abstract_narration": "Non-Technical description: \r\nDigital devices like smartphones and computers increasingly require smaller, faster, and more reliable components. Atomic layer deposition (ALD) systems help develop these components by coating complex surfaces with ultra-thin, uniform layers, often just a few atoms thick. These coatings improve the performance, safety, and durability of these devices. The acquisition of the ALD system will support research in areas ranging from microelectronics and energy technologies to quantum computing, biomedical devices and sensors. It will also support the institution\u2019s growth in industry collaborations. The team will work with industry to improve technologies that will support the nation\u2019s economic competitiveness. The PI and team will support workforce development by offering courses and micro-credentials for students and industry partners to improve skills and gain research experience. The team will collaborate with New York State\u2019s Master Teacher Program to host workshops and lab tours for middle and high school teachers.  \r\n\r\nTechnical description: \r\nThe project will support the acquisition of a short-cycle-time atomic layer deposition (ALD) system with multiple material-deposition capabilities to advance research in areas such as energy, microelectronics, 2D materials for spintronics, quantum computing, biomedical devices, and sensing. Compared to other deposition techniques, ALD is unique in providing superior conformal coverage and precise control over the composition and thickness of the coated film, due to its layer-by-layer growth and self-limiting reactions. The system to be acquired is capable of coating several materials, including oxides, nitrides and metals, making it versatile for advanced materials development. The system combines fast, highly efficient ALD with user-friendly, generic substrate handling and production-grade instrumentation, control, and user interface. The system is capable of conformal deposition for patterned features with aspect ratios up to 1,000:1 and sustained deposition rates of >10nm/min, while running growth recipes with optimal precursor consumption and a low thermal budget. The team will leverage ALD's capabilities to advance critical research areas, including the incorporation of novel passivation and buffer layers, along with an appropriate encapsulation layer via ALD coating, to significantly enhance the performance and stability of perovskite-based solar cell devices; also enhancing the long-term cyclic performance of cathode and anode materials in rechargeable batteries and further improving non-precious catalysts for low cost green hydrogen generation. The team anticipates applying low-temperature ALD oxides to achieve efficient lead-free solders in electronic devices and to explore the deposition of metals applicable to bioelectronic devices. Additionally, controlled growth of ALD layers will be employed to produce high-performance Nano/Micro-Electro-Mechanical Systems (N/MEMS) devices and uniform, pinhole-free 2D materials for various applications.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Tara",
+   "pi_last_name": "Dhakal",
+   "pi_mid_init": "P",
+   "pi_sufx_name": "",
+   "pi_full_name": "Tara P Dhakal",
+   "pi_email_addr": "tdhakal@binghamton.edu",
+   "nsf_id": "000616177",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Junghyun",
+   "pi_last_name": "Cho",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Junghyun Cho",
+   "pi_email_addr": "jcho@binghamton.edu",
+   "nsf_id": "000296496",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Ana Laura",
+   "pi_last_name": "Elias Arriaga",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ana Laura Elias Arriaga",
+   "pi_email_addr": "alelias@binghamton.edu",
+   "nsf_id": "000602559",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Ahyeon",
+   "pi_last_name": "Koh",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ahyeon Koh",
+   "pi_email_addr": "akoh@binghamton.edu",
+   "nsf_id": "000762065",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Hao",
+   "pi_last_name": "Liu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Hao Liu",
+   "pi_email_addr": "liuh@binghamton.edu",
+   "nsf_id": "000818154",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "SUNY at Binghamton",
+  "inst_street_address": "4400 VESTAL PKWY E",
+  "inst_street_address_2": "",
+  "inst_city_name": "BINGHAMTON",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "6077776136",
+  "inst_zip_code": "13902",
+  "inst_country_name": "United States",
+  "cong_dist_code": "19",
+  "st_cong_dist_code": "NY19",
+  "org_lgl_bus_name": "THE RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK",
+  "org_prnt_uei_num": "GMZUKXFDJMA9",
+  "org_uei_num": "NQMVAAQUFU53"
+ },
+ "perf_inst": {
+  "perf_inst_name": "SUNY at Binghamton",
+  "perf_str_addr": "4400 VESTAL PKWY E",
+  "perf_city_name": "BINGHAMTON",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "139024400",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "19",
+  "perf_st_cong_dist": "NY19",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "118900",
+   "pgm_ele_name": "Major Research Instrumentation"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "106Z",
+   "pgm_ref_txt": "Microelectronics and Semiconductors"
+  },
+  {
+   "pgm_ref_code": "1189",
+   "pgm_ref_txt": "MAJOR RESEARCH INSTRUMENTATION"
+  },
+  {
+   "pgm_ref_code": "8037",
+   "pgm_ref_txt": "Advanced Manufacturing"
+  },
+  {
+   "pgm_ref_code": "8038",
+   "pgm_ref_txt": "Biotechnology"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 805036.0
+  }
+ ],
+ "por": null
+}

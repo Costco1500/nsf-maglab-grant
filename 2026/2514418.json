@@ -1,0 +1,118 @@
+{
+ "awd_id": "2514418",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Ultrathin Single-Crystal Gold as a High-Performance Device Platform",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7032922487",
+ "po_email": "jterpenn@nsf.gov",
+ "po_sign_block_name": "Janis Terpenny",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 479971.0,
+ "awd_amount": 479971.0,
+ "awd_min_amd_letter_date": "2026-03-31",
+ "awd_max_amd_letter_date": "2026-03-31",
+ "awd_abstract_narration": "This award will establish a device-ready wafer-based platform enabled by the controlled formation of large-area ultrathin crystals of gold. The work is motivated by an application space that is thriving in terms of state-of-the-art device demonstrations in nanophotonics and biosensing despite the use of ultrathin gold derived from tedious synthetic procedures and suboptimal nanofabrication processing techniques. Using a newly discovered gold microplate synthesis capable of realizing ultrathin gold at addressable positions, the research aims to fundamentally transform existing techniques with emphasis placed on the low-cost, high-throughput, and scalability needs of a manufacturing setting. The so-formed device platform will be validated through the fabrication and testing of first-of-their-kind digital biosensors. In doing so, the project will elevate the status of ultrathin crystalline gold as a technologically viable, high-performance nanomaterial. This research will also realize societal benefits through the training of graduate students, involving undergraduates in research projects focused on advanced manufacturing, and engaging K-12 students in activities designed to promote interest in STEM-related fields.\r\n\r\nProof-of-principle device demonstrations in plasmonic and electroplasmonic circuitry, biosensing, metamaterials, nanolasers, and nanoparticle-on-mirror optical devices have definitively shown that single-crystal gold microplates are unrivaled in terms of the properties they offer and the device processing characteristics they enable. These advancements are, however, reliant on highly undesirable synthetic processes and, as such, provide no pathway for translating research excitement into a viable technology. This research aims to disrupt the status quo by (i) forwarding a new synthetic strategy that addresses the need for the precise placement of microplates on substrates surfaces at high yield in a manner that is amenable to batch processing, (ii) advancing the post-synthesis processing capabilities needed for scalable nanofabrication, and (iii) integrating these materials and processes into application-driven device platforms. Specific outcomes that will be targeted include (i) scaling microplate array fabrication to two-inch wafer sizes, (ii) establishing the first large-area processing route for nanoparticle-on-mirror configurations where the nanoparticles are arranged in periodic arrays with Rayleigh criterion separation, and (iii) demonstrating the first single-crystal microplate platform for digital biosensing with multiplexing capabilities. These new concepts, if successfully implemented, could provide a paradigm shift in the on-chip synthesis, processing, and application of ultrathin single-crystal gold.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Svetlana",
+   "pi_last_name": "Neretina",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Svetlana Neretina",
+   "pi_email_addr": "sneretina@nd.edu",
+   "nsf_id": "000539836",
+   "pi_start_date": "2026-03-31",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Notre Dame",
+  "inst_street_address": "940 GRACE HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "NOTRE DAME",
+  "inst_state_code": "IN",
+  "inst_state_name": "Indiana",
+  "inst_phone_num": "5746317432",
+  "inst_zip_code": "465565708",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "IN02",
+  "org_lgl_bus_name": "UNIVERSITY OF NOTRE DAME DU LAC",
+  "org_prnt_uei_num": "FPU6XGFXMBE9",
+  "org_uei_num": "FPU6XGFXMBE9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Notre Dame",
+  "perf_str_addr": "940 GRACE HALL",
+  "perf_city_name": "NOTRE DAME",
+  "perf_st_code": "IN",
+  "perf_st_name": "Indiana",
+  "perf_zip_code": "465565708",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "IN02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "088Y00",
+   "pgm_ele_name": "AM-Advanced Manufacturing"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "118E",
+   "pgm_ref_txt": "GRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "1713",
+   "pgm_ref_txt": "WORKFORCE"
+  },
+  {
+   "pgm_ref_code": "8029",
+   "pgm_ref_txt": "Manufacturing"
+  },
+  {
+   "pgm_ref_code": "9102",
+   "pgm_ref_txt": "WOMEN, MINORITY, DISABLED, NEC"
+  },
+  {
+   "pgm_ref_code": "9148",
+   "pgm_ref_txt": "TOOLS & TECHNOL FOR MANUFACTURING DESIGN"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 479971.0
+  }
+ ],
+ "por": null
+}

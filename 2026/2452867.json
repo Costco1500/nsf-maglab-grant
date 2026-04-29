@@ -1,0 +1,93 @@
+{
+ "awd_id": "2452867",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Experimental and Theoretical Investigations of Organic Reaction Rates and Mechanisms",
+ "cfda_num": "47.049",
+ "org_code": "03090000",
+ "po_phone": "7032924949",
+ "po_email": "tli@nsf.gov",
+ "po_sign_block_name": "Tingyu Li",
+ "awd_eff_date": "2026-02-15",
+ "awd_exp_date": "2029-01-31",
+ "tot_intn_awd_amt": 600001.0,
+ "awd_amount": 600001.0,
+ "awd_min_amd_letter_date": "2026-02-02",
+ "awd_max_amd_letter_date": "2026-02-02",
+ "awd_abstract_narration": "This research project, led by Professor Kendall N. Houk of the University of California-Los Angeles and funded by the Chemical Mechanism, Function, and Properties Program in the Division of Chemistry, involves computer calculations using the methods of quantum mechanics and molecular dynamics to understand the factors that control chemical reactivity. Professor Houk and his team explore the detailed mechanisms by which reactions occur and predict how changing the conditions, substrates, and catalysts may improve the yields and selectivities of reaction. This research is often collaborative, where the team helps to explain the mechanisms and selectivities observed in experiments by collaborators. This project will train graduate students and postdoctoral fellows to become expert computational chemists and to collaborate with experimentalists, great preparation for careers in industry or academia.\r\n\r\nThe specific projects involve exploration of how polar substituents influence the role of orbital symmetry on the control of rates and stereoselectivities of pericyclic reactions. They also study mechanisms of cycloadditions, electrocyclizations, and sigmatropic shifts with quasi-classical molecular dynamics to obtain time-resolved insights into mechanisms and to understand selectivity of ambimodal reactions involving post-transition state bifurcations.  They are further developing quantitative reactivity predictions for electrophilic, nucleophilic, radical, and pericyclic reactions, including a new model that combines Evans-Polanyi factors and diradical character.  In addition, new enzymes with novel activities are being predicted, to be tested by collaborating enzymologists.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "CHE",
+ "org_div_long_name": "Division Of Chemistry",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Kendall",
+   "pi_last_name": "Houk",
+   "pi_mid_init": "N",
+   "pi_sufx_name": "",
+   "pi_full_name": "Kendall N Houk",
+   "pi_email_addr": "houk@chem.ucla.edu",
+   "nsf_id": "000305585",
+   "pi_start_date": "2026-02-02",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Los Angeles",
+  "inst_street_address": "10889 WILSHIRE BLVD STE 700",
+  "inst_street_address_2": "",
+  "inst_city_name": "LOS ANGELES",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "3107940102",
+  "inst_zip_code": "900244200",
+  "inst_country_name": "United States",
+  "cong_dist_code": "36",
+  "st_cong_dist_code": "CA36",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA, LOS ANGELES",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "RN64EPNH8JC6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California-Los Angeles",
+  "perf_str_addr": "5505B Molecular Sciences Building",
+  "perf_city_name": "LOS ANGELES",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "900951569",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "36",
+  "perf_st_cong_dist": "CA36",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "910200",
+   "pgm_ele_name": "CMFP-Chem Mech Funct, and Prop"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 600001.0
+  }
+ ],
+ "por": null
+}

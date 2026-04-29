@@ -1,0 +1,106 @@
+{
+ "awd_id": "2601316",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Polariton and CISS Effects on Photoinduced Electron Transfer from Quantum Confined Semiconductor Nanocrystals",
+ "cfda_num": "47.049",
+ "org_code": "03090000",
+ "po_phone": "7032925327",
+ "po_email": "cfoss@nsf.gov",
+ "po_sign_block_name": "Colby Foss",
+ "awd_eff_date": "2026-02-15",
+ "awd_exp_date": "2027-02-28",
+ "tot_intn_awd_amt": 519980.0,
+ "awd_amount": 44668.0,
+ "awd_min_amd_letter_date": "2026-02-09",
+ "awd_max_amd_letter_date": "2026-02-09",
+ "awd_abstract_narration": "With support from the Macromolecular, Supramolecular and Nanochemistry program in the Division of Chemistry, Professor Tianquan Lian and a team of Emory graduate and undergraduate students are developing two novel ways to control photoinduced electron transfer (ET) from quantum confined semiconductor nanocrystals (NCs), one of the most important processes in photocatalysis and quantum information science. Quantum confined semiconductor NCs are promising novel materials with potential applications in energy conversion and quantum information science.  In this project, the first aim is focused on using polaritons formed by coupling NCs with optical cavity modes as a new way to control photoinduced ET. The second aim is focused on NC Donor-chiral Bridge-Acceptor (D-B-A) complexes for selective transfer of light generated spins using chiral-induced spin selectivity (CISS) effects. The goals of the research  are: 1) to advance the understanding of the formation and decay dynamics of polariton states; 2) to directly measure polariton mediated ET in NC-molecular acceptor complexes in cavity and test theoretical models; 3) to develop design principles for NCs with both slow electron spin relaxation and fast ET rates; and 4) to advance the understanding CISS effect in photoinduced ET in NC-chiral bridge-acceptor complexes.\r\n\r\nMolecular polaritons, formed by coupling the molecular electronic or vibrational transition to a photonic cavity mode have received intense interest in chemistry since the reports that they can provide a novel approach for controlling chemical reactions. The proposed effort is focused on polariton mediated electron transfer because of its potential roles in polariton enabled chemical reactions. The proposed study will provide much needed experimental data to test current models of polariton state dynamics and polariton mediated ET, as well as important insights on how to use cavities to control ET rates for many potential applications.  Controlling electron spin states is essential for spintronics and quantum information. Although electron spins can be selectively transferred during transport through chiral materials, this process is not understood at the quantitative level. The proposed NC donor-chiral bridge-acceptor platform represents a new approach to combine photonics with spintronics for potential applications in quantum information processing. The proposed study will lead to the development of design principles for NCs with both slow electron spin relaxation and fast ET rates and advance the understanding of the CISS effect in photoinduced ET in NC-chiral bridge-acceptor complexes. The proposed research program also offers unique opportunities for training graduate and undergraduate students and for integrating research with teaching and outreach activities.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "CHE",
+ "org_div_long_name": "Division Of Chemistry",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Tianquan",
+   "pi_last_name": "Lian",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Tianquan Lian",
+   "pi_email_addr": "tlian@sas.upenn.edu",
+   "nsf_id": "000204669",
+   "pi_start_date": "2026-02-09",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Pennsylvania",
+  "inst_street_address": "3451 WALNUT ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "PHILADELPHIA",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "2158987293",
+  "inst_zip_code": "191046205",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "PA03",
+  "org_lgl_bus_name": "TRUSTEES OF THE UNIVERSITY OF PENNSYLVANIA, THE",
+  "org_prnt_uei_num": "GM1XX56LEP58",
+  "org_uei_num": "GM1XX56LEP58"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Pennsylvania",
+  "perf_str_addr": "231 South 34th Street",
+  "perf_city_name": "PHILADELPHIA",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "191046205",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "PA03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "688500",
+   "pgm_ele_name": "Macromolec/Supramolec/Nano"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7237",
+   "pgm_ref_txt": "NANO NON-SOLIC SCI & ENG AWD"
+  },
+  {
+   "pgm_ref_code": "8084",
+   "pgm_ref_txt": "CDS&E"
+  },
+  {
+   "pgm_ref_code": "9263",
+   "pgm_ref_txt": "COMPUTATIONAL SCIENCE & ENGING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 44668.0
+  }
+ ],
+ "por": null
+}

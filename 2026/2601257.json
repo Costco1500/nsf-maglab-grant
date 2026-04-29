@@ -1,0 +1,126 @@
+{
+ "awd_id": "2601257",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Workshop on Automorphic Forms and Related Topics",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032922271",
+ "po_email": "asalerno@nsf.gov",
+ "po_sign_block_name": "Adriana Salerno",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2027-03-31",
+ "tot_intn_awd_amt": 33970.0,
+ "awd_amount": 33970.0,
+ "awd_min_amd_letter_date": "2026-03-25",
+ "awd_max_amd_letter_date": "2026-03-25",
+ "awd_abstract_narration": "The 38th Annual Workshop on Automorphic Forms and Related Topics (AFW) will take place May 18-22, 2026, at Kansas State University in Manhattan, KS. The AFW is an internationally recognized, well-respected conference on topics related to automorphic forms, which have played a key role in many recent breakthroughs in mathematics. The AFW will bring together a geographically diverse group of participants at a wide range of career stages, from graduate students to senior professors. This is the first time the AFW will meet in Kansas where many experts on automorphic forms and closely related topics are nearby. Thus, in addition to attracting speakers who participate annually, the workshop is likely to draw a mix of new attendees who will contribute new perspectives and energy and benefit from the workshop. The conference will provide a supportive setting for researchers to disseminate new results, learn from other researchers, and begin new collaborations. This grant will fund travel and lodging for junior participants and others without access to sufficient funds to attend the 38th AFW.\r\n\r\nAutomorphic forms have played a key role in many breakthroughs in mathematics, including the proofs of Fermat\u2019s Last Theorem (by Wiles and Taylor--Wiles, employing work of Frey and Ribet), Serre\u2019s Conjecture (by Khare, Kisin, and Wintenberger), the Sato-Tate Conjecture (by Barnet-Lamb, Geraghty, Harris, and Taylor), the Monstrous Moonshine Conjecture (for which Borcherds was awarded the Fields Medal), and the Fundamental Lemma (for which Ch\u00e2u was awarded the Fields Medal). Automorphic forms are the subject of many important ongoing conjectures, among them the Langlands program, connections to random matrix theory, and the generalized Riemann hypothesis. They also appear in many areas of mathematics outside number theory, most notably in mathematical physics. Additional information can be found on the conference website: http://automorphicformsworkshop.org/\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Kimberly",
+   "pi_last_name": "Logan",
+   "pi_mid_init": "A",
+   "pi_sufx_name": "",
+   "pi_full_name": "Kimberly A Logan",
+   "pi_email_addr": "kklingerlogan@ksu.edu",
+   "nsf_id": "000785746",
+   "pi_start_date": "2026-03-25",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Tian An",
+   "pi_last_name": "Wong",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Tian An Wong",
+   "pi_email_addr": "tiananw@umich.edu",
+   "nsf_id": "000833316",
+   "pi_start_date": "2026-03-25",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Michael",
+   "pi_last_name": "Allen",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Michael Allen",
+   "pi_email_addr": "mallen02@wesleyan.edu",
+   "nsf_id": "000866437",
+   "pi_start_date": "2026-03-25",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Kansas State University",
+  "inst_street_address": "1601 VATTIER STREET",
+  "inst_street_address_2": "103 FAIRCHILD HALL",
+  "inst_city_name": "MANHATTAN",
+  "inst_state_code": "KS",
+  "inst_state_name": "Kansas",
+  "inst_phone_num": "7855326804",
+  "inst_zip_code": "66506",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "KS01",
+  "org_lgl_bus_name": "KANSAS STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "CFMMM5JM7HJ9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Kansas State University",
+  "perf_str_addr": "1601 VATTIER STREET",
+  "perf_city_name": "MANHATTAN",
+  "perf_st_code": "KS",
+  "perf_st_name": "Kansas",
+  "perf_zip_code": "66506",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "KS01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126400",
+   "pgm_ele_name": "ALGEBRA,NUMBER THEORY,AND COM"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 33970.0
+  }
+ ],
+ "por": null
+}

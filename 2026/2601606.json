@@ -1,0 +1,110 @@
+{
+ "awd_id": "2601606",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: CyberTraining: Pilot: Monte Carlo General Education Network (MCGEN)",
+ "cfda_num": "47.049, 47.070",
+ "org_code": "05090000",
+ "po_phone": "7032927116",
+ "po_email": "sghafoor@nsf.gov",
+ "po_sign_block_name": "Sheikh Ghafoor",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2026-09-30",
+ "tot_intn_awd_amt": 160000.0,
+ "awd_amount": 136326.0,
+ "awd_min_amd_letter_date": "2025-11-19",
+ "awd_max_amd_letter_date": "2025-11-19",
+ "awd_abstract_narration": "Particle and nuclear physics (PNP) are fundamentally probabilistic due to quantum mechanics. Both fields rely on complex Monte-Carlo (MC)-based simulators that use random number sampling to make predictions for nearly all aspects of experimental design and data interpretation. In fact, most branches of science and engineering rely heavily on MC simulations for solving difficult problems, from modeling traffic flow to predicting weather patterns; in the rapidly emerging fields of machine learning and quantum computing, MC methods are essential. Progress in these areas requires developing, validating, and deploying novel and efficient MC algorithms. However, many university computer science programs focus on deterministic methods, with MC techniques covered only in passing, leading to a gap between knowledge and required skills for junior researchers. This project fills the knowledge gap by training graduate students and junior postdoctoral researchers in the development of MC models with traineeships and schools focused on real-world PNP problems.\r\n\r\nThe project has three main goals. The first is to develop summer-school curricula as well as organize summer schools to train graduate students and junior postdoctoral researchers in MC generator algorithms and their applications. The second is to build on summer school material and produce online tutorials for self-guided study. The third goal is to create and run a 2-year pilot program of focused, short-term traineeships for graduate students and postdoctoral researchers, which could in the future be scaled up to include more nodes and mentors in the training network.\r\n\r\nThis award by the Office of Advanced Cyberinfrastructure is jointly supported by the Division of Physics within the Directorate for Mathematical and Physical Sciences.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "OAC",
+ "org_div_long_name": "Office of Advanced Cyberinfrastructure (OAC)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Benjamin",
+   "pi_last_name": "Nachman",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Benjamin Nachman",
+   "pi_email_addr": "nachman@stanford.edu",
+   "nsf_id": "000868357",
+   "pi_start_date": "2025-11-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Stanford University",
+  "inst_street_address": "450 JANE STANFORD WAY",
+  "inst_street_address_2": "",
+  "inst_city_name": "STANFORD",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "6507232300",
+  "inst_zip_code": "943052004",
+  "inst_country_name": "United States",
+  "cong_dist_code": "16",
+  "st_cong_dist_code": "CA16",
+  "org_lgl_bus_name": "THE LELAND STANFORD JUNIOR UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "HJD6G4D6TJY5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Stanford University",
+  "perf_str_addr": "450 JANE STANFORD WAY",
+  "perf_city_name": "STANFORD",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "943052004",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "16",
+  "perf_st_cong_dist": "CA16",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "755300",
+   "pgm_ele_name": "PHYSICS AT THE INFO FRONTIER"
+  },
+  {
+   "pgm_ele_code": "044Y00",
+   "pgm_ele_name": "CyberTraining - Training-based"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "122Z",
+   "pgm_ref_txt": "CI Training and Professionals"
+  },
+  {
+   "pgm_ref_code": "1397",
+   "pgm_ref_txt": "CROSS-DIRECTORATE  ACTIV PROGR"
+  },
+  {
+   "pgm_ref_code": "7569",
+   "pgm_ref_txt": "CYBERINFRASTRUCTURE/SCIENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 136326.0
+  }
+ ],
+ "por": null
+}

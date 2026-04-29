@@ -1,0 +1,98 @@
+{
+ "awd_id": "2545468",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Southeastern Analysis Meeting",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032924630",
+ "po_email": "winli@nsf.gov",
+ "po_sign_block_name": "Wing Suet Li",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2027-02-28",
+ "tot_intn_awd_amt": 25000.0,
+ "awd_amount": 25000.0,
+ "awd_min_amd_letter_date": "2026-02-20",
+ "awd_max_amd_letter_date": "2026-02-20",
+ "awd_abstract_narration": "The Southeastern Analysis Meeting (SEAM) is a conference to be held at the University of Richmond (Richmond, Virginia) on the weekend of March 13 - 15, 2026. The SEAM has been held annually at a university in the southeastern United States since 1985. It has established itself as a leading national venue for mathematical analysis, with a mission of facilitating interaction and collaboration between researchers at all career stages. It encourages research and education in the field of analysis. The program of SEAM includes plenary talks by six selected participants and 20-minute contributed talks open to all participants as well as professional development activities such as problem sessions for early career researchers. This format fosters collegiality and a vibrant environment that encourages the exchange of ideas, networking, and the formation and development of collaborations.\r\n\r\nHistorically, the topics of the main lectures have reflected the major current developments in analysis, emphasizing the meeting\u2019s traditional themes. This SEAM will feature six plenary talks on subjects such as geometric function theory, harmonic analysis, partial differential equations, and the analysis of the Schr\u0151dinger equation, convex geometry and optimal control, operator theory and operator algebras, and multi-dimensional complex analysis. The website of the conference is https://sites.google.com/view/seam42/home .\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "William",
+   "pi_last_name": "Ross",
+   "pi_mid_init": "T",
+   "pi_sufx_name": "",
+   "pi_full_name": "William T Ross",
+   "pi_email_addr": "wross@richmond.edu",
+   "nsf_id": "000167423",
+   "pi_start_date": "2026-02-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Richmond",
+  "inst_street_address": "110 UR DR # 200",
+  "inst_street_address_2": "",
+  "inst_city_name": "RICHMOND",
+  "inst_state_code": "VA",
+  "inst_state_name": "Virginia",
+  "inst_phone_num": "8042898100",
+  "inst_zip_code": "23173",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "VA07",
+  "org_lgl_bus_name": "UNIVERSITY OF RICHMOND",
+  "org_prnt_uei_num": "RL3YF9NM92A3",
+  "org_uei_num": "RL3YF9NM92A3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Richmond",
+  "perf_str_addr": "110 UR DR # 200",
+  "perf_city_name": "RICHMOND",
+  "perf_st_code": "VA",
+  "perf_st_name": "Virginia",
+  "perf_zip_code": "231730008",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "VA07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "128100",
+   "pgm_ele_name": "ANALYSIS PROGRAM"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 25000.0
+  }
+ ],
+ "por": null
+}

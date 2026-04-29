@@ -1,0 +1,98 @@
+{
+ "awd_id": "2607398",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "The Geometry of Hyperk\u00e4hler Varieties and Rationality",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032922467",
+ "po_email": "mdouglas@nsf.gov",
+ "po_sign_block_name": "James Matthew Douglass",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-05-31",
+ "tot_intn_awd_amt": 260000.0,
+ "awd_amount": 130000.0,
+ "awd_min_amd_letter_date": "2025-11-20",
+ "awd_max_amd_letter_date": "2025-11-20",
+ "awd_abstract_narration": "Algebraic geometry is the study of geometric objects, called varieties, which are defined by the solution sets of systems of polynomial equations. It is a far-reaching branch of mathematics, making connections with many other research areas such as commutative algebra, number theory, differential and complex geometry, representation theory, and mathematical physics. In this project the PI will study certain families of varieties that play an important role in the classification of all varieties, namely hyperkaehler varieties and rational varieties. This project focuses on arithmetic questions about these two families. The project includes research training opportunities for undergraduate and graduate students, as well as outreach activities to strengthen the community of individuals in algebraic geometry from underrepresented backgrounds. This project is jointly funded by the Algebra and Number Theory Program and the Established Program to Stimulate Competitive Research.\r\n\r\nThis research program is centered around three projects. In the first, birational transformations of hyperkaehler varieties will be used to study Brauer classes on K3 surfaces in order to identify which Brauer classes can arise as exceptional loci in hyperkaehler contractions. This makes connections to questions about the rationality of families of cubic fourfolds. The second is to study the behavior of rationality of fourfolds in arithmetic families, giving an analogue to previous results in families over the complex numbers. The third project is centered around the intermediate Jacobian torsor obstruction to rationality for geometrically rational threefolds, with the goal of characterizing rationality for a certain family of conic bundle threefolds.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Sarah",
+   "pi_last_name": "Frei",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sarah Frei",
+   "pi_email_addr": "sarah.frei@rice.edu",
+   "nsf_id": "000933809",
+   "pi_start_date": "2025-11-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "William Marsh Rice University",
+  "inst_street_address": "6100 MAIN ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "HOUSTON",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "7133484820",
+  "inst_zip_code": "77005",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "TX07",
+  "org_lgl_bus_name": "WILLIAM MARSH RICE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "K51LECU1G8N3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "William Marsh Rice University",
+  "perf_str_addr": "6100 MAIN ST",
+  "perf_city_name": "HOUSTON",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "77005",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "TX07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126400",
+   "pgm_ele_name": "ALGEBRA,NUMBER THEORY,AND COM"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 130000.0
+  }
+ ],
+ "por": null
+}

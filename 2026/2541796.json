@@ -1,0 +1,106 @@
+{
+ "awd_id": "2541796",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Expanding the dimensional and multiplexing frontiers of ultrasensitive single-molecule protein detection",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032922191",
+ "po_email": "asimonia@nsf.gov",
+ "po_sign_block_name": "Aleksandr Simonian",
+ "awd_eff_date": "2026-02-15",
+ "awd_exp_date": "2031-01-31",
+ "tot_intn_awd_amt": 549998.0,
+ "awd_amount": 549998.0,
+ "awd_min_amd_letter_date": "2026-03-26",
+ "awd_max_amd_letter_date": "2026-03-26",
+ "awd_abstract_narration": "The collection of active proteins in the body contains vast information that can improve disease understanding and diagnosis. However, many disease-related proteins exist at very low levels and are difficult to detect. Furthermore, many detection tools measure protein abundance but not protein function. This CAREER project will develop ultrasensitive tools to measure simultaneously low abundance proteins and their activities. The project will build on a recently developed single-molecule protein detection technology that enables protein measurements at concentrations far below the limits of conventional assays. The project will establish a design framework to detect many low abundance proteins and eliminate false signals. It will develop a complementary approach to measure both protein function and abundance. The platforms will be high-throughput, modular, and compatible with common laboratory equipment.  These technologies will enable researchers and clinicians to maximize biological information from valuable samples. Results will help accelerate discovery of key proteins involved in disease processes. The project will help train the next generation of diagnostics innovators and promote diagnostics literacy. Activities will include mentored research experiences for high school and undergraduate students, hands-on K-12 diagnostics workshops with educational videos, and a new graduate course in biomolecular engineering. These efforts will promote scientific progress in protein measurement tools, strengthen the future biotechnology workforce, and enhance preparedness for public health challenges.\r\n\r\nProteins play critical roles in biological processes.  The extraordinary complexity of the human proteome presents a vast, untapped reservoir for understanding disease. Many current protein measurement tools lack the analytical sensitivity, multiplexing capacity, and broad accessibility required to probe low-abundance proteins and their activities in complex biofluids with high throughput and scalability. To overcome these challenges, this CAREER project will advance the multiplexing and dimensional frontiers of ultrasensitive single-molecule protein detection, integrating DNA barcoding and activity-based detection with a high-throughput digital immunoassay platform. The project will pursue two orthogonal research objectives: (1) establishing the foundational design principles for a cross-reactivity-free multiplex digital immunoassay platform; and (2) engineering a platform for multiparametric ultrasensitive protease activity profiling using single-molecule detection. These tools will not only maximize the biological insight from valuable clinical and research samples for biomarker discovery and disease understanding, but also advance knowledge in single-molecule assay design. Through integration with an education and outreach program focused on diagnostics literacy and early hands-on learning experiences, this project will also foster training of the next generation of biotechnology innovators in measurement science and diagnostics.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Connie",
+   "pi_last_name": "Wu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Connie Wu",
+   "pi_email_addr": "conniewu@umich.edu",
+   "nsf_id": "0000A56FV",
+   "pi_start_date": "2026-03-26",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Regents of the University of Michigan - Ann Arbor",
+  "inst_street_address": "1109 GEDDES AVE STE 3300",
+  "inst_street_address_2": "",
+  "inst_city_name": "ANN ARBOR",
+  "inst_state_code": "MI",
+  "inst_state_name": "Michigan",
+  "inst_phone_num": "7347636438",
+  "inst_zip_code": "481091015",
+  "inst_country_name": "United States",
+  "cong_dist_code": "06",
+  "st_cong_dist_code": "MI06",
+  "org_lgl_bus_name": "REGENTS OF THE UNIVERSITY OF MICHIGAN",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "GNJ7BBP73WE9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Regents of the University of Michigan - Ann Arbor",
+  "perf_str_addr": "1109 GEDDES AVE STE 3300",
+  "perf_city_name": "ANN ARBOR",
+  "perf_st_code": "MI",
+  "perf_st_name": "Michigan",
+  "perf_zip_code": "481091015",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "06",
+  "perf_st_cong_dist": "MI06",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "790900",
+   "pgm_ele_name": "BIOSENS-Biosensing"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "1639",
+   "pgm_ref_txt": "SENSORS AND SENSING SYSTEMS"
+  },
+  {
+   "pgm_ref_code": "8028",
+   "pgm_ref_txt": "Sensor Technology"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 549998.0
+  }
+ ],
+ "por": null
+}

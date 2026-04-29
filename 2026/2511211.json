@@ -1,0 +1,134 @@
+{
+ "awd_id": "2511211",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "MRI: Track 2 Development of an Ultrafast Table-top X-ray Spectrometer",
+ "cfda_num": "47.049, 47.083",
+ "org_code": "03090000",
+ "po_phone": "7032922912",
+ "po_email": "twhitmer@nsf.gov",
+ "po_sign_block_name": "Tanya Whitmer",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 2519046.0,
+ "awd_amount": 2519046.0,
+ "awd_min_amd_letter_date": "2026-03-16",
+ "awd_max_amd_letter_date": "2026-03-16",
+ "awd_abstract_narration": "This award is jointly supported by the Major Research Instrumentation and the Chemistry Research Instrumentation programs. The University of California, Berkeley, is developing a next-generation tabletop ultrafast soft x-ray spectroscopy instrument to support the research of Professor Michael Zuerch and colleagues Stephen Leone and Daniel Neumark, as well as a broad community of campus and external users. By establishing a campus-based hub for ultrafast soft x-ray science, the project increases access to advanced x-ray capabilities for chemists, physicists, materials scientists, and engineers. The instrument produces high-flux, tunable soft x-ray pulses with durations reaching the few-femtosecond and attosecond regime and measures element-specific absorption changes as chemical and material systems evolve in real time. The design enables systematic, comparative studies across phases of matter and significantly expands the capabilities of existing laboratory x-ray tools. The system will be operated as a shared-use resource with structured access for internal and external collaborators. The project also incorporates a coordinated education and workforce development program that provides undergraduate and graduate students with hands-on training in high-power lasers, vacuum technology, x-ray optics, and ultrafast spectroscopy.\r\n\r\nThe award addresses the development of an instrument which integrates an optical parametric chirped pulse amplification laser platform with modular sample environments spanning gases, liquids (including ultrathin liquid jets), and solids within a single shared-use environment. By extending laboratory soft x-ray spectroscopy to photon energies up to approximately 650 eV, the system enables direct observation of electron motion, charge redistribution, and bond rearrangements with sensitivity to carbon, nitrogen, oxygen, sulfur, and first-row transition metals. The instrument provides element-, site-, and oxidation-state-specific sensitivity through core-to-valence transitions and supports soft x-ray transient absorption and attosecond pump\u2013probe measurements. Enabled research includes molecular charge migration, excited-state dynamics in solution-phase organic systems, water radiolysis at the oxygen K-edge, and ultrafast spin and charge dynamics in magnetic and photoactive materials. By enabling element- and site-specific tracking of charge, spin, and orbital dynamics on their natural time scales, the instrument provides direct access to decoherence pathways and nonequilibrium control mechanisms in quantum materials relevant to quantum information science. These capabilities support studies of ultrafast spin and valley dynamics, correlated electron phases, and light-induced symmetry control in solid-state platforms, informing the design of materials and control strategies for future quantum devices. Through research participation, workshops, and mentored projects, students gain technical expertise directly aligned with national needs in x-ray science, future quantum information science platforms, advanced manufacturing, microelectronics, and energy technologies.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "CHE",
+ "org_div_long_name": "Division Of Chemistry",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Michael",
+   "pi_last_name": "Zuerch",
+   "pi_mid_init": "W",
+   "pi_sufx_name": "",
+   "pi_full_name": "Michael W Zuerch",
+   "pi_email_addr": "mwz@berkeley.edu",
+   "nsf_id": "000858319",
+   "pi_start_date": "2026-03-16",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Daniel",
+   "pi_last_name": "Neumark",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Daniel M Neumark",
+   "pi_email_addr": "dneumark@berkeley.edu",
+   "nsf_id": "000299248",
+   "pi_start_date": "2026-03-16",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Stephen",
+   "pi_last_name": "Leone",
+   "pi_mid_init": "R",
+   "pi_sufx_name": "",
+   "pi_full_name": "Stephen R Leone",
+   "pi_email_addr": "srl@berkeley.edu",
+   "nsf_id": "000299257",
+   "pi_start_date": "2026-03-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Berkeley",
+  "inst_street_address": "119 CALIFORNIA HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "BERKELEY",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "5106433891",
+  "inst_zip_code": "947201509",
+  "inst_country_name": "United States",
+  "cong_dist_code": "12",
+  "st_cong_dist_code": "CA12",
+  "org_lgl_bus_name": "REGENTS OF THE UNIVERSITY OF CALIFORNIA, THE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "GS3YEVSS12N6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California-Berkeley",
+  "perf_str_addr": "237B Hildebrand Hall",
+  "perf_city_name": "Berkeley",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "947201460",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "12",
+  "perf_st_cong_dist": "CA12",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "118900",
+   "pgm_ele_name": "Major Research Instrumentation"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1189",
+   "pgm_ref_txt": "MAJOR RESEARCH INSTRUMENTATION"
+  },
+  {
+   "pgm_ref_code": "128Z",
+   "pgm_ref_txt": "Helium Conservation-Recycling"
+  },
+  {
+   "pgm_ref_code": "1938",
+   "pgm_ref_txt": "CHEMICAL INSTRUMENTATION"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 2519046.0
+  }
+ ],
+ "por": null
+}

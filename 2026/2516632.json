@@ -1,0 +1,98 @@
+{
+ "awd_id": "2516632",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Hydrodynamic Mechanisms and Scalability of Metachronal Swimming Across Viscous to Inertial Flow Regimes",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927030",
+ "po_email": "rjoslin@nsf.gov",
+ "po_sign_block_name": "Ron Joslin",
+ "awd_eff_date": "2026-02-15",
+ "awd_exp_date": "2029-01-31",
+ "tot_intn_awd_amt": 348176.0,
+ "awd_amount": 348176.0,
+ "awd_min_amd_letter_date": "2026-02-11",
+ "awd_max_amd_letter_date": "2026-02-11",
+ "awd_abstract_narration": "Many aquatic organisms use a technique called metachronal rowing to swim. They use their paddle-like appendages to row in a coordinated rhythm, starting from the rear and moving toward the front of the organism.  Metachronal rowing is observed in organisms that range in size from single cells to large crustaceans such as shrimp and krill. This project will use experiments and computational modeling on live animals and metachronal rowing vehicles to explain why this swimming technique works regardless of organism size.  By examining how animals of different sizes optimize their swimming appendages, this research will help design underwater vehicles that can efficiently operate over broad ranges of sizes and speeds. Undergraduate and graduate students will receive cross-disciplinary training in fluid mechanics, robotics, and scientific computing. New summer camps on bio-inspired engineering will be developed for high school students.\r\n\r\nThis project will elucidate the fluid dynamic principles that enable thrust and lift generation by metachronal rowing across an astounding seven orders of magnitude in paddle-scale Reynolds number from strongly viscous (0.01) to inertially dominated (10,000) flow regimes. Previous studies of metachronal rowing have considered tethered paddling without body motion for a limited Reynolds number range. Flow visualization and force measurements will be performed on state-of-the-art dynamically similar remotely operated vehicles to examine the flow physics, swimming performance and scalability of metachronal rowing across the biologically relevant range of Reynolds numbers. Computational simulations will be conducted to examine fluid-structure interaction in untethered metachronal swimming and evaluate the cost of transport for varying Reynolds number, paddle geometry and kinematics. The integrated experimental and computational approach will be used to test whether differences in the mechanical design and paddling kinematics of natural metachronal swimmers can facilitate efficient locomotion in their specific flow regime. The findings can guide the development of new bio-inspired autonomous underwater vehicles that provide efficient propulsive performance across broad ranges of sizes and speeds.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Arvind",
+   "pi_last_name": "Santhanakrishnan",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Arvind Santhanakrishnan",
+   "pi_email_addr": "askrish@okstate.edu",
+   "nsf_id": "000651806",
+   "pi_start_date": "2026-02-11",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Oklahoma State University",
+  "inst_street_address": "401 WHITEHURST HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "STILLWATER",
+  "inst_state_code": "OK",
+  "inst_state_name": "Oklahoma",
+  "inst_phone_num": "4057449995",
+  "inst_zip_code": "740781031",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "OK03",
+  "org_lgl_bus_name": "OKLAHOMA STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NNYDFK5FTSX9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Oklahoma State University",
+  "perf_str_addr": "401 WHITEHURST HALL",
+  "perf_city_name": "STILLWATER",
+  "perf_st_code": "OK",
+  "perf_st_name": "Oklahoma",
+  "perf_zip_code": "740781031",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "OK03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "144300",
+   "pgm_ele_name": "FD-Fluid Dynamics"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 348176.0
+  }
+ ],
+ "por": null
+}

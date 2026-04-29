@@ -1,0 +1,110 @@
+{
+ "awd_id": "2555878",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Summer School in Homotopy Colimits",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032927972",
+ "po_email": "plimafil@nsf.gov",
+ "po_sign_block_name": "Paulo Lima Filho",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2027-04-30",
+ "tot_intn_awd_amt": 19950.0,
+ "awd_amount": 19950.0,
+ "awd_min_amd_letter_date": "2026-04-21",
+ "awd_max_amd_letter_date": "2026-04-21",
+ "awd_abstract_narration": "The Summer School on Homotopy Colimits will be held at the University of Regina, Canada on June 22-26, 2026. It is aimed at graduate students and early career researchers to learn about homotopy (co)limits, a fundamental tool in homotopy theory. Having a workshop focused on this unifying technical tool will foster connections between different research groups in homotopy theory and adjacent areas. The summer school will consist of five mini-courses, which will be taught by experts in the field (Alejandro Adem, Anna Marie Bohmann, Brenda Johnson, Chris Kapulkin, and Inna Zakharevich). \r\n \r\nHomotopy limits and colimits are constructions that are broadly used in all areas of homotopy theory. This summer school will expose participants to the tools for working with homotopy (co)limits, specifically in the context of model categories and infinity categories. Additionally, the mini-courses will also provide participants with perspectives on how homotopy (co)limits are used in various branches of algebraic topology, in particular, equivariant homotopy theory, calculus of functors, and classifying spaces of groups. More information is available on the website:  https://sites.google.com/view/reginahomotopy.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Angelica",
+   "pi_last_name": "Osorno",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Angelica M Osorno",
+   "pi_email_addr": "aosorno@reed.edu",
+   "nsf_id": "000653791",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "John",
+   "pi_last_name": "Palmieri",
+   "pi_mid_init": "H",
+   "pi_sufx_name": "",
+   "pi_full_name": "John H Palmieri",
+   "pi_email_addr": "jpalmier@uw.edu",
+   "nsf_id": "0000A5L7N",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Reed College",
+  "inst_street_address": "3203 SE WOODSTOCK BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "PORTLAND",
+  "inst_state_code": "OR",
+  "inst_state_name": "Oregon",
+  "inst_phone_num": "5037711112",
+  "inst_zip_code": "972028138",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "OR03",
+  "org_lgl_bus_name": "THE REED INSTITUTE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "CMNJCKH6LTK6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University or Regina",
+  "perf_str_addr": "3737 Wascana Pkwy",
+  "perf_city_name": "Regina",
+  "perf_st_code": "",
+  "perf_st_name": "RI REQUIRED",
+  "perf_zip_code": "S4S0A2",
+  "perf_ctry_code": "CA",
+  "perf_cong_dist": null,
+  "perf_st_cong_dist": "",
+  "perf_ctry_name": "Canada",
+  "perf_ctry_flag": "0"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126700",
+   "pgm_ele_name": "TOPOLOGY"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 19950.0
+  }
+ ],
+ "por": null
+}

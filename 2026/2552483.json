@@ -1,0 +1,98 @@
+{
+ "awd_id": "2552483",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CDS&E: Uncovering Self-Competition and Weak Asymmetry in Turbulence through Data-Enabled Diagnostics and Learning",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927030",
+ "po_email": "rjoslin@nsf.gov",
+ "po_sign_block_name": "Ron Joslin",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2029-01-31",
+ "tot_intn_awd_amt": 372882.0,
+ "awd_amount": 372882.0,
+ "awd_min_amd_letter_date": "2026-01-26",
+ "awd_max_amd_letter_date": "2026-01-26",
+ "awd_abstract_narration": "Turbulent motion of fluids appears in many important settings, including weather systems, ocean currents, aircraft flows, wind energy, and industrial mixing. Turbulence looks extremely complicated with swirls of many different sizes.  This project addresses a fundamental puzzle: why does violent, intense turbulence often result in little net energy transfer between swirls of different sizes? The reason is that energy does not move one way.  Instead, it moves forward and backward between large and small swirls, resembling a tug-of-war where both sides pull hard, but the rope barely moves. The detailed mechanisms of energy transfer are not captured in simplified statistical tools often used to study turbulence.  By analyzing large amounts of data from lab experiments and computer simulations with data-enabled learning, this research will uncover the hidden rules that control this balance. The results will help build better models for predicting weather and designing safer engineering systems. The project will also train students in engineering, data science and physics, and provide free software tools to the public. The project will support the use of AI and machine learning in fluid dynamics and will benefit advanced manufacturing of transportation vehicles. \r\n\r\nCurrent turbulence theory relies on simplified statistical tools, leaving the mechanisms of energy transfer across scales only partially understood. To address this critical gap, this project develops a data-enabled, physics-guided framework to uncover and model the processes controlling the cascade. The research focuses on two fundamental but unresolved phenomena: \"self-competition,\" where strong physical-space advection paradoxically suppresses scale-to-scale energy transfer, and \"weak asymmetry,\" where intense forward and backward flux events nearly cancel to produce a weak net cascade. The overarching goal is to quantify these mechanisms and translate this physical understanding into improved predictive models for Large Eddy Simulation. To achieve this, the project will analyze large, time-resolved datasets from three-dimensional Direct Numerical Simulations and high-resolution two-dimensional laboratory experiments. The methodology employs advanced data-driven diagnostics to identify the origins of the net energy flux. These insights will then be operationalized in a diagnostic-aware spatio-temporal Graph Neural Network framework to create accurate, interpretable subgrid-scale closures. Results will reveal a mechanistic understanding of \u201cself-competition\u201d and \u201cweak asymmetry\u201d phenomena and provide a principled pathway to regularize turbulence models. The project will produce open software and curated datasets, train graduate and undergraduate students at the interface of physics and data science and deliver transferable methods for other complex multiscale systems in engineering, physics, and beyond.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Lei",
+   "pi_last_name": "Fang",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Lei Fang",
+   "pi_email_addr": "lei.fang@pitt.edu",
+   "nsf_id": "000848368",
+   "pi_start_date": "2026-01-26",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Pittsburgh",
+  "inst_street_address": "4200 FIFTH AVENUE",
+  "inst_street_address_2": "",
+  "inst_city_name": "PITTSBURGH",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "4126247400",
+  "inst_zip_code": "152600001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "12",
+  "st_cong_dist_code": "PA12",
+  "org_lgl_bus_name": "UNIVERSITY OF PITTSBURGH - OF THE COMMONWEALTH SYSTEM OF HIGHER EDUCATION",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "MKAGLD59JRL1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Pittsburgh",
+  "perf_str_addr": "4200 FIFTH AVENUE",
+  "perf_city_name": "PITTSBURGH",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "152600001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "12",
+  "perf_st_cong_dist": "PA12",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "808400",
+   "pgm_ele_name": "CDS&E"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "8084",
+   "pgm_ref_txt": "CDS&E"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 372882.0
+  }
+ ],
+ "por": null
+}

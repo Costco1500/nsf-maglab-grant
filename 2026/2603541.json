@@ -1,0 +1,106 @@
+{
+ "awd_id": "2603541",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Precipitation and Streamflow Reconstruction and Analysis in the Amazon River Basin",
+ "cfda_num": "47.050",
+ "org_code": "06020000",
+ "po_phone": "7032922220",
+ "po_email": "dwilmout@nsf.gov",
+ "po_sign_block_name": "David Wilmouth",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-09-30",
+ "tot_intn_awd_amt": 267007.0,
+ "awd_amount": 237176.0,
+ "awd_min_amd_letter_date": "2025-11-24",
+ "awd_max_amd_letter_date": "2025-11-24",
+ "awd_abstract_narration": "Tree ring reconstruction of paleoclimate in the tropics is challenging because tropical trees rarely have reliable annual banding. Consequently, the climate history of tropical areas like the Amazon of South America is poorly known, including how recent flood and drought extremes are typical of natural climate fluctuations, or if they are attributable to global climate warming and deforestation. Cedrela odorata has been demonstrated to grow annual rings that can be used to reconstruct wet-season precipitation in the eastern Amazon. This project will use C. odorata and historical records to create a 250 to 300 year long record of rainfall extremes in the eastern Amazon, constrain the elevations of high and low river levels in the 19th century, and use climate and water cycle models to determine what are the physical mechanisms that govern the occurrence of floods and droughts in the region, including the impact of deforestation. The project will also investigate the paleoclimate potential of another species, Denezia excelsa, develop an outreach and education website on the forests and climate of the Amazon, and lead workshops on tree ring dating methods.\r\n\r\nThe amplitude of difference between the seasonal high and low flows of the Amazon appear to be increasing, however in the absence of a long-term record of high- and low-stands through time, it is not clear whether these recent observations are within the range of natural fluctuations, or if anthropogenic climate change or deforestation play roles. This project will use new tree-ring records of hydroclimate and historical records from the Brazilian Digital library to reconstruct Amazon River extremes through time. The physical mechanisms behind\r\ndrought and flood extremes in the Amazon, including Pacific and Atlantic sea surface temperature forcing and the potential role of a fully forested vs partially deforested watershed will be explored with the Community Earth System Model Version 2.1 (CESM2.1). Climate model output will be input into a hydrologic model of the Amazon River system for the spatial reconstruction of 19th century high and low flow extremes identified with tree-ring and historical information and to test the impact of forest cover loss on river levels in the Amazon.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "AGS",
+ "org_div_long_name": "Division of Atmospheric and Geospace Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Daniela",
+   "pi_last_name": "Granato de Souza",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Daniela Granato de Souza",
+   "pi_email_addr": "dgranato@uark.edu",
+   "nsf_id": "000951955",
+   "pi_start_date": "2025-11-24",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Arkansas",
+  "inst_street_address": "1125 W MAPLE ST STE 316",
+  "inst_street_address_2": "",
+  "inst_city_name": "FAYETTEVILLE",
+  "inst_state_code": "AR",
+  "inst_state_name": "Arkansas",
+  "inst_phone_num": "4795753845",
+  "inst_zip_code": "727013124",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "AR03",
+  "org_lgl_bus_name": "UNIVERSITY OF ARKANSAS",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "MECEHTM8DB17"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Arkansas",
+  "perf_str_addr": "1125 W MAPLE ST STE 316",
+  "perf_city_name": "FAYETTEVILLE",
+  "perf_st_code": "AR",
+  "perf_st_name": "Arkansas",
+  "perf_zip_code": "727013124",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "AR03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "225Y00",
+   "pgm_ele_name": "P4CLIMATE"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "5913",
+   "pgm_ref_txt": "BRAZIL"
+  },
+  {
+   "pgm_ref_code": "7754",
+   "pgm_ref_txt": "CLIMATE VARIABILITY & CHANGE"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 237176.0
+  }
+ ],
+ "por": null
+}

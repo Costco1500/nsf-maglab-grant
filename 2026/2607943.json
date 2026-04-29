@@ -1,0 +1,110 @@
+{
+ "awd_id": "2607943",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "Collaborative Research: Advancing the Science of STEM Interest Development through Educational Gameplay with Machine Learning and Data-driven Interviews",
+ "cfda_num": "47.076",
+ "org_code": "11090000",
+ "po_phone": "7032922190",
+ "po_email": "ltakeuch@nsf.gov",
+ "po_sign_block_name": "Lori Takeuchi",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2026-07-31",
+ "tot_intn_awd_amt": 419515.0,
+ "awd_amount": 84343.0,
+ "awd_min_amd_letter_date": "2026-01-15",
+ "awd_max_amd_letter_date": "2026-03-11",
+ "awd_abstract_narration": "The integration of digital games into STEM education has been an active area of research for quite some time, but details about how students' interactions with educational games may or may not reflect their interest is more difficult obtain. This project will use a Minecraft-based simulation environment to advance understanding of how educational digital games can support the development of enduring STEM interest. Middle school students in summer and afterschool camps will experiment with a variety of scientific topics in the What-If Hypothetical Implementations in Minecraft (WHIMC) learning system while researchers interview them at key points in their gameplay to better understand how their interest is developing. In this way, the project will contextualize how decisions made by students while engaging with the educational game are related to their prior STEM interest and how they may, in turn, influence the development of enduring STEM interest. This work will contribute advanced tools and methodological resources for studying STEM learning and interest that will help broaden participation in STEM.\r\n\r\nHidi and Renninger's (2006) model of interest development propose four phases that correspond with students' acquisition of knowledge on a topic. In the first two phases, students may need situational triggers (such as those that are afforded in popular digital games) to sustain their interest and motivation, but to advance to the later stages of sustained, individualized interest, they must also acquire knowledge. Research on how student STEM interest develops during learning activities has typically relied on a handful of methods, each with their own limitations. Standardized survey methods, for instance, may capture important changes in students' interest level, but do not necessarily capture important details on the processes required to increase students' interest. This project will take a novel approach, using machine learning to trigger an alert to researchers when the software detects an activity (or lack thereof) likely to be tied to student interest. This will allow researchers to capture the students' experiences in situ, interviewing them before they have time to either forget or reconceptualize the event. The studies will take place in the context of WHIMC, a Minecraft-based learning environment that provides afterschool and summer educational opportunities to low-income families. Researchers will triangulate the interviews with more traditional measures of interest development, log data of student activities, and measures of STEM knowledge to better understand how these experiences relate to student engagement and their development of sustained, individualized interest. In doing so, researchers can explore the range of ways in which interest emerges across various student populations.\r\n\r\nThis project is supported by NSF's EDU Core Research (ECR) program. The ECR program emphasizes fundamental STEM education research that generates foundational knowledge in the field. Investments are made in critical areas that are essential, broad and enduring: STEM learning and STEM learning environments, broadening participation in STEM, and STEM workforce development. The program supports the accumulation of robust evidence to inform efforts to understand, build theory to explain, and suggest intervention and innovations to address persistent.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "EDU",
+ "org_dir_long_name": "Directorate for STEM Education",
+ "div_abbr": "DRL",
+ "org_div_long_name": "Division of Research on Learning in Formal and Informal Settings (DRL)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Jaclyn",
+   "pi_last_name": "Ocumpaugh",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jaclyn Ocumpaugh",
+   "pi_email_addr": "jocumpau@cougarnet.uh.edu",
+   "nsf_id": "000624269",
+   "pi_start_date": "2026-01-15",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Maciej",
+   "pi_last_name": "Pankiewicz",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Maciej Pankiewicz",
+   "pi_email_addr": "mpank@upenn.edu",
+   "nsf_id": "000993976",
+   "pi_start_date": "2026-03-11",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Houston",
+  "inst_street_address": "4300 MARTIN LUTHER KING BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "HOUSTON",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "7137435773",
+  "inst_zip_code": "77204",
+  "inst_country_name": "United States",
+  "cong_dist_code": "18",
+  "st_cong_dist_code": "TX18",
+  "org_lgl_bus_name": "UNIVERSITY OF HOUSTON SYSTEM",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "QKWEF8XLMTT3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Houston",
+  "perf_str_addr": "4300 MARTIN LUTHER KING BLVD",
+  "perf_city_name": "HOUSTON",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "77204",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "18",
+  "perf_st_cong_dist": "TX18",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "798000",
+   "pgm_ele_name": "ECR-EDU Core Research"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "8817",
+   "pgm_ref_txt": "STEM Learning & Learning Environments"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "04002526DB",
+   "fund_name": "NSF STEM Education",
+   "fund_symb_id": "040106"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2025,
+   "fund_oblg_amt": 84343.0
+  }
+ ],
+ "por": null
+}

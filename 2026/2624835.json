@@ -1,0 +1,97 @@
+{
+ "awd_id": "2624835",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Photoelectrosynthetic Aminoxyl Catalyzed Alcohol Oxidation",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032922418",
+ "po_email": "cread@nsf.gov",
+ "po_sign_block_name": "Carole Read",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2027-05-31",
+ "tot_intn_awd_amt": 324218.0,
+ "awd_amount": 55181.0,
+ "awd_min_amd_letter_date": "2026-04-21",
+ "awd_max_amd_letter_date": "2026-04-21",
+ "awd_abstract_narration": "Lignocellulosic biomass offers a carbon-neutral alternative source of fuels and chemicals which are currently sourced from petroleum and other fossil fuels. Converting lignin, a largely underutilized yet chemically rich byproduct of the biorefining industry, to valuable aromatic platform chemicals is an energy-intensive process that has made this approach cost prohibitive. Recently, dye-sensitized photoelectrosynthetic cells (similar to photovoltaic cells) have emerged as a low-cost and environmentally friendly technology for converting solar energy into chemical fuels or electricity. These photoelectrochemical cells offer a means of using renewable solar energy to drive energy-intensive chemical conversions at ambient temperature and pressure. Here, the collaborative fundamental research project will study how a dye-sensitized photoanode can chemoselectively oxidize lignin with a suitable catalyst as a first step toward a complete light-driven lignin depolymerization process. This approach will expand on the use of heterogeneous catalysis for the oxidation of primary and secondary alcohols to produce carbonyl or carboxyl compounds for the fine chemical and pharmaceutical industries. This work represents a new application for dye-sensitized photoelectrosynthetic cells, and the research findings from the project will be disseminated to the public through research publications, conference presentations, and by organizing and hosting educational outreach programs for future professionals in the STEM field. The PIs will also actively recruit and support underrepresented minority students through the outreach program.\r\n\r\nOrganic oxidation reactions are important in organic synthesis or lignocellulosic biomass processing. Chemoselective oxidation of the aliphatic and/or benzylic alcohol moieties in lignin is a good target for controlling the degradation of lignin to generate desired small molecular products. This project aims to elucidate a photoelectrosynthetic chemoselective oxidation of alcohol moieties in lignin by combining the use of aminoxyl mediators with a dye-sensitized photoanode (DSP) at room temperature. Essential to this approach is the use of a dye-sensitized electrode interface to activate a nitroxyl mediator via light-induced charge separation. This presents both a new approach for driving the photochemical oxidation of the secondary benzylic alcohol and the primary aliphatic alcohol functional groups found in lignin, as well as a new photocatalytic application for dye-sensitized photoelectrosynthetic cells, which have traditionally focused on solar water splitting. The approach will involve (1) the synthesis of photoactive polymeric catalysts and the elucidation of their underlying photochemical electron transfer properties for activating nitroxyl mediators, (2) the fabrication and evaluation of mesoporous semiconductor-based electrodes specifically designed for the chemoselective oxidation of lignin dimer model compounds with a series of nitroxyl mediators, and (3) the elucidation of mechanistic pathways for the light-driven oxidation of 2o benzylic and 1o aliphatic alcohols using a DSP and address practical challenges presented by the use of oligomer model compounds and technical lignin. This research is significant as a first test case of a DSP to carry out the selective oxidation of real lignin at room temperature as a first step toward light-driven biomass conversion to value-added chemicals.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Gyu",
+   "pi_last_name": "Leem",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Gyu Leem",
+   "pi_email_addr": "gyu.leem@utrgv.edu",
+   "nsf_id": "000803323",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "The University of Texas Rio Grande Valley",
+  "inst_street_address": "1201 W UNIVERSITY DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "EDINBURG",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "9566652889",
+  "inst_zip_code": "785392909",
+  "inst_country_name": "United States",
+  "cong_dist_code": "15",
+  "st_cong_dist_code": "TX15",
+  "org_lgl_bus_name": "THE UNIVERSITY OF TEXAS RIO GRANDE VALLEY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "L3ATVUT2KNK7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "The University of Texas Rio Grande Valley",
+  "perf_str_addr": "1201 W UNIVERSITY DR",
+  "perf_city_name": "EDINBURG",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "785392909",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "15",
+  "perf_st_cong_dist": "TX15",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "140100",
+   "pgm_ele_name": "Catalysis"
+  },
+  {
+   "pgm_ele_code": "764400",
+   "pgm_ele_name": "EchemS-Electrochemical Systems"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 55180.0
+  }
+ ],
+ "por": null
+}

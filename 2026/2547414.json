@@ -1,0 +1,98 @@
+{
+ "awd_id": "2547414",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Thermal refuge or cascading extinctions: evaluating the capacity of coastal foundation species to mitigate impacts of intensifying heat waves",
+ "cfda_num": "47.050",
+ "org_code": "06040000",
+ "po_phone": "7032924753",
+ "po_email": "skamel@nsf.gov",
+ "po_sign_block_name": "Stephanie Kamel",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 209305.0,
+ "awd_amount": 209305.0,
+ "awd_min_amd_letter_date": "2026-03-19",
+ "awd_max_amd_letter_date": "2026-03-19",
+ "awd_abstract_narration": "Heat waves are increasing across the U.S., altering the health of coastal ecosystems and, by extension, the health and welfare of the American public who depend on coastal resources. The success of coastal systems may depend on species that create habitat, protecting the overall ecological community from heat-wave impacts. Seaweed canopies and shellfish beds can provide shade and retain moisture, maintaining a cooler, damper environment that buffers the effects of heat waves. This project evaluates the ability of two of the most abundant habitat-forming species on the U.S. coastline \u2013 rockweeds and mussels \u2013 to maximize the survival of coastal species experiencing increasing heat waves along the west coast of North America from California to Alaska. The project combines observations during natural heat-wave events, heating experiments, and physiological studies of habitat-formers and the plants and animals they support to identify the vulnerabilities and refuges within the coastal ecosystem during these extreme events. The project will also provide training opportunities for students, expand course-based research experiences, and support outreach and knowledge exchange with environmental management agencies and the public. Together, these activities strengthen scientific capacity and improve understanding of coastal ecosystem resilience in a changing environment.\r\n\r\nTo evaluate the ability of coastal foundation species to mitigate impacts of extreme heat events, the investigators test the hypothesis that foundation species are more tolerant of heat waves than the associated species that they support. Rockweeds and mussels are abundant foundation species likely to withstand stressors that other, facilitated species are unable to tolerate. But intensification of heat-wave events could push foundation species beyond their limits. There is a critical need to understand the potential for foundation species to mitigate impacts of heat waves or for cascading local extinctions to occur associated with their losses. The investigators combine observations during natural heat-wave events and in situ heating experiments with measurements of environmental conditions and physiological performance of foundation species and associated species. The objectives are to (i) quantify foundation species\u2019 facilitation of associated communities by mitigating environmental stress; (ii) determine susceptibility of foundation species to heat-wave conditions and how their loss reshapes intertidal communities; (iii) identify physiological mechanisms underlying susceptibility of foundation and associated species to temperature stress; and (iv) predict outcomes of intensifying heat waves for foundation species and associated communities. The results of this research lay a strong foundation for anticipating the impacts of extreme heat events on the health of coastal ecosystems.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "OCE",
+ "org_div_long_name": "Division Of Ocean Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Luke",
+   "pi_last_name": "Miller",
+   "pi_mid_init": "P",
+   "pi_sufx_name": "",
+   "pi_full_name": "Luke P Miller",
+   "pi_email_addr": "luke.miller@sdsu.edu",
+   "nsf_id": "000559174",
+   "pi_start_date": "2026-03-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "San Diego State University Foundation",
+  "inst_street_address": "5250 CAMPANILE DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "SAN DIEGO",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "6195945731",
+  "inst_zip_code": "92182",
+  "inst_country_name": "United States",
+  "cong_dist_code": "51",
+  "st_cong_dist_code": "CA51",
+  "org_lgl_bus_name": "SAN DIEGO STATE UNIVERSITY FOUNDATION",
+  "org_prnt_uei_num": "H59JKGFZKHL7",
+  "org_uei_num": "H59JKGFZKHL7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "San Diego State University",
+  "perf_str_addr": "5500 CAMPANILE DR",
+  "perf_city_name": "SAN DIEGO",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "921820001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "51",
+  "perf_st_cong_dist": "CA51",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "165000",
+   "pgm_ele_name": "BIOLOGICAL OCEANOGRAPHY"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1174",
+   "pgm_ref_txt": "POPULATION DYNAMICS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 209305.0
+  }
+ ],
+ "por": null
+}

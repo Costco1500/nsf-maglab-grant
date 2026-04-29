@@ -1,0 +1,98 @@
+{
+ "awd_id": "2534517",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Structure and Function of Direct Delivery Peptides",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032927256",
+ "po_email": "nirosenz@nsf.gov",
+ "po_sign_block_name": "Nitsa Rosenzweig",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 200000.0,
+ "awd_amount": 200000.0,
+ "awd_min_amd_letter_date": "2026-03-26",
+ "awd_max_amd_letter_date": "2026-03-26",
+ "awd_abstract_narration": "Non-technical description\r\nEvery living cell is surrounded by a very thin membrane barrier that keeps most large and water-soluble molecules out of the cell. The membrane protects the cell, but it also makes it hard to deliver useful cargo molecules, such as drugs, into cells. Short molecules called cell penetrating peptides can sometimes carry cargo across this barrier, but most known examples work inefficiently and tend to trap their cargo inside internal compartments where the cargo cannot do its job. Recently, researchers discovered a new class of peptides that behave differently. These peptides can move directly across the cell membrane and deliver cargo molecules with much higher efficiency and without entrapment. The goal of this project is to understand how these unusual direct delivery peptides cross cell membranes and why they work better than earlier examples. The team studies how the peptides interact with the lipids that make up cell membranes and how the chemical complexity of real cell membranes affects the interactions. The team develops laboratory membrane systems that closely mimic natural cell membranes to study the interactions in detail. By uncovering the rules that allow peptides to cross membranes directly, this work helps scientists design new molecules to deliver useful cargos into cells. The project also supports the training of undergraduate and graduate students in interdisciplinary research and shares results through publications and outreach activities that introduce students to the science of cell membranes and biomaterials.\r\n\r\n\r\nTechnical description\r\nThe plasma membrane of a cell prevents most hydrophilic macromolecules from entering the cytosol. Classical cell penetrating peptides such as tat and penetratin can deliver these cargos, but they rely on endocytosis. This pathway is inefficient and often traps the cargo inside intracellular vesicles where they are degraded. Recently discovered direct delivery peptides perform much better and use a different mechanism. These peptides can deliver many kinds of cargo to the cytosol at low concentrations and with high efficiency. Current evidence suggests that they cross the plasma membrane by direct translocation, but the molecular basis of this process is still unclear. The goal of this project is to identify the peptide structural features and peptide\u2013lipid interactions that allow efficient direct plasma membrane translocation. The central hypothesis of this work is that these peptides adopt flexible conformations that promote strong interactions between arginine side chains and lipid headgroups at the membrane surface, along with cooperative interactions involving aromatic residues. To test this idea, the team carries out systematic structure\u2013activity and mechanistic studies that compare classical cell penetrating peptides with direct delivery peptides under the same experimental conditions. Plasma membrane lipids are isolated from plasma membrane\u2013derived vesicles and used to build customizable lipid mixtures that reproduce the chemical complexity of biological membranes. The team measures peptide binding, translocation efficiency, structural dynamics, and peptide\u2013lipid interactions in these systems and relate those properties to delivery activity. These studies define the molecular principles that allow efficient membrane translocation and guide the design of new peptide-based delivery materials that can transport a wide range of cargos into living cells.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Myriam",
+   "pi_last_name": "Cotten",
+   "pi_mid_init": "L",
+   "pi_sufx_name": "",
+   "pi_full_name": "Myriam L Cotten",
+   "pi_email_addr": "cottenmy@oregonstate.edu",
+   "nsf_id": "000482758",
+   "pi_start_date": "2026-03-26",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Oregon State University",
+  "inst_street_address": "1500 SW JEFFERSON AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "CORVALLIS",
+  "inst_state_code": "OR",
+  "inst_state_name": "Oregon",
+  "inst_phone_num": "5417374933",
+  "inst_zip_code": "973318655",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "OR04",
+  "org_lgl_bus_name": "OREGON STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "MZ4DYXE1SL98"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Oregon State University",
+  "perf_str_addr": "1500 SW JEFFERSON AVE",
+  "perf_city_name": "CORVALLIS",
+  "perf_st_code": "OR",
+  "perf_st_name": "Oregon",
+  "perf_zip_code": "973318655",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "OR04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "762300",
+   "pgm_ele_name": "BIOMATERIALS PROGRAM"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7573",
+   "pgm_ref_txt": "BIO-RELATED MATERIALS RESEARCH"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 200000.0
+  }
+ ],
+ "por": null
+}

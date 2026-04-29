@@ -1,0 +1,122 @@
+{
+ "awd_id": "2619256",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Student and Postdoc Travel Support for Society of Engineering Science Conference (SES2026); West Lafayette, Indiana; 11-14 October 2026",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7022924526",
+ "po_email": "ksolanki@nsf.gov",
+ "po_sign_block_name": "Kiran Solanki",
+ "awd_eff_date": "2026-06-01",
+ "awd_exp_date": "2027-05-31",
+ "tot_intn_awd_amt": 35000.0,
+ "awd_amount": 35000.0,
+ "awd_min_amd_letter_date": "2026-04-20",
+ "awd_max_amd_letter_date": "2026-04-20",
+ "awd_abstract_narration": "This grant provides travel support to approximately 40 graduate students and postdoctoral fellows to present their research at the 2026 Annual Technical Meeting of the Society of Engineering Science (SES2026), which will be held at Purdue University in West Lafayette, Indiana, 11-14 October 2026. The SES Annual Meeting is a premier international forum in mechanics, bringing together researchers across engineering, physical sciences, mathematics, quantum mechanics, AI/ML, and related disciplines. Through focused symposia and poster sessions, the conference promotes the dissemination of cutting-edge research and fosters interdisciplinary dialogue within the mechanics and materials community.\r\n\r\nThe primary goal of this grant is to enable outstanding graduate students and postdoctoral scholars to present their work to a broad audience of leading experts and peers, thereby enhancing the visibility and impact of their research. Participation in SES2026 will provide these early-career researchers with valuable opportunities to receive feedback, generate new ideas, and establish professional connections that support long-term career development. By facilitating strong participation from trainees across a wide range of institutions, this project advances NSF\u2019s goal of building, retaining, and recruiting the next generation workforce in mechanics of materials and structures including area such as quantum mechanics, AI/ML etc., strengthening both the research community and the nation\u2019s scientific enterprise.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Kejie",
+   "pi_last_name": "Zhao",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Kejie Zhao",
+   "pi_email_addr": "kjzhao@purdue.edu",
+   "nsf_id": "000677365",
+   "pi_start_date": "2026-04-20",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Thomas",
+   "pi_last_name": "Siegmund",
+   "pi_mid_init": "H",
+   "pi_sufx_name": "",
+   "pi_full_name": "Thomas H Siegmund",
+   "pi_email_addr": "siegmund@ecn.purdue.edu",
+   "nsf_id": "000109125",
+   "pi_start_date": "2026-04-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Purdue University",
+  "inst_street_address": "2550 NORTHWESTERN AVE # 1100",
+  "inst_street_address_2": "",
+  "inst_city_name": "WEST LAFAYETTE",
+  "inst_state_code": "IN",
+  "inst_state_name": "Indiana",
+  "inst_phone_num": "7654941055",
+  "inst_zip_code": "47906",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "IN04",
+  "org_lgl_bus_name": "PURDUE UNIVERSITY",
+  "org_prnt_uei_num": "YRXVL4JYCEF5",
+  "org_uei_num": "YRXVL4JYCEF5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Purdue University",
+  "perf_str_addr": "2550 NORTHWESTERN AVE # 1100",
+  "perf_city_name": "WEST LAFAYETTE",
+  "perf_st_code": "IN",
+  "perf_st_name": "Indiana",
+  "perf_zip_code": "47906",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "IN04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "163000",
+   "pgm_ele_name": "Mechanics of Materials and Str"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "022E",
+   "pgm_ref_txt": "SOLID MECHANICS"
+  },
+  {
+   "pgm_ref_code": "118E",
+   "pgm_ref_txt": "GRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "163Z",
+   "pgm_ref_txt": "Quantum Education & Workforce Developmnt"
+  },
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 35000.0
+  }
+ ],
+ "por": null
+}

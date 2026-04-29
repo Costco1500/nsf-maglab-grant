@@ -1,0 +1,122 @@
+{
+ "awd_id": "2611305",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: New Regimes of Coherent Nonequilibrium Dynamics in Quantum Many-Body Systems",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032924940",
+ "po_email": "mkukla@nsf.gov",
+ "po_sign_block_name": "Maija Kukla",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-08-31",
+ "tot_intn_awd_amt": 470284.0,
+ "awd_amount": 206550.0,
+ "awd_min_amd_letter_date": "2025-12-31",
+ "awd_max_amd_letter_date": "2025-12-31",
+ "awd_abstract_narration": "NONTECHNICAL SUMMARY\r\n \r\nThis CAREER award supports theoretical research and education in the broad field of nonequilibrium quantum dynamics with a view towards emerging quantum technologies. Quantum computing is a new mode of computation that harnesses the principles of quantum mechanics to store and process information. Rapid experimental progress is ushering in an era of useful near-term quantum computing platforms, with potential applications ranging from cryptography to drug design. Quantum computation relies on controlling the nonequilibrium dynamics of systems of many interacting quantum particles. Comprehending such dynamics thus plays a critical role in enabling future advances.\r\n \r\nMany-particle quantum systems tend to lose information about the state in which they were prepared. This tendency, known as quantum ergodicity, is detrimental to quantum computation, which hinges on the ability to preserve delicate quantum states and perform operations on them. The research component of this project will develop a theoretical understanding of a variety of mechanisms through which quantum ergodicity can be avoided. It will also consider how to realize these mechanisms on present-day quantum hardware with the long-term goal of expanding the toolkit for the study and manipulation of complex quantum systems.\r\n \r\nQuantum science and technology has been identified as a key national research priority. Sustaining leadership in this field requires nurturing a robust quantum workforce. To this end, the education component of this project includes developing an interdisciplinary quantum computing curriculum, whose success will grow the quantum talent pipeline. The principal investigator will also partner with institutional initiatives to engage in outreach around quantum physics topics. These activities will reach hundreds of precollege and college students and tap into popular excitement about quantum physics using hands-on activities and active learning approaches.\r\n \r\nTECHNICAL SUMMARY\r\n \r\nThis CAREER award supports theoretical research and education in the broad field of nonequilibrium quantum dynamics with a view towards emerging quantum technologies. The research component addresses the foundational question of how quantum many-body systems can fail to relax to thermal equilibrium and maintain quantum coherence in the presence of strong interactions.\r\n \r\nResearch activities are organized into three interrelated thrusts whose goals are: (1) Elucidate the role of emergent dynamical constraints in the far-from-equilibrium behavior of gauge theories and related quantum spin models. This question will be investigated using a combination of perturbation theory and numerical exact diagonalization to extract the timescales of relaxation processes in such systems. (2) Explore a general construction of quantum many-body scars, a dynamical regime where thermalization can be avoided by preparing the system in a special class of initial states. The construction hinges on the use of infinite-temperature thermofield-double states, which are of interest in both the high-energy physics and quantum information science communities. (3) Discover novel roadblocks to thermalization and decoherence intrinsic to quantum circuits, the natural setting for quantum computation. This project focuses on quantum circuits related to classical cellular automata, as well as circuits based on deterministic aperioidic sequences. All three topics are relevant to present-day experiments on platforms including cold atomic gases of bosons and fermions, arrays of Rydberg atoms in optical tweezers, and present day noisy intermediate-scale quantum hardware.\r\n \r\nQuantum science and technology has been identified as a key national research priority. Sustaining leadership in this field requires nurturing a robust quantum workforce. To this end, the education component of this project includes developing an interdisciplinary quantum computing curriculum, whose success will grow the quantum talent pipeline. The principal investigator will also partner with institutional initiatives to engage in outreach around quantum physics topics. These activities will reach hundreds of precollege and college students and tap into popular excitement about quantum physics using hands-on activities and active learning approaches.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Thomas",
+   "pi_last_name": "Iadecola",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Thomas Iadecola",
+   "pi_email_addr": "iadecola@iastate.edu",
+   "nsf_id": "000827996",
+   "pi_start_date": "2025-12-31",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Pennsylvania State Univ University Park",
+  "inst_street_address": "201 OLD MAIN",
+  "inst_street_address_2": "",
+  "inst_city_name": "UNIVERSITY PARK",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "8148651372",
+  "inst_zip_code": "16802",
+  "inst_country_name": "United States",
+  "cong_dist_code": "15",
+  "st_cong_dist_code": "PA15",
+  "org_lgl_bus_name": "THE PENNSYLVANIA STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NPM2J7MSCF61"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Pennsylvania State Univ University Park",
+  "perf_str_addr": "201 OLD MAIN",
+  "perf_city_name": "UNIVERSITY PARK",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "16802",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "15",
+  "perf_st_cong_dist": "PA15",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "176500",
+   "pgm_ele_name": "CONDENSED MATTER & MAT THEORY"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  },
+  {
+   "pgm_ref_code": "8084",
+   "pgm_ref_txt": "CDS&E"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002526DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 12399.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2025,
+   "fund_oblg_amt": 194151.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,118 @@
+{
+ "awd_id": "2548189",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "REU Site: Integrative Cell and Molecular Biology",
+ "cfda_num": "47.074",
+ "org_code": "08080000",
+ "po_phone": "7032928165",
+ "po_email": "asimcox@nsf.gov",
+ "po_sign_block_name": "Amanda Simcox",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2029-04-30",
+ "tot_intn_awd_amt": 416025.0,
+ "awd_amount": 416025.0,
+ "awd_min_amd_letter_date": "2026-04-15",
+ "awd_max_amd_letter_date": "2026-04-15",
+ "awd_abstract_narration": "The program, Integrative Cell and Molecular Biology, will immerse undergraduate students in hands-on research that explores how life works across many levels, from molecules and cells to whole organisms and their environments. This award is important because many of today\u2019s biggest questions in biology require scientists to connect ideas and methods from different fields rather than study one level of life in isolation. By bringing students into an interdisciplinary research community, the program will help prepare the next generation of scientists for careers in research, biotechnology, health, and education. It will also expand access to research experiences for students from across the nation, especially those with limited opportunities at their home institutions. Participants will work closely with faculty mentors, develop research questions, carry out experiments, analyze results, and present their findings to the campus community. Weekly seminars and workshops will strengthen scientific communication, professional skills, and understanding of research careers. The program also encourages engagement with the broader community by providing opportunities for participants to mentor local K\u201312 students in science activities. Assessment of the program includes participant surveys, mentor evaluations, and long-term tracking of student educational and career outcomes. Students apply to the REU site using NSF ETAP (Education and Training Application: https://etap.nsf.gov). The training students will receive is aligned with the NSF priorities in Quantum Information Science and Biotechnology.\r\n\r\nThe scientific focus of the program is integrative cell and molecular biology, with research opportunities centered in the Department of Biological Sciences and involving faculty from genetics, cell biology, physiology, neuroscience, evolution, ecology, biochemistry, and engineering. The program emphasizes comparative and interdisciplinary approaches that link molecular mechanisms to cellular function, organismal biology, and broader biological systems. Each student will work with a primary mentor and a secondary mentor from a collaborating field to encourage intellectual integration across disciplines. Example projects may examine gene regulation, cell signaling, neural function, metabolism, host-microbe interactions, evolutionary adaptation, or other fundamental biological processes using modern molecular, cellular, imaging, and computational methods. Professional development will include laboratory group meetings, scientific writing, the publication process, graduate school preparation, and training in the responsible and ethical conduct of research. Program assessment will evaluate student learning, mentor feedback, research progress, and longer-term persistence in STEM education and research careers.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "DBI",
+ "org_div_long_name": "Division of Biological Infrastructure",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Xuemin",
+   "pi_last_name": "Lu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Xuemin Lu",
+   "pi_email_addr": "xlu1@nd.edu",
+   "nsf_id": "000894349",
+   "pi_start_date": "2026-04-15",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Michelle",
+   "pi_last_name": "Whaley",
+   "pi_mid_init": "A",
+   "pi_sufx_name": "",
+   "pi_full_name": "Michelle A Whaley",
+   "pi_email_addr": "michelle.a.whaley.3@nd.edu",
+   "nsf_id": "000475005",
+   "pi_start_date": "2026-04-15",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Notre Dame",
+  "inst_street_address": "940 GRACE HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "NOTRE DAME",
+  "inst_state_code": "IN",
+  "inst_state_name": "Indiana",
+  "inst_phone_num": "5746317432",
+  "inst_zip_code": "465565708",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "IN02",
+  "org_lgl_bus_name": "UNIVERSITY OF NOTRE DAME DU LAC",
+  "org_prnt_uei_num": "FPU6XGFXMBE9",
+  "org_uei_num": "FPU6XGFXMBE9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Notre Dame",
+  "perf_str_addr": "940 GRACE HALL",
+  "perf_city_name": "NOTRE DAME",
+  "perf_st_code": "IN",
+  "perf_st_name": "Indiana",
+  "perf_zip_code": "465565708",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "IN02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "113900",
+   "pgm_ele_name": "RSCH EXPER FOR UNDERGRAD SITES"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  },
+  {
+   "pgm_ref_code": "8038",
+   "pgm_ref_txt": "Biotechnology"
+  },
+  {
+   "pgm_ref_code": "9250",
+   "pgm_ref_txt": "REU SITE-Res Exp for Ugrd Site"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 416025.0
+  }
+ ],
+ "por": null
+}

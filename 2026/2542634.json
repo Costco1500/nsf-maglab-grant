@@ -1,0 +1,106 @@
+{
+ "awd_id": "2542634",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Towards a data-driven systems and control theory",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032928126",
+ "po_email": "yhuang@nsf.gov",
+ "po_sign_block_name": "Yih-Fang Huang",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 570000.0,
+ "awd_amount": 570000.0,
+ "awd_min_amd_letter_date": "2026-03-19",
+ "awd_max_amd_letter_date": "2026-03-19",
+ "awd_abstract_narration": "This NSF CAREER project aims to create new ways to control complex systems using data. Modern technologies such as autonomous vehicles, intelligent robots, advanced energy systems, and smart infrastructure must make decisions in real time while operating in uncertain and rapidly changing environments. Traditional control methods rely on detailed mathematical models of how a system behaves, but building such models is often difficult, expensive, or even impossible for today\u2019s highly complex systems. This project will bring transformative change by developing a new scientific foundation that allows engineers to design reliable control strategies directly from measured data, without requiring precise models. This will be achieved by creating mathematical tools that use time-series measurements to understand system behavior and guide decision-making. The intellectual merit of the project includes advancing the theoretical foundations of data-driven control, addressing fundamental open questions in modelling, analysis, and control design for complex dynamical systems, and developing methods that learn and adapt in real time while providing guarantees on performance and safety. The broader impacts of the project include improving the reliability and safety of next-generation autonomous technologies and integrating research results into education and outreach activities that prepare students and the broader community for a data-driven technological future.\r\n\r\nDespite growing interest in data-driven control, ensuring robustness under uncertainty and enabling real-time adaptation remain fundamental open challenges. Many existing approaches rely on fixed offline data or uncertainty models that are incompatible with control design, preventing their safe deployment in real-world environments. This project overcomes these limitations by adopting a behavioral systems framework, where the system is defined directly by its trajectories rather than intermediate parametric models. This unifying behavior-based perspective drives three coordinated research efforts. The first develops principled uncertainty modelling and robust control methods directly from data, ensuring rigorous safety and performance guarantees. The second incorporates streaming data into the behavioral framework to create adaptive algorithms capable of continuous learning and adaptation in complex, changing environments. The third validates this theory through high-fidelity simulations and robotics experiments. Together, these research efforts establish a unified, reliable foundation for the data-driven control of complex systems.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Jeremy",
+   "pi_last_name": "Coulson",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jeremy Coulson",
+   "pi_email_addr": "jeremy.coulson@wisc.edu",
+   "nsf_id": "000945247",
+   "pi_start_date": "2026-03-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Wisconsin-Madison",
+  "inst_street_address": "21 N PARK ST STE 6301",
+  "inst_street_address_2": "",
+  "inst_city_name": "MADISON",
+  "inst_state_code": "WI",
+  "inst_state_name": "Wisconsin",
+  "inst_phone_num": "6082623822",
+  "inst_zip_code": "537151218",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "WI02",
+  "org_lgl_bus_name": "UNIVERSITY OF WISCONSIN SYSTEM",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "LCLSJAGTNZQ7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Wisconsin-Madison",
+  "perf_str_addr": "21 N PARK ST STE 6301",
+  "perf_city_name": "MADISON",
+  "perf_st_code": "WI",
+  "perf_st_name": "Wisconsin",
+  "perf_zip_code": "537151218",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "WI02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "760700",
+   "pgm_ele_name": "EPCL: Energy, Power, Control,"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "092E",
+   "pgm_ref_txt": "Control systems & applications"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "8888",
+   "pgm_ref_txt": "LEARNING & INTELLIGENT SYSTEMS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 570000.0
+  }
+ ],
+ "por": null
+}

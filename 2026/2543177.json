@@ -1,0 +1,106 @@
+{
+ "awd_id": "2543177",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Energy-Efficient and Compact Foundation Model for Universal Virtual Sensing in Dynamic Energy Systems",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032928126",
+ "po_email": "yhuang@nsf.gov",
+ "po_sign_block_name": "Yih-Fang Huang",
+ "awd_eff_date": "2026-08-15",
+ "awd_exp_date": "2031-07-31",
+ "tot_intn_awd_amt": 587981.0,
+ "awd_amount": 587981.0,
+ "awd_min_amd_letter_date": "2026-03-17",
+ "awd_max_amd_letter_date": "2026-03-17",
+ "awd_abstract_narration": "This NSF CAREER project aims to develop a new class of energy-efficient artificial intelligence (AI) models that can infer the internal behavior of complex energy systems from limited sensor measurements. Many critical infrastructures, including power grids and thermal energy systems, contain regions that cannot be directly instrumented, yet safe and reliable operation requires knowledge of internal conditions such as temperature, voltage, and power balance. Existing AI methods are often computationally intensive, tailored to a single system or component, and challenging to deploy in power-constrained environments such as substations, industrial facilities, and remote monitoring stations. The project will bring transformative change by creating compact foundation models that learn the governing structure of dynamic energy systems and reconstruct unmeasured states in real-time while operating within strict energy budgets on facility-grade or fog-level compute. This will be achieved by integrating physics-aware learning methods, adaptive modeling strategies, and energy-efficient architectures. The intellectual merit of the project includes advancing the theoretical foundations for compact foundation models that generalize across heterogeneous dynamic energy systems and establishing principles for energy-efficient AI. The broader impacts of the project include improving the reliability and resilience of national energy infrastructure, enabling real-time monitoring of critical systems with limited sensing coverage, developing open-access educational curricula on AI for energy systems, and training the next generation of students at the intersection of artificial intelligence, energy engineering, and infrastructure resilience.\r\nThe project addresses a fundamental challenge in modern energy infrastructure: many systems are governed by differential\u2013algebraic equations, which couple dynamic physical processes with network constraints, as seen in electric power grids where dynamic generator behavior must satisfy algebraic power-flow balance constraints. Traditional monitoring and simulation approaches are often too computationally expensive for real-time deployment and too specialized to generalize across different energy technologies. This research develops a compact neural-operator foundation model that learns mappings between sparse sensor observations and full system state fields while incorporating physical constraints through topology-aware representations and constraint-aware calibration. A neuroscience-inspired spiking neural layer enables event-driven inference that reduces energy consumption relative to conventional neural networks, supporting deployment on embedded edge platforms. The framework will be validated on representative dynamic energy systems, including power-grid state estimation using sparse phasor measurement unit observations, together with hardware-in-the-loop experiments that demonstrate real-time operation under strict power constraints. Together, these CAREER activities will establish energy-efficient foundation models that can be deployed across diverse energy infrastructures without reliance on centralized cloud computing.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Syed Bahauddin",
+   "pi_last_name": "Alam",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Syed Bahauddin Alam",
+   "pi_email_addr": "alams@illinois.edu",
+   "nsf_id": "0000A3PYZ",
+   "pi_start_date": "2026-03-17",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Illinois at Urbana-Champaign",
+  "inst_street_address": "506 S WRIGHT ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "URBANA",
+  "inst_state_code": "IL",
+  "inst_state_name": "Illinois",
+  "inst_phone_num": "2173332187",
+  "inst_zip_code": "618013620",
+  "inst_country_name": "United States",
+  "cong_dist_code": "13",
+  "st_cong_dist_code": "IL13",
+  "org_lgl_bus_name": "UNIVERSITY OF ILLINOIS",
+  "org_prnt_uei_num": "V2PHZ2CSCH63",
+  "org_uei_num": "Y8CWNJRCNN91"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Illinois at Urbana-Champaign",
+  "perf_str_addr": "506 S WRIGHT ST",
+  "perf_city_name": "URBANA",
+  "perf_st_code": "IL",
+  "perf_st_name": "Illinois",
+  "perf_zip_code": "618013620",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "13",
+  "perf_st_cong_dist": "IL13",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "760700",
+   "pgm_ele_name": "EPCL: Energy, Power, Control,"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "155E",
+   "pgm_ref_txt": "Electric power networks"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 587981.0
+  }
+ ],
+ "por": null
+}

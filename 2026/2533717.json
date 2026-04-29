@@ -1,0 +1,93 @@
+{
+ "awd_id": "2533717",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Interfacial Structural Dynamics in Aqueous Zinc-Ion Batteries with Non-Newtonian Quasi-Solid-State Electrolytes",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032922418",
+ "po_email": "cread@nsf.gov",
+ "po_sign_block_name": "Carole Read",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2029-02-28",
+ "tot_intn_awd_amt": 306539.0,
+ "awd_amount": 306539.0,
+ "awd_min_amd_letter_date": "2026-02-11",
+ "awd_max_amd_letter_date": "2026-02-11",
+ "awd_abstract_narration": "Reliable, safe, and affordable energy storage is essential for maintaining a resilient electric grid and supporting economic growth. Many rechargeable batteries fail due to the formation of needle-like metal structures called dendrites. Dendrite formation reduces storage capacity and shortens battery life. Aqueous zinc-based batteries use abundant materials, have low safety risks, and offer cost advantages. However, uncontrolled zinc metal growth on the battery electrode limits their practical use. This project will study a new class of electrolytes. They combine liquid-like ion transport with solid-like mechanical strength to resist dendrite formation. The project will identify processes that control metal deposition and long-term performance. The results will support the development of safer, long-lasting, reliable energy storage systems. The results will also benefit manufacturing of high performance energy technologies.\r\n\r\nThe goal of this project is to understand and control zinc dendrite formation by linking electrolyte mechanical properties to interfacial metal growth dynamics. The project will design quasi-solid electrolytes containing swelling clay particles and tune their physical and chemical properties to regulate zinc ion transport and deposition behavior. Specialized in-situ battery cells will be developed to enable three-dimensional X-ray imaging of zinc nucleation, growth, and degradation during battery operation. This non-destructive approach allows direct visualization of early-stage metal growth under realistic conditions. Because dendrite formation is localized and sporadic, machine learning methods will be applied to analyze large image datasets, enabling automated detection of nucleation events, identification of growth patterns, and recognition of failure indicators. By integrating electrolyte design, operando imaging, and data-driven analysis, the project will establish fundamental design principles for suppressing dendrite growth and improving the stability and lifetime of zinc metal batteries.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Yijin",
+   "pi_last_name": "Liu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Yijin Liu",
+   "pi_email_addr": "liuyijin@utexas.edu",
+   "nsf_id": "000949338",
+   "pi_start_date": "2026-02-11",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Texas at Austin",
+  "inst_street_address": "110 INNER CAMPUS DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "AUSTIN",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "5124716424",
+  "inst_zip_code": "787121139",
+  "inst_country_name": "United States",
+  "cong_dist_code": "25",
+  "st_cong_dist_code": "TX25",
+  "org_lgl_bus_name": "UNIVERSITY OF TEXAS AT AUSTIN",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "V6AFQPN18437"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Texas at Austin",
+  "perf_str_addr": "110 INNER CAMPUS DR",
+  "perf_city_name": "AUSTIN",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "787121139",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "25",
+  "perf_st_cong_dist": "TX25",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "764400",
+   "pgm_ele_name": "EchemS-Electrochemical Systems"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 306539.0
+  }
+ ],
+ "por": null
+}

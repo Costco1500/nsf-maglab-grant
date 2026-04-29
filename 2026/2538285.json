@@ -1,0 +1,102 @@
+{
+ "awd_id": "2538285",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Testing Hydrothermal Activity Changes Over Time Using Metal Records from the Pacific Ocean",
+ "cfda_num": "47.050",
+ "org_code": "06040000",
+ "po_phone": "7032922952",
+ "po_email": "gchriste@nsf.gov",
+ "po_sign_block_name": "Gail Christeson",
+ "awd_eff_date": "2026-03-15",
+ "awd_exp_date": "2028-02-29",
+ "tot_intn_awd_amt": 164940.0,
+ "awd_amount": 164940.0,
+ "awd_min_amd_letter_date": "2026-03-23",
+ "awd_max_amd_letter_date": "2026-03-23",
+ "awd_abstract_narration": "Hydrothermal vents are an important source of dissolved metals to the deep ocean. Recent studies imply that changes in hydrothermal activity at mid-ocean ridges are linked with variations in sea level. The idea is that higher sea levels will increase pressure and reduce hydrothermal activity, while lower sea levels will have the opposite effect. This study will test the hypothesis linking sea level and hydrothermal activity by studying hydrothermal metal fluxes in sedimentary records at different ages in the southern Pacific. The project leverages existing sedimentary materials from NSF-funded repositories. These results will improve understanding of how seafloor processes influence ocean chemistry and the availability of metals that support marine life. The project will also provide training for students in analytical techniques and scientific research.\r\n\r\nPrevious studies of sedimentary cores near several mid-ocean ridges indicate that hydrothermal metal fluxes were greater during the last deglaciation than the Last Glacial Maximum. Additionally, results from the southern East Pacific Rise indicate that fluxes of 230Th to ridge crest sediments were much higher than the water column production rate, driven by hydrothermal scavenging and lateral transport of 230Th from the ridge flanks. This study will test whether metal flux records are controlled by sea level or alternatively, by changes in oxidation rate linked to ocean ventilation and changes in ocean circulation. The focus will be on developing high-quality metal flux records along a transect spanning from 300 km to 2500 km west of the southern East Pacific Rise. Analyses include constructing foraminiferal d18O records, 14C dating and 3He-normalized sediment fluxes, and metal concentration records. The results could have broad implications for understanding the links between the fluid and solid earth.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "OCE",
+ "org_div_long_name": "Division Of Ocean Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "David",
+   "pi_last_name": "Lund",
+   "pi_mid_init": "C",
+   "pi_sufx_name": "",
+   "pi_full_name": "David C Lund",
+   "pi_email_addr": "david.lund@uconn.edu",
+   "nsf_id": "000514656",
+   "pi_start_date": "2026-03-23",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Connecticut",
+  "inst_street_address": "438 WHITNEY RD EXTENSION UNIT 1133",
+  "inst_street_address_2": "",
+  "inst_city_name": "STORRS",
+  "inst_state_code": "CT",
+  "inst_state_name": "Connecticut",
+  "inst_phone_num": "8604863622",
+  "inst_zip_code": "062699018",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "CT02",
+  "org_lgl_bus_name": "UNIVERSITY OF CONNECTICUT",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "WNTPS995QBM7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Connecticut",
+  "perf_str_addr": "438 WHITNEY RD EXTENSION UNIT 1133",
+  "perf_city_name": "STORRS",
+  "perf_st_code": "CT",
+  "perf_st_name": "Connecticut",
+  "perf_zip_code": "062699018",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "CT02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "162000",
+   "pgm_ele_name": "Marine Geology and Geophysics"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1322",
+   "pgm_ref_txt": "SEA LEVEL CHANGES"
+  },
+  {
+   "pgm_ref_code": "1620",
+   "pgm_ref_txt": "MARINE GEOLOGY AND GEOPHYSICS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 164940.0
+  }
+ ],
+ "por": null
+}

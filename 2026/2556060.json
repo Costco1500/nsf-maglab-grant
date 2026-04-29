@@ -1,0 +1,122 @@
+{
+ "awd_id": "2556060",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Topology Students Workshop 2026",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032927972",
+ "po_email": "plimafil@nsf.gov",
+ "po_sign_block_name": "Paulo Lima Filho",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2027-04-30",
+ "tot_intn_awd_amt": 29998.0,
+ "awd_amount": 29998.0,
+ "awd_min_amd_letter_date": "2026-04-21",
+ "awd_max_amd_letter_date": "2026-04-21",
+ "awd_abstract_narration": "This grant will support the eighth Topology Students Workshop (TSW), a biennial five-day program to be held at Vanderbilt University from June 8\u201312, 2024. The workshop is intended for graduate students working in geometric group theory, geometry, and topology, and combines research engagement with professional development. Its purpose is to introduce participants to a broad spectrum of contemporary research while strengthening their abilities in communication, collaboration, and the exchange of mathematical ideas. The program will bring together roughly forty graduate students and ten mentors representing diverse research areas and career stages. Mentors will play an active role throughout the week, offering guidance on both research and professional growth. The schedule is designed to encourage substantial interaction, including extended time for discussion, feedback on presentations, and informal collaboration.\r\n \r\nThe central aims of TSW are to (a) broaden participants\u2019 exposure to current directions in topology and related fields, (b) develop their skills in presenting and discussing mathematics, and (c) provide insight into professional practices that are often not addressed in formal coursework. The research component spans topics such as contact and symplectic topology, 3-manifolds, hyperbolic geometry, group actions, and complex dynamics. Complementing this, the professional development program addresses topics including effective conference participation and strategies for building a research profile. Additional sessions will focus on networking practices, professional communication, and the academic job application process, as well as a panel discussion on career opportunities featuring mathematicians working in academia, industry, government, and secondary education. Mentors will also deliver research talks and propose problems suitable for participants beginning independent research. Further information about the workshop can be found at http://https://margalit.droppages.net/tsw26\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Dan",
+   "pi_last_name": "Margalit",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Dan Margalit",
+   "pi_email_addr": "dan.margalit@vanderbilt.edu",
+   "nsf_id": "000512332",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Caitlin",
+   "pi_last_name": "Leverson",
+   "pi_mid_init": "J",
+   "pi_sufx_name": "",
+   "pi_full_name": "Caitlin J Leverson",
+   "pi_email_addr": "cleverson@bard.edu",
+   "nsf_id": "000732549",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Rebecca",
+   "pi_last_name": "Winarski",
+   "pi_mid_init": "R",
+   "pi_sufx_name": "",
+   "pi_full_name": "Rebecca R Winarski",
+   "pi_email_addr": "rwinarsk@holycross.edu",
+   "nsf_id": "000767154",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Vanderbilt University",
+  "inst_street_address": "110 21ST AVE S",
+  "inst_street_address_2": "",
+  "inst_city_name": "NASHVILLE",
+  "inst_state_code": "TN",
+  "inst_state_name": "Tennessee",
+  "inst_phone_num": "6153222631",
+  "inst_zip_code": "372032416",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "TN05",
+  "org_lgl_bus_name": "VANDERBILT UNIVERSITY",
+  "org_prnt_uei_num": "K9AHBDTKCB55",
+  "org_uei_num": "GTNBNWXJ12D5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Vanderbilt University",
+  "perf_str_addr": "110 21ST AVE S",
+  "perf_city_name": "NASHVILLE",
+  "perf_st_code": "TN",
+  "perf_st_name": "Tennessee",
+  "perf_zip_code": "372032416",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "TN05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126700",
+   "pgm_ele_name": "TOPOLOGY"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 29998.0
+  }
+ ],
+ "por": null
+}

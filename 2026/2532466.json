@@ -1,0 +1,110 @@
+{
+ "awd_id": "2532466",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Dynamic Reversal Phenomena in Advanced Magnetic Nanostructures",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032922937",
+ "po_email": "jmadison@nsf.gov",
+ "po_sign_block_name": "Jonathan Madison",
+ "awd_eff_date": "2026-02-15",
+ "awd_exp_date": "2030-01-31",
+ "tot_intn_awd_amt": 556678.0,
+ "awd_amount": 556678.0,
+ "awd_min_amd_letter_date": "2026-02-04",
+ "awd_max_amd_letter_date": "2026-02-04",
+ "awd_abstract_narration": "NON-TECHNICAL SUMMARY\r\n\r\nThis project is building an improved understanding of how magnetic nanomaterials behave when they are placed in a magnetic field that oscillates back and forth in time. Also known as magnetic relaxation, these behaviors depend on the properties of the material, including what elements comprise the material, as well as what geometric shape the material is formed into. Intellectual merit: By changing the ratio of the elements included, as well as the length and diameter of rod-shaped magnetic particles, this project is delivering new knowledge about how these core properties affect the time-varying magnetism response in these materials. This new understanding could ultimately enable the use of these materials in technologies that can identify, image, and treat cancer and other diseases, improve detection of magnetic effects and materials in industrial applications such as advanced manufacturing, and consumer applications such as home and food health and safety. Broader Impacts: A future workforce is being trained to discover and implement technology that can improve the health and well-being of U.S. citizens. Finally, this project is explaining why these materials are so important to audiences of all ages and interests across the state of South Carolina, which already manufactures many goods whose continued improvement depends on an understanding of the raw materials that enter these factories.\r\n\r\nTECHNICAL SUMMARY\r\n\r\nDynamic relaxation in magnetic nanostructures, especially suspended in fluids, is very difficult to measure at frequencies higher than 100\u2019s of kHz, and as a result, researchers in this field are left using an over-simplified ratios to combine physical (Brownian) particle relaxation with magnetic (Neel) relaxation in these particles. Intellectual Merit: By measuring relaxation over a wider range of frequencies and particle number, this project will deliver an improved expression that more accurately combines these relaxation contributions. In addition, by varying both the composition of the magnetic material, and the aspect ratio of cylindrical nanorods, the contribution of particle magnetism (i.e., magnetization, anisotropy, and uniformity) will be separated from that arising from interactions between the particles, e.g. in a fluid, delivering engineers information needed to properly design and specify magnetism and size for nanostructured magnetic systems to be used in applications ranging from medical imaging, diagnostics, and treatment, to industrial optimization of manufacturing precision, relying on magnetic sensing and measurement. Broader Impacts: A future workforce skilled in magnetic nanomaterials and measurement is being trained to work in these factories and clinics to improve the health and economic security of U.S. citizens.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Olin",
+   "pi_last_name": "Mefford",
+   "pi_mid_init": "T",
+   "pi_sufx_name": "",
+   "pi_full_name": "Olin T Mefford",
+   "pi_email_addr": "mefford@clemson.edu",
+   "nsf_id": "000514237",
+   "pi_start_date": "2026-02-04",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Clemson University",
+  "inst_street_address": "201 SIKES HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "CLEMSON",
+  "inst_state_code": "SC",
+  "inst_state_name": "South Carolina",
+  "inst_phone_num": "8646562424",
+  "inst_zip_code": "296340001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "SC03",
+  "org_lgl_bus_name": "CLEMSON UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "H2BMNX7DSKU8"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Clemson University",
+  "perf_str_addr": "201 SIKES HALL",
+  "perf_city_name": "CLEMSON",
+  "perf_st_code": "SC",
+  "perf_st_name": "South Carolina",
+  "perf_zip_code": "296340001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "SC03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "177100",
+   "pgm_ele_name": "METAL & METALLIC NANOSTRUCTURE"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7237",
+   "pgm_ref_txt": "NANO NON-SOLIC SCI & ENG AWD"
+  },
+  {
+   "pgm_ref_code": "7573",
+   "pgm_ref_txt": "BIO-RELATED MATERIALS RESEARCH"
+  },
+  {
+   "pgm_ref_code": "8614",
+   "pgm_ref_txt": "Nanomaterials"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 556678.0
+  }
+ ],
+ "por": null
+}

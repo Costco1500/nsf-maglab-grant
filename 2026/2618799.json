@@ -1,0 +1,134 @@
+{
+ "awd_id": "2618799",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Participant Support for 2026 Additive Manufacturing of Soft Materials GRC; Manchester, New Hampshire; 18-26 July 2026",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7032924322",
+ "po_email": "psoman@nsf.gov",
+ "po_sign_block_name": "Pranav Soman",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2026-10-31",
+ "tot_intn_awd_amt": 10000.0,
+ "awd_amount": 10000.0,
+ "awd_min_amd_letter_date": "2026-03-31",
+ "awd_max_amd_letter_date": "2026-03-31",
+ "awd_abstract_narration": "This grant provides funding for students, postdoctoral researchers, and early career investigators to attend the Additive Manufacturing of Soft Materials Gordon Research Conference. The Additive Manufacturing of Soft Materials Gordon Research Conference (GRC) is a premier, international meeting dedicated to advancing the frontiers of science through the presentation of cutting-edge, unpublished research. The conference is intentionally structured to maximize scientific exchange and community building: invited talks emphasize forward-looking discoveries, extended discussion periods follow each presentation, and poster sessions highlight contributions from researchers at all career stages. The GRC uniquely cultivates scientific camaraderie, deep collaboration, and the formation of new research networks. Soft material additive manufacturing sits at the intersection of chemistry, physics, engineering, computation, and design. As the field accelerates toward programmable, multi-material, autonomous, and sustainability-centric manufacturing technologies, the need for interdisciplinary communities becomes increasingly urgent. Building on the success and momentum of prior GRCs in this area, the upcoming conference expands participation through the integrated Gordon Research Seminar, providing a dedicated platform for graduate students and postdoctoral researchers to present research, network, and engage with leading scientists. The organizational team is highly qualified and committed to creating an inclusive, intellectually rigorous environment that broadens participation and stimulates transformative ideas across the AM ecosystem. This conference is specifically designed to (1) broaden participation across career stages, institutional types, disciplines, and demographics; (2) provide structured and informal mentorship opportunities; and (3) accelerate interdisciplinary problem-solving.\r\n \r\nNext-generation additive manufacturing of soft materials requires an unprecedented degree of convergence. Progress depends on simultaneously understanding and controlling chemical reactivity, rheological behavior, and spatiotemporal processing\u2014an integrated \u201cmolecules-to-manufacturing\u201d framework. These foundational challenges directly influence print fidelity, resolution, speed, sustainability, and multi-functional performance of printed structures. The conference will gather world experts and rising leaders spanning polymer and materials chemistry, photopolymer science, rheology, computational modeling, digital design, machine learning, robotics, advanced instrumentation, bioinspired materials, and hybrid manufacturing. Talks will explore emerging directions including adaptive and stimuli-responsive materials, real-time process monitoring, autonomous closed-loop printing, multiscale simulation and characterization, multi-material and multi-modal fabrication, and sustainable life-cycle design. The Gordon Research Conference provides fertile ground for cultivating scientific communities and the future workforce. The Gordon Research Symposium introduces junior scientists to the conference format and offers leadership opportunities, professional development, and peer networking, strengthening the long-term vitality of the community. Poster sessions and open discussions invite contributions from all attendees, ensuring a robust exchange of ideas and exposure to advanced methodologies and emerging challenges in the field. The resulting collaborations and new partnerships\u2014spanning academia, national laboratories, startups, and industry\u2014are expected to drive innovation, support technology translation, and accelerate the emergence of sustainable additive manufacturing practices with societal benefits in environmental stewardship, human health, and national competitiveness.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Alshakim",
+   "pi_last_name": "Nelson",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Alshakim Nelson",
+   "pi_email_addr": "alshakim@uw.edu",
+   "nsf_id": "000735028",
+   "pi_start_date": "2026-03-31",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Gordon Research Conferences",
+  "inst_street_address": "5586 POST RD UNIT 2",
+  "inst_street_address_2": "",
+  "inst_city_name": "EAST GREENWICH",
+  "inst_state_code": "RI",
+  "inst_state_name": "Rhode Island",
+  "inst_phone_num": "4017834011",
+  "inst_zip_code": "028183454",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "RI02",
+  "org_lgl_bus_name": "GORDON RESEARCH CONFERENCES",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "XL5ANMKWN557"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Gordon Research Conferences",
+  "perf_str_addr": "5586 POST RD UNIT 2",
+  "perf_city_name": "EAST GREENWICH",
+  "perf_st_code": "RI",
+  "perf_st_name": "Rhode Island",
+  "perf_zip_code": "028183454",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "RI02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "088Y00",
+   "pgm_ele_name": "AM-Advanced Manufacturing"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "118E",
+   "pgm_ref_txt": "GRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "1467",
+   "pgm_ref_txt": "MATERIALS PROCESSING AND MANFG"
+  },
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  },
+  {
+   "pgm_ref_code": "8021",
+   "pgm_ref_txt": "Materials Engineering"
+  },
+  {
+   "pgm_ref_code": "8025",
+   "pgm_ref_txt": "Advanced Materials Processing"
+  },
+  {
+   "pgm_ref_code": "8037",
+   "pgm_ref_txt": "Advanced Manufacturing"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  },
+  {
+   "pgm_ref_code": "MANU",
+   "pgm_ref_txt": "MANUFACTURING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 10000.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,106 @@
+{
+ "awd_id": "2610155",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: RAPID: Drivers and implications of recent rapid sea ice decline in the Ross Sea",
+ "cfda_num": "47.078",
+ "org_code": "06090300",
+ "po_phone": "7032922930",
+ "po_email": "dporter@nsf.gov",
+ "po_sign_block_name": "David Porter",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2027-03-31",
+ "tot_intn_awd_amt": 22000.0,
+ "awd_amount": 22000.0,
+ "awd_min_amd_letter_date": "2026-04-13",
+ "awd_max_amd_letter_date": "2026-04-13",
+ "awd_abstract_narration": "This project will advance the understanding of causes and implications of recent extreme sea ice variability in the Antarctic through development of a research and logistical partnership with New Zealand. We focus on the Ross Sea as an area of strategic interest for the US and New Zealand, a major locus of recent variability, and as a key area of significance to global ocean circulation and intact ecosystem food webs, motivating the establishment of the Ross Sea Marine Protected Area (MPA). Understanding drivers of sea ice variability and its implications for this large and remote region requires integration across a range of approaches. This pilot study will integrate deployment and testing of advanced observing technology, modelling, and satellite remote sensing to assess capabilities and strategies for a broader integrated program to understand the drivers and implications of the recent rapid sea ice decline in the Ross Sea. This program seeks to advance capability in key areas, building a strategic collaboration between the United States Antarctic Program and the New Zealand Antarctic Research Program and other international partners, in alignment with the \u201cAntarctica InSync\u201d initiative, supporting coordinated, sustainable research in one of the world\u2019s most logistically challenging environments. This will foster increased collaboration and shared logistics support, and further enhance US leadership in the Antarctic. Insights from this work will help improve predictions of how the Southern Ocean and sea ice both respond to and influence global environmental change.\r\n\r\nAntarctic sea ice extent has exhibited extreme recent variability, with a modest long term increase culminating in 2015, followed by a dramatic decline in 2016 and record lows in both summer and winter in 2023, although with significant variability over the past decade. These changes in sea ice extent are likely closely related to changes in thickness. The causes of this recent variability and its implications have been identified as a key theme for the international research effort \u201cAntarctica InSync\u201d. This collaborative RAPID project will (1) evaluate advanced and emerging technology that can contribute to an observational network capable of capturing key processes across the Ross Sea, (2) improve and evaluate both satellite and model products with in situ observations, and (3) develop a combined modelling, satellite, and in situ observational strategy to understand these processes. This is centered on capability development through evaluation of techniques in the McMurdo region, leveraging existing programs and logistics. This capability can then be exploited in future projects through widespread deployment of in situ observations, integrated with a refined modelling and satellite observation strategy to address the complex coupled role of various atmosphere-ice-ocean processes in driving sea ice variability.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "OPP",
+ "org_div_long_name": "Office of Polar Programs (OPP)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Marilyn",
+   "pi_last_name": "Raphael",
+   "pi_mid_init": "N",
+   "pi_sufx_name": "",
+   "pi_full_name": "Marilyn N Raphael",
+   "pi_email_addr": "raphael@geog.ucla.edu",
+   "nsf_id": "000276969",
+   "pi_start_date": "2026-04-13",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Los Angeles",
+  "inst_street_address": "10889 WILSHIRE BLVD STE 700",
+  "inst_street_address_2": "",
+  "inst_city_name": "LOS ANGELES",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "3107940102",
+  "inst_zip_code": "900244200",
+  "inst_country_name": "United States",
+  "cong_dist_code": "36",
+  "st_cong_dist_code": "CA36",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA, LOS ANGELES",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "RN64EPNH8JC6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "National Center for Atmospheric Research",
+  "perf_str_addr": "1850 Table Mesa Drive",
+  "perf_city_name": "Boulder",
+  "perf_st_code": "CO",
+  "perf_st_name": "Colorado",
+  "perf_zip_code": "803055602",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "CO02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "511300",
+   "pgm_ele_name": "ANT Ocean & Atmos Sciences"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "5113",
+   "pgm_ref_txt": "ANTARCTIC OCEAN & ATMOSPH SCI"
+  },
+  {
+   "pgm_ref_code": "7914",
+   "pgm_ref_txt": "RAPID"
+  },
+  {
+   "pgm_ref_code": "9199",
+   "pgm_ref_txt": "UNDISTRIBUTED PANEL/IPA FUNDS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "0100PYXXDB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 22000.0
+  }
+ ],
+ "por": null
+}

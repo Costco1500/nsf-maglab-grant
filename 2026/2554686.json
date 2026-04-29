@@ -1,0 +1,110 @@
+{
+ "awd_id": "2554686",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Geometry and Dynamics: Computer-assisted Proofs",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032927972",
+ "po_email": "plimafil@nsf.gov",
+ "po_sign_block_name": "Paulo Lima Filho",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2027-04-30",
+ "tot_intn_awd_amt": 20000.0,
+ "awd_amount": 20000.0,
+ "awd_min_amd_letter_date": "2026-04-02",
+ "awd_max_amd_letter_date": "2026-04-02",
+ "awd_abstract_narration": "This award supports participation of US based mathematicians in the conference  ``Geometry, Dynamics, and Computer-Assisted Proofs\"  at Heidelberg University June 10--12, 2026. The conference will bring together researchers and students from the  fields geometry, dynamics, and geometric group theory with mathematicians who have been at the forefront of computer-assisted proofs in these areas. The conference will facilitate the exchange of ideas, the exploration of computer-assisted proofs and promote collaboration between experts in  fields. The conference will also  reinforce cooperation between the US and European mathematical communities. \r\n \r\nThe fields of geometry, dynamics, and geometric group theory have become increasingly intertwined over the past few decades, with deep connections emerging between their fundamental structures and techniques. At the same time, computer aided proofs have grown into a powerful tool in mathematical research, beginning with Haken's groundbreaking resolution of the four-color problem. This conference seeks to bring together researchers and students from these fields to explore their rich interplay and the ways in which computational methods can advance our understanding of key problems. The conference will feature 15 research talks, lightening talks  for junior researchers, and breakout sessions for discussing new research directions. This will promote the development of graduate students and postdoctoral researchers and strengthen the networks that connect mathematicians in a wide range of fields. It may also inspire the broader application of computer-assisted research and improve the infrastructure that this requires. The URL for the conference website is https://sites.google.com/view/rich-problems.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Jeremy",
+   "pi_last_name": "Kahn",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jeremy Kahn",
+   "pi_email_addr": "Jeremy_Kahn@brown.edu",
+   "nsf_id": "000150615",
+   "pi_start_date": "2026-04-02",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Brown University",
+  "inst_street_address": "1 PROSPECT ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "PROVIDENCE",
+  "inst_state_code": "RI",
+  "inst_state_name": "Rhode Island",
+  "inst_phone_num": "4018632777",
+  "inst_zip_code": "029129100",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "RI01",
+  "org_lgl_bus_name": "BROWN UNIVERSITY",
+  "org_prnt_uei_num": "E3FDXZ6TBHW3",
+  "org_uei_num": "E3FDXZ6TBHW3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Brown University",
+  "perf_str_addr": "1 PROSPECT ST",
+  "perf_city_name": "PROVIDENCE",
+  "perf_st_code": "RI",
+  "perf_st_name": "Rhode Island",
+  "perf_zip_code": "029129100",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "RI01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126500",
+   "pgm_ele_name": "GEOMETRIC ANALYSIS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "079Z",
+   "pgm_ref_txt": "Machine Learning Theory"
+  },
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 20000.0
+  }
+ ],
+ "por": null
+}

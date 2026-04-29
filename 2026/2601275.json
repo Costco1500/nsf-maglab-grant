@@ -1,0 +1,93 @@
+{
+ "awd_id": "2601275",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Nonlinear PDE in Complex Geometry",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032927972",
+ "po_email": "plimafil@nsf.gov",
+ "po_sign_block_name": "Paulo Lima Filho",
+ "awd_eff_date": "2025-12-01",
+ "awd_exp_date": "2027-06-30",
+ "tot_intn_awd_amt": 193767.0,
+ "awd_amount": 111379.0,
+ "awd_min_amd_letter_date": "2025-12-08",
+ "awd_max_amd_letter_date": "2025-12-08",
+ "awd_abstract_narration": "The existence of canonical metrics has been an active research focus in geometry over the last century with immediate ties to the fields of general relativity and string theory. Canonical metrics can provide valuable insight into the specific geometry of geometric objects called manifolds. An example of canonical metrics are solutions to the Einstein field equations which relate the geometry of a spacetime, specifically the curvature, with the distribution of matter, energy and stress. In complex geometry, Calabi-Yau metrics, which are those with zero Ricci curvature, are a prime example of canonical metrics and their existence is directly related to solving a particular nonlinear partial differential equation called the complex Monge-Ampere equation. The equations of unified string theories are expected to yield new notions of canonical metrics as well as special geometries. This project aims to further our understanding of the existence of certain canonical metrics by developing necessary tools and new techniques in partial differential equations. Furthermore, the project will continue the PI's involvement in mentoring undergraduate and graduate students and organizing numerous seminars and conferences, with an emphasis on the inclusion of women and under-represented groups. \r\n\r\nThe project will pursue a program in which the PI will investigate several geometric problems related to canonical\r\nmetrics on a complex manifold and the classification of algebraic varieties using the methods of nonlinear partial differential equations. One of the main goals is to prove existence of constant scalar curvature Hermitian metrics by obtaining a priori estimates and applying them to glean insight into the geometry of the complex manifold through the use of a continuity path or parabolic flow approach. In addition, the PI would like to transform our understanding of canonical metrics on a given manifold to the problem of searching for a family of canonical metrics given by the process of reducing a complex manifold to its minimal model, as per Mori's Minimal Model program, and the Analytic Minimal Model program by Song-Tian.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Xi Sisi",
+   "pi_last_name": "Shen",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Xi Sisi Shen",
+   "pi_email_addr": "xss@math.columbia.edu",
+   "nsf_id": "000865733",
+   "pi_start_date": "2025-12-08",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "CUNY New York City College of Technology",
+  "inst_street_address": "300 JAY ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "BROOKLYN",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "7182605560",
+  "inst_zip_code": "112011909",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "NY07",
+  "org_lgl_bus_name": "RESEARCH FOUNDATION OF THE CITY UNIVERSITY OF NEW YORK",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "DD5KCJHVVCV7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "CUNY New York City College of Technology",
+  "perf_str_addr": "300 JAY ST",
+  "perf_city_name": "BROOKLYN",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "112011909",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "NY07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126500",
+   "pgm_ele_name": "GEOMETRIC ANALYSIS"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 111379.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,126 @@
+{
+ "awd_id": "2611087",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "EAGER: Additive Manufacturing of Stimuli-Responsive Implants",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7032924322",
+ "po_email": "psoman@nsf.gov",
+ "po_sign_block_name": "Pranav Soman",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2028-01-31",
+ "tot_intn_awd_amt": 150746.0,
+ "awd_amount": 150746.0,
+ "awd_min_amd_letter_date": "2026-01-29",
+ "awd_max_amd_letter_date": "2026-01-29",
+ "awd_abstract_narration": "This EArly-Concept Grant for Exploratory Research (EAGER) project investigates fundamental manufacturing principles for creating biomedical implants capable of controlled shape transformation. Minimally invasive medical procedures are central to improving patient outcomes and reducing healthcare burden, yet they require implants that can be delivered in compact forms and reliably transform into functional configurations within the body. Achieving this capability using soft, biocompatible materials remains a significant scientific and engineering challenge. This project explores foundational principles for manufacturing polymer-based implants that undergo controlled shape change in response to physiological temperature. By advancing knowledge at the intersection of materials science, manufacturing, and biomedical engineering, the project contributes to the progress of science while supporting national health and welfare. The research also integrates education and workforce development by engaging undergraduate and graduate students in emerging biofabrication technologies and introducing students to advanced manufacturing concepts through outreach activities, thereby broadening participation in science and engineering.\r\n\r\nThe research seeks to establish the scientific framework for fabricating temperature-responsive implants using light-based additive manufacturing of photocrosslinkable shape memory polymers. The project will examine how polymer formulation, crosslinking behavior, and printing conditions influence mechanical properties, shape programming, and recovery behavior under physiological conditions. Structurally patterned designs will be used to enable predictable and scalable shape transformations while maintaining print fidelity and functional performance. Experimental studies will be complemented by analytical and computational modeling to develop process\u2013structure\u2013function relationships that govern shape change behavior in printed constructs. The project will also investigate spatial control during fabrication to enable localized tuning of material response within a single implant. The anticipated outcomes include new insights into shape memory polymer behavior during high-resolution printing, design guidelines for shape-morphing constructs, and foundational manufacturing principles that support future development of deployable biomedical devices. These results are expected to open new directions in biofabrication research and establish a platform for subsequent exploration of minimally invasive therapeutic technologies.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Hossein",
+   "pi_last_name": "Ravanbakhsh",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Hossein Ravanbakhsh",
+   "pi_email_addr": "hravanbakhsh@uakron.edu",
+   "nsf_id": "000881422",
+   "pi_start_date": "2026-01-29",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Akron",
+  "inst_street_address": "302 BUCHTEL COMMON",
+  "inst_street_address_2": "",
+  "inst_city_name": "AKRON",
+  "inst_state_code": "OH",
+  "inst_state_name": "Ohio",
+  "inst_phone_num": "3309722760",
+  "inst_zip_code": "443250001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "13",
+  "st_cong_dist_code": "OH13",
+  "org_lgl_bus_name": "THE UNIVERSITY OF AKRON",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "DFNLDECWM8J8"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Akron",
+  "perf_str_addr": "302 BUCHTEL COMMON",
+  "perf_city_name": "AKRON",
+  "perf_st_code": "OH",
+  "perf_st_name": "Ohio",
+  "perf_zip_code": "443250001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "13",
+  "perf_st_cong_dist": "OH13",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "088Y00",
+   "pgm_ele_name": "AM-Advanced Manufacturing"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1467",
+   "pgm_ref_txt": "MATERIALS PROCESSING AND MANFG"
+  },
+  {
+   "pgm_ref_code": "7916",
+   "pgm_ref_txt": "EAGER"
+  },
+  {
+   "pgm_ref_code": "8021",
+   "pgm_ref_txt": "Materials Engineering"
+  },
+  {
+   "pgm_ref_code": "8025",
+   "pgm_ref_txt": "Advanced Materials Processing"
+  },
+  {
+   "pgm_ref_code": "8037",
+   "pgm_ref_txt": "Advanced Manufacturing"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  },
+  {
+   "pgm_ref_code": "MANU",
+   "pgm_ref_txt": "MANUFACTURING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 150746.0
+  }
+ ],
+ "por": null
+}

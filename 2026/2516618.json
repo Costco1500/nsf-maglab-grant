@@ -1,0 +1,93 @@
+{
+ "awd_id": "2516618",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Origination Selectivity for Body Size among Marine Animals since the Late Neoproterozoic",
+ "cfda_num": "47.050",
+ "org_code": "06030000",
+ "po_phone": "7032920000",
+ "po_email": "yyanes@nsf.gov",
+ "po_sign_block_name": "Yurena Yanes",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2029-04-30",
+ "tot_intn_awd_amt": 142190.0,
+ "awd_amount": 142190.0,
+ "awd_min_amd_letter_date": "2026-04-21",
+ "awd_max_amd_letter_date": "2026-04-21",
+ "awd_abstract_narration": "This project seeks to understand how marine animal body size, and thus biodiversity, have been shaped by environmental change over Earth\u2019s history. By assembling the most comprehensive database of fossil body size measurements spanning the last 575\u202fmillion years, the project will test whether the appearance of new marine animals follows predictable patterns linked to environmental factors. While most paleontological work has examined why animal taxa disappear, this study focuses on how new taxa originate, filling a fundamental gap in understanding of biodiversity generation. The findings will improve forecasts of how today\u2019s rapidly shifting environments may affect species emergence and ecosystem resilience, issues that intersect national interests in food security, coastal economies, and biodiversity. \r\n\r\nThe project will (1) build on a standardized database of marine animal body size measurements, incorporating previously unpublished Ediacaran body-size data; (2) test whether size bias of origination differs among major taxonomic groups, varies through geologic time, and changes consistently under distinct environmental regimes; and (3) evaluate the influence of sampling completeness on observed selectivity patterns. Body size is the chosen metric because it is easy to measure and correlates with key animal traits such as metabolic rate and generation time. Statistical models will be applied to assess correlations between body size trends and proxies for marine anoxia, temperature, and other environmental variables. The resulting analyses will quantify origination selectivity, a dimension that has been largely undocumented, and will generate open-access data for the broader scientific community. The anticipated outcomes include improved predictive tools for assessing how future environmental change may shape biodiversity, and training the STEM workforce.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "EAR",
+ "org_div_long_name": "Division Of Earth Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Noel",
+   "pi_last_name": "Heim",
+   "pi_mid_init": "A",
+   "pi_sufx_name": "",
+   "pi_full_name": "Noel A Heim",
+   "pi_email_addr": "noel.heim@tufts.edu",
+   "nsf_id": "000504817",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Tufts University",
+  "inst_street_address": "80 GEORGE ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "MEDFORD",
+  "inst_state_code": "MA",
+  "inst_state_name": "Massachusetts",
+  "inst_phone_num": "6176273696",
+  "inst_zip_code": "021555519",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "MA05",
+  "org_lgl_bus_name": "TRUSTEES OF TUFTS COLLEGE",
+  "org_prnt_uei_num": "WL9FLBRVPJJ7",
+  "org_uei_num": "WL9FLBRVPJJ7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Tufts University",
+  "perf_str_addr": "169 HOLLAND ST",
+  "perf_city_name": "SOMERVILLE",
+  "perf_st_code": "MA",
+  "perf_st_name": "Massachusetts",
+  "perf_zip_code": "021442401",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "MA07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "332Y00",
+   "pgm_ele_name": "LET-Life & Enviro Through Time"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 142190.0
+  }
+ ],
+ "por": null
+}

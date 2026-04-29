@@ -1,0 +1,122 @@
+{
+ "awd_id": "2540460",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Characterization of Material Defects Using Broadband Two-Level-System Spectroscopy",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032922453",
+ "po_email": "plane@nsf.gov",
+ "po_sign_block_name": "Paul Lane",
+ "awd_eff_date": "2026-08-01",
+ "awd_exp_date": "2031-07-31",
+ "tot_intn_awd_amt": 780000.0,
+ "awd_amount": 530000.0,
+ "awd_min_amd_letter_date": "2026-04-01",
+ "awd_max_amd_letter_date": "2026-04-01",
+ "awd_abstract_narration": "Nontechnical Description\r\n\r\nThis CAREER project advances the understanding of atomic-scale defects that limit the performance of next-generation materials in quantum electronics. These defects, known as two-level systems, can absorb energy and create noise in materials at very low temperatures. The research uses Broadband Cryogenic Transient Dielectric Spectroscopy (BCTDS), a measurement technique developed by the PI. The BCTDS technique enables direct probes of defects in quantum materials such as two-level systems. By connecting defects to how the materials are made and processed, the project helps the research community identify which materials host harmful defects, their nature, and how to avoid them. The activity also produces open data sets, analysis tools, and teaching materials that make it easier for students, educators, and researchers at a wide range of institutions to explore real data from quantum materials. Outreach efforts include interactive online modules, a podcast that highlights the people and processes behind the research, and an illustrated children\u2019s book that explains the hidden structure inside materials. These activities make advanced materials research more accessible to entering undergraduates and help prepare a new generation of students to work at the intersection of materials science and modern quantum engineering.\r\n\r\nTechnical Description\r\n\r\nThis project establishes Broadband Cryogenic Transient Dielectric Spectroscopy as a quantitative, modular platform for characterizing two-level systems and related point defects in materials that support semiconducting and superconducting technologies. Two-level system defects are dominant sources of microwave dielectric loss and noise in thin films, interfaces, and bulk substrates. Yet their atomistic structure and dependence on processing history remain poorly understood. Conventional probes based on resonators and quantum bits are narrow band, spatially localized, and typically infer defects only indirectly through device coherence. In contrast, BCTDS uses a three-dimensional waveguide to deliver strong, broadband microwave pulses at cryogenic temperatures and measures the transient dielectric response across gigahertz bandwidths, enabling direct extraction of effective Rabi frequencies, dipole moments, and interaction strengths. The research establishes this technique as an in-situ probe throughout material processing by incorporating tunable microwave polarization, static electric and magnetic field biasing, optical access, and cryogenic positioning to perform longitudinal studies through multiple processing steps and to establish causal relationships between processing and defect properties. The research team also builds an open database that links BCTDS spectra to detailed processing metadata and material stacks. In parallel, the team will model the materials using processing-aware density functional theory and effective spin models that are compared to experiment to identify likely defect species and to connect their spectroscopic fingerprints to specific structural motifs and processing conditions. Together, these efforts establish quantitative relationships between processing, defect properties, and dielectric loss, provide design rules for low-defect materials and interfaces, and enable the community to identify low-loss material stacks and processing conditions without extensive trial-and-error studies.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Mattias",
+   "pi_last_name": "Fitzpatrick",
+   "pi_mid_init": "V",
+   "pi_sufx_name": "",
+   "pi_full_name": "Mattias V Fitzpatrick",
+   "pi_email_addr": "mattias.w.fitzpatrick@dartmouth.edu",
+   "nsf_id": "000877988",
+   "pi_start_date": "2026-04-01",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Dartmouth College",
+  "inst_street_address": "7 LEBANON ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "HANOVER",
+  "inst_state_code": "NH",
+  "inst_state_name": "New Hampshire",
+  "inst_phone_num": "6036463007",
+  "inst_zip_code": "037552170",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "NH02",
+  "org_lgl_bus_name": "TRUSTEES OF DARTMOUTH COLLEGE",
+  "org_prnt_uei_num": "T4MWFG59C6R3",
+  "org_uei_num": "EB8ASJBCFER9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Dartmouth College",
+  "perf_str_addr": "7 LEBANON ST",
+  "perf_city_name": "HANOVER",
+  "perf_st_code": "NH",
+  "perf_st_name": "New Hampshire",
+  "perf_zip_code": "037552170",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "NH02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "177500",
+   "pgm_ele_name": "ELECTRONIC/PHOTONIC MATERIALS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002829DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 530000.0
+  }
+ ],
+ "por": null
+}

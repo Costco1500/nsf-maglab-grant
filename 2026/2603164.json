@@ -1,0 +1,98 @@
+{
+ "awd_id": "2603164",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Western Dynamical Systems Conference",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032924630",
+ "po_email": "winli@nsf.gov",
+ "po_sign_block_name": "Wing Suet Li",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2027-03-31",
+ "tot_intn_awd_amt": 15000.0,
+ "awd_amount": 15000.0,
+ "awd_min_amd_letter_date": "2026-03-18",
+ "awd_max_amd_letter_date": "2026-03-18",
+ "awd_abstract_narration": "This award supports participation in the first annual Western Dynamics Conference that will take place on May 8-10, 2026 at the University of Utah in Salt Lake City, Utah. The conference will focus on the recent developments in dynamical systems. The goal of the conference is to bring together the growing dynamics community across universities in the western United States and Canada. This meeting is designed to advance high-quality research in dynamical systems, strengthen scientific collaboration\u2014particularly within the western United States\u2014and broaden participation by engaging early-career researchers and students. By creating opportunities for interaction among mathematicians at different stages of their careers, the conference will help cultivate the next generation of researchers in the field.\r\n\r\nThe theory of dynamical systems provides important tools for the modeling, analysis, and prediction of complex phenomena across mathematics and the sciences. Addressing key challenges in the field increasingly requires ideas and methods from multiple areas of mathematics. The conference program highlights many areas of dynamical systems and its connections with other areas of mathematics, such as geometry, combinatorics, and number theory. The conference features talks by graduate students and early-career mathematicians, complemented by presentations from a selected group of leaders in the field. This combination will ensure that participants are exposed both to cutting-edge advances and to the diverse perspectives of the next generation of researchers. More information can be found on the workshop website https://www.math.utah.edu/wdc/\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Kurt",
+   "pi_last_name": "Vinhage",
+   "pi_mid_init": "W",
+   "pi_sufx_name": "",
+   "pi_full_name": "Kurt W Vinhage",
+   "pi_email_addr": "vinhage@math.utah.edu",
+   "nsf_id": "000702926",
+   "pi_start_date": "2026-03-18",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Utah",
+  "inst_street_address": "201 PRESIDENTS CIR",
+  "inst_street_address_2": "",
+  "inst_city_name": "SALT LAKE CITY",
+  "inst_state_code": "UT",
+  "inst_state_name": "Utah",
+  "inst_phone_num": "8015816903",
+  "inst_zip_code": "841129049",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "UT01",
+  "org_lgl_bus_name": "UNIVERSITY OF UTAH",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "LL8GLEVH6MG3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Utah",
+  "perf_str_addr": "201 PRESIDENTS CIR",
+  "perf_city_name": "SALT LAKE CITY",
+  "perf_st_code": "UT",
+  "perf_st_name": "Utah",
+  "perf_zip_code": "841129049",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "UT01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "128100",
+   "pgm_ele_name": "ANALYSIS PROGRAM"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 15000.0
+  }
+ ],
+ "por": null
+}

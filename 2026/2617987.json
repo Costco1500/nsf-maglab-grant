@@ -1,0 +1,110 @@
+{
+ "awd_id": "2617987",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Optimism in Causal Reasoning via Information-theoretic Methods",
+ "cfda_num": "47.070",
+ "org_code": "05010000",
+ "po_phone": "7032922981",
+ "po_email": "pregalia@nsf.gov",
+ "po_sign_block_name": "Phillip Regalia",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-12-31",
+ "tot_intn_awd_amt": 599996.0,
+ "awd_amount": 206849.0,
+ "awd_min_amd_letter_date": "2026-03-03",
+ "awd_max_amd_letter_date": "2026-03-03",
+ "awd_abstract_narration": "Reasoning about the causes and effects of phenomena is a fundamental problem in the development of artificial intelligence. Causal reasoning from data also plays a key role in several disciplines, from engineering and computer science to medical research. A formal mathematical theory of probabilistic causation has been developed in the last few decades by Pearl (1995). Several algorithms that illustrate how much qualitative and quantitative causal knowledge can be extracted from data under well-defined assumptions have been proposed within this formalism. These algorithms employ a worst-case view: if the answer to a causal question is not unique, they return that the result is not identifiable. However, such an approach is unsuitable for many real-world systems that violate these crucial assumptions to varying degrees. The investigator argues that it is possible to significantly expand the applicability of causality theory by identifying simple causal explanations in the data that are unlikely to occur by chance. This project will extend the theory of causation to a much wider set of real-world instances by enabling causal reasoning for most models rather than in the worst case.\r\n\r\nTo expand the scope of the state-of-the-art causal reasoning formalism, the investigator will develop novel algorithms that identify information-theoretically simple explanations of the underlying causal system from data. The first thrust seeks to develop methods to learn causal relations from observational data via an information-theoretic interpretation of Occam\u2019s razor based on the entropy of the causal system. A second thrust will analyze how information-theoretically simple explanations can help approximately compute causal effects that are not identifiable in the worst case. A third thrust will leverage the results of the first two thrusts to develop experimental design algorithms for efficiently learning causal structures and causal effects via interventions.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Murat",
+   "pi_last_name": "Kocaoglu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Murat Kocaoglu",
+   "pi_email_addr": "mkocaoglu@purdue.edu",
+   "nsf_id": "000854636",
+   "pi_start_date": "2026-03-03",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Johns Hopkins University",
+  "inst_street_address": "3400 N CHARLES ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "BALTIMORE",
+  "inst_state_code": "MD",
+  "inst_state_name": "Maryland",
+  "inst_phone_num": "4439971898",
+  "inst_zip_code": "212182608",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "MD07",
+  "org_lgl_bus_name": "THE JOHNS HOPKINS UNIVERSITY",
+  "org_prnt_uei_num": "GS4PNKTRNKL3",
+  "org_uei_num": "FTMTDMBR29C7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Johns Hopkins University",
+  "perf_str_addr": "3400 N CHARLES ST",
+  "perf_city_name": "BALTIMORE",
+  "perf_st_code": "MD",
+  "perf_st_name": "Maryland",
+  "perf_zip_code": "212182608",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "MD07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "779700",
+   "pgm_ele_name": "Comm & Information Foundations"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7937",
+   "pgm_ref_txt": "NETWORK CODING AND INFO THEORY"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002526DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002728DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2025,
+   "fund_oblg_amt": 206849.0
+  }
+ ],
+ "por": null
+}

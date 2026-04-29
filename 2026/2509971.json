@@ -1,0 +1,98 @@
+{
+ "awd_id": "2509971",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Survival of Interstellar Organics in Protoplanetary Disks: Laboratory Experiments on Organic Ice Photostability",
+ "cfda_num": "47.049",
+ "org_code": "03020000",
+ "po_phone": "7032928123",
+ "po_email": "jkeane@nsf.gov",
+ "po_sign_block_name": "Jacqueline Keane",
+ "awd_eff_date": "2025-12-15",
+ "awd_exp_date": "2028-11-30",
+ "tot_intn_awd_amt": 550911.0,
+ "awd_amount": 550911.0,
+ "awd_min_amd_letter_date": "2025-12-12",
+ "awd_max_amd_letter_date": "2025-12-12",
+ "awd_abstract_narration": "Following the collapse of a cloud core to form a star, the organic-rich icy grains can become incorporated into planet-forming disks, and the presence of large quantities of organic molecules may radically change the chemical trajectory of a forming planet or moon.  It is currently unclear if these interstellar organic inventories survive the different stages of star and planet formation. This project will experimentally determine the UV and electron-induced photodissociation cross section of a range of common interstellar organics when embedded in interstellar ice analogs.  The project will provide a first comprehensive view of the survival of interstellar organic molecules and organic functionality during disk formation. The project will train a graduate student and a postdoctoral researcher to be interdisciplinary scholars, crossing boundaries between chemistry and astronomy, theory and experiments.\r\n\r\nThis project will experimentally explore the ice-phase UV and electron photodissociation cross sections and dissociation products of 15 organic molecules.  The experiments will be carried out under ultra-high vacuum conditions using a pre-existing experimental set-up that enables the continuous monitoring of the ice composition using sensitive FTIR spectroscopy.  The experiments will constrain the branching ratios for dissociation events into destruction vs. preservation of chemical functionality.  The organic molecules are selected to explore how organic size and functionality affect their resistance to photo destruction, which will be used to make reasonable extrapolations to the complete interstellar organic inventory, thus enabling predictions of the overall interstellar organic survival up until incorporation into icy planetesimals.  The immediate result will be a comprehensive database of dissociation cross sections for interstellar model organics across a range of relevant ice conditions.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "AST",
+ "org_div_long_name": "Division Of Astronomical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Karin",
+   "pi_last_name": "Oberg",
+   "pi_mid_init": "I",
+   "pi_sufx_name": "",
+   "pi_full_name": "Karin I Oberg",
+   "pi_email_addr": "koberg@cfa.harvard.edu",
+   "nsf_id": "000674111",
+   "pi_start_date": "2025-12-12",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Harvard University",
+  "inst_street_address": "1033 MASSACHUSETTS AVE STE 3",
+  "inst_street_address_2": "",
+  "inst_city_name": "CAMBRIDGE",
+  "inst_state_code": "MA",
+  "inst_state_name": "Massachusetts",
+  "inst_phone_num": "6174955501",
+  "inst_zip_code": "021385366",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "MA05",
+  "org_lgl_bus_name": "PRESIDENT AND FELLOWS OF HARVARD COLLEGE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "LN53LCFJFL45"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Harvard University",
+  "perf_str_addr": "60 Garden St",
+  "perf_city_name": "CAMBRIDGE",
+  "perf_st_code": "MA",
+  "perf_st_name": "Massachusetts",
+  "perf_zip_code": "021381516",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "MA05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "121600",
+   "pgm_ele_name": "GALACTIC ASTRONOMY PROGRAM"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1205",
+   "pgm_ref_txt": "LABORATORY ASTROPHYSICS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 550911.0
+  }
+ ],
+ "por": null
+}

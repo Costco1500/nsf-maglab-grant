@@ -1,0 +1,102 @@
+{
+ "awd_id": "2603026",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "PERSISTENCE PATHWAYS: CHANGING RESEARCH LABS TO PERSIST IN ENGINEERING GRADUATE EDUCATION",
+ "cfda_num": "47.041",
+ "org_code": "07050000",
+ "po_phone": "7032922961",
+ "po_email": "mverlege@nsf.gov",
+ "po_sign_block_name": "Matthew A. Verleger",
+ "awd_eff_date": "2025-11-15",
+ "awd_exp_date": "2027-11-30",
+ "tot_intn_awd_amt": 342323.0,
+ "awd_amount": 261753.0,
+ "awd_min_amd_letter_date": "2025-11-25",
+ "awd_max_amd_letter_date": "2025-11-25",
+ "awd_abstract_narration": "The US requires more highly trained engineers to meet the problem-solving needs of the next century. Improved graduate education systems are one way to increase the degree completion of graduate engineering students. About half of engineering graduate students do not complete their degree. Students leave graduate degree programs for many reasons including conflict with faculty or peers, financial or academic difficulties, or family concerns. Additionally, well-paying industry positions in many sectors of engineering also provide attractive alternatives to continued education. However, some students who leave would have preferred to complete their degree. These partially trained graduate students represent a missed opportunity for future innovation and development. Changing research labs during doctoral study is one avenue doctoral students use to resolve serious conflicts. The research will measure how often students change research labs and identify obstacles, processes, and solutions needed in the graduate education systems to support students in addressing academic, personal, or social reasons for changing research labs. The research will inform strategic recommendations to improve engineering graduate education systems to facilitate students changing research labs as an opportunity to retain skilled and partially trained students.\r\n\r\nEngineering education requires creative solutions to the continued attrition of talented and well-qualified doctoral students who choose to leave without a doctoral degree. Over 70% of engineering doctoral students consider departing their programs and many, 40-60%, leave due to conflict with advisors and peers, financial or academic difficulties, and personal or family concerns. Some students choose to remain in doctoral engineering by changing their research lab or advisor, program, or university. In a recent preliminary survey, 60% of doctoral engineering students seriously considered changing or had changed research labs or universities during their doctoral training. Lab change provides the opportunity to retain partially trained and qualified engineering doctoral students. However, the costs for the individual, programmatic barriers, and advisor conflicts complicate changing labs. The research will describe and contextualize the lived experience of changing research labs during doctoral engineering training through quantitative, qualitative, and mixed methods. First, longitudinal data from a new survey will capture the frequency, predictors, and career outcomes of lab change. The second phase will use qualitative data from students planning, who are currently or have recently changed research labs or universities during doctoral engineering studies. A third phase will combine longitudinal quantitative data (Phase 1) with the qualitative interview data (Phase 2) to construct timelines for mixed-methods analysis of the process of changing research labs.\r\n\r\nIncreased persistence of students with the experience, knowledge, and interest to be admitted for doctoral education impacts the industries and communities they participate in post-graduation. In particular, the persistence of underrepresented groups represents an opportunity to profoundly impact marginalized communities through the socioeconomic benefits of advanced engineering training and attention to marginalized research questions unasked by current engineers. Marginalized groups are focused on due to the disproportionately higher attrition rates. Findings from this research will be developed into proposed guidelines and considerations for lab-change policies to be adapted and integrated into existing department and college policies. \r\n\r\nThe research will advance knowledge about why, how, when, and who changes research labs during engineering doctoral education. Outcomes include the identification of considerations to retain students in graduate study while addressing their academic, personal, or social needs that require changing research labs. While focused on engineering disciplines, the outcomes, and research methods have potential applications across fields in STEM, providing a research framework and direction for future research.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "EEC",
+ "org_div_long_name": "Division of Engineering Education and Centers",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Matthew",
+   "pi_last_name": "Bahnson",
+   "pi_mid_init": "R",
+   "pi_sufx_name": "",
+   "pi_full_name": "Matthew R Bahnson",
+   "pi_email_addr": "bahnsomw@ucmail.uc.edu",
+   "nsf_id": "000801856",
+   "pi_start_date": "2025-11-25",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Cincinnati Main Campus",
+  "inst_street_address": "2600 CLIFTON AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "CINCINNATI",
+  "inst_state_code": "OH",
+  "inst_state_name": "Ohio",
+  "inst_phone_num": "5135564358",
+  "inst_zip_code": "45220",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "OH01",
+  "org_lgl_bus_name": "CINCINNATI UNIV OF",
+  "org_prnt_uei_num": "DZ4YCZ3QSPR5",
+  "org_uei_num": "DZ4YCZ3QSPR5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Cincinnati Main Campus",
+  "perf_str_addr": "2600 CLIFTON AVE",
+  "perf_city_name": "CINCINNATI",
+  "perf_st_code": "OH",
+  "perf_st_name": "Ohio",
+  "perf_zip_code": "452202872",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "OH01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "134000",
+   "pgm_ele_name": "EngEd-Engineering Education"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "110E",
+   "pgm_ref_txt": "EDUCATION RESEARCH"
+  },
+  {
+   "pgm_ref_code": "1340",
+   "pgm_ref_txt": "ENGINEERING EDUCATION"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 261753.0
+  }
+ ],
+ "por": null
+}

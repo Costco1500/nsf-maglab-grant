@@ -1,0 +1,102 @@
+{
+ "awd_id": "2548054",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "REU Sites: Dryland ecology and biodiversity in the northern Chihuahuan Desert.",
+ "cfda_num": "47.074",
+ "org_code": "08080000",
+ "po_phone": "7032924152",
+ "po_email": "mpilgrim@nsf.gov",
+ "po_sign_block_name": "Melissa A. Pilgrim",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2029-04-30",
+ "tot_intn_awd_amt": 443190.0,
+ "awd_amount": 443190.0,
+ "awd_min_amd_letter_date": "2026-04-15",
+ "awd_max_amd_letter_date": "2026-04-15",
+ "awd_abstract_narration": "This REU Site award to the University of New Mexico, located in Albuquerque, NM, will support training of 10 students for 10 weeks during the summers of 2026- 2028. Students will live and work at the UNM Sevilleta Field Station located on the Sevilleta National Wildlife Refuge in Socorro County, New Mexico. Students will work with a faculty mentor to learn how to conduct research by identifying a research question and developing an independent project in an area of dryland ecology, building upon and contributing to the accumulated knowledge from nearly 40 years of research of the Sevilleta Long-Term Ecological Research Program. Completing a challenging research project, in the company of students with similar interests, builds professional skiils, establishes connections with colleagues of similar interests, and develops transferrable skills in critical thinking and oral and written communication. Students will learn to conduct research and many will present the results of their work at scientific conferences. This program will be assessed using program surveys  and by tracking student career outcomes after they leave the program. Students should apply to the REU site using NSF ETAP (Education and Training Application: https://etap.nsf.gov). \r\n\r\nThe program\u2019s independent research experience inspires students while providing training in public speaking, data analysis in R, conservation management knowledge, and workshops on research ethics and professional development. PIs and mentors emphasize collaboration, the research setting, and linking science to action. Mentors with expertise in ecology and conservation biology across disciplines and a range of taxa including plants, animals, and fungi, form collaborations to enhance participant engagement in formal and informal settings. The Field Station environment further facilitates close student-mentor interactions throughout the summer, while the Sevilleta LTER provides students with greater understanding of the research process through observation and interaction with other researchers. Understanding of hypothesis-testing, data analysis, and interpretation increase as students progress through their projects. Student confidence and scientific identity grow under mentor guidance as they design and implement research, assist peers, report results, and contribute meaningfully to research. The project integrates research and education at every interaction level, enabling students to address national scientific workforce needs. It inspires continued interest in environmental science  and STEM careers and prepares students for graduate school and research careers after graduation.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "DBI",
+ "org_div_long_name": "Division of Biological Infrastructure",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "William",
+   "pi_last_name": "Pockman",
+   "pi_mid_init": "T",
+   "pi_sufx_name": "",
+   "pi_full_name": "William T Pockman",
+   "pi_email_addr": "pockman@unm.edu",
+   "nsf_id": "000161274",
+   "pi_start_date": "2026-04-15",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of New Mexico",
+  "inst_street_address": "1 UNIVERSITY OF NEW MEXICO",
+  "inst_street_address_2": "",
+  "inst_city_name": "ALBUQUERQUE",
+  "inst_state_code": "NM",
+  "inst_state_name": "New Mexico",
+  "inst_phone_num": "5052774186",
+  "inst_zip_code": "871310001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "NM01",
+  "org_lgl_bus_name": "UNIVERSITY OF NEW MEXICO",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "F6XLTRUQJEN4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of New Mexico",
+  "perf_str_addr": "1 UNIVERSITY OF NEW MEXICO",
+  "perf_city_name": "ALBUQUERQUE",
+  "perf_st_code": "NM",
+  "perf_st_name": "New Mexico",
+  "perf_zip_code": "871310001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "NM01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "113900",
+   "pgm_ele_name": "RSCH EXPER FOR UNDERGRAD SITES"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  },
+  {
+   "pgm_ref_code": "9250",
+   "pgm_ref_txt": "REU SITE-Res Exp for Ugrd Site"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 443190.0
+  }
+ ],
+ "por": null
+}

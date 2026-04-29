@@ -1,0 +1,106 @@
+{
+ "awd_id": "2617839",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Travel: RI: NSF Student Travel Grant for 2026 IEEE International Conference on Computational Photography (ICCP)",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032924768",
+ "po_email": "jyang@nsf.gov",
+ "po_sign_block_name": "Jie Yang",
+ "awd_eff_date": "2026-06-01",
+ "awd_exp_date": "2027-05-31",
+ "tot_intn_awd_amt": 20000.0,
+ "awd_amount": 20000.0,
+ "awd_min_amd_letter_date": "2026-04-19",
+ "awd_max_amd_letter_date": "2026-04-19",
+ "awd_abstract_narration": "This award supports participation of undergraduate and graduate students from US-based institutions in the IEEE International Conference on Computational Photography (ICCP) 2026, to be held as an in-person event between July 11\u201325, 2026 at Princeton University, in Princeton, NJ. Now in its eighteenth iteration, ICCP is the premier annual conference dedicated to computational photography, and supports a research community across optics, image and signal processing, computer vision and graphics, and sensors and electronics. The ICCP 2026 program includes keynote and invited talks, paper presentations, poster and demo sessions, and networking events. This program creates rich opportunities for cross-pollination of ideas across research and application areas and provides both junior and senior researchers with an environment where they can engage in brainstorming and mentoring discourse.\r\n\r\nThis award facilitates the increased participation of students in ICCP 2026, including participation from undergraduate students, students from research areas that are adjacent to ICCP but traditionally do not attend the conference, and students that lack resources to attend research conferences. The award provides travel grants for 20 US-based students, selected through a competitive process: Applications are solicited broadly across the US, and travel grant recipients are selected by a committee of ICCP 2026 organizers. Each travel grant partially covers travel, lodging, and registration costs. Recipient students will attend all elements of the ICCP 2026 program (paper presentations, keynote talks, invited talks, poster and demo sessions, networking events); present their research work as a poster; and participate in a mentoring session with faculty and industry professionals providing research and career development advice. Additionally, recipient students will attend the second ICCP summer school on computational imaging, where they will attend courses offered by world-class instructors on active research topics in computational imaging. Participation in ICCP 2026 will support the students\u2019 career development, providing them with networking opportunities and equipping them with research skills. This increased student participation will additionally benefit computational photography and computing research and will contribute towards next-generation workforce development in the United States, by encouraging recipient students to pursue STEM careers. The aggregate effect will be an increase in the number of active researchers and educators in STEM fields, helping accelerate the research and development of technologies with broad beneficial societal impacts.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ioannis",
+   "pi_last_name": "Gkioulekas",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ioannis Gkioulekas",
+   "pi_email_addr": "igkioule@andrew.cmu.edu",
+   "nsf_id": "000743510",
+   "pi_start_date": "2026-04-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Carnegie Mellon University",
+  "inst_street_address": "5000 FORBES AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "PITTSBURGH",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "4122688746",
+  "inst_zip_code": "152133890",
+  "inst_country_name": "United States",
+  "cong_dist_code": "12",
+  "st_cong_dist_code": "PA12",
+  "org_lgl_bus_name": "CARNEGIE MELLON UNIVERSITY",
+  "org_prnt_uei_num": "EJ96GJK37C27",
+  "org_uei_num": "U3NKNFLNQ613"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Carnegie Mellon University",
+  "perf_str_addr": "5000 FORBES AVE",
+  "perf_city_name": "PITTSBURGH",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "152133890",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "12",
+  "perf_st_cong_dist": "PA12",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "749500",
+   "pgm_ele_name": "Robust Intelligence"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "7495",
+   "pgm_ref_txt": "ROBUST INTELLIGENCE"
+  },
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 20000.0
+  }
+ ],
+ "por": null
+}

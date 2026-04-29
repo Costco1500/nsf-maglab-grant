@@ -1,0 +1,98 @@
+{
+ "awd_id": "2532798",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Fluidic Protein Vesicles for High-Density Signal Presentation in Immunomodulatory Biomaterials",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032927256",
+ "po_email": "nirosenz@nsf.gov",
+ "po_sign_block_name": "Nitsa Rosenzweig",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2028-12-31",
+ "tot_intn_awd_amt": 507298.0,
+ "awd_amount": 507298.0,
+ "awd_min_amd_letter_date": "2025-12-31",
+ "awd_max_amd_letter_date": "2025-12-31",
+ "awd_abstract_narration": "PART 1: NON-TECHNICAL SUMMARY\r\nLiving cells constantly communicate and respond to their surroundings using complex molecular interactions on their surfaces. Many life-saving immunotherapies, such as engineered T cells used to fight cancer, rely on these surface interactions to activate the immune system. However, building artificial systems that can reliably mimic these natural signals has been very difficult. Current synthetic materials cannot easily control how proteins cluster, move, and organize on a surface, even though these features are essential for proper immune activation. \r\nThis project supports fundamental research that creates new ways to design protein-based building blocks that self-assemble into soft, cell membrane-like vesicles. These vesicles behave like simplified versions of natural cell membranes, allowing researchers to program how surface proteins move and interact. By learning how to control the spacing, mobility, and density of these proteins, the research lays a foundation for next-generation artificial antigen-presenting cells that may one day improve cancer immunotherapy and other biomedical technologies. The broader impacts of this work include developing hands-on research experiences for undergraduate and high-school students. The project will integrate laboratory modules into courses, provide mentoring opportunities, and create outreach activities that introduce young learners to biomolecular engineering and synthetic biology. Together, these efforts support the national interest by advancing scientific understanding, improving human health, and strengthening the future STEM workforce.\r\n\r\nPART 2: TECHNICAL SUMMARY\r\nThis project seeks to establish fundamental design principles governing the self-assembly, membrane organization, and immunological function of recombinant protein vesicles that mimic essential features of natural antigen-presenting cells (APCs). The research uses modular fusion proteins composed of three domains: a folded globular protein for functional display, a heterodimerizing ZE/ZR coiled-coil pair that specifies molecular stoichiometry, and an elastin-like polypeptide (ELP) segment that provides amphiphilicity, membrane formation, and tunable mechanical properties. These components self-assemble into immunomodulatory protein vesicles (iPVs) whose deformability, lateral mobility, and protein valency can be precisely modulated through sequence design and controlled mixing ratios.\r\nThe central objective is to determine how protein architecture, stoichiometric loading, membrane mechanics, and ligand mobility collectively regulate mesoscale spatial patterning and receptor engagement at synthetic cell-mimetic interfaces. Quantitative biophysical methods will define how these parameters influence membrane fluidity, protein clustering, and dynamic reorganization during contact with T cells. A major focus is understanding how iPVs present peptide\u2013MHC complexes, costimulatory antibodies, and cytokines to cytotoxic CD8+ T cells. The platform enables systematic interrogation of early signaling events such as receptor activation thresholds, microcluster formation, immunological synapse stabilization, and downstream proliferative responses. Overall, this research will define foundational principles for engineering synthetic biomolecular membranes capable of coordinating immune recognition. The resulting framework will guide the construction of next-generation artificial antigen-presenting cells built entirely from recombinant proteins, enabling scalable, tunable, and safe immunomodulatory materials. The principles discovered will also support broader efforts in synthetic cell design, biomaterials development, and bottom-up synthetic biology.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Yeongseon",
+   "pi_last_name": "Jang",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Yeongseon Jang",
+   "pi_email_addr": "y.jang@ufl.edu",
+   "nsf_id": "000792040",
+   "pi_start_date": "2025-12-31",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Florida",
+  "inst_street_address": "1523 UNION RD RM 207",
+  "inst_street_address_2": "",
+  "inst_city_name": "GAINESVILLE",
+  "inst_state_code": "FL",
+  "inst_state_name": "Florida",
+  "inst_phone_num": "3523923516",
+  "inst_zip_code": "326111941",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "FL03",
+  "org_lgl_bus_name": "UNIVERSITY OF FLORIDA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NNFQH1JAPEP3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Florida",
+  "perf_str_addr": "1523 UNION RD RM 207",
+  "perf_city_name": "GAINESVILLE",
+  "perf_st_code": "FL",
+  "perf_st_name": "Florida",
+  "perf_zip_code": "326111941",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "FL03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "762300",
+   "pgm_ele_name": "BIOMATERIALS PROGRAM"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7573",
+   "pgm_ref_txt": "BIO-RELATED MATERIALS RESEARCH"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 507298.0
+  }
+ ],
+ "por": null
+}

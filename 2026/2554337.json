@@ -1,0 +1,93 @@
+{
+ "awd_id": "2554337",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Tailoring the Catalytic Properties of Pd Single Atoms Using Covalent Organic Frameworks",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927104",
+ "po_email": "bchandle@nsf.gov",
+ "po_sign_block_name": "Bert Chandler",
+ "awd_eff_date": "2025-11-15",
+ "awd_exp_date": "2027-08-31",
+ "tot_intn_awd_amt": 343660.0,
+ "awd_amount": 216646.0,
+ "awd_min_amd_letter_date": "2025-11-19",
+ "awd_max_amd_letter_date": "2025-11-19",
+ "awd_abstract_narration": "Catalysts are used widely in industrial processes to improve energy efficiency and direct chemical reactions toward desired products.  The project examines novel catalyst designs for an important class of industrial reactions \u2013 selective hydrogenations - used for many applications such as the production of plastics, fragrances and pharmaceuticals.  The precious metal palladium (Pd) is widely used for selective hydrogenation reactions.  The project aims to maximize utilization of the precious metal in the form of isolated atoms, and tailor their properties by anchoring them to covalent organic frameworks (COFs), which are highly crystalline porous materials with specific binding sites for the metal atoms.  The investigators will synthesize and characterize the catalysts using a suite of laboratory- and synchrotron-based characterization techniques.  The catalysts will be tested for the selective hydrogenation of acetylene to ethylene to determine how the binding sites affect the activity and selectivity of the Pd atoms.  Beyond the research, the project involves education of graduate and undergraduate students with cross-training of researchers between the two institutions and focused efforts to increase participation of underrepresented groups in catalysis science.\r\n\r\nThe project aims to tailor the properties of Pd single atoms using covalent organic frameworks (COF) as the support/ligand, and thus circumvent trade-offs between activity and selectivity associated with traditional metal oxide supported nanoparticle catalysts for the semi-hydrogenation of ethylene.  Areas of focus include 1) the effects of the COF binding sites and secondary ligands on the Pd electronic properties, 2) hydrogen activation, 3) binding with adsorbates and 4) catalyst activity/selectivity.  Those thrusts will be accomplished through precise catalyst synthesis, advanced characterization techniques (in-situ/operando X-ray spectroscopies, microcalorimetry) and detailed kinetic measurements.  The project will identify the possibilities and limitations for designing catalysts based on Pd metal single atoms. The interdisciplinary nature of this research, and the integration of research and education plans will lead to a cadre of students obtaining a unique educational experience on heterogeneous catalysis and advanced lab- and synchrotron-based characterization techniques.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ayman",
+   "pi_last_name": "Karim",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ayman M Karim",
+   "pi_email_addr": "amkarim@vt.edu",
+   "nsf_id": "000683061",
+   "pi_start_date": "2025-11-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Virginia Main Campus",
+  "inst_street_address": "1001 EMMET ST N",
+  "inst_street_address_2": "",
+  "inst_city_name": "CHARLOTTESVILLE",
+  "inst_state_code": "VA",
+  "inst_state_name": "Virginia",
+  "inst_phone_num": "4349244270",
+  "inst_zip_code": "229034833",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "VA05",
+  "org_lgl_bus_name": "RECTOR & VISITORS OF THE UNIVERSITY OF VIRGINIA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "JJG6HU8PA4S5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Virginia Main Campus",
+  "perf_str_addr": "1001 EMMET ST N",
+  "perf_city_name": "CHARLOTTESVILLE",
+  "perf_st_code": "VA",
+  "perf_st_name": "Virginia",
+  "perf_zip_code": "229034833",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "VA05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "140100",
+   "pgm_ele_name": "Catalysis"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 216646.0
+  }
+ ],
+ "por": null
+}

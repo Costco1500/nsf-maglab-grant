@@ -1,0 +1,162 @@
+{
+ "awd_id": "2607763",
+ "agcy_id": "NSF",
+ "tran_type": "CoopAgrmnt",
+ "awd_istr_txt": "Cooperative Agreement",
+ "awd_titl_txt": "AI PD Weeks: CS Foundations for Creating with AI",
+ "cfda_num": "47.070, 47.076, 47.084",
+ "org_code": "05010000",
+ "po_phone": "7032925336",
+ "po_email": "ddasilva@nsf.gov",
+ "po_sign_block_name": "Dilma Da Silva",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 11539324.0,
+ "awd_amount": 3779879.0,
+ "awd_min_amd_letter_date": "2026-03-18",
+ "awd_max_amd_letter_date": "2026-03-18",
+ "awd_abstract_narration": "Artificial intelligence (AI) is rapidly transforming work, civic life, and learning, yet most K-12 teachers lack the preparation needed to understand how AI systems work, how they connect to foundational computer science, and how to design instruction in which students meaningfully create with AI rather than simply consume AI-generated outputs. This project responds to the national need for teacher preparation by extending a proven, multi-state computer science teacher professional development model into a coherent, AI-focused initiative that will prepare K-12 teachers to integrate AI and computer science concepts at scale. AI Professional Development Weeks combine intensive, strand-based summer professional learning with sustained community support through existing state and local networks, creating a scalable infrastructure for rapidly expanding AI teaching capacity. This project will expand AI and computer science learning opportunities for hundreds of thousands of students by equipping thousands of teachers across multiple states with the content knowledge and instructional strategies needed to teach foundational AI and computer science content. \r\n \r\nThis project examines how teachers integrate AI concepts, tools, and ethical considerations into instruction when supported by intensive professional learning and ongoing community. It also documents the infrastructure, partnerships, and conditions that enable AI-focused professional development to scale efficiently across varied state and local contexts. Research activities include systematic collection of pre- and post-assessments, surveys, instructional artifacts, and participation records. Findings contribute to research on teacher knowledge development, AI pedagogy, and large-scale teacher learning systems at a moment of urgent national need. The project will produce a replicable AI Professional Development Week and mini-week model, implementation toolkit, and openly shared resources that states and districts can adopt to build sustainable AI teaching capacity.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Bryan",
+   "pi_last_name": "Twarek",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Bryan Twarek",
+   "pi_email_addr": "bryan.twarek@csteachers.org",
+   "nsf_id": "000778769",
+   "pi_start_date": "2026-03-18",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Amanda",
+   "pi_last_name": "Bell",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Amanda Bell",
+   "pi_email_addr": "amanda.bell@csteachers.org",
+   "nsf_id": "0000A6LR1",
+   "pi_start_date": "2026-03-18",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "COMPUTER SCIENCE TEACHERS ASSOCIATION, LLC.",
+  "inst_street_address": "1601 BROADWAY FL 10",
+  "inst_street_address_2": "",
+  "inst_city_name": "NEW YORK",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "7736273300",
+  "inst_zip_code": "100197434",
+  "inst_country_name": "United States",
+  "cong_dist_code": "12",
+  "st_cong_dist_code": "NY12",
+  "org_lgl_bus_name": "COMPUTER SCIENCE TEACHERS ASSOCIATION, LLC",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "YXNGL9KDXMM1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "COMPUTER SCIENCE TEACHERS ASSOCIATION, LLC.",
+  "perf_str_addr": "1601 BROADWAY FL 10",
+  "perf_city_name": "NEW YORK",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "100197434",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "12",
+  "perf_st_cong_dist": "NY12",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "179500",
+   "pgm_ele_name": "Robert Noyce Scholarship Pgm"
+  },
+  {
+   "pgm_ele_code": "354Y00",
+   "pgm_ele_name": "CER-ComputingEducationResearch"
+  },
+  {
+   "pgm_ele_code": "306Y00",
+   "pgm_ele_name": "TIP-CHIPS KTA-1 AI-ML"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "093Z",
+   "pgm_ref_txt": "AI Education/Workforce Develop"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "04002526DB",
+   "fund_name": "NSF STEM Education",
+   "fund_symb_id": "040106"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002728DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "04002829DB",
+   "fund_name": "NSF STEM Education",
+   "fund_symb_id": "040106"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "04002728DB",
+   "fund_name": "NSF STEM Education",
+   "fund_symb_id": "040106"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002829DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 3779879.0
+  }
+ ],
+ "por": null
+}

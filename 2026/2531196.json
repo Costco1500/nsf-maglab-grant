@@ -1,0 +1,110 @@
+{
+ "awd_id": "2531196",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Coordinated Uncrewed Aerial System Sampling of Boundary Layer Structures",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927030",
+ "po_email": "rjoslin@nsf.gov",
+ "po_sign_block_name": "Ron Joslin",
+ "awd_eff_date": "2026-02-15",
+ "awd_exp_date": "2029-01-31",
+ "tot_intn_awd_amt": 612447.0,
+ "awd_amount": 612447.0,
+ "awd_min_amd_letter_date": "2026-03-31",
+ "awd_max_amd_letter_date": "2026-03-31",
+ "awd_abstract_narration": "The atmosphere adjacent to the ground is called the atmospheric boundary layer.  It plays an important role in interactions between Earth\u2019s surface and the atmosphere.  Air flow in the boundary layer can be turbulent, which is difficult to model.  Nevertheless, the success of weather models depends critically on accurate representations of the boundary layer.  Current models do not account for large, organized, rolling air currents that strongly affect flow inside the boundary layer.  Most studies of these organized rolling motions, which are called coherent structures, are based on laboratory experiments or computer simulations.  This project will use formations of fixed-wing drones to collect real-world data on air movement inside the boundary layer.  The studies will be designed to identify key factors that govern the formation of organized rolling motions and their subsequent behavior.  The project will provide opportunities for undergraduate students to participate in research.  They will be key members of the team, serving as system operators, safety officers, and aircraft managers, while being trained on the scientific objectives of the research.\r\n\r\nThe measurements will focus on evaluating several hypotheses about the formation and influence of a structure called horizontal convective rolls.  The project will investigate (1) the critical stability threshold at which horizontal convective rolls develop; (2) whether their formation mechanism represents an evolution of superstructures observed under neutral stability conditions; (3) the contribution of roll structures to mass, momentum, and energy transport under conditions in which they form; and (4) their influence on the anisotropy of smaller-scale turbulence.  Measurements will be conducted using a leader-follower approach, in which a lead aircraft is tasked with navigation and the rest are tasked with maintaining their relative spatial separation. This separation will be designed so that wind velocity measurements made by each aircraft can be used to determine the velocity gradient tensor, yielding unprecedented information about the vorticity and turbulence within the coherent structures. This information will support the broader objectives of the project by enabling advances in boundary layer parameterizations, ultimately enhancing the accuracy of meteorological models.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Sean",
+   "pi_last_name": "Bailey",
+   "pi_mid_init": "C",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sean C Bailey",
+   "pi_email_addr": "sean.bailey@uky.edu",
+   "nsf_id": "000527008",
+   "pi_start_date": "2026-03-31",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Jesse",
+   "pi_last_name": "Hoagg",
+   "pi_mid_init": "B",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jesse B Hoagg",
+   "pi_email_addr": "jhoagg@engr.uky.edu",
+   "nsf_id": "000602314",
+   "pi_start_date": "2026-03-31",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Kentucky Research Foundation",
+  "inst_street_address": "500 S LIMESTONE",
+  "inst_street_address_2": "109 KINKEAD HALL",
+  "inst_city_name": "LEXINGTON",
+  "inst_state_code": "KY",
+  "inst_state_name": "Kentucky",
+  "inst_phone_num": "8592579420",
+  "inst_zip_code": "405260001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "06",
+  "st_cong_dist_code": "KY06",
+  "org_lgl_bus_name": "UNIVERSITY OF KENTUCKY RESEARCH FOUNDATION, THE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "H1HYA8Z1NTM5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Kentucky Research Foundation",
+  "perf_str_addr": "500 S LIMESTONE",
+  "perf_city_name": "LEXINGTON",
+  "perf_st_code": "KY",
+  "perf_st_name": "Kentucky",
+  "perf_zip_code": "405260001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "06",
+  "perf_st_cong_dist": "KY06",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "144300",
+   "pgm_ele_name": "FD-Fluid Dynamics"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 612447.0
+  }
+ ],
+ "por": null
+}

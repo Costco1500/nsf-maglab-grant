@@ -1,0 +1,98 @@
+{
+ "awd_id": "2541981",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: FLEX-MEG: Flexible Quantum MEG with Physics-Aware Compressed Sensing for Scalable, Real-Time Neural Imaging",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032928103",
+ "po_email": "rlukasze@nsf.gov",
+ "po_sign_block_name": "Ale Lukaszew",
+ "awd_eff_date": "2026-06-01",
+ "awd_exp_date": "2031-05-31",
+ "tot_intn_awd_amt": 500000.0,
+ "awd_amount": 500000.0,
+ "awd_min_amd_letter_date": "2026-03-25",
+ "awd_max_amd_letter_date": "2026-03-25",
+ "awd_abstract_narration": "Understanding how the brain functions require instruments that can measure neural activity safely, accurately, and in everyday environments. Existing brain-imaging systems that detect magnetic signals from neural activity are large, expensive, and require cryogenic cooling, limiting their accessibility and preventing studies of natural behavior. This project will develop a new generation of wearable brain-imaging technology based on flexible magnetic sensors that operate at room temperature and conform to the scalp. These lightweight sensor arrays are designed to measure weak magnetic signals produced by the brain while individuals or animals move freely, enabling more realistic studies of cognition, sensory processing, and behavior. Beyond imaging, the project also explores an integrated approach in which magnetic sensing and noninvasive magnetic stimulation operate together in a closed-loop system, opening the possibility of precision neuromodulation for neurological disorders. The research advances new computational approaches that compress and analyze large volumes of neural data directly within the sensing hardware, enabling real-time interpretation of brain activity without overwhelming data-storage requirements. In addition to advancing neuroscience and medical technology, the project provides interdisciplinary education and workforce training in quantum sensing, artificial intelligence (AI), and biomedical instrumentation. Undergraduate research courses, graduate training programs, and K-12 outreach activities will broaden participation in science and engineering, while industry partnerships will help prepare students for careers in emerging sensing and neurotechnology industries. By enabling accessible, wearable brain-imaging systems and training the next generation of engineers and scientists, this work supports national priorities in advanced sensing, health technologies, and STEM workforce development.\r\n\r\nThe project establishes a flexible quantum magnetoencephalography (MEG) platform based on tri-axial magnetic tunnel junction (MTJ) sensor arrays integrated with physics-aware compressed sensing (PACS) and edge artificial intelligence for scalable, real-time neural imaging. The central hypothesis is that dense, scalp-conformal MTJ arrays, combined with hierarchical in-sensor preprocessing and PACS-enabled reconstruction algorithms, can achieve high-resolution, room-temperature magnetic neuroimaging while maintaining manageable power and data throughput. Task 1 develops strain-tolerant MTJ thin-film stacks, tri-axial magnetic flux-guide architectures, and hierarchical sensor electronics that enable vector magnetic-field reconstruction with low-latency analog preprocessing. Task 2 investigates nanoscale magnetic-to-thermal transduction using integrated micro coil systems to enable magnetothermal neural stimulation, establishing a bidirectional magnetic neural interface that combines stimulation and sensing in vitro. Task 3 validates wearable flexible MEG arrays for in vivo neural imaging in freely moving animal models, benchmarking performance against multimodal ground truth measurements, including electrophysiology, behavioral readouts, and complementary imaging modalities. Task 4 develops PACS-AI algorithms that exploit neural signal sparsity and spatiotemporal structure to enable dynamic sampling, adaptive reconstruction, and real-time inference across large-scale sensor arrays. These efforts jointly advance reconfigurable quantum sensing architectures, closed-loop magneto genetic neuromodulation, and AI-integrated cyber-physical bio interfaces. The resulting framework establishes a scalable pathway toward wearable, label-free neural imaging systems capable of real-time operation, providing new tools for studying distributed brain dynamics and enabling future adaptive brain-machine technologies.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Kai",
+   "pi_last_name": "Wu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Kai Wu",
+   "pi_email_addr": "kai.wu@ttu.edu",
+   "nsf_id": "000823816",
+   "pi_start_date": "2026-03-25",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Texas Tech University",
+  "inst_street_address": "2500 BROADWAY",
+  "inst_street_address_2": "",
+  "inst_city_name": "LUBBOCK",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "8067423884",
+  "inst_zip_code": "79409",
+  "inst_country_name": "United States",
+  "cong_dist_code": "19",
+  "st_cong_dist_code": "TX19",
+  "org_lgl_bus_name": "TEXAS TECH UNIVERSITY SYSTEM",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "EGLKRQ5JBCZ7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Texas Tech University",
+  "perf_str_addr": "2500 BROADWAY",
+  "perf_city_name": "LUBBOCK",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "79409",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "19",
+  "perf_st_cong_dist": "TX19",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "756400",
+   "pgm_ele_name": "CSCS: Circuits and Systems for"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 500000.0
+  }
+ ],
+ "por": null
+}

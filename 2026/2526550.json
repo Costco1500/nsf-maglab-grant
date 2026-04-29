@@ -1,0 +1,134 @@
+{
+ "awd_id": "2526550",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "UWF S-STEM Scholars",
+ "cfda_num": "47.076",
+ "org_code": "11040000",
+ "po_phone": "7032927260",
+ "po_email": "lsun@nsf.gov",
+ "po_sign_block_name": "Lulu Sun",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2032-02-29",
+ "tot_intn_awd_amt": 2000000.0,
+ "awd_amount": 2000000.0,
+ "awd_min_amd_letter_date": "2026-02-06",
+ "awd_max_amd_letter_date": "2026-02-06",
+ "awd_abstract_narration": "This project will contribute to the national need for well-educated scientists, mathematicians, engineers, and technicians by supporting the retention and graduation of high-achieving, low-income students with demonstrated financial need at University of West Florida. A total of 38 scholars pursuing bachelor degrees in STEM disciplines will receive scholarships averaging $11,000 for up to five years. Scholars will receive faculty and peer mentoring and the project will build strong scholar cohorts through STEM living learning community, STEM for life seminar course, monitoring and tracking, embedded counseling, grit and resilience assessments. Additional activities for scholars include alumni speaker series. \r\n\r\nThe overall goal of this Track 2 Scholarships in STEM project is to increase STEM degree completion of academically talented, low-income undergraduate with demonstrated financial need. There is a significant national need to grow the STEM workforce and nurture key talent that will ensure economic competitiveness and provide domestic leadership across critical sectors. This project directly speaks to this need by supporting STEM student success, which will strengthen the STEM workforce in Pensacola region of Florida and other high-priority areas of need. The project will be assessed by an experienced evaluator who will collect data and work with the PI team to improve project deliverables and contribute to the annual report, and the data generated will contribute to the knowledge base regarding effective strategies to support talented, low-income students in STEM. This project is funded by NSF\u2019s Scholarships in Science, Technology, Engineering, and Mathematics program, which seeks to increase the number of academically talented, low-income students with demonstrated financial need who earn degrees in STEM fields. It also aims to improve the education of future STEM workers, and to generate knowledge about academic success, retention, transfer, graduation, and academic/career pathways of low-income students.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "EDU",
+ "org_dir_long_name": "Directorate for STEM Education",
+ "div_abbr": "DUE",
+ "org_div_long_name": "Division Of Undergraduate Education",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Karen",
+   "pi_last_name": "Molek",
+   "pi_mid_init": "S",
+   "pi_sufx_name": "",
+   "pi_full_name": "Karen S Molek",
+   "pi_email_addr": "ksinclair@uwf.edu",
+   "nsf_id": "000675559",
+   "pi_start_date": "2026-02-06",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Pamela",
+   "pi_last_name": "Benz",
+   "pi_mid_init": "P",
+   "pi_sufx_name": "",
+   "pi_full_name": "Pamela P Benz",
+   "pi_email_addr": "pvaughan@uwf.edu",
+   "nsf_id": "000483163",
+   "pi_start_date": "2026-02-06",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Samantha",
+   "pi_last_name": "Seals",
+   "pi_mid_init": "R",
+   "pi_sufx_name": "",
+   "pi_full_name": "Samantha R Seals",
+   "pi_email_addr": "sseals@uwf.edu",
+   "nsf_id": "000854126",
+   "pi_start_date": "2026-02-06",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Carla",
+   "pi_last_name": "Bradley",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Carla Bradley",
+   "pi_email_addr": "cbradley1@uwf.edu",
+   "nsf_id": "0000A3JHX",
+   "pi_start_date": "2026-02-06",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of West Florida",
+  "inst_street_address": "1100 UNIVERSITY PKWY BLDG 20E 108",
+  "inst_street_address_2": "",
+  "inst_city_name": "PENSACOLA",
+  "inst_state_code": "FL",
+  "inst_state_name": "Florida",
+  "inst_phone_num": "8504743040",
+  "inst_zip_code": "325145750",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "FL01",
+  "org_lgl_bus_name": "UNIVERSITY OF WEST FLORIDA",
+  "org_prnt_uei_num": "WHXVFCB1F1E3",
+  "org_uei_num": "WHXVFCB1F1E3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of West Florida",
+  "perf_str_addr": "1100 UNIVERSITY PKWY BLDG 20E 108",
+  "perf_city_name": "PENSACOLA",
+  "perf_st_code": "FL",
+  "perf_st_name": "Florida",
+  "perf_zip_code": "325145750",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "FL01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "153600",
+   "pgm_ele_name": "S-STEM-Schlr Sci Tech Eng&Math"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "1300PYXXDB",
+   "fund_name": "H-1B FUND, EDU, NSF",
+   "fund_symb_id": "045176"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 2000000.0
+  }
+ ],
+ "por": null
+}

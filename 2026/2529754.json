@@ -1,0 +1,110 @@
+{
+ "awd_id": "2529754",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "EAGER: Developing the Wave Distribution Function Method for RBSP Wave Data Analysis",
+ "cfda_num": "47.050",
+ "org_code": "06020000",
+ "po_phone": "7032927834",
+ "po_email": "akeiling@nsf.gov",
+ "po_sign_block_name": "Andreas Keiling",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2028-03-31",
+ "tot_intn_awd_amt": 299614.0,
+ "awd_amount": 299614.0,
+ "awd_min_amd_letter_date": "2026-03-18",
+ "awd_max_amd_letter_date": "2026-03-18",
+ "awd_abstract_narration": "Plasma waves are common in the space environment around Earth and influence the behavior of energetic particles that can affect satellites and other technologies. Current methods often assume that these waves travel in a single direction, but observations show that many waves move in multiple directions and arise from different physical processes. This work will develop new computational methods to determine the full range of directions in which plasma waves propagate. Improving these measurements will advance understanding of space weather and help improve models used to protect satellites, astronauts, and other space-based technologies.\r\n\r\nThis project will develop the methodology needed to extract the wave normal angle distribution from 6-component electromagnetic wave data of the Van Allen Probes (RBSP) satellite. Current techniques assume a single plane wave propagation model, limiting our ability to resolve complex wave distributions. However, in reality, it is a common case that multiple overlapping plane waves arrive from various directions and sources, and are present simultaneously at a given satellite location, but this cannot be detected with current methods. To address this limitation, the Wave Distribution Function (WDF) method will be developed and implemented. The project will involve the design and validation of a new WDF analysis code and its application to the extensive RBSP wave dataset, which offers a unique opportunity to advance our understanding of magnetospheric wave dynamics. A critical component of this effort will be calibrating and refining the electric field wave data to ensure precise alignment (in amplitude and phase) with the magnetic field measurements. The work has the potential to significantly advance the field of space plasma wave analysis by enabling the extraction of detailed wave normal distributions from the entire Van Allen probes wave dataset. By improving the ability to characterize wave populations and their sources, this project will contribute to better space weather forecasting and mitigation strategies. These advancements will support national and international efforts to enhance space situational awareness, ensuring the safety of current and future space missions.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "AGS",
+ "org_div_long_name": "Division of Atmospheric and Geospace Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Jacob",
+   "pi_last_name": "Bortnik",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jacob Bortnik",
+   "pi_email_addr": "jbortnik@atmos.ucla.edu",
+   "nsf_id": "000062712",
+   "pi_start_date": "2026-03-18",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Ning",
+   "pi_last_name": "Kang",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ning Kang",
+   "pi_email_addr": "nkang20@atmos.ucla.edu",
+   "nsf_id": "0000A4R53",
+   "pi_start_date": "2026-03-18",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Los Angeles",
+  "inst_street_address": "10889 WILSHIRE BLVD STE 700",
+  "inst_street_address_2": "",
+  "inst_city_name": "LOS ANGELES",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "3107940102",
+  "inst_zip_code": "900244200",
+  "inst_country_name": "United States",
+  "cong_dist_code": "36",
+  "st_cong_dist_code": "CA36",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA, LOS ANGELES",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "RN64EPNH8JC6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California-Los Angeles",
+  "perf_str_addr": "520 PortolaPlaza",
+  "perf_city_name": "LOS ANGELES",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "900951565",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "36",
+  "perf_st_cong_dist": "CA36",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "575000",
+   "pgm_ele_name": "MAGNETOSPHERIC PHYSICS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7916",
+   "pgm_ref_txt": "EAGER"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 299614.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,118 @@
+{
+ "awd_id": "2542350",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Exploiting Symmetry for Extreme-Scale Constrained Dynamical Systems",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7032922576",
+ "po_email": "mcanova@nsf.gov",
+ "po_sign_block_name": "Marcello Canova",
+ "awd_eff_date": "2026-08-01",
+ "awd_exp_date": "2031-07-31",
+ "tot_intn_awd_amt": 619800.0,
+ "awd_amount": 619800.0,
+ "awd_min_amd_letter_date": "2026-04-03",
+ "awd_max_amd_letter_date": "2026-04-03",
+ "awd_abstract_narration": "Automation and artificial intelligence are transforming society, increasing productivity by improving the speed, efficiency, and reliability of conducting complex tasks. Despite these advances, current approaches to autonomous decision-making require enormous computational resources, driving the expansion of data centers and placing growing strain on national electricity and water infrastructure. These high computational demands also limit where autonomous systems can be deployed, preventing low-cost or resource-limited applications from benefiting. This Faculty Early Career Development Program (CAREER) grant supports research that will create novel algorithms to dramatically reduce the computational demands of autonomous decision-making. The research will exploit symmetries, which are repeated patterns that frequently occur in large-scale human-engineered systems built from many similar components, including energy storage systems and logistics networks. By identifying and leveraging these patterns, this project will develop computational tools that enable symmetry-aware algorithms for extreme-scale autonomous decision-making, reducing both computing and memory requirements. Applications such as active battery balancing and resilient manufacturing logistics will strengthen national infrastructure by reducing the economic and environmental costs of computation. All algorithms and tools will be released as open-source software, broadening access and fostering innovation. Educational and outreach activities will promote interdisciplinary collaboration by bringing concepts from autonomy and artificial intelligence into curricula for students in majors outside control systems engineering. Project-based educational materials will be drawn from a broad range of real-world applications to engage students and demonstrate how these emerging tools are reshaping control and automation.\r\n\r\nThis project will exploit symmetry to reduce the computational demands of extreme-scale autonomous decision-making. Extreme-scale refers to decision-making problems whose state and action spaces and constraint sets are so large, and whose decision times are so short, that conventional algorithms cannot meet real-time requirements on practical hardware. Central to this project is the notion of symmetry: transformations of the decision variables under which the decision problem remains invariant. These methods systematically identify and exploit these symmetries to reuse information across symmetric components rather than treating each as unique, enabling scalable autonomy with substantially lower computational and memory requirements. Although conceptually straightforward, efficiently exploiting symmetry in real-world applications is non-trivial and requires advances at the intersection of mathematics, optimization, and autonomous systems. The transformative potential of this research lies in applications such as vehicle electrification, smart grids, and resilient manufacturing, where it mitigates the growing economic and environmental costs of computation.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Claus",
+   "pi_last_name": "Danielson",
+   "pi_mid_init": "R",
+   "pi_sufx_name": "",
+   "pi_full_name": "Claus R Danielson",
+   "pi_email_addr": "cdanielson@unm.edu",
+   "nsf_id": "000830569",
+   "pi_start_date": "2026-04-03",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of New Mexico",
+  "inst_street_address": "1 UNIVERSITY OF NEW MEXICO",
+  "inst_street_address_2": "",
+  "inst_city_name": "ALBUQUERQUE",
+  "inst_state_code": "NM",
+  "inst_state_name": "New Mexico",
+  "inst_phone_num": "5052774186",
+  "inst_zip_code": "871310001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "NM01",
+  "org_lgl_bus_name": "UNIVERSITY OF NEW MEXICO",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "F6XLTRUQJEN4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of New Mexico",
+  "perf_str_addr": "1 UNIVERSITY OF NEW MEXICO",
+  "perf_city_name": "ALBUQUERQUE",
+  "perf_st_code": "NM",
+  "perf_st_name": "New Mexico",
+  "perf_zip_code": "871310001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "NM01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "756900",
+   "pgm_ele_name": "Dynamics, Control and System D"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "030E",
+   "pgm_ref_txt": "CONTROL SYSTEMS"
+  },
+  {
+   "pgm_ref_code": "034E",
+   "pgm_ref_txt": "Dynamical systems"
+  },
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "092E",
+   "pgm_ref_txt": "Control systems & applications"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 619800.0
+  }
+ ],
+ "por": null
+}

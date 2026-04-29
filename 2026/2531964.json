@@ -1,0 +1,102 @@
+{
+ "awd_id": "2531964",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Cross-Cutting Improvements: Empowering Vermont Open Data",
+ "cfda_num": "47.070",
+ "org_code": "05090000",
+ "po_phone": "7032924278",
+ "po_email": "plsmith@nsf.gov",
+ "po_sign_block_name": "Plato Smith",
+ "awd_eff_date": "2026-03-15",
+ "awd_exp_date": "2029-02-28",
+ "tot_intn_awd_amt": 584821.0,
+ "awd_amount": 584821.0,
+ "awd_min_amd_letter_date": "2026-03-13",
+ "awd_max_amd_letter_date": "2026-03-13",
+ "awd_abstract_narration": "Open and accessible research data is essential for scientific progress, informed policy, and public benefit. Yet many researchers and communities, especially in rural states, lack the infrastructure, skills, and support needed to share and reuse data effectively. This project, led by the Vermont Research Open Source Program Office (VERSO) at the University of Vermont (UVM), addresses these gaps by strengthening open-data infrastructure and cultivating a regional culture of open science. It expands UVM\u2019s institutional data repositories, so research outputs become more findable, accessible, and reusable (FAIR) for scholars, state agencies, nonprofits, and the public. The project also continues the annual Vermont Open Data Summit, bringing together researchers, government, industry, and civic organizations to build skills and collaborate around open data. Through partnerships with state agencies, regional planning bodies, and the Leahy Institute for Rural Partnerships, the initiative links university capabilities to real community needs.\r\n\r\nThe Vermont Research Open Source Program Office (VERSO) at the University of Vermont proposes a three-year effort to build sustainable, multidisciplinary FAIR (Findable, Accessible, Interoperable, Reusable) research data management practices and open science capacity across Vermont. The project will expand UVM\u2019s open data infrastructure by increasing Dataverse storage beyond its current one-terabyte limit, establishing standard operating procedures for data ingestion and curation, and providing researcher outreach, onboarding, and individualized data management consultations. The enhanced repository will support Digital Object Identifier assignment, metadata standards, and interoperability with external systems. VERSO will launch the annual Vermont Open Data Summit, a two-day regional event that strengthens open-data literacy and collaboration among academic institutions, government, nonprofits, and industry. The summit will feature keynotes, workshops including an adapted NASA Open Science 101 curriculum that the team has published, and a participant-driven unconference, with proceedings openly published via GitHub and Jupyter Books. VERSO will continue supporting community-driven open data projects through the Open Research Community Accelerator (ORCA), which engages interdisciplinary student teams in Agile-managed open data and open-source software projects with public-sector and community partners. Project outcomes will be tracked using repository metrics and summit metrics. Together, these efforts provide a replicable model for advancing FAIR data practices at rural land-grant institutions nationwide.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "OAC",
+ "org_div_long_name": "Office of Advanced Cyberinfrastructure (OAC)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Kendall",
+   "pi_last_name": "Fortney",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Kendall Fortney",
+   "pi_email_addr": "kendall.fortney@uvm.edu",
+   "nsf_id": "000931679",
+   "pi_start_date": "2026-03-13",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Vermont & State Agricultural College",
+  "inst_street_address": "85 S PROSPECT STREET",
+  "inst_street_address_2": "",
+  "inst_city_name": "BURLINGTON",
+  "inst_state_code": "VT",
+  "inst_state_name": "Vermont",
+  "inst_phone_num": "8026563660",
+  "inst_zip_code": "054051704",
+  "inst_country_name": "United States",
+  "cong_dist_code": "00",
+  "st_cong_dist_code": "VT00",
+  "org_lgl_bus_name": "UNIVERSITY OF VERMONT & STATE AGRICULTURAL COLLEGE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "Z94KLERAG5V9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Vermont & State Agricultural College",
+  "perf_str_addr": "85 S PROSPECT STREET",
+  "perf_city_name": "BURLINGTON",
+  "perf_st_code": "VT",
+  "perf_st_name": "Vermont",
+  "perf_zip_code": "054051704",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "00",
+  "perf_st_cong_dist": "VT00",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "741400",
+   "pgm_ele_name": "NSF Public Access Initiative"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "158Z",
+   "pgm_ref_txt": "Translational Research"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 584821.0
+  }
+ ],
+ "por": null
+}

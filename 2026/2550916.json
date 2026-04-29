@@ -1,0 +1,98 @@
+{
+ "awd_id": "2550916",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "RAPID: Invasive hydrilla and carbon cycling: leveraging an ecosystem-scale herbicide application to investigate feedbacks between invasive plants and greenhouse gas emissions",
+ "cfda_num": "47.074",
+ "org_code": "08010000",
+ "po_phone": "7032922996",
+ "po_email": "rsmyth@nsf.gov",
+ "po_sign_block_name": "Robyn Smyth",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2026-05-31",
+ "tot_intn_awd_amt": 196466.0,
+ "awd_amount": 23566.0,
+ "awd_min_amd_letter_date": "2025-11-20",
+ "awd_max_amd_letter_date": "2025-11-20",
+ "awd_abstract_narration": "Hydrilla verticillata is an invasive aquatic plant that is rapidly spreading in freshwaters across the eastern United States, including the lower Connecticut River. With large environmental and economic impacts, hydrilla is one of the most problematic invasive aquatic plants in the United States. Hydrilla forms dense submerged mats or canopies, which impact native habitats, hydrology, carbon cycling, and recreation. To control the spread of hydrilla, experimental herbicides will be applied to affected areas in the lower Connecticut River in summer 2024. This RAPID project will leverage these herbicide applications as a unique plant-removal experiment to better understand the effects of hydrilla on freshwater ecosystems. The overarching goal of the project is to understand how this invasive aquatic plant can alter carbon cycling and greenhouse gas emission in inland waters. This research is important for understanding the full impacts of invasive aquatic plants on ecosystem function and potential linkages between climate change and invasive aquatic plants via greenhouse gases. Findings will inform aquatic plant management.   \r\n\r\nThis research will explore how carbon concentrating mechanisms that help invasives like hydrilla outcompete native species can shift ecosystem-scale primary productivity from using only carbon dioxide to also using bicarbonate, a non-gaseous form of inorganic carbon.  Bicarbonate uptake by hydrilla has the potential to transfer carbon from the slow-cycling geologic pool (bicarbonate has geologic sources) to the faster-cycling biologic pool (carbon dioxide in inland waters largely comes from respiration). This study will use oxygen and carbon dioxide sensors and grab samples to compare ecosystem metabolism and carbon cycling in treated and untreated embayments. Weekly samples will be used to assess greenhouse gas emissions. Analyses will determine the extent of bicarbonate uptake by hydrilla and the cascading impacts on carbon cycling processes.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "DEB",
+ "org_div_long_name": "Division Of Environmental Biology",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Kelly",
+   "pi_last_name": "Aho",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Kelly Aho",
+   "pi_email_addr": "kellyaho@bu.edu",
+   "nsf_id": "000846964",
+   "pi_start_date": "2025-11-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Trustees of Boston University",
+  "inst_street_address": "1 SILBER WAY",
+  "inst_street_address_2": "",
+  "inst_city_name": "BOSTON",
+  "inst_state_code": "MA",
+  "inst_state_name": "Massachusetts",
+  "inst_phone_num": "6173534365",
+  "inst_zip_code": "022151703",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "MA07",
+  "org_lgl_bus_name": "TRUSTEES OF BOSTON UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "THL6A6JLE1S7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Trustees of Boston University",
+  "perf_str_addr": "1 SILBER WAY",
+  "perf_city_name": "BOSTON",
+  "perf_st_code": "MA",
+  "perf_st_name": "Massachusetts",
+  "perf_zip_code": "022151703",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "MA07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "738100",
+   "pgm_ele_name": "Ecosystem Science"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7914",
+   "pgm_ref_txt": "RAPID"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 23566.0
+  }
+ ],
+ "por": null
+}

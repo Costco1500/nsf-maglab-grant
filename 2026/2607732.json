@@ -1,0 +1,98 @@
+{
+ "awd_id": "2607732",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Introducing Synthetic Biology Using Co-Design for Sustained Community and Family\nEngagement",
+ "cfda_num": "47.076",
+ "org_code": "11090000",
+ "po_phone": "7032927134",
+ "po_email": "rmayas@nsf.gov",
+ "po_sign_block_name": "Rabiah Mayas",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-10-31",
+ "tot_intn_awd_amt": 1686589.0,
+ "awd_amount": 1394679.0,
+ "awd_min_amd_letter_date": "2026-01-14",
+ "awd_max_amd_letter_date": "2026-01-14",
+ "awd_abstract_narration": "Synthetic biology is an emerging field that uses computation and design technology to modify biological cells for biological research and health applications. This new field is an important area for community involvement because synthetic biology has complex socioscientific implications and health applications. This project aims to engage youth and their families in this new field by developing participatory hands-on activities that involve living and biological materials as a first-hand context for engagement, synthetic biology will become accessible to these learners. Examples of potential biomaker activities include: an Agar Art activity (genetically modifying microbes to express color pigments that are then used to paint living art); Building with Mycelium activity (constructing and growing a substrate containing living fungus mycelium into a usable solid 3D object), and an Algae BioString activity (harvesting biological materials to design and create their own custom biostring). Participants will include middle school-aged youth and their families  in Baltimore, Maryland, and rural areas in and around El Paso, Texas. Along with community partners and project staff, an initial group of youth and their families from each locale will collaboratively design and construct hands-on biomaker activities. These biomaker activities will be implemented through partner community organizations, reaching an estimated 500 youth and family participants. Resources designed for practitioners and researchers will include guidelines, lessons learned, and sample activities to help build educator knowledge and capacity to create and customize similar STEM experiences. Project findings and educational resources will be available on the project website and will be disseminated via conferences, research and education journals, and relevant networks such as REVISE (the Advancing Informal STEM Learning Program resource network). \r\n\r\nProject research is designed to advance knowledge on designing hands-on, engaging activities that involve living biological materials used in informal learning contexts. The project will research the co-design processes along with the impacts of the synthetic biology activities and intergenerational interactions within the communities involved. This project places primary emphasis on community contexts, using a participatory approach to address the following research questions: (1) how co-designing hands-on activities can align with local priorities, (2) how co-designed biomaker activities support personal understanding and attitude formation, and (3) how intergenerational dialogues shape synthetic biology knowledge, perceptions, and engagement. Both qualitative and quantitative data will be collected and analyzed to address these research questions, centered on hands-on, sustained, and engaging activities; STEM knowledge, attitudes, and interests; and intergenerational social processes for STEM learning. Primary data sources include transcripts of interviews and co-design session recordings. Secondary data sources include co-design and activity session artifacts and researcher observation notes. \r\n\r\nThis Integrating Research and Practice project is funded by the Advancing Informal STEM Learning (AISL) program, which seeks to advance new approaches to, and evidence-based understanding of, the design and development of STEM learning in informal environments. This includes providing multiple pathways for engagement in STEM learning experiences.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "EDU",
+ "org_dir_long_name": "Directorate for STEM Education",
+ "div_abbr": "DRL",
+ "org_div_long_name": "Division of Research on Learning in Formal and Informal Settings (DRL)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Justice",
+   "pi_last_name": "Walker",
+   "pi_mid_init": "T",
+   "pi_sufx_name": "",
+   "pi_full_name": "Justice T Walker",
+   "pi_email_addr": "jtwalker@umd.edu",
+   "nsf_id": "000858042",
+   "pi_start_date": "2026-01-14",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Maryland, College Park",
+  "inst_street_address": "3112 LEE BUILDING",
+  "inst_street_address_2": "",
+  "inst_city_name": "COLLEGE PARK",
+  "inst_state_code": "MD",
+  "inst_state_name": "Maryland",
+  "inst_phone_num": "3014056269",
+  "inst_zip_code": "207425100",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "MD04",
+  "org_lgl_bus_name": "UNIVERSITY OF MARYLAND, COLLEGE PARK",
+  "org_prnt_uei_num": "NPU8ULVAAS23",
+  "org_uei_num": "NPU8ULVAAS23"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Maryland, College Park",
+  "perf_str_addr": "3112 LEE BUILDING",
+  "perf_city_name": "COLLEGE PARK",
+  "perf_st_code": "MD",
+  "perf_st_name": "Maryland",
+  "perf_zip_code": "207425100",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "MD04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "725900",
+   "pgm_ele_name": "AISL"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "8212",
+   "pgm_ref_txt": "Broaden Particip STEM Resrch"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "04002425DB",
+   "fund_name": "NSF STEM Education",
+   "fund_symb_id": "040106"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 1394679.0
+  }
+ ],
+ "por": null
+}

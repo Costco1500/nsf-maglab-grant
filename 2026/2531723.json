@@ -1,0 +1,98 @@
+{
+ "awd_id": "2531723",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Consistent Semi-Lagrangian Method for Accurate Simulations of Gas-Liquid Flows in Complex Geometries",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927030",
+ "po_email": "rjoslin@nsf.gov",
+ "po_sign_block_name": "Ron Joslin",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2029-02-28",
+ "tot_intn_awd_amt": 340645.0,
+ "awd_amount": 340645.0,
+ "awd_min_amd_letter_date": "2026-03-06",
+ "awd_max_amd_letter_date": "2026-03-06",
+ "awd_abstract_narration": "Gas-liquid flows occur in many natural processes and engineered devices, including breaking waves, painting, fuel injection, and fire suppression. Understanding these processes and improving device design require accurate predictions of these flows. A leading numerical method for simulating gas-liquid flows is called the volume-of-fluid (VoF) method. This project will reformulate the VoF method to improve its accuracy and reduce computational costs. The reformulation will also eliminate the need for correction factors in the method and improve its performance near solid boundaries. The project will create a hands-on laboratory for undergraduate students in numerical methods courses.  The research team will help high-school teachers acquaint students with computational fluid dynamics and inspire them to pursue STEM careers through the Montana GEAR-Up program.  The project will improve software used in many technological areas such as energy conversion systems and advanced manufacturing.\r\n\r\nThis project will modify the discretization of the Navier-Stokes equations applied to gas-liquid flows to address two major flaws with the geometric VoF method. The first flaw is that to achieve exact conservation, flux corrections have been added to the transport scheme, decreasing the accuracy of the method and increasing computational cost. The second flaw is that the geometric volume-of-fluid scheme has not been formulated to work well near solid boundaries. Removing these flaws by fundamentally changing the discretization of the Navier-Stokes equations using a semi-Lagrangian formulation will elevate the numerical methods and provide a tool that will dramatically enhance capabilities for simulating and engineering gas-liquid flows in complex geometries. The project will address core limitations in existing numerical approaches and will advance computational fluid dynamics for multiphase flows by providing new tools for studying and engineering gas\u2013liquid systems.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Mark",
+   "pi_last_name": "Owkes",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Mark Owkes",
+   "pi_email_addr": "mark.owkes@montana.edu",
+   "nsf_id": "000680691",
+   "pi_start_date": "2026-03-06",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Montana State University",
+  "inst_street_address": "216 MONTANA HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "BOZEMAN",
+  "inst_state_code": "MT",
+  "inst_state_name": "Montana",
+  "inst_phone_num": "4069942381",
+  "inst_zip_code": "59717",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "MT01",
+  "org_lgl_bus_name": "MONTANA STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "EJ3UF7TK8RT5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Montana State University",
+  "perf_str_addr": "216 MONTANA HALL",
+  "perf_city_name": "BOZEMAN",
+  "perf_st_code": "MT",
+  "perf_st_name": "Montana",
+  "perf_zip_code": "59717",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "MT01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "144300",
+   "pgm_ele_name": "FD-Fluid Dynamics"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 340645.0
+  }
+ ],
+ "por": null
+}

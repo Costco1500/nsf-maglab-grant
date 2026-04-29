@@ -1,0 +1,130 @@
+{
+ "awd_id": "2619789",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER:  InteractiveRF:  Fully-Adaptive, Physics-Aware RF-Enabled Cyber-Physical Human Systems",
+ "cfda_num": "47.070",
+ "org_code": "05050000",
+ "po_phone": "7032924760",
+ "po_email": "osokolsk@nsf.gov",
+ "po_sign_block_name": "Oleg Sokolsky",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2029-04-30",
+ "tot_intn_awd_amt": 547766.0,
+ "awd_amount": 185809.0,
+ "awd_min_amd_letter_date": "2026-04-02",
+ "awd_max_amd_letter_date": "2026-04-02",
+ "awd_abstract_narration": "As technology advances and an increasing number of devices enter our homes and workplace, humans have become an integral component of cyber-physical systems (CPS). One of the grand challenges of cyber-physical human systems (CPHS) is how to design autonomous systems where human-system collaboration is optimized through improved understanding of human behavior.  A new frontier within this landscape is afforded by the advent of low-cost, low-power millimeter-wave radio frequency (RF) transceivers, which can be exploited almost anywhere as part of the Internet-of-Things, smart environments, and personal devices.  RF sensors provide a unique, information rich dataset of high-resolution measurements of distance, direction-of-arrival, and micro-Doppler signature in a non-contact, non-intrusive fashion in most weather conditions and in the dark.  This CAREER project aims to pave the way for new and innovative RF-enabled CPHS applications in service of society and a better quality-of-life by transforming current fixed-transmission RF sensors into intelligent devices that can autonomously respond to human and environmental dynamics to optimize CPHS performance.  Due to the burgeoning commercial sector utilizing radar across a variety of fields, such as transportation, health and human-computer interaction, this project features integrated academic preparation for multi-disciplinary, convergence research at both undergraduate and graduate levels to educate a new generation of engineers with experience in RF sensing, machine learning, signal processing and CPHS applications.  Through K-12 outreach activities and recruiting at local historically black colleges and universities (HBCUs), this project will enrich and motivate students to study STEM fields, laying the foundations for a diverse and globally competitive STEM workforce for the future.\r\n\r\nThis CAREER project simultaneously addresses critical challenges currently limiting effective exploitation of RF sensors in CPHS, such as the problem of RF data scarcity for training deep models, the wide range and continuity of possible human movements, the presence of other people and obstacles, and the dynamic nature of real-world scenes.  Specific contributions include the development of 1) physics-aware ML techniques that leverage the domain knowledge embodied in models with data-driven deep learning; 2) spatio-temporal parsing techniques to extract and recognize human signal components from RF data streams to improve robustness of RF-CPHS under real-world conditions; and 3) a new task-cognizant, fully-adaptive RF sensing framework to improve performance and robustness of RF-CPHS for varying tasks in dynamic real-world environments.  The proposed fully-adaptive RF framework also paves the way for collaborative, multi-modal RF-CPHS by exploiting information learned from RF and other sensor modalities in its decision process.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CNS",
+ "org_div_long_name": "Division Of Computer and Network Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Sevgi",
+   "pi_last_name": "Gurbuz",
+   "pi_mid_init": "Z",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sevgi Z Gurbuz",
+   "pi_email_addr": "szgurbuz@ncsu.edu",
+   "nsf_id": "000762665",
+   "pi_start_date": "2026-04-02",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "North Carolina State University",
+  "inst_street_address": "2601 WOLF VILLAGE WAY",
+  "inst_street_address_2": "",
+  "inst_city_name": "RALEIGH",
+  "inst_state_code": "NC",
+  "inst_state_name": "North Carolina",
+  "inst_phone_num": "9195152444",
+  "inst_zip_code": "276950001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "NC02",
+  "org_lgl_bus_name": "NORTH CAROLINA STATE UNIVERSITY",
+  "org_prnt_uei_num": "U3NVH931QJJ3",
+  "org_uei_num": "U3NVH931QJJ3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "North Carolina State University",
+  "perf_str_addr": "2601 WOLF VILLAGE WAY",
+  "perf_city_name": "RALEIGH",
+  "perf_st_code": "NC",
+  "perf_st_name": "North Carolina",
+  "perf_zip_code": "276950001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "NC02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "791800",
+   "pgm_ele_name": "CPS-Cyber-Physical Systems"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7918",
+   "pgm_ref_txt": "CYBER-PHYSICAL SYSTEMS (CPS)"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002728DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002526DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 76392.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2025,
+   "fund_oblg_amt": 109417.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,102 @@
+{
+ "awd_id": "2620763",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Travel: NSF Student Travel Grant for the 2026 Communication, Digital Technology, and Organization (CTO) Doctoral Consortium at the Academy of Management Annual Meeting (AoM 2026)",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032928832",
+ "po_email": "dcosley@nsf.gov",
+ "po_sign_block_name": "Dan Cosley",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2026-09-30",
+ "tot_intn_awd_amt": 12000.0,
+ "awd_amount": 12000.0,
+ "awd_min_amd_letter_date": "2026-04-19",
+ "awd_max_amd_letter_date": "2026-04-19",
+ "awd_abstract_narration": "This grant will support travel for about 10 dissertation-stage students at U.S. institutions to participate in the Communication, Digital Technology, and Organization (CTO) doctoral consortium at the 2026 Academy of Management (AoM) convention. The CTO division of AoM is a leading international forum for research and practical work related to the use and impact of information and communication technologies in organizations and society. The doctoral consortium will provide students with feedback on their work from other students and faculty members, allowing them to enhance their dissertation research proposals. Further, because of the range of the business sub-disciplines and communities involved in the AoM conference, the consortium will allow students to establish research connections beyond their own disciplines and develop a better understanding of the different research communities, which will facilitate their participation in future interdisciplinary research. \r\n\r\nParticipating students will be chosen to span a range of disciplines and topic areas that CTO research addresses, as well as a range of institutional types and backgrounds. Students who are just before or after their dissertation proposal will be prioritized, as well as students with demonstrated financial need; this will allow students who might not otherwise have support to attend the consortium. Students will be assigned in small groups to faculty mentors, with each student getting feedback from both the mentor and other student participants. There will also be a career professionalization session in which panels will discuss publication and reviewing, interviewing, and academic career management.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Elisa",
+   "pi_last_name": "Mattarelli",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Elisa Mattarelli",
+   "pi_email_addr": "elisa.mattarelli@sjsu.edu",
+   "nsf_id": "000852221",
+   "pi_start_date": "2026-04-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "San Jose State University Foundation",
+  "inst_street_address": "1 WASHINGTON SQ",
+  "inst_street_address_2": "",
+  "inst_city_name": "SAN JOSE",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "4089241400",
+  "inst_zip_code": "951123613",
+  "inst_country_name": "United States",
+  "cong_dist_code": "18",
+  "st_cong_dist_code": "CA18",
+  "org_lgl_bus_name": "SAN JOSE STATE UNIVERSITY RESEARCH FOUNDATION",
+  "org_prnt_uei_num": "LJBXV5VF2BT9",
+  "org_uei_num": "LJBXV5VF2BT9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "San Jose State University Foundation",
+  "perf_str_addr": "1 WASHINGTON SQ",
+  "perf_city_name": "SAN JOSE",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "951123613",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "18",
+  "perf_st_cong_dist": "CA18",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "736700",
+   "pgm_ele_name": "HCC-Human-Centered Computing"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7367",
+   "pgm_ref_txt": "Cyber-Human Systems"
+  },
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 12000.0
+  }
+ ],
+ "por": null
+}

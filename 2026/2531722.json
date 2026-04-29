@@ -1,0 +1,106 @@
+{
+ "awd_id": "2531722",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "EPSCoR Research Fellows: NSF: Understanding the Heterochiral Charge-density Wave State in van der Waals Crystals: A Data-Driven approach",
+ "cfda_num": "47.083",
+ "org_code": "01060100",
+ "po_phone": "7032928867",
+ "po_email": "hluo@nsf.gov",
+ "po_sign_block_name": "Hongmei Luo",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2028-04-30",
+ "tot_intn_awd_amt": 288117.0,
+ "awd_amount": 288117.0,
+ "awd_min_amd_letter_date": "2026-04-09",
+ "awd_max_amd_letter_date": "2026-04-09",
+ "awd_abstract_narration": "This Research Infrastructure Improvement (RII) EPSCoR Research Fellows project provides a fellowship to an Assistant Professor and training for a postdoctoral fellow at the University of South Carolina. This work is conducted in collaboration with researchers at the Massachusetts Institute of Technology.  Through the fellowship, the PI will develop a data-driven framework to understand how twisting atomic layers in van der Waals materials can stabilize unusual electronic states that may lead to faster and more energy-efficient memory devices. The outcomes will create and share open databases and software to accelerate discovery in quantum materials and inspire future information and energy technologies. More broadly, the project will address challenges in applying data-driven approaches to complex problems while building a STEM workforce skilled in artificial intelligence, quantum science, and machine learning.\r\n\r\nThis project will investigate the formation and electronic consequences of heterochiral charge-density-wave (CDW) states in twisted van der Waals crystals and their alloys. The project will combine first-principles calculations and machine learning techniques to efficiently capture subtle atomic displacements caused by twisting, alongside CDW distortions, and to evaluate their unique electronic signatures. The novelty of this work lies in providing accurate structural models in large-scale systems with multi-scale displacements, while also uncovering the electronic features and formation mechanisms of heterochiral CDW states that arise from the interplay of twisting and CDW order. This project will equip the PI with new interdisciplinary expertise and foster collaborations in the emerging field of artificial intelligence for materials design. It will also strengthen research capacity through student training, development of open databases and codes, supporting national priorities in quantum science, data-driven materials discovery, energy-efficient technologies, and workforce development. This project is supported by the EPSCoR Research Infrastructure Improvement Program: EPSCoR Research Fellows, which supports early- and mid-career investigators in eligible jurisdictions to develop collaborations at the nation\u2019s private, government or academic research institutions.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "O/D",
+ "org_dir_long_name": "Office Of The Director",
+ "div_abbr": "OIA",
+ "org_div_long_name": "OIA-Office of Integrative Activities",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Sai",
+   "pi_last_name": "Mu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sai Mu",
+   "pi_email_addr": "mus@mailbox.sc.edu",
+   "nsf_id": "000895367",
+   "pi_start_date": "2026-04-09",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of South Carolina at Columbia",
+  "inst_street_address": "1600 HAMPTON ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "COLUMBIA",
+  "inst_state_code": "SC",
+  "inst_state_name": "South Carolina",
+  "inst_phone_num": "8037777093",
+  "inst_zip_code": "292083403",
+  "inst_country_name": "United States",
+  "cong_dist_code": "06",
+  "st_cong_dist_code": "SC06",
+  "org_lgl_bus_name": "UNIVERSITY OF SOUTH CAROLINA",
+  "org_prnt_uei_num": "Q93ZDA59ZAR5",
+  "org_uei_num": "J22LNTMEDP73"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Massachusetts Institute of Technology",
+  "perf_str_addr": "77 Mass Ave, Bldg. 24-209, Cambridge, MA 02139",
+  "perf_city_name": "Cambridge",
+  "perf_st_code": "MA",
+  "perf_st_name": "Massachusetts",
+  "perf_zip_code": "021394301",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "MA07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "196Y00",
+   "pgm_ele_name": "EPSCoR RII: EPSCoR Research Fe"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 288117.0
+  }
+ ],
+ "por": null
+}

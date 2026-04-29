@@ -1,0 +1,98 @@
+{
+ "awd_id": "2541871",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Understanding Intermediate Sulfur Phases for Enhanced Energy Storage",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032922418",
+ "po_email": "cread@nsf.gov",
+ "po_sign_block_name": "Carole Read",
+ "awd_eff_date": "2026-07-01",
+ "awd_exp_date": "2031-06-30",
+ "tot_intn_awd_amt": 619838.0,
+ "awd_amount": 619838.0,
+ "awd_min_amd_letter_date": "2026-02-26",
+ "awd_max_amd_letter_date": "2026-02-26",
+ "awd_abstract_narration": "Sulfur is an attractive material for energy storage because it is abundant, inexpensive, and can store more energy than materials used in batteries today. Still, sulfur-based batteries have not reached their full potential.  The various forms sulfur takes during operations are not well understood.  This project focuses on a newly discovered liquid sulfur phase. This liquid form of sulfur has not been explored even though it may be a transformative energy material. The project will investigate how different sulfur phases form, transform, and interact with electrodes during charging and discharging. The team will design sulfur-based electrochemical cells that deliver high energy density quickly and efficiently. The project will lead to a better understanding of sulfur phases and pave the way for low-cost, high-performance sulfur-based energy storage systems. The project will establish a Microscopy, Spectroscopy, and Electrochemical Characterizations (MSEC) program for OU students and the local automotive industry. This project will provide undergraduate research opportunities in the Engineering Chemistry program, introduce K\u201312 students and teachers to energy science and engineering concepts, and inspire the next generation of scientists and engineers.\r\n\r\nSulfur is a highly promising cathode material due to its abundance, low cost, and exceptionally high theoretical capacity. However, the behavior of sulfur during battery operations \u2014 especially its phases and transitions, which govern electrochemical performance \u2014 is poorly understood. This project highlights a liquid sulfur phase at room temperature, a newly discovered, largely unexplored, and potentially transformative energy material system. The project comprises four objectives: (1) Understand intermediate sulfur phases using in situ and operando platforms; (2) Chemically generate liquid sulfur on carbon electrodes using redox mediators; (3) Electrochemically generate liquid sulfur on carbon electrodes via fast and pulse charging; and (4) Design liquid-sulfur electrochemical cells with high capacity and fast kinetics. The project will employ in situ and operando platforms that integrate customized electrochemical cells, as well as optical, Raman, X-ray, and electrochemical microscopy and spectroscopy, along with a high-speed camera and microelectrodes. The research will close key knowledge gaps in sulfur phases and transitions, leading to the design of high-performance, low-cost sulfur-based electrochemical systems.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ankun",
+   "pi_last_name": "Yang",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ankun Yang",
+   "pi_email_addr": "ankunyang@oakland.edu",
+   "nsf_id": "000858078",
+   "pi_start_date": "2026-02-26",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Oakland University",
+  "inst_street_address": "2200 N SQUIRREL RD",
+  "inst_street_address_2": "",
+  "inst_city_name": "ROCHESTER",
+  "inst_state_code": "MI",
+  "inst_state_name": "Michigan",
+  "inst_phone_num": "2483704116",
+  "inst_zip_code": "483094401",
+  "inst_country_name": "United States",
+  "cong_dist_code": "11",
+  "st_cong_dist_code": "MI11",
+  "org_lgl_bus_name": "OAKLAND UNIVERSITY",
+  "org_prnt_uei_num": "LY1HEB9XS5G8",
+  "org_uei_num": "HJTLACN81NK1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Oakland University",
+  "perf_str_addr": "2200 N SQUIRREL RD",
+  "perf_city_name": "ROCHESTER",
+  "perf_st_code": "MI",
+  "perf_st_name": "Michigan",
+  "perf_zip_code": "483094401",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "11",
+  "perf_st_cong_dist": "MI11",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "764400",
+   "pgm_ele_name": "EchemS-Electrochemical Systems"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 619838.0
+  }
+ ],
+ "por": null
+}

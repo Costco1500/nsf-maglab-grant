@@ -1,0 +1,102 @@
+{
+ "awd_id": "2530226",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CISE-ANR: IIS: Small:  Federated Learning for AI-driven Rare Disease Recognition for Ciliopathies",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032927347",
+ "po_email": "sspengle@nsf.gov",
+ "po_sign_block_name": "Sylvia Spengler",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2029-01-31",
+ "tot_intn_awd_amt": 600000.0,
+ "awd_amount": 600000.0,
+ "awd_min_amd_letter_date": "2026-02-02",
+ "awd_max_amd_letter_date": "2026-02-02",
+ "awd_abstract_narration": "Rare diseases are individually rare, yet collectively affect millions of individuals worldwide. They pose persistent diagnostic challenges due to variability in clinical presentations, limited clinical expertise outside specialized centers, and fragmented patient data. These challenges are further compounded by small and geographically dispersed patient cohorts and strict privacy and regulatory constraints that limit data sharing across institutions and national borders.  This makes it difficult to develop robust and widely applicable diagnostic models at any given site. This project addresses these fundamental barriers by developing a privacy-preserving artificial intelligence framework for identification of rare genetic disorders from observation alone, using a genetic disease of  cell component, cilia, as a representative and scientifically challenging disease class. The central goal is to enable large-scale learning from distributed clinical data without direct exchange of patient-level information, reducing diagnostic delays and supporting faster and more accurate clinical decision-making.\r\n\r\nThe proposed research develops a federated learning architecture that enables collaborative model training across multiple institutions while ensuring that sensitive patient data remain local and secure. A core technical contribution is deep clinical phenotyping through accurate extraction, normalization, and representation of observational information from both structured and unstructured electronic health records, leveraging multilingual natural language processing and large language models. These data representations are integrated with biomedical ontologies and rare disease knowledge bases and combined with patient similarity modeling to support rare disease recognition across a wide range of healthcare environments. The project includes algorithm development, cross-site federated evaluation, and real-world validation in collaboration with health care experts. The resulting methods and open resources are designed to generalize beyond the initial single group of diseases to a wide range of rare diseases.  It will advance fundamental research in privacy-preserving machine learning and trustworthy AI while contributing to improved population health, international scientific collaboration, and responsible deployment of artificial intelligence in healthcare.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Rui",
+   "pi_last_name": "Zhang",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Rui Zhang",
+   "pi_email_addr": "ruizhang@umn.edu",
+   "nsf_id": "0000A33S5",
+   "pi_start_date": "2026-02-02",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Minnesota-Twin Cities",
+  "inst_street_address": "2221 UNIVERSITY AVE SE STE 100",
+  "inst_street_address_2": "",
+  "inst_city_name": "MINNEAPOLIS",
+  "inst_state_code": "MN",
+  "inst_state_name": "Minnesota",
+  "inst_phone_num": "6126245599",
+  "inst_zip_code": "554143074",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "MN05",
+  "org_lgl_bus_name": "REGENTS OF THE UNIVERSITY OF MINNESOTA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "KABJZBBJ4B54"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Minnesota-Twin Cities",
+  "perf_str_addr": "200 OAK ST SE",
+  "perf_city_name": "MINNEAPOLIS",
+  "perf_st_code": "MN",
+  "perf_st_name": "Minnesota",
+  "perf_zip_code": "554552070",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "MN05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "736400",
+   "pgm_ele_name": "Info Integration & Informatics"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "022Z",
+   "pgm_ref_txt": "International Partnerships"
+  },
+  {
+   "pgm_ref_code": "5918",
+   "pgm_ref_txt": "FRANCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 600000.0
+  }
+ ],
+ "por": null
+}

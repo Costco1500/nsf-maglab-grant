@@ -1,0 +1,126 @@
+{
+ "awd_id": "2545722",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Hydrogeophysics Workshop of the Society of Exploration Geophysicists and American Geophysical Union",
+ "cfda_num": "47.050",
+ "org_code": "06030000",
+ "po_phone": "7032927775",
+ "po_email": "llautz@nsf.gov",
+ "po_sign_block_name": "Laura Lautz",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2027-02-28",
+ "tot_intn_awd_amt": 19588.0,
+ "awd_amount": 19588.0,
+ "awd_min_amd_letter_date": "2026-02-11",
+ "awd_max_amd_letter_date": "2026-02-11",
+ "awd_abstract_narration": "The Hydrogeophysics Workshop, jointly convened by the Society of Exploration Geophysicists and American Geophysical Union, fosters multidisciplinary discussions and collaborations among near-surface geophysicists and a broad set of earth scientists who image and study groundwater. The workshop aims to highlight future research challenges and opportunities in hydrogeophysics and facilitate future collaborations. The workshop also addresses how to promote translational research in hydrogeophysics to address pressing societal issues relating to water. \r\n\r\nHydrogeophysics has emerged as an effective approach to image and study groundwater in the shallow subsurface. This approach has also expanded into other earth science disciplines. The application of hydrogeophysics requires techniques and practices that are unique in hydrologic science and near-surface geophysics. The workshop addresses the substantial recent advances in hydrogeophysics, including computational methods, emerging geophysical technologies, and new applications that have the potential to transform the field. Participants from a broad swath of career stages, disciplines, and locations will share developments in all aspects of hydrogeophysics and identify future directions and research priorities. Workshop findings will be widely disseminated through a white paper.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "EAR",
+ "org_div_long_name": "Division Of Earth Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Qifei",
+   "pi_last_name": "Niu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Qifei Niu",
+   "pi_email_addr": "qifeiniu@boisestate.edu",
+   "nsf_id": "000801305",
+   "pi_start_date": "2026-02-11",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Kristina",
+   "pi_last_name": "Keating",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Kristina Keating",
+   "pi_email_addr": "kmkeat@newark.rutgers.edu",
+   "nsf_id": "000558755",
+   "pi_start_date": "2026-02-11",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Sina",
+   "pi_last_name": "Saneiyan",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sina Saneiyan",
+   "pi_email_addr": "ssaneiyan@binghamton.edu",
+   "nsf_id": "000833157",
+   "pi_start_date": "2026-02-11",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Boise State University",
+  "inst_street_address": "1910 UNIVERSITY DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "BOISE",
+  "inst_state_code": "ID",
+  "inst_state_name": "Idaho",
+  "inst_phone_num": "2084261574",
+  "inst_zip_code": "837250001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "ID02",
+  "org_lgl_bus_name": "BOISE STATE UNIVERSITY",
+  "org_prnt_uei_num": "HYWTVM5HNFM3",
+  "org_uei_num": "HYWTVM5HNFM3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Boise State University",
+  "perf_str_addr": "1910 UNIVERSITY DR",
+  "perf_city_name": "BOISE",
+  "perf_st_code": "ID",
+  "perf_st_name": "Idaho",
+  "perf_zip_code": "837250001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "ID02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "333Y00",
+   "pgm_ele_name": "WaLCZ-Water, Land, & Crit Zone"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 19588.0
+  }
+ ],
+ "por": null
+}

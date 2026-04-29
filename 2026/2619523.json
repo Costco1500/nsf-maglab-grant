@@ -1,0 +1,110 @@
+{
+ "awd_id": "2619523",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Catalytic Membranes for Integrated CO2 Capture and Conversion",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927125",
+ "po_email": "cawalker@nsf.gov",
+ "po_sign_block_name": "Catherine Walker",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2028-02-29",
+ "tot_intn_awd_amt": 537317.0,
+ "awd_amount": 316536.0,
+ "awd_min_amd_letter_date": "2026-04-06",
+ "awd_max_amd_letter_date": "2026-04-06",
+ "awd_abstract_narration": "Carbon dioxide (CO2) capture from air is considered an important negative emissions technology to mitigate global warming. Current sorbent-based CO2 capture processes are prohibitively expensive because the sorbent must be regenerated via an energy-intensive step to release the captured CO2. Once released from the sorbent, the captured CO2 must also be compressed and transported to sites for storage, which further reduces efficiency. An ideal CO2 capture technology would be both high-capacity and energy-efficient, while simultaneously converting the waste CO2 stream into a value-added product. This project will advance the fundamental science of integrating CO2 capture with CO2 conversion in a single unit process using a newly-envisioned bifunctional catalytic membrane. The membrane would act as both the CO2 separation and conversion medium, providing an energy- and atom-efficient alternative to sorbent-based CO2 capture, compression, transport, and storage. Such a membrane could revolutionize the way fuels and chemicals are produced, leading to transformative change in the chemical process industries and long-term stimulation of the United States economy. The students supported by this project will receive interdisciplinary training in catalysis, membrane separations, and advanced spectroscopic characterization. This CAREER project will also broaden participation in STEM through outreach activities at Navarre Middle School in South Bend, Indiana, and research opportunities for undergraduate and graduate students from Puerto Rico.\r\n\r\nThis CAREER project aims to advance the fundamental science underlying the integration of CO2 capture and conversion into a single unit, membrane-based process. The envisioned bifunctional CO2 capture and conversion membrane is polymer-based with: (1) amine groups attached to the polymer chain to selectively capture CO2 from air, or concentrated point sources, and facilitate CO2 transport across the membrane; and (2) catalytic groups (e.g. amines, halides, metals) to catalyze conversion of CO2 on the permeate side of the membrane. The research goal of this project is to identify the key factors (mass transport, reaction kinetics, and stability) that limit the overall rate of integrated CO2 capture and conversion. The project will examine cyclic carbonate synthesis as a model CO2 conversion reaction. Knowledge of the rate-limiting factors will be used to develop strategies for circumventing these performance-limiting processes. The project is innovative in its use of unique operando spectroscopy techniques developed by the investigator to probe the structure, performance, and dynamics of the catalytic membranes under realistic operating conditions. The research outcomes will provide foundational knowledge of the kinetics, mechanisms, and stability of the catalytic membrane, which will provide a framework for developing a practical membrane system for integrating CO2 capture with CO2 conversion to a wide range of fuels and chemicals. The research will also advance the state-of-the-art of operando membrane characterization, enhance membranes for CO2 separation, and enhance catalysts for CO2 conversion.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Casey",
+   "pi_last_name": "O'Brien",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Casey O'Brien",
+   "pi_email_addr": "casobrie@ttu.edu",
+   "nsf_id": "000756037",
+   "pi_start_date": "2026-04-06",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Texas Tech University",
+  "inst_street_address": "2500 BROADWAY",
+  "inst_street_address_2": "",
+  "inst_city_name": "LUBBOCK",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "8067423884",
+  "inst_zip_code": "79409",
+  "inst_country_name": "United States",
+  "cong_dist_code": "19",
+  "st_cong_dist_code": "TX19",
+  "org_lgl_bus_name": "TEXAS TECH UNIVERSITY SYSTEM",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "EGLKRQ5JBCZ7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Texas Tech University",
+  "perf_str_addr": "2500 BROADWAY",
+  "perf_city_name": "LUBBOCK",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "79409",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "19",
+  "perf_st_cong_dist": "TX19",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "141700",
+   "pgm_ele_name": "Interfacial Engineering Progra"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002223DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002526DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2022,
+   "fund_oblg_amt": 203894.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2025,
+   "fund_oblg_amt": 112642.0
+  }
+ ],
+ "por": null
+}

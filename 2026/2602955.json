@@ -1,0 +1,118 @@
+{
+ "awd_id": "2602955",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Uncovering Faculty Beliefs and Values to Define a Model of Doctoral Education in Chemistry",
+ "cfda_num": "47.076",
+ "org_code": "11010000",
+ "po_phone": "7032922802",
+ "po_email": "gserpen@nsf.gov",
+ "po_sign_block_name": "Gursel Serpen",
+ "awd_eff_date": "2026-01-15",
+ "awd_exp_date": "2027-08-31",
+ "tot_intn_awd_amt": 737148.0,
+ "awd_amount": 283843.0,
+ "awd_min_amd_letter_date": "2026-01-12",
+ "awd_max_amd_letter_date": "2026-01-12",
+ "awd_abstract_narration": "This award is funded in whole or in part under the American Rescue Plan Act of 2021 (Public Law 117-2). \r\n\r\nThe Faculty Early Career Development (CAREER) Program is a National Science Foundation-wide activity that offers awards in support of early-career faculty who can serve as academic role models in research and education and lead advances in the mission of their department or organization. Chemists have played a significant role in solving some of the world's greatest issues and improving the quality of life for all people. Often, this requires that chemists be trained with advanced skills and knowledge only achievable through the completion of a doctoral degree program (Ph.D.). Significant concerns have been raised both inside and out of the chemistry community related to the ability of American chemistry doctoral programs to prepare their students effectively for future careers and scientific endeavors. These shortcomings in doctoral training indicate that the current system is training chemists whose preparation to tackle the world's next grand challenges could be improved. As such, this project will investigate the training of doctoral chemistry students from the faculty perspective to complement existing research that describes student perspectives. The elements used to progress a student from beginning to end of the Ph.D. program are well-known and homogeneous. This project will unearth the specific rationale for how these elements are supposed to develop an independent scientist and identify the specific roles faculty advisors play. Additionally, funding for this project will be used to prompt significant reforms in the graduate programs in five chemistry departments. It is expected that all chemistry graduate programs will gain access to resources that guide potential reforms through this project. These reforms are expected to improve the quality of scientists produced by chemistry doctoral programs for the betterment of society.\r\n\r\nThree objectives guide this project. The first will build a model that describes how the Ph.D. student develops into an independent scientist based on faculty advisors' stated goals and learning outcomes. Chemistry faculty will be interviewed to discover each core element's role(s) in a typical chemistry doctoral program. From thematic analyses, a model of doctoral education will be constructed and modified/validated by chemistry faculty. Activities in Objective 2 will discover the chemistry faculty's specific values and beliefs pertaining to the training of doctoral chemistry students. This important research will reveal the faculty advisors' goals, roles, and identities and how they affect the training chemistry doctoral students receive. These beliefs are expected to be heavily influential in the practices that are observed in doctoral education. Finally, Objective 3 will develop resources that outline the primary issues with current Ph.D. training and what reforms have been suggested to mitigate them. These resources will be distributed to all chemistry graduate programs across the country. Additionally, the PI will work closely with five specific chemistry departments with the explicit aim of achieving tangible reform in how each trains chemistry doctoral students. This attempt to engage in specific reform aims to produce a generation of chemists that are more prepared for the challenges they will face in their careers.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "EDU",
+ "org_dir_long_name": "Directorate for STEM Education",
+ "div_abbr": "DGE",
+ "org_div_long_name": "Division Of Graduate Education",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Jordan",
+   "pi_last_name": "Harshman",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jordan Harshman",
+   "pi_email_addr": "jordan-harshman@uiowa.edu",
+   "nsf_id": "000755501",
+   "pi_start_date": "2026-01-12",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Iowa",
+  "inst_street_address": "105 JESSUP HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "IOWA CITY",
+  "inst_state_code": "IA",
+  "inst_state_name": "Iowa",
+  "inst_phone_num": "3193352123",
+  "inst_zip_code": "522421316",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "IA01",
+  "org_lgl_bus_name": "THE UNIVERSITY OF IOWA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "Z1H9VJS8NG16"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Iowa",
+  "perf_str_addr": "105 JESSUP HALL",
+  "perf_city_name": "IOWA CITY",
+  "perf_st_code": "IA",
+  "perf_st_name": "Iowa",
+  "perf_zip_code": "522421316",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "IA01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "199700",
+   "pgm_ele_name": "NSF Research Traineeship (NRT)"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  },
+  {
+   "pgm_ref_code": "SMET",
+   "pgm_ref_txt": "SCIENCE, MATH, ENG & TECH EDUCATION"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "04002425DB",
+   "fund_name": "NSF STEM Education",
+   "fund_symb_id": "040106"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "04002526DB",
+   "fund_name": "NSF STEM Education",
+   "fund_symb_id": "040106"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 69507.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2025,
+   "fund_oblg_amt": 214336.0
+  }
+ ],
+ "por": null
+}

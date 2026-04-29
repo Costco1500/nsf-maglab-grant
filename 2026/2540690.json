@@ -1,0 +1,102 @@
+{
+ "awd_id": "2540690",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Regulating the nitrogen cycle via bioelectrochemical fertilizer production and informed food consumption",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032924201",
+ "po_email": "speretti@nsf.gov",
+ "po_sign_block_name": "Steven Peretti",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 608871.0,
+ "awd_amount": 608871.0,
+ "awd_min_amd_letter_date": "2026-04-08",
+ "awd_max_amd_letter_date": "2026-04-08",
+ "awd_abstract_narration": "Food production relies heavily on fertilizers. Most fertilizers are based on ammonia. Its production occurs at high temperature and pressure.  This generates a significant amount of carbon dioxide. Some bacteria can fix nitrogen in the atmosphere. They convert it into ammonia. The natural process is slow, and the bacteria do not secrete much of the ammonia. Electrical stimulation can increase ammonia production and secretion in these bacteria. This CARRER project will use experiments and computations to understand how electrochemical stimulation works.  Results will guide development of a low cost, low energy process that can be implemented on individual farms. The project involves a collaboration with the Baltimore Polytechnic High School. The process developed will be tested by high school students in their on-campus garden\r\n\r\nThe roles of electrochemistry and biology in promoting nitrogen fixation must be unveiled to provide a path forward for decentralized bioelectrochemical ammonia production. The project is designed to unravel the regulatory mechanisms controlling the rate of ammonia production in nitrogen-fixing bacteria in response to exogenous electrochemical stimuli. The goal is to  accelerate the development of small-scale bioelectrochemical production of nitrogen-based fertilizers directly in the field. A combination of experimental characterization and metabolic modeling will be used to correlate nitrogen fixation, electroactivity, and other key metabolic functionalities to identify how and why electrochemical stimuli facilitate biochemical ammonia synthesis. A reactor will be designed to take advantage of this process. Once the reactor is constructed it will be tested at a local high school. It will be used to generate ammonia that is used to fertilize plants in their garden. High school students will be trained to operate the equipment. They will also learn about the science and engineering behind the reactor. This project is expected to demonstrate a novel hybrid system for biomanufacturing. This could become the basis for the design of novel biomanufacturing utilizing bioelectrochemical processes.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ruggero",
+   "pi_last_name": "Rossi",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ruggero Rossi",
+   "pi_email_addr": "rrossi4@jh.edu",
+   "nsf_id": "000923747",
+   "pi_start_date": "2026-04-08",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Johns Hopkins University",
+  "inst_street_address": "3400 N CHARLES ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "BALTIMORE",
+  "inst_state_code": "MD",
+  "inst_state_name": "Maryland",
+  "inst_phone_num": "4439971898",
+  "inst_zip_code": "212182608",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "MD07",
+  "org_lgl_bus_name": "THE JOHNS HOPKINS UNIVERSITY",
+  "org_prnt_uei_num": "GS4PNKTRNKL3",
+  "org_uei_num": "FTMTDMBR29C7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Johns Hopkins University",
+  "perf_str_addr": "3400 N CHARLES ST",
+  "perf_city_name": "BALTIMORE",
+  "perf_st_code": "MD",
+  "perf_st_name": "Maryland",
+  "perf_zip_code": "212182608",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "MD07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "149100",
+   "pgm_ele_name": "Cellular & Biochem Engineering"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "1757",
+   "pgm_ref_txt": "Quantitative sys bio and biotech"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 608871.0
+  }
+ ],
+ "por": null
+}

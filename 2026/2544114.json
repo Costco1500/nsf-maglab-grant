@@ -1,0 +1,102 @@
+{
+ "awd_id": "2544114",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Advancing Precision Biomimetic Nanodelivery for Neurovascular Inflammation",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927949",
+ "po_email": "nosavage@nsf.gov",
+ "po_sign_block_name": "Nora Savage",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2031-04-30",
+ "tot_intn_awd_amt": 561273.0,
+ "awd_amount": 561273.0,
+ "awd_min_amd_letter_date": "2026-02-11",
+ "awd_max_amd_letter_date": "2026-02-11",
+ "awd_abstract_narration": "Inflammation of the brain plays a major role in diseases such as stroke and dementia. Delivering medicines to the brain is difficult because often they do not reach damaged brain tissues. This CAREER project will produce biomimetic nanoparticles that have molecules specifically targeting brain blood vessels.  The project will determine how the nanoparticles adhere to and cross inflamed brain blood vessels in disease-mimicking models. The project will integrate nanotechnology, bioengineering, vascular biology, and neuroscience to find how engineered biomimetic nanoparticles interact with disease microenvironments. Results will suggest new strategies for precision nanomedicine. The project will support undergraduate research opportunities.  It will also develop biomaterials learning modules and podcasts to communicate bioengineering advances to a broad audience. \r\n\r\nCerebrovascular inflammation drives and amplifies neurological disorders.  However, an activated brain vascular endothelium and a compromised blood-brain barrier present opportunities for targeted therapeutic delivery. This CAREER research project will leverage multivalent interactions between surface-modified biomimetic nanoparticles and inflammatory vascular receptors to achieve precise delivery to cerebrovascular lesion sites. The project will build on a monocyte membrane-cloaked nanoparticle platform that exploits natural monocyte adhesion mechanisms to target inflamed endothelial linings. These monocyte-mimetic nanoparticles will be engineered to surface-display a brain-vasculature-targeting peptide that binds to a receptor highly expressed at the blood-brain barrier. The research objectives are to: 1) Engineer surface ligand display on monocyte-mimetic nanoparticles and determine binding mechanisms across distinct endothelial beds; 2) Model the targeting, adhesion, and transport of surface-modified monocyte-mimetic nanoparticles using a three-dimensional inflamed brain microvascular network-on-a-chip; and 3) Evaluate targeting specificity, delivery efficacy, and blood interaction profiles of surface-modified monocyte-mimetic nanoparticles in a mouse model of cerebrovascular disease. Findings from this project will establish design principles governing how surface-engineered biomimetic nanocarriers interact with inflamed cerebrovascular interfaces, advancing fundamental understanding of neurovascular inflammation-dependent nanoparticle transport in complex biological environments.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Kuei-Chun",
+   "pi_last_name": "Wang",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Kuei-Chun Wang",
+   "pi_email_addr": "kuei-chun.wang@asu.edu",
+   "nsf_id": "000943531",
+   "pi_start_date": "2026-02-11",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Arizona State University",
+  "inst_street_address": "1475 N SCOTTSDALE RD STE 200",
+  "inst_street_address_2": "",
+  "inst_city_name": "SCOTTSDALE",
+  "inst_state_code": "AZ",
+  "inst_state_name": "Arizona",
+  "inst_phone_num": "4809655479",
+  "inst_zip_code": "852573538",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "AZ01",
+  "org_lgl_bus_name": "ARIZONA STATE UNIVERSITY",
+  "org_prnt_uei_num": "NKJGJQYQJKR3",
+  "org_uei_num": "NTLHJXM55KZ6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Arizona State University",
+  "perf_str_addr": "660 S MILL AVENUE STE 204",
+  "perf_city_name": "TEMPE",
+  "perf_st_code": "AZ",
+  "perf_st_name": "Arizona",
+  "perf_zip_code": "852813670",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "AZ04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "117900",
+   "pgm_ele_name": "Nanoscale Interactions Program"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7237",
+   "pgm_ref_txt": "NANO NON-SOLIC SCI & ENG AWD"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 561273.0
+  }
+ ],
+ "por": null
+}

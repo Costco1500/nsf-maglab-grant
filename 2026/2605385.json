@@ -1,0 +1,106 @@
+{
+ "awd_id": "2605385",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Building interpretable models of neural population activity through view-invariant representation learning and alignment",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032924768",
+ "po_email": "jyang@nsf.gov",
+ "po_sign_block_name": "Jie Yang",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-12-31",
+ "tot_intn_awd_amt": 500000.0,
+ "awd_amount": 52898.0,
+ "awd_min_amd_letter_date": "2026-01-05",
+ "awd_max_amd_letter_date": "2026-01-05",
+ "awd_abstract_narration": "What happens in the brain when we move our hand to touch a glass of water, listen to the sound of rustling leaves, or play a game of chess? In most of our experiences, perception and sensation are orchestrated through the activity of large-scale circuits of neurons distributed throughout the brain. While new advances in neural recording have expanded our ability to measure the activity of large populations of (hundreds or thousands of) neurons, parsing through neural recordings to \"read out\" intent or behavior is still an outstanding challenge. The goal of this CAREER proposal is to develop new machine learning methods for learning robust mappings between neural activity and complex behavior. With new approaches that can go from the brain to behavior, it will be possible to better understand neural computation, compare neural activity between individuals, and create dynamic models that capture the ever-changing nature of the brain.\r\n\r\nThe project will be organized into three aims, each of which focuses on development of methods to tackle key challenges in building a mapping between the brain and behavior. In Aim 1, the project will develop new methods for learning representations from neural population activity, with a focus on building invariances through self-supervised and contrastive learning methods. In Aim 2, the project will focus on the problem of learning representations jointly across multiple neural recordings and using this technology to understand common factors and differences across individuals. In Aim 3, the project will develop approaches to extract dynamic latent factors that model the shift in representations over longer time scales and apply them to study the study of healthy aging and neurodegenerative disease. This project will develop machine learning frameworks and theory for learning robust representations from neural recordings and provide new ways to quantify changes in brain activity across individuals, over time, aging, or disease.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Eva",
+   "pi_last_name": "Dyer",
+   "pi_mid_init": "L",
+   "pi_sufx_name": "",
+   "pi_full_name": "Eva L Dyer",
+   "pi_email_addr": "dyer1@upenn.edu",
+   "nsf_id": "000753953",
+   "pi_start_date": "2026-01-05",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Pennsylvania",
+  "inst_street_address": "3451 WALNUT ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "PHILADELPHIA",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "2158987293",
+  "inst_zip_code": "191046205",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "PA03",
+  "org_lgl_bus_name": "TRUSTEES OF THE UNIVERSITY OF PENNSYLVANIA, THE",
+  "org_prnt_uei_num": "GM1XX56LEP58",
+  "org_uei_num": "GM1XX56LEP58"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Pennsylvania",
+  "perf_str_addr": "3451 WALNUT ST STE 440A",
+  "perf_city_name": "PHILADELPHIA",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "191046205",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "PA03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "749500",
+   "pgm_ele_name": "Robust Intelligence"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7495",
+   "pgm_ref_txt": "ROBUST INTELLIGENCE"
+  },
+  {
+   "pgm_ref_code": "8089",
+   "pgm_ref_txt": "Understanding the Brain/Cognitive Scienc"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 52898.0
+  }
+ ],
+ "por": null
+}

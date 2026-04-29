@@ -1,0 +1,93 @@
+{
+ "awd_id": "2607634",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: BoCP-Implementation: Quantifying the response of biodiverse freshwater ecosystems to abrupt and progressive environmental change",
+ "cfda_num": "47.074",
+ "org_code": "08010000",
+ "po_phone": "7032925361",
+ "po_email": "mherron@nsf.gov",
+ "po_sign_block_name": "Matthew Herron",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2028-12-31",
+ "tot_intn_awd_amt": 411235.0,
+ "awd_amount": 331135.0,
+ "awd_min_amd_letter_date": "2025-12-02",
+ "awd_max_amd_letter_date": "2025-12-02",
+ "awd_abstract_narration": "Coastal freshwater ecosystems are well-known for being biologically diverse and they provide important services to humans worldwide. With continued global warming, these coastal systems are at risk of undergoing dramatic environmental changes associated with rising seas. Future sea-level rise scenarios suggest either a gradual or a rapid upland migration of marine waters, yet the response of freshwater systems to these novel environmental conditions is unknown. Establishing an understanding of how ecosystems respond to marine water inundation is difficult to constrain using only modern observations. The low-lying freshwater ecosystem in eastern Guatemala, which is made up of two interconnected lakes and several important wetlands (known as the Izabal/Golfete system), has undergone two significant environmental changes during the recent past, one associated with a rapid and a second with a gradual inundation by marine waters. These two historical natural experiments provide an unparalleled opportunity to investigate how the Izabal/Golfete system responded to different degrees of environmental stress. This project will constrain these changes using sedimentological, geochemical, biological, and genetic methods. We aim to reveal how the environment and biota responded to these two scenarios of marine water inundation, providing crucial information to assess how this and other at-risk ecosystems will respond to future sea-level rise. We aim to provide essential data for managers and entities to safeguard these important biological hotspots, establish strong international relationships, and engage with local communities and governmental and educational institutions in the US and Guatemala. \r\n\r\nFuture sea-level rise models suggest that marine flooding of coastal freshwater ecosystems will increase in frequency, yet the response of these biologically-diverse systems to different degrees of marine inundation is unknown. This project will use the Izabal/Golfete system, a freshwater ecosystem in eastern Guatemala, to assess how variations in marine inundation affected the environment and its functional diversity. Our study is therefore in an unrivaled position to make contributions to our understanding of how ecosystems function and respond to marine flooding events. We will do this by collecting sediment cores, surface sediment, fish, and water samples and generate high-resolution time series of environmental and biological changes using sedimentological, inorganic and organic geochemical, micropaleontological, and genetic data. The combination of datasets will allow us to model functional diversity through temporally different environmental stressors and transitions, allowing us to understand and forecast the response of freshwater ecosystems to marine inundation events. Finally, the highly integrative, multi-institution, and international nature of this project will be of significant benefit to the participating students, will allow us to establish several outreach programs in US and Guatemalan schools and museums, and will provide a foundation for understanding the impacts of potential change to the regional system in eastern Guatemala and other similar systems worldwide.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "DEB",
+ "org_div_long_name": "Division Of Environmental Biology",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Trisha",
+   "pi_last_name": "Spanbauer",
+   "pi_mid_init": "L",
+   "pi_sufx_name": "",
+   "pi_full_name": "Trisha L Spanbauer",
+   "pi_email_addr": "trisha.spanbauer@uky.edu",
+   "nsf_id": "000714403",
+   "pi_start_date": "2025-12-02",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Kentucky Research Foundation",
+  "inst_street_address": "500 S LIMESTONE",
+  "inst_street_address_2": "109 KINKEAD HALL",
+  "inst_city_name": "LEXINGTON",
+  "inst_state_code": "KY",
+  "inst_state_name": "Kentucky",
+  "inst_phone_num": "8592579420",
+  "inst_zip_code": "405260001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "06",
+  "st_cong_dist_code": "KY06",
+  "org_lgl_bus_name": "UNIVERSITY OF KENTUCKY RESEARCH FOUNDATION, THE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "H1HYA8Z1NTM5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Kentucky Research Foundation",
+  "perf_str_addr": "500 S LIMESTONE",
+  "perf_city_name": "LEXINGTON",
+  "perf_st_code": "KY",
+  "perf_st_name": "Kentucky",
+  "perf_zip_code": "405260001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "06",
+  "perf_st_cong_dist": "KY06",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "199Y00",
+   "pgm_ele_name": "BOCP-Biodiv on Changing Planet"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 331135.0
+  }
+ ],
+ "por": null
+}

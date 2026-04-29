@@ -1,0 +1,106 @@
+{
+ "awd_id": "2428949",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "SaTC: CORE: Small: Securing Embeddings",
+ "cfda_num": "47.070",
+ "org_code": "05050000",
+ "po_phone": "7032920000",
+ "po_email": "doliveir@nsf.gov",
+ "po_sign_block_name": "Daniela Oliveira",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2028-12-31",
+ "tot_intn_awd_amt": 520000.0,
+ "awd_amount": 520000.0,
+ "awd_min_amd_letter_date": "2025-12-04",
+ "awd_max_amd_letter_date": "2025-12-04",
+ "awd_abstract_narration": "This project investigates security and privacy of embeddings, a fundamental building block of artificial intelligence (AI) systems.  Embeddings convert text, images, audio, and video into mathematical vector representations whose geometric relationships reflect the meaning of the inputs.  Embeddings are a key component in modern search and information retrieval systems, large language models (LLMs), and other generative AI systems.  An entire new industry of vector databases has emerged to provide solutions for large-scale storage and management of embeddings. The project's novelties are to tackle, for the first time, security and privacy vulnerabilities that are unique to embedding-based systems and to develop robust mitigations.  This includes defending against attacks that exploit embeddings to manipulate LLMs, as well as attacks that extract confidential and private information from vector databases. The project's broader significance and importance include protecting emerging AI systems from adversaries, mentoring students at an early stage of their career, and technology transfer from academia to industry via open-source code releases.\r\n\r\nThe technical approach of the project focuses on three key security and privacy problems related to embeddings.  First, it studies inference-time attacks and defenses.  This includes robustness to adversarial inputs, especially in real-world systems that operate on multi-modal inputs (e.g., text and images).  Second, it investigates training-time attacks that aim to change semantic relationships encoded in the embeddings. Third, it develops new methods for measuring information leakage from embeddings in a variety of realistic scenarios.  In summary, this project addresses a new research area of trustworthy AI and helps ensure that AI-based systems can be safely deployed in our digital society.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CNS",
+ "org_div_long_name": "Division Of Computer and Network Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Vitaly",
+   "pi_last_name": "Shmatikov",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Vitaly Shmatikov",
+   "pi_email_addr": "shmat@cs.cornell.edu",
+   "nsf_id": "000109107",
+   "pi_start_date": "2025-12-04",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Cornell University",
+  "inst_street_address": "341 PINE TREE RD",
+  "inst_street_address_2": "",
+  "inst_city_name": "ITHACA",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "6072555014",
+  "inst_zip_code": "148502820",
+  "inst_country_name": "United States",
+  "cong_dist_code": "19",
+  "st_cong_dist_code": "NY19",
+  "org_lgl_bus_name": "CORNELL UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "G56PUALJ3KT5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Cornell University",
+  "perf_str_addr": "341 PINE TREE RD",
+  "perf_city_name": "ITHACA",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "148502820",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "19",
+  "perf_st_cong_dist": "NY19",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "806000",
+   "pgm_ele_name": "Secure &Trustworthy Cyberspace"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "025Z",
+   "pgm_ref_txt": "SaTC: Secure and Trustworthy Cyberspace"
+  },
+  {
+   "pgm_ref_code": "157Z",
+   "pgm_ref_txt": "Nat Security, Secure Border & Pub Safety"
+  },
+  {
+   "pgm_ref_code": "7923",
+   "pgm_ref_txt": "SMALL PROJECT"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 520000.0
+  }
+ ],
+ "por": null
+}

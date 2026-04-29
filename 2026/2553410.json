@@ -1,0 +1,102 @@
+{
+ "awd_id": "2553410",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Algebraic structures in topology, San Juan, Puerto Rico, 2026",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032927972",
+ "po_email": "plimafil@nsf.gov",
+ "po_sign_block_name": "Paulo Lima Filho",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2027-03-31",
+ "tot_intn_awd_amt": 30000.0,
+ "awd_amount": 30000.0,
+ "awd_min_amd_letter_date": "2026-04-07",
+ "awd_max_amd_letter_date": "2026-04-07",
+ "awd_abstract_narration": "The third Algebraic Structures in Topology conference will be held July 10-17, 2026, in San Juan, Puerto Rico. This conference brings together mathematicians working in algebraic topology, a field that uses algebraic tools to study qualitative and quantitative properties of geometric spaces. A central theme of this iteration is the interactions between algebraic topology and fields of national priority, including quantum physics, quantum computing, and data science. The meeting will feature a mini-course session designed to introduce graduate students to cutting-edge research areas, followed by a research conference with talks given by leading researchers and short contributed talks offering early-career mathematicians the opportunity to present their work. By gathering researchers from both theoretical and applied backgrounds, the conference aims to spark new collaborations and open new research directions at the intersection of pure mathematics and real-world applications. Supporting the training and professional development of junior mathematicians, including graduate students and postdoctoral researchers, is a primary goal of the meeting. By exposing participants to the mathematical aspects of high-priority national research areas such as quantum information science, data science, and advanced computational methods, this conference aligns with NSF\u2019s emphasis on strengthening the US STEM workforce and sustaining American leadership in emerging technologies.\r\n\r\nThe conference will highlight recent advances in algebraic topology and its applications, with an emphasis on the use of higher algebra to illuminate problems in topology and geometry arising from physical systems. Featured research topics include homotopy theory, algebraic K-theory, moduli spaces and homological stability, knot theory, topological field theories, fusion categories, topological aspects of quantum computing, and topological data analysis. By bringing together researchers from across these areas, the conference seeks to foster the cross-pollination of ideas, support the development of the next generation of mathematicians, and leverage United States strength in algebraic topology to advance progress in applied fields. The conference webpage is: algtoppr.github.io\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Manuel",
+   "pi_last_name": "Rivera",
+   "pi_mid_init": "L",
+   "pi_sufx_name": "",
+   "pi_full_name": "Manuel L Rivera",
+   "pi_email_addr": "river227@purdue.edu",
+   "nsf_id": "000681384",
+   "pi_start_date": "2026-04-07",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Purdue University",
+  "inst_street_address": "2550 NORTHWESTERN AVE # 1100",
+  "inst_street_address_2": "",
+  "inst_city_name": "WEST LAFAYETTE",
+  "inst_state_code": "IN",
+  "inst_state_name": "Indiana",
+  "inst_phone_num": "7654941055",
+  "inst_zip_code": "47906",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "IN04",
+  "org_lgl_bus_name": "PURDUE UNIVERSITY",
+  "org_prnt_uei_num": "YRXVL4JYCEF5",
+  "org_uei_num": "YRXVL4JYCEF5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Purdue University",
+  "perf_str_addr": "2550 NORTHWESTERN AVE # 1100",
+  "perf_city_name": "WEST LAFAYETTE",
+  "perf_st_code": "IN",
+  "perf_st_name": "Indiana",
+  "perf_zip_code": "47906",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "IN04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126700",
+   "pgm_ele_name": "TOPOLOGY"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  },
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 30000.0
+  }
+ ],
+ "por": null
+}

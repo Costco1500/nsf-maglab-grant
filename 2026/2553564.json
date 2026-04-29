@@ -1,0 +1,102 @@
+{
+ "awd_id": "2553564",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Physics-Based Differentiable and Inverse Rendering",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032922533",
+ "po_email": "hshen@nsf.gov",
+ "po_sign_block_name": "Han-Wei Shen",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2028-10-31",
+ "tot_intn_awd_amt": 600000.0,
+ "awd_amount": 349274.0,
+ "awd_min_amd_letter_date": "2025-11-19",
+ "awd_max_amd_letter_date": "2025-11-19",
+ "awd_abstract_narration": "This project will develop new computational tools to infer physical parameters such as object shape and optical properties of a scene from measured images such as photographs. These tools are essential for building digital twins of real-world objects and will enable new applications in a wide array of fields including computer vision, computational imaging, robotics, and virtual/augmented reality (VR/AR). Unlike many existing methods that are purely data-driven, this research will develop inference techniques that leverage a simulator of how light propagates. This simulator will be differentiable, meaning that it is possible to smoothly relate its control parameters to its decisions, offering a new level of generality and physical accuracy for recovering parameters reliably under complex scenarios such as illumination from reflected light. Project outcomes have the potential for broad impact by creating new areas in computer graphics and computational photonics. Additional broad impact will derive from the PI's commitment to promoting STEM education for underrepresented minorities, and from the project facilitating UCI\u2019s outreach programs at the undergraduate and high school levels including lab visits to allow hands-on experience with software development. \r\n\r\nThis research will enable differentiable and inverse rendering that is efficient, physically accurate, and sufficiently general to handle arbitrary scene parameters under a wide variety of light transport phenomena. The work will make the following four core contributions: first, devising new mathematical tools to describe how infinitesimal changes in a virtual scene affect the distribution of light, supporting a variety of light transport models including steady state, polarized, and transient; second, introducing physics-based differentiable rendering algorithms that enjoy the generality of the new formulations while providing low-variance derivative estimates; third, leveraging these algorithms to build differentiable rendering software systems capable of efficiently handling complex real-world configurations; and, lastly, utilizing the new algorithms and systems to introduce physics-based inverse rendering pipelines that offer a new level of generality and accuracy benefiting a wide array of applications.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Shuang",
+   "pi_last_name": "Zhao",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Shuang Zhao",
+   "pi_email_addr": "shzhao@illinois.edu",
+   "nsf_id": "000704363",
+   "pi_start_date": "2025-11-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Illinois at Urbana-Champaign",
+  "inst_street_address": "506 S WRIGHT ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "URBANA",
+  "inst_state_code": "IL",
+  "inst_state_name": "Illinois",
+  "inst_phone_num": "2173332187",
+  "inst_zip_code": "618013620",
+  "inst_country_name": "United States",
+  "cong_dist_code": "13",
+  "st_cong_dist_code": "IL13",
+  "org_lgl_bus_name": "UNIVERSITY OF ILLINOIS",
+  "org_prnt_uei_num": "V2PHZ2CSCH63",
+  "org_uei_num": "Y8CWNJRCNN91"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Illinois at Urbana-Champaign",
+  "perf_str_addr": "352 Henry Administration Building  506 S. Wright Street",
+  "perf_city_name": "URBANA",
+  "perf_st_code": "IL",
+  "perf_st_name": "Illinois",
+  "perf_zip_code": "618013620",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "13",
+  "perf_st_cong_dist": "IL13",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "736700",
+   "pgm_ele_name": "HCC-Human-Centered Computing"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7367",
+   "pgm_ref_txt": "Cyber-Human Systems"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 349274.0
+  }
+ ],
+ "por": null
+}

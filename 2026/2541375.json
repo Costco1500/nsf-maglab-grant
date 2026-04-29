@@ -1,0 +1,118 @@
+{
+ "awd_id": "2541375",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Modeling High Free Volume Polymers: Influence of Free Volume Element Distribution and Chain Dynamics on Physical Aging",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032924942",
+ "po_email": "dhess@nsf.gov",
+ "po_sign_block_name": "Daryl Hess",
+ "awd_eff_date": "2026-08-01",
+ "awd_exp_date": "2031-07-31",
+ "tot_intn_awd_amt": 648536.0,
+ "awd_amount": 384961.0,
+ "awd_min_amd_letter_date": "2026-02-12",
+ "awd_max_amd_letter_date": "2026-02-12",
+ "awd_abstract_narration": "NONTECHNICAL Summary\r\nThis award supports computational research and education to advance understanding of physical polymer aging, the process where the configuration of atoms relaxes over time leading to changes the properties of polymers. Polymers are long chain molecules made of several repeating units. When these chains are tangled and randomly arranged without any order, the polymer is said to be \u2018amorphous\u2019. Below the glass transition temperature (the point at which the polymer changes from soft and flexible to hard and glass-like), amorphous polymers are widely used in applications ranging from storage and packaging to separation technologies. Owing to their low cost and ease of manufacturing, polymer membranes have the potential to dramatically reduce the energy required for industrial separations, which currently account for a substantial fraction of global energy consumption. Polymers of intrinsic microporosity are especially promising membrane materials because their loosely packed molecular structure creates extra internal space (also known as free volume), which increases how quickly and efficiently gas molecules can move through the material. However, these polymers are not widely used in industrial applications, because they undergo physical aging, a slow and irreversible process in which the polymer relaxes and densifies over time. This relaxation leads to reduced separation efficiency, loss of mechanical integrity, and ultimately diminished membrane performance. At present, physical aging in high free volume polymers like polymers of intrinsic microporosity is captured indirectly through changes in membrane performance, and the underlying structural changes at the molecular level remain poorly understood. This CAREER award addresses this critical knowledge gap by uncovering how polymer chains rearrange during aging and how these rearrangements affect membrane performance. Molecular simulations will allow the PI to directly observe these small-scale rearrangements over time, revealing how the material\u2019s internal structure and movement change in ways that cannot be observed experimentally. By developing a predictive framework for aging behavior, this research will enable the rational design of polymer membranes that maintain their performance over long times, facilitating the transition of energy-efficient membrane technologies from the laboratory to industrial use. In addition to advancing membrane science, the project integrates education and workforce development. While molecular simulations are used across many science and engineering disciplines, access to simulation-based training at the K-12 and undergraduate levels remains limited. To address this gap, the project includes mentoring and training activities that are open to all students at the K\u201312 and undergraduate levels. In addition, the project will increase the accessibility of molecular simulations for blind and visually impaired students, enabling their early engagement in STEM research. Successful completion of these educational goals will broaden access to molecular simulation tools across multiple educational stages while also encouraging blind and visually impaired students to pursue STEM degrees and enter the STEM workforce.\r\n\r\nTECHNICAL Summary\r\nThis award supports computational research and education to advance understanding of physical polymer aging with potential to help guide polymer design and discovery. Physical aging in amorphous polymers arises from the gradual relaxation of a non-equilibrium glassy structure toward a thermodynamically favorable state. In polymer membranes, these microscopic relaxation processes manifest as macroscopic declines in permeability and mechanical properties, limiting the long-term viability of state-of-the-art high free volume materials such as polymers of intrinsic microporosity. Despite their technological importance, the molecular mechanisms governing aging in these materials, including the roles of chain rigidity, cooperative dynamics, and free volume redistribution, remain poorly understood. This project uses atomistic molecular simulations in conjunction with glassy aging theories to elucidate the molecular origins of physical aging in high free volume polymer membranes. The research focuses on quantifying the interplay between monomer rigidity, segmental mobility, and free volume distribution, and on identifying the dominant relaxation modes that control aging behavior. Temperature jump protocols are employed in simulations to accelerate and probe aging dynamics, enabling systematic investigation of relaxation pathways that are inaccessible to conventional experimental techniques. The project further develops a computational protocol to predict aging behavior in high free volume polymers based on molecular-level descriptors. The outcomes of this research will bridge polymer physics and membrane science by providing a mechanistic framework for understanding aging in glassy polymers. The resulting insights will guide the design of rigid, solvent-cast polymer membranes with improved resistance to aging, advancing the fundamental understanding of non-equilibrium polymer dynamics while enabling the development of durable, energy-efficient separation technologies.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Janani",
+   "pi_last_name": "Sampath",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Janani Sampath",
+   "pi_email_addr": "jsampath@ufl.edu",
+   "nsf_id": "000879158",
+   "pi_start_date": "2026-02-12",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Florida",
+  "inst_street_address": "1523 UNION RD RM 207",
+  "inst_street_address_2": "",
+  "inst_city_name": "GAINESVILLE",
+  "inst_state_code": "FL",
+  "inst_state_name": "Florida",
+  "inst_phone_num": "3523923516",
+  "inst_zip_code": "326111941",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "FL03",
+  "org_lgl_bus_name": "UNIVERSITY OF FLORIDA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NNFQH1JAPEP3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Florida",
+  "perf_str_addr": "1523 UNION RD RM 207",
+  "perf_city_name": "GAINESVILLE",
+  "perf_st_code": "FL",
+  "perf_st_name": "Florida",
+  "perf_zip_code": "326111941",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "FL03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "176500",
+   "pgm_ele_name": "CONDENSED MATTER & MAT THEORY"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "026Z",
+   "pgm_ref_txt": "NSCI: National Strategic Computing Initi"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 384961.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,118 @@
+{
+ "awd_id": "2540941",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Engineering Bichromatic Moire Superlattices for Tunable Emerging Quasiparticles and Correlated States",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032924892",
+ "po_email": "tdurakie@nsf.gov",
+ "po_sign_block_name": "Tomasz Durakiewicz",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 898496.0,
+ "awd_amount": 548927.0,
+ "awd_min_amd_letter_date": "2026-03-24",
+ "awd_max_amd_letter_date": "2026-03-24",
+ "awd_abstract_narration": "Non-technical Abstract:\r\nThis project offers an integrated research and education effort centered on programmable quantum materials engineered through the controlled stacking of atomically thin layers. By arranging layers in designed patterns, the project reveals how structure at the nanoscale shapes the material behavior. The research addresses fundamental questions in quantum matter by using a flexible platform to explore tunable quantum states, introducing new ways to program quantum interactions and access dynamic phase transitions that do not occur in natural materials. The educational activities translate these ideas into accessible, hands-on learning experiences through an industry-facing undergraduate experimental course and inclusive K-12 outreach efforts, including interactive demonstrations and classroom-ready kits focused on layered materials and moir\u00e9 physics. Together, these activities broaden participation, strengthen pathways into STEM for students from diverse backgrounds, and support national priorities in education, workforce development, and innovation.\r\n\r\nTechnical Abstract:\r\nThe research effort builds on the ability to vertically stack atomically thin two-dimensional layers to engineer heterostructures with lattice mismatch or small relative twist angles. These structures give rise to long-wavelength moir\u00e9 superlattices that create periodic potentials for controlling electronic and excitonic interactions at the nanoscale. This project introduces a new paradigm that exploits interference between distinct moir\u00e9 length scales to generate bichromatic supermoir\u00e9 lattices in van der Waals heterostructures with independently controlled orientations and compositions. The central scientific problem is how engineered interference between multiple periodic length scales enables programmable quantum interactions and collective quantum states. The research goals are to discover and control interacting quasiparticles, including electrons, excitons, and trions, and to establish broadly applicable design principles linking lattice geometry, interaction strength, and emergent quantum behavior. The research team integrates advanced optical spectroscopy and scanning probe microscopy to probe correlated quantum phases, tunable excitonic complexes, and excitonic dynamics, while systematically tuning electric field, carrier density, magnetic field, and optical excitation in situ. By enabling controlled manipulation of hopping processes and Coulomb interactions within a single, reconfigurable platform, the project establishes a new experimental framework for studying dynamic phase transitions and correlated quantum states in engineered two-dimensional materials.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Xi",
+   "pi_last_name": "Wang",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Xi Wang",
+   "pi_email_addr": "wxi@wustl.edu",
+   "nsf_id": "000939031",
+   "pi_start_date": "2026-03-24",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Washington University",
+  "inst_street_address": "1 BROOKINGS DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "SAINT LOUIS",
+  "inst_state_code": "MO",
+  "inst_state_name": "Missouri",
+  "inst_phone_num": "3147474134",
+  "inst_zip_code": "631304862",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "MO01",
+  "org_lgl_bus_name": "WASHINGTON UNIVERSITY, THE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "L6NFUM28LQM5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Washington University",
+  "perf_str_addr": "MSC 1105-0109-02",
+  "perf_city_name": "SAINT LOUIS",
+  "perf_st_code": "MO",
+  "perf_st_name": "Missouri",
+  "perf_zip_code": "631304899",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "MO01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "171000",
+   "pgm_ele_name": "CONDENSED MATTER PHYSICS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 548927.0
+  }
+ ],
+ "por": null
+}

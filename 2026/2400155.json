@@ -1,0 +1,102 @@
+{
+ "awd_id": "2400155",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Exploring the statistical physics of artificial frustrated spin systems in space and time",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032924644",
+ "po_email": "dsavin@nsf.gov",
+ "po_sign_block_name": "Daniel Savin",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2028-03-31",
+ "tot_intn_awd_amt": 299999.0,
+ "awd_amount": 299999.0,
+ "awd_min_amd_letter_date": "2026-02-06",
+ "awd_max_amd_letter_date": "2026-02-06",
+ "awd_abstract_narration": "Non-technical abstract\r\n\r\nTechnologies that operate at the nanoscale, such as molecular machines, nanobatteries, and biological motors, function in regimes where traditional thermodynamics no longer fully applies. At these small scales and over short times, random fluctuations can temporarily allow processes that appear to violate the second law of thermodynamics. While modern theory predicts when such events can occur, experimentally observing and quantifying them in complex, interacting systems remains a major challenge. This project addresses this gap by using artificial spin systems\u2014engineered arrays of nanoscale magnets\u2014as highly controllable model platforms for studying nonequilibrium energy fluctuations. These systems allow direct, real-time visualization of magnetic dynamics, making it possible to track how energy flows and fluctuates as the system is driven away from equilibrium. By applying thermal and magnetic stimuli, the project will measure the frequency, magnitude, and duration of apparent second-law violations and test modern fluctuation-based theories of thermodynamics.\r\nThe research combines nanofabrication, advanced magnetic imaging at synchrotron facilities, and theoretical modeling to explore how system size, interaction strength, and structural frustration influence irreversibility and energy dissipation. The results will provide new experimental foundations for nonequilibrium statistical physics and help bridge the gap between theory and realistic nanoscale systems. The project includes strong training and outreach components, engaging students and the public in contemporary nanoscale science.\r\n\r\nTechnical abstract\r\n\r\nThe second law of thermodynamics is strictly valid only in the thermodynamic limit; in small systems driven out of equilibrium, transient violations are predicted by fluctuation theorems. Experimental verification of these predictions in many-body, interacting systems remains limited due to the inability to directly measure microscopic dynamics. This project addresses this gap by employing thermally active artificial spin ice\u2014lithographically defined arrays of dipolar-coupled nanomagnets\u2014as experimentally accessible model systems for nonequilibrium statistical mechanics.\r\nUsing real-space imaging at synchrotron facilities, the project will directly quantify thermally driven magnetic moment fluctuations under controlled nonequilibrium perturbations. The fluctuation theorem will be tested by constructing the time-integrated dissipation function from experimentally measured microstates and comparing forward and reverse trajectory probabilities. This work will provide the real-space experimental validation of fluctuation theorems in extended, interacting nanoscale systems and advance the application of nonequilibrium thermodynamics to complex physical and technological systems.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Alan",
+   "pi_last_name": "Farhan",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Alan Farhan",
+   "pi_email_addr": "alan_farhan@baylor.edu",
+   "nsf_id": "000877218",
+   "pi_start_date": "2026-02-06",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Baylor University",
+  "inst_street_address": "700 S UNIVERSITY PARKS DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "WACO",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "2547103817",
+  "inst_zip_code": "767061003",
+  "inst_country_name": "United States",
+  "cong_dist_code": "17",
+  "st_cong_dist_code": "TX17",
+  "org_lgl_bus_name": "BAYLOR UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "C6T9BYG5EYX5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Baylor University",
+  "perf_str_addr": "700 S UNIVERSITY PARKS DR",
+  "perf_city_name": "WACO",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "767061003",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "17",
+  "perf_st_cong_dist": "TX17",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "171000",
+   "pgm_ele_name": "CONDENSED MATTER PHYSICS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7237",
+   "pgm_ref_txt": "NANO NON-SOLIC SCI & ENG AWD"
+  },
+  {
+   "pgm_ref_code": "8614",
+   "pgm_ref_txt": "Nanomaterials"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 299999.0
+  }
+ ],
+ "por": null
+}

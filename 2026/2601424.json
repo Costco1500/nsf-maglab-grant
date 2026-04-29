@@ -1,0 +1,102 @@
+{
+ "awd_id": "2601424",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Illuminating the Interplay of Multiphase Galactic Winds and the CGM: Insights into the Processes that Regulate Galaxy Evolution and Shape Observations",
+ "cfda_num": "47.049",
+ "org_code": "03020000",
+ "po_phone": "7032927297",
+ "po_email": "jmadrid@nsf.gov",
+ "po_sign_block_name": "Juan Madrid",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-08-31",
+ "tot_intn_awd_amt": 498213.0,
+ "awd_amount": 408008.0,
+ "awd_min_amd_letter_date": "2025-12-03",
+ "awd_max_amd_letter_date": "2025-12-03",
+ "awd_abstract_narration": "This project will help us understand how galaxies, like our Milky Way, grow and change over time. Galaxies are filled with gas that forms stars and fuels black holes. When stars explode as supernovae, they send out large amounts of energy and material into space, creating galactic winds that can shape how galaxies develop. These winds are important because they can stop galaxies from becoming too massive and full of gas. However, there is a big difference between what leading computer models predict about these winds and what we actually observe. The investigator will use advanced computer simulations to study how these winds interact with the gas that surrounds galaxies, known as the circumgalactic medium (CGM). By combining these simulations with real observations, the project will give us new insights into how galaxies evolve. This work will involve students, helping train the next generation of scientists and improving our understanding of the universe. \r\n\r\nThe investigator team will address the glaring discrepancy between current cosmological galaxy formation models and observations of galactic wind outflow rates by focusing on the interaction between galactic winds and the CGM. Using the state-of-the-art adaptive mesh refinement (AMR) magnetohydrodynamics code framework, athena++, the investigators will conduct high-resolution simulations that capture the self-consistent launching and dynamics of these galactic winds and their interactions with the CGM. These simulations will include key physical processes such as magnetic fields, thermal conduction, and cosmic rays, UV shielding, thermal conduction, and non-equilibrium ionization, assessing their individual and collective impact. Crucially, the use of AMR in these simulations will enable unparalleled spatial fidelity, from the interiors of galaxies to the expansive CGM. A robust forward modeling pipeline will be developed to produce multi-wavelength mock observations, enabling direct comparisons with observational data from instruments such as the James Webb Space Telescope (JWST). This collaborative team includes with experts in simulations, theory, and observations.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "AST",
+ "org_div_long_name": "Division Of Astronomical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Drummond",
+   "pi_last_name": "Fielding",
+   "pi_mid_init": "B",
+   "pi_sufx_name": "",
+   "pi_full_name": "Drummond B Fielding",
+   "pi_email_addr": "dbf233@nyu.edu",
+   "nsf_id": "000973283",
+   "pi_start_date": "2025-12-03",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "New York University",
+  "inst_street_address": "70 WASHINGTON SQ S FL 11",
+  "inst_street_address_2": "",
+  "inst_city_name": "NEW YORK",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "2129982121",
+  "inst_zip_code": "10012",
+  "inst_country_name": "United States",
+  "cong_dist_code": "10",
+  "st_cong_dist_code": "NY10",
+  "org_lgl_bus_name": "NEW YORK UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NX9PXMKW5KW8"
+ },
+ "perf_inst": {
+  "perf_inst_name": "New York University",
+  "perf_str_addr": "70 WASHINGTON SQ S",
+  "perf_city_name": "NEW YORK",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "100121019",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "10",
+  "perf_st_cong_dist": "NY10",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "121700",
+   "pgm_ele_name": "EXTRAGALACTIC ASTRON & COSMOLO"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1206",
+   "pgm_ref_txt": "THEORETICAL & COMPUTATIONAL ASTROPHYSICS"
+  },
+  {
+   "pgm_ref_code": "1207",
+   "pgm_ref_txt": "OBSERVATIONAL ASTRONOMY"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 408008.0
+  }
+ ],
+ "por": null
+}

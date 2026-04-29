@@ -1,0 +1,110 @@
+{
+ "awd_id": "2554145",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Geometric Group Theory Around Cube Complexes",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032927972",
+ "po_email": "plimafil@nsf.gov",
+ "po_sign_block_name": "Paulo Lima Filho",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2027-04-30",
+ "tot_intn_awd_amt": 20000.0,
+ "awd_amount": 20000.0,
+ "awd_min_amd_letter_date": "2026-02-26",
+ "awd_max_amd_letter_date": "2026-02-26",
+ "awd_abstract_narration": "This award provides funding for the conference \"Geometric Group Theory Around Cube Complexes,\" which will take place at the CIRM, the International Center for Mathematical Research, in Luminy, France during May 25 - 29, 2026. The conference will feature research talks by celebrated leaders in the field and young researchers bringing exciting new talent to the area. A principal aim of the conference will be to facilitate interaction between participants. To this end, the conference will feature short talks by junior researchers, a problem session, organized social activities, and shared meals and lodging throughout the week. The conference will also serve to learn from Michah Sageev's impact on the field. A follow-up workshop for early career U.S.-based researchers held in the U.S. will ensure that the ideas of the conference have a lasting reach. \r\n\r\nThe conference will focus on CAT(0) cube complexes. These spaces have become central in geometric and combinatorial group theory. CAT(0) cube complexes lie at the forefront of some of the most challenging and compelling open problems in the field, including Cannon's Conjecture and the Surface Subgroup Conjecture. This conference will facilitate the interactions necessary to further develop the impact of these ideas.  This goal will be achieved by inviting leading expects from neighboring fields with extensive overlapping interests, actively recruiting the next generation of researchers, and facilitating formative interactions between the two. The CIRM conference location provides the rare opportunity for junior researchers to live and work alongside senior mathematicians. Development opportunities, including short talks by junior researchers and a problem session, will be planned along with organized social activities. The CIRM will expertly record and catalog some of the talks; these will be posted to the conference website along with the problem list. The conference website is: https://sites.google.com/view/michahfest/home.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Emily",
+   "pi_last_name": "Stark",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Emily Stark",
+   "pi_email_addr": "estark@wesleyan.edu",
+   "nsf_id": "000680471",
+   "pi_start_date": "2026-02-26",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Mladen",
+   "pi_last_name": "Bestvina",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Mladen Bestvina",
+   "pi_email_addr": "bestvina@math.utah.edu",
+   "nsf_id": "000345487",
+   "pi_start_date": "2026-02-26",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Wesleyan University",
+  "inst_street_address": "237 HIGH ST",
+  "inst_street_address_2": "FL 3",
+  "inst_city_name": "MIDDLETOWN",
+  "inst_state_code": "CT",
+  "inst_state_name": "Connecticut",
+  "inst_phone_num": "8606853683",
+  "inst_zip_code": "064593208",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "CT01",
+  "org_lgl_bus_name": "WESLEYAN UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "ZETJL6DKF963"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Wesleyan University",
+  "perf_str_addr": "237 HIGH ST",
+  "perf_city_name": "MIDDLETOWN",
+  "perf_st_code": "CT",
+  "perf_st_name": "Connecticut",
+  "perf_zip_code": "064593208",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "CT01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126700",
+   "pgm_ele_name": "TOPOLOGY"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 20000.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,118 @@
+{
+ "awd_id": "2541951",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Unlocking Programmable Doping in Wide-Bandgap Materials",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032922453",
+ "po_email": "plane@nsf.gov",
+ "po_sign_block_name": "Paul Lane",
+ "awd_eff_date": "2026-08-01",
+ "awd_exp_date": "2031-07-31",
+ "tot_intn_awd_amt": 691527.0,
+ "awd_amount": 369607.0,
+ "awd_min_amd_letter_date": "2026-03-24",
+ "awd_max_amd_letter_date": "2026-03-24",
+ "awd_abstract_narration": "Nontechnical Description\r\n\r\nModern society depends on efficient energy conversion across technologies that range from small motors to hyperscale data centers. These data centers can draw as much as 10 megawatts each. Thus, even small gains in power-converter efficiency translate into massive energy savings on the scale of terawatt-hours. A core challenge limiting progress in these systems is the inability to precisely control how and where dopants\u2014impurities that determine electrical behavior\u2014are introduced into semiconductors. Wide-bandgap semiconductors like gallium nitride and aluminum nitride offer superior performance compared to traditional silicon. However, their doping processes remain rigid and difficult to optimize. This research addresses that bottleneck by developing a programmable doping strategy. This is a way to insert dopants into already-grown semiconductor crystals with nanometer-scale spatial precision. This method removes the need for costly regrowth and allows electrical junctions to be formed wherever needed on a chip, improving energy efficiency while lowering production cost. The approach directly supports more efficient electrical inverters, power supplies, and next-generation computing systems. Beyond the technical contributions, the research integrates hands-on education and national outreach. A new university-level course module will introduce students to advanced doping and defect engineering in wide-bandgap materials. Undergraduate and high school students will participate in cleanroom-based experiments and modeling through established programs. Outreach efforts led by the Vanderbilt Institute of Nanoscale Science and Engineering will distribute classroom kits and digital content that bring these advanced concepts into K\u201312 classrooms. These combined activities broaden participation in semiconductor science and strengthen the pipeline of future researchers and engineers.\r\n\r\nTechnical Description\r\n\r\nThis research addresses a fundamental challenge in wide-bandgap semiconductor materials: achieving precise, high-efficiency dopant activation in ultrawide-bandgap systems such as aluminum-rich aluminum gallium nitride and aluminum nitride. As the bandgap widens, the formation of shallow, high-conductivity doped regions becomes more difficult due to increased dopant ionization energies, reduced solubility, and a tendency for compensating native defects to form. These factors limit junction sharpness and carrier concentration, constraining performance in high-voltage and high-frequency applications. The research develops a materials-level framework for programmable doping, which allows selective dopant introduction after crystal growth, decoupling doping from epitaxial constraints and enabling junction formation with nanometer-scale control. Three integrated approaches are used to overcome doping limitations: (1) finite-source diffusion enables spatially confined dopant delivery, (2) strain-assisted co-doping modifies defect formation energies and promotes dopant solubility, and (3) nanosecond pulsed-laser annealing activates dopants without damaging the crystal lattice. The project begins with gallium nitride as a well-characterized system, progressing to aluminum-rich alloys and ultimately aluminum nitride. The experimental workflow includes fabrication of doped junction structures, temperature-dependent Hall and capacitance-voltage measurements, and depth profiling via secondary ion mass spectrometry. Parallel multiscale modeling includes kinetic simulations of dopant diffusion and compensation behavior. Together, these efforts aim to produce predictive models for doping profile shape and activation efficiency based on material composition and processing parameters. The results are expected to establish general design principles for electrically active junctions in wide-bandgap semiconductors and inform new device architectures that drive improvements in energy efficiency, thermal management, and reliability.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Mona",
+   "pi_last_name": "ebrish",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Mona ebrish",
+   "pi_email_addr": "mona.ebrish@vanderbilt.edu",
+   "nsf_id": "000935351",
+   "pi_start_date": "2026-03-24",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Vanderbilt University",
+  "inst_street_address": "110 21ST AVE S",
+  "inst_street_address_2": "",
+  "inst_city_name": "NASHVILLE",
+  "inst_state_code": "TN",
+  "inst_state_name": "Tennessee",
+  "inst_phone_num": "6153222631",
+  "inst_zip_code": "372032416",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "TN05",
+  "org_lgl_bus_name": "VANDERBILT UNIVERSITY",
+  "org_prnt_uei_num": "K9AHBDTKCB55",
+  "org_uei_num": "GTNBNWXJ12D5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Vanderbilt University",
+  "perf_str_addr": "110 21ST AVE S",
+  "perf_city_name": "NASHVILLE",
+  "perf_st_code": "TN",
+  "perf_st_name": "Tennessee",
+  "perf_zip_code": "372032416",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "TN05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "177500",
+   "pgm_ele_name": "ELECTRONIC/PHOTONIC MATERIALS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "106Z",
+   "pgm_ref_txt": "Microelectronics and Semiconductors"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 369607.0
+  }
+ ],
+ "por": null
+}

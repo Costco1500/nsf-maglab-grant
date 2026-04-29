@@ -1,0 +1,106 @@
+{
+ "awd_id": "2617628",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: CAS: Highly Stable Depolymerizable Polymers with Tunable Thermal and Mechanical Properties as Sustainable Materials",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032928719",
+ "po_email": "cober@nsf.gov",
+ "po_sign_block_name": "Christopher Ober",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2026-06-30",
+ "tot_intn_awd_amt": 617000.0,
+ "awd_amount": 31192.0,
+ "awd_min_amd_letter_date": "2026-03-06",
+ "awd_max_amd_letter_date": "2026-03-06",
+ "awd_abstract_narration": "NON-TECHNICAL SUMMARY\r\n\r\nSynthetic polymers, including rubber and plastics, are used in nearly every aspect of daily life. The dominance of synthetic polymers is largely driven by their excellent stability and versatile mechanical properties. However, due to their high durability, waste materials composed of these polymers have accumulated in the land and oceans, causing serious concerns for the ecosystem. In addition, since over 90% of these polymers are derived from finite fossil feedstocks, the production of these materials is unsustainable if they cannot be recycled and reused. This project seeks to address these challenges by developing recyclable polymers that can be broken down into the constituents (monomers) from which they are made. The recycled monomers can be reused to produce the polymers, allowing for a circular use of materials, which not only helps to preserve the finite natural resources used in plastics production, but also addresses the issue of unwanted end-of-life accumulation of plastic objects. Besides demonstrating the recycling of the polymers, the PI plans to tune the thermal and mechanical properties of the polymers to meet the needs of a variety of applications. This project will also contribute to education and broadened participation in materials science and sustainability through developing undergraduate and graduate courses, recruiting underrepresented minority researchers, and reaching out to local high schools and museums. A multimedia exhibition called \u201cPolymers and Life\u201d, which will include cards, videos and hands-on projects, will be developed in collaboration with the Akron Children\u2019s Museum.\r\n\r\n\r\nTECHNICAL SUMMARY\r\n\r\nA promising solution to address the challenges in plastics sustainability is to replace current polymers with recyclable ones in order to achieve a circular use of materials. Despite the progress made thus far, few recyclable polymers exhibit the excellent thermal stability and high-performance mechanical properties of traditional polymers. This project aims to address those challenges by developing polymers that can undergo catalytic depolymerization to yield their constituent monomers. When the catalyst for depolymerization is absent or removed, the polymers will be highly stable and their thermal and mechanical properties can be tuned to meet the needs of various applications. The objectives of the research include design and synthesis of the polymers, demonstration of depolymerizability and stability, and establishment of structure\u2013thermal property relationships and structure\u2013mechanical property relationships. Research results will be incorporated into undergraduate and graduate courses. These courses are expected to bridge the knowledge gap between fundamental physical organic chemistry and materials science, integrate experimental and computational research, and enhance student awareness of sustainability. The proposed research will also provide opportunities to attract and nurture a diverse group of future scientists who can participate in research activities on sustainable polymers. In addition, demonstration materials based on the research findings will be developed for use in outreach efforts to local high schools and museums in order to inspire an interest in science in the younger generation.\r\n.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Junpeng",
+   "pi_last_name": "Wang",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Junpeng Wang",
+   "pi_email_addr": "juw625@lehigh.edu",
+   "nsf_id": "000814102",
+   "pi_start_date": "2026-03-06",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Lehigh University",
+  "inst_street_address": "526 BRODHEAD AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "BETHLEHEM",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "6107583021",
+  "inst_zip_code": "180153008",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "PA07",
+  "org_lgl_bus_name": "LEHIGH UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "E13MDBKHLDB5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Lehigh University",
+  "perf_str_addr": "526 BRODHEAD AVE",
+  "perf_city_name": "BETHLEHEM",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "180153008",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "PA07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "177300",
+   "pgm_ele_name": "POLYMERS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "090Z",
+   "pgm_ref_txt": "CAS-Critical Aspects of Sustainability"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "8249",
+   "pgm_ref_txt": "Sustainable Materials"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 31192.0
+  }
+ ],
+ "por": null
+}

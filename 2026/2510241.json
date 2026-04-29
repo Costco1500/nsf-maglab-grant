@@ -1,0 +1,150 @@
+{
+ "awd_id": "2510241",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Equipment: MRI Track 1: Acquisition of a Confocal Microscope to promote multidisciplinary research and training at Central Michigan University",
+ "cfda_num": "47.074, 47.083",
+ "org_code": "08080000",
+ "po_phone": "7032922330",
+ "po_email": "lcubano@nsf.gov",
+ "po_sign_block_name": "Luis Cubano",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2029-01-31",
+ "tot_intn_awd_amt": 723992.0,
+ "awd_amount": 723992.0,
+ "awd_min_amd_letter_date": "2026-02-06",
+ "awd_max_amd_letter_date": "2026-02-06",
+ "awd_abstract_narration": "An award is made to Central Michigan University (CMU) to acquire an advanced confocal microscope, a high-resolution imaging tool that is essential for modern biological discovery. This instrument will allow researchers to see deep inside living tissues in three dimensions, providing an unprecedented level of detail. By integrating this technology into the curriculum, CMU is strengthening its research infrastructure and ensuring that students are trained on the same industry-standard tools they will encounter in the biotechnology workforce. This investment supports a growing research environment at CMU, benefiting undergraduate programs, faculty research, and science outreach initiatives throughout the region.\r\n\r\nThe acquisition of this instrumentation will provide researchers with the ability to study the fundamental components of life in extraordinary detail. By enabling real-time observation of biological processes, this advanced tool will drive discoveries in key areas such as how cells move and change, how they communicate and send signals, how organisms grow and develop from single cells, and how scientists can design new biological tools and materials for specific purposes. Specific areas of research will include investigating how the protective \"envelopes\" of cells change shape and how proteins move and reorganize within cells. The researchers will also use model organisms to discover cell signal pathways used by cells to coordinate complex behaviors and to study how single cells organize into complex organisms. The instrument will also support the engineering of new biological tools, such as the design of nanoparticles for the precision delivery of molecules to specific cells and cell parts. All of this work will be conducted through the engagement of students and early career researchers, significantly supporting biotechnology workforce development.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "DBI",
+ "org_div_long_name": "Division of Biological Infrastructure",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Eric",
+   "pi_last_name": "Petersen",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Eric Petersen",
+   "pi_email_addr": "peter1ed@cmich.edu",
+   "nsf_id": "000702766",
+   "pi_start_date": "2026-02-06",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Jennifer",
+   "pi_last_name": "Schisa",
+   "pi_mid_init": "A",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jennifer A Schisa",
+   "pi_email_addr": "schis1j@cmich.edu",
+   "nsf_id": "000327454",
+   "pi_start_date": "2026-02-06",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Cynthia",
+   "pi_last_name": "Damer",
+   "pi_mid_init": "K",
+   "pi_sufx_name": "",
+   "pi_full_name": "Cynthia K Damer",
+   "pi_email_addr": "damer1ck@cmich.edu",
+   "nsf_id": "000512183",
+   "pi_start_date": "2026-02-06",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Xantha",
+   "pi_last_name": "Karp",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Xantha Karp",
+   "pi_email_addr": "karp1x@cmich.edu",
+   "nsf_id": "000689266",
+   "pi_start_date": "2026-02-06",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Benjamin",
+   "pi_last_name": "Swarts",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Benjamin M Swarts",
+   "pi_email_addr": "swart1bm@cmich.edu",
+   "nsf_id": "000699577",
+   "pi_start_date": "2026-02-06",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Central Michigan University",
+  "inst_street_address": "119 BOVEE UNIVERSITY CTR",
+  "inst_street_address_2": "",
+  "inst_city_name": "MOUNT PLEASANT",
+  "inst_state_code": "MI",
+  "inst_state_name": "Michigan",
+  "inst_phone_num": "9897746467",
+  "inst_zip_code": "488583854",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "MI02",
+  "org_lgl_bus_name": "CENTRAL MICHIGAN UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "JJDYK36PRTL5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Central Michigan University",
+  "perf_str_addr": "119 BOVEE UNIVERSITY CTR",
+  "perf_city_name": "MOUNT PLEASANT",
+  "perf_st_code": "MI",
+  "perf_st_name": "Michigan",
+  "perf_zip_code": "488583854",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "MI02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "118900",
+   "pgm_ele_name": "Major Research Instrumentation"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1189",
+   "pgm_ref_txt": "MAJOR RESEARCH INSTRUMENTATION"
+  },
+  {
+   "pgm_ref_code": "8038",
+   "pgm_ref_txt": "Biotechnology"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 723992.0
+  }
+ ],
+ "por": null
+}

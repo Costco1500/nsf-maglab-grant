@@ -1,0 +1,106 @@
+{
+ "awd_id": "2548451",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "REU Site: A Summer Research Experience in Structural and Computational Biology and Biophysics",
+ "cfda_num": "47.074",
+ "org_code": "08080000",
+ "po_phone": "7032928165",
+ "po_email": "asimcox@nsf.gov",
+ "po_sign_block_name": "Amanda Simcox",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2029-04-30",
+ "tot_intn_awd_amt": 489519.0,
+ "awd_amount": 489519.0,
+ "awd_min_amd_letter_date": "2026-04-21",
+ "awd_max_amd_letter_date": "2026-04-21",
+ "awd_abstract_narration": "This REU Site award to Purdue University, located in West Lafayette, IN, will support the training of 10 students for 10 weeks during the summers of 2026-2028. Nurturing the careers of these beginning scientists with specialized training, mentored research experiences, and professional development will encourage pursuit of advanced degrees and research careers in academia, industry, and government, thereby reinforcing strong recruitment into STEM fields of study including structural and computational biology and biophysics. Studies show that students who actively engage in undergraduate research within life sciences perform at higher levels within the classroom and are more likely to pursue advanced degrees. This training program will provide advanced training for students who will be part of a more highly trained and diverse workforce within a STEM discipline that will enhance U.S. global competitiveness. Students will learn how research is conducted, the ethical and responsible conduct of research, how to disseminate their results to a general audience, and will present the results of their work at scientific conferences. Assessment of the program will be performed using SALG and URSSA online tools. Students should apply to the REU site using NSF ETAP (Education and Training Application: https://etap.nsf.gov). The training students will receive is aligned with the NSF priorities in Biotechnology and AI.\r\n\r\nThis REU program is designed to establish a framework that integrates research projects aimed at studying the structure and function of macromolecules with in-depth workshops designed to provide theoretical and practical training in contemporary structural biology techniques and biophysical methods. Students will gain training in methods such as computational biology, X-ray crystallography, nuclear magnetic resonance spectroscopy, and cryo-electron microscopy. Each trainee will leave the program with a solid foundation and understanding of the various structural biology methods regardless of the expertise within their host lab. These discovery-driven studies provide the molecular blueprint for the atomic structures of biomolecules which fuels subsequent hypothesis-based research. Projects included in this proposal focus on the structure and function of membrane protein machineries involved in signaling and nutrient import, viruses and viral enzymes, cancer-related proteins, CRISPR machinery, and transporter proteins. This REU program is hosted by the Department of Biological Sciences. Students that are in their sophomore or junior year are encouraged to apply.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "DBI",
+ "org_div_long_name": "Division of Biological Infrastructure",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Nicholas",
+   "pi_last_name": "Noinaj",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Nicholas Noinaj",
+   "pi_email_addr": "nnoinaj@purdue.edu",
+   "nsf_id": "000753793",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Purdue University",
+  "inst_street_address": "2550 NORTHWESTERN AVE # 1100",
+  "inst_street_address_2": "",
+  "inst_city_name": "WEST LAFAYETTE",
+  "inst_state_code": "IN",
+  "inst_state_name": "Indiana",
+  "inst_phone_num": "7654941055",
+  "inst_zip_code": "47906",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "IN04",
+  "org_lgl_bus_name": "PURDUE UNIVERSITY",
+  "org_prnt_uei_num": "YRXVL4JYCEF5",
+  "org_uei_num": "YRXVL4JYCEF5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Purdue University",
+  "perf_str_addr": "2550 NORTHWESTERN AVE # 1100",
+  "perf_city_name": "WEST LAFAYETTE",
+  "perf_st_code": "IN",
+  "perf_st_name": "Indiana",
+  "perf_zip_code": "479061332",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "IN04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "113900",
+   "pgm_ele_name": "RSCH EXPER FOR UNDERGRAD SITES"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "8038",
+   "pgm_ref_txt": "Biotechnology"
+  },
+  {
+   "pgm_ref_code": "9250",
+   "pgm_ref_txt": "REU SITE-Res Exp for Ugrd Site"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 489519.0
+  }
+ ],
+ "por": null
+}

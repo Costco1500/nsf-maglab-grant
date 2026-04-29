@@ -1,0 +1,122 @@
+{
+ "awd_id": "2541111",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Dissecting and guiding neural population mechanisms of learning",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032924768",
+ "po_email": "jyang@nsf.gov",
+ "po_sign_block_name": "Jie Yang",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 600000.0,
+ "awd_amount": 345822.0,
+ "awd_min_amd_letter_date": "2026-04-02",
+ "awd_max_amd_letter_date": "2026-04-02",
+ "awd_abstract_narration": "Learning is central to both human life and artificial intelligence. People learn to move, communicate, reason, and recover skills after injury, yet how the brain achieves this learning remains poorly understood. This project studies how neurons in the brain change their coordinated firing activity during learning and how that knowledge can be used to guide learning to proceed faster and more effectively. The work focuses on the primary motor cortex, a brain region involved in the control and learning of movement. The project will investigate how neural circuits change over hours versus days of learning. By revealing the mechanisms that support learning in the brain, this project may inform new strategies for neurorehabilitation after injury or disease, improve methods for guided skill training, and inspire more robust, efficient, and interpretable artificial intelligence systems that learn more like biological brains. The project also advances education and workforce development by integrating research with modernized university training, publicly available online mini-courses, classroom outreach for middle and high school students, and public-facing science communication.\r\n\r\nThe project will combine computational modeling with experimental data from monkeys performing brain computer interface learning tasks that probe multiple timescales of learning. It will test the hypothesis that rapid learning primarily reflects changes in the inputs that drive a population of neurons, whereas slower but more flexible learning reflects changes in local recurrent circuitry within that population. First, the project will develop recurrent neural network models to determine how these candidate circuit-level mechanisms can reshape neural population activity and behavior. Second, the project will develop machine learning methods to infer which learning mechanisms best explain recorded neural activity in primary motor cortex during short-term and multi-day learning. Third, the project will use these models to design individualized training curricula and neural interfacing protocols intended to accelerate learning by guiding neural activity along more effective paths. Together, these activities will establish a framework for identifying  circuit-level mechanisms of learning, testing how those mechanisms constrain or enable behavioral change, and using that knowledge to guide learning in both biological and engineered systems.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Matthew",
+   "pi_last_name": "Golub",
+   "pi_mid_init": "D",
+   "pi_sufx_name": "",
+   "pi_full_name": "Matthew D Golub",
+   "pi_email_addr": "mgolub@cs.washington.edu",
+   "nsf_id": "0000A05TV",
+   "pi_start_date": "2026-04-02",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Washington",
+  "inst_street_address": "4333 BROOKLYN AVE NE",
+  "inst_street_address_2": "",
+  "inst_city_name": "SEATTLE",
+  "inst_state_code": "WA",
+  "inst_state_name": "Washington",
+  "inst_phone_num": "2065434043",
+  "inst_zip_code": "981951016",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "WA07",
+  "org_lgl_bus_name": "UNIVERSITY OF WASHINGTON",
+  "org_prnt_uei_num": "EJ1MZKTX7GR7",
+  "org_uei_num": "HD1WMN6945W6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Washington",
+  "perf_str_addr": "4333 BROOKLYN AVE NE",
+  "perf_city_name": "SEATTLE",
+  "perf_st_code": "WA",
+  "perf_st_name": "Washington",
+  "perf_zip_code": "981951016",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "WA07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "749500",
+   "pgm_ele_name": "Robust Intelligence"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7495",
+   "pgm_ref_txt": "ROBUST INTELLIGENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 345822.0
+  }
+ ],
+ "por": null
+}

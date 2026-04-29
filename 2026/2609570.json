@@ -1,0 +1,146 @@
+{
+ "awd_id": "2609570",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "NSF-SNSF: Uncovering the evolutionary and developmental roots of the modern human body form",
+ "cfda_num": "47.075",
+ "org_code": "04040000",
+ "po_phone": "7032927811",
+ "po_email": "malfonso@nsf.gov",
+ "po_sign_block_name": "Marta Alfonso-Durruty",
+ "awd_eff_date": "2025-12-01",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 300000.0,
+ "awd_amount": 341053.0,
+ "awd_min_amd_letter_date": "2025-12-10",
+ "awd_max_amd_letter_date": "2026-04-17",
+ "awd_abstract_narration": "The evolution of the modern human form, with its characteristic long legs and comparatively short arms, is yet to be fully understood. This project investigates this problem by examining the fossil remains of juvenile human ancestors. The study informs how the modern human body shape evolved and contributes to the understanding of modern human adaptability and physical capabilities.  This project employs advanced virtual imaging techniques and morphometric methods. By sharing the discoveries through public lectures, educational programs, and collaborations with museums, the project aims to engage and educate the public about modern humans\u2019 ancient ancestors. This study advances scientific knowledge in developmental biology and medicine, providing educational opportunities that inform students and the public at large about human history and origins. \r\n\r\nThe transition from the ancestral body shape of australopithecines to the modern human form remains unclear. To bridge this knowledge gap, this study addresses the challenge of understanding body size, proportions, and growth patterns in early Homo species, by focusing on Homo erectus. Since Homo erectus is the first hominin whose postcranial body shape is similar to the one observed in modern humans, analyzing the ontogeny of this species is fundamental to the evolutionary understanding of the  the modern human body shape, body energetics, locomotion, and behaviors like long-distance walking and endurance running. Research goals include comparing growth patterns in axial and appendicular skeletons and validating anatomical reconstructions with high-resolution CT and nano-CT imaging of Nariokotome and the subadult skeleton from Dmanisi. In addition, understanding the relationship between axial and appendicular skeletons through cellular anabolic deposition patterns enhances knowledge of human skeletal growth, shedding light on the developmental processes that shaped our species. \r\n\r\nThis collaborative U.S.-Swiss project is supported by the U.S. National Science Foundation (NSF) and the Swiss National Science Foundation (SNSF), where NSF funds the U.S. investigator and SNSF funds the partners in Switzerland.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "SBE",
+ "org_dir_long_name": "Directorate for Social, Behavioral and Economic Sciences",
+ "div_abbr": "BCS",
+ "org_div_long_name": "Division of Behavioral and Cognitive Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Tea",
+   "pi_last_name": "Jashashvili",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Tea Jashashvili",
+   "pi_email_addr": "tea.jashashvili@cshs.org",
+   "nsf_id": "000885918",
+   "pi_start_date": "2025-12-10",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Cedars-Sinai Medical Center",
+  "inst_street_address": "8700 BEVERLY BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "WEST HOLLYWOOD",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "3238666942",
+  "inst_zip_code": "90048",
+  "inst_country_name": "United States",
+  "cong_dist_code": "30",
+  "st_cong_dist_code": "CA30",
+  "org_lgl_bus_name": "CEDARS-SINAI MEDICAL CENTER",
+  "org_prnt_uei_num": "NCSMA19DF7E6",
+  "org_uei_num": "NCSMA19DF7E6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Cedars-Sinai Medical Center",
+  "perf_str_addr": "8700 BEVERLY BLVD",
+  "perf_city_name": "WEST HOLLYWOOD",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "900481865",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "30",
+  "perf_st_cong_dist": "CA30",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "139200",
+   "pgm_ele_name": "Biological Anthropology"
+  },
+  {
+   "pgm_ele_code": "139700",
+   "pgm_ele_name": "Cross-Directorate  Activities"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "022Z",
+   "pgm_ref_txt": "International Partnerships"
+  },
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "092Z",
+   "pgm_ref_txt": "AI-Supported Learning"
+  },
+  {
+   "pgm_ref_code": "093Z",
+   "pgm_ref_txt": "AI Education/Workforce Develop"
+  },
+  {
+   "pgm_ref_code": "129Z",
+   "pgm_ref_txt": "U.S. NSF-Swiss Resrch Corp"
+  },
+  {
+   "pgm_ref_code": "1392",
+   "pgm_ref_txt": "Biological Anthropology"
+  },
+  {
+   "pgm_ref_code": "1397",
+   "pgm_ref_txt": "CROSS-DIRECTORATE  ACTIV PROGR"
+  },
+  {
+   "pgm_ref_code": "5950",
+   "pgm_ref_txt": "SWITZERLAND"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 281053.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 60000.0
+  }
+ ],
+ "por": null
+}

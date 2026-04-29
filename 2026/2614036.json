@@ -1,0 +1,122 @@
+{
+ "awd_id": "2614036",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Exploring the Differentiation of Mesenchymal Stem Cell to Chondrocytes After Electrospraying",
+ "cfda_num": "47.041, 47.083",
+ "org_code": "07020000",
+ "po_phone": "7032922390",
+ "po_email": "rbardhan@nsf.gov",
+ "po_sign_block_name": "Rizia Bardhan",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2029-07-31",
+ "tot_intn_awd_amt": 604047.0,
+ "awd_amount": 245911.0,
+ "awd_min_amd_letter_date": "2026-02-11",
+ "awd_max_amd_letter_date": "2026-02-11",
+ "awd_abstract_narration": "The overarching goal of this research is to find a new and effective way to turn stem cells, cells that have the potential to be transformed/differentiated into any type of cell, into chondrocytes, a specific type of cell that is important for cartilage repair.  The focus of this Faculty Early Career Development project is on exploring a technique called electrospraying, where electricity and mechanical forces (rather than special/usually expensive differentiating media) are used to guide the transformation of the stem cells into chondrocytes. This innovative method involves utilizing the patient's own stem cells, obtained from their fat tissue, to minimize the risk of immune rejection.  By establishing a personalized approach to create cells for repairing damaged cartilage, successful development of this process will have significant implications for regenerative medicine focused on other tissues.  Beyond the scientific objectives, the initiative aims to train science teachers in West Virginia.  In-person sessions will focus on seamlessly integrating a cutting-edge tissue engineering module into their existing courses.  Leveraging the field of tissue engineering, the project strives to infuse core scientific concepts into high school science classes, enriching the learning experience.  The overarching goal of these activities is to ignite a passion for scientific exploration and nurture the next generation of innovators and problem solvers through this educational endeavor.\r\n\r\nIn the pursuit of differentiating stem cells into a homogeneous population, diverse levels of success have been achieved, revealing the intricacies and challenges of this research field.  Cell electrospinning and electrospraying offer a promising avenue to effectively differentiate stem cells into mature and functional cell types, potentially advancing tissue engineering significantly.  The CAREER project\u2019s primary objective is to explore electrospinning and electrospraying techniques, aiming to revolutionize the production of chondrocytes from human adipose-derived stem cells (hASCs).  This study seeks to unravel the complex mechanisms underlying these processes, enhancing understanding and paving the way for groundbreaking advancements in regenerative medicine.  Using this innovative methodology involving electrospinning and electrospraying of cells, the investigation explores cyclic adenosine monophosphate/protein kinase A signaling and ATP oscillation during the chondrogenesis of hASCs.  This pioneering study holds the potential to provide profound insights into two critical domains: introducing electrospraying as a novel cellular differentiation method and establishing groundwork for a new source of chondrocytes in Autologous Chondrocyte Implantation (ACI).\r\n\r\nThis project is jointly funded by the Engineering of Biomedical Systems Program and the Established Program to Stimulate Competitive Research (EPSCoR).\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Nasim",
+   "pi_last_name": "Nosoudi",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Nasim Nosoudi",
+   "pi_email_addr": "nosoudi@marshall.edu",
+   "nsf_id": "000811730",
+   "pi_start_date": "2026-02-11",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Wright State University",
+  "inst_street_address": "3640 COLONEL GLENN HWY",
+  "inst_street_address_2": "",
+  "inst_city_name": "DAYTON",
+  "inst_state_code": "OH",
+  "inst_state_name": "Ohio",
+  "inst_phone_num": "9377752425",
+  "inst_zip_code": "454350002",
+  "inst_country_name": "United States",
+  "cong_dist_code": "10",
+  "st_cong_dist_code": "OH10",
+  "org_lgl_bus_name": "WRIGHT STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NPT2UNTNHJZ1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Wright State University",
+  "perf_str_addr": "3640 COLONEL GLENN HWY",
+  "perf_city_name": "DAYTON",
+  "perf_st_code": "OH",
+  "perf_st_name": "Ohio",
+  "perf_zip_code": "454350002",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "10",
+  "perf_st_cong_dist": "OH10",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "915000",
+   "pgm_ele_name": "EPSCoR Co-Funding"
+  },
+  {
+   "pgm_ele_code": "534500",
+   "pgm_ele_name": "Engineering of Biomed Systems"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "9102",
+   "pgm_ref_txt": "WOMEN, MINORITY, DISABLED, NEC"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  },
+  {
+   "pgm_ref_code": "9251",
+   "pgm_ref_txt": "REU SUPP-Res Exp for Ugrd Supp"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002829DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 245911.0
+  }
+ ],
+ "por": null
+}

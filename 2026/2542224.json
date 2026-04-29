@@ -1,0 +1,102 @@
+{
+ "awd_id": "2542224",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Reimagining Superconducting Logic Systems with Emerging Devices",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032928103",
+ "po_email": "rlukasze@nsf.gov",
+ "po_sign_block_name": "Ale Lukaszew",
+ "awd_eff_date": "2026-06-01",
+ "awd_exp_date": "2031-05-31",
+ "tot_intn_awd_amt": 550000.0,
+ "awd_amount": 550000.0,
+ "awd_min_amd_letter_date": "2026-04-08",
+ "awd_max_amd_letter_date": "2026-04-08",
+ "awd_abstract_narration": "Energy efficiency and scalability are emerging as fundamental constraints for advanced computing systems such as artificial intelligence infrastructure and quantum computing platforms. Many quantum technologies already operate at cryogenic temperatures, creating a growing need for digital logic that can function reliably and efficiently in these environments. Superconducting electronics provide a promising foundation for such systems, yet existing superconducting logic approaches have remained difficult to scale into flexible, general-purpose digital architectures. This project addresses that challenge by developing a voltage-controlled superconducting logic framework designed for modular construction, reliable signal cascading, and compatibility with modern digital design methodologies. By bridging emerging superconducting device concepts with practical circuit implementation, the project seeks to enable scalable cryogenic computing technologies. In parallel, the project integrates research and education through a structured pathway that spans early high school exposure, undergraduate training, and graduate research. These activities include hands-on modules, research-integrated coursework, and openly accessible digital resources designed to expand participation in extreme electronics and strengthen the microelectronics workforce.\r\n\r\nThe technical vision centers on a hybrid superconducting logic platform that integrates ferroelectric-superconducting quantum interference devices (FeSQUIDs) and heater cryotrons (hTrons). In this framework, FeSQUIDs enable voltage-controlled modulation of superconducting critical current, while hTrons provide amplification and output restoration needed for robust digital operation. The research pursues three connected thrusts. First, it investigates material and device physics in both conventional superconductors and compositionally complex superconducting alloys to understand how material composition and ferroelectric effects influence switching behavior and controllability. Second, it develops semi-physical compact models suitable for circuit simulation and implementation within established modeling frameworks, enabling systematic device-to-circuit translation and supporting compatibility with automation-oriented design practices. Third, it designs, simulates, and benchmarks voltage-controlled Boolean logic gates and multi-stage circuits to evaluate scalability. Quantitative success will be assessed using clearly defined performance criteria at the circuit and system levels, including: (i) stable rail-to-rail voltage swing suitable for reliable multi-stage cascading, (ii) switching speed and energy dissipation measured consistently across benchmark circuits, and (iii) robustness to realistic variability as reflected in model-informed variation analysis. The education plan complements the research by delivering scaffolded learning experiences and measurable dissemination outcomes, including multilingual digital content with tracked engagement and adoption. By unifying device physics, compact modeling, and benchmarked circuit design within a multi-level co-design framework, this project establishes the foundation for scalable superconducting digital logic platforms for future cryogenic computing systems.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ahmedullah",
+   "pi_last_name": "Aziz",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ahmedullah Aziz",
+   "pi_email_addr": "aziz@utk.edu",
+   "nsf_id": "000823333",
+   "pi_start_date": "2026-04-08",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Tennessee Knoxville",
+  "inst_street_address": "201 ANDY HOLT TOWER",
+  "inst_street_address_2": "",
+  "inst_city_name": "KNOXVILLE",
+  "inst_state_code": "TN",
+  "inst_state_name": "Tennessee",
+  "inst_phone_num": "8659743466",
+  "inst_zip_code": "379960001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "TN02",
+  "org_lgl_bus_name": "UNIVERSITY OF TENNESSEE",
+  "org_prnt_uei_num": "RZ1YV5AUBN39",
+  "org_uei_num": "FN2YCS2YAUW3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Tennessee Knoxville",
+  "perf_str_addr": "201 ANDY HOLT TOWER",
+  "perf_city_name": "KNOXVILLE",
+  "perf_st_code": "TN",
+  "perf_st_name": "Tennessee",
+  "perf_zip_code": "379960001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "TN02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "151700",
+   "pgm_ele_name": "EPMQD: Electronic, Photonic, M"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 550000.0
+  }
+ ],
+ "por": null
+}

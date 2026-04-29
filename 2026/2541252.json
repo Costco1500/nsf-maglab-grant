@@ -1,0 +1,110 @@
+{
+ "awd_id": "2541252",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Designing Next-Generation Ultraviolet Light Emission",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032922967",
+ "po_email": "sekim@nsf.gov",
+ "po_sign_block_name": "Margaret Kim",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2031-04-30",
+ "tot_intn_awd_amt": 550000.0,
+ "awd_amount": 550000.0,
+ "awd_min_amd_letter_date": "2026-04-16",
+ "awd_max_amd_letter_date": "2026-04-16",
+ "awd_abstract_narration": "Nontechnical Description:\r\nUltraviolet (UV) light is a crucial wavelength range for a wide range of technological applications, with important uses in sterilization, sensing, manufacturing, and many others. Relative to traditionally used UV lamps, UV light emitting diodes (LEDs) offer longer lifespan, eliminate the use of mercury, and can have significantly higher power efficiencies. Despite this promise, however, commercially available UV LEDs require a complex fabrication process at high temperatures, significantly increasing manufacturing costs. Further, their efficiency drops off significantly with shorter wavelengths. This combination of high costs, complex fabrication, and low efficiencies at short wavelengths highlights the need to explore material systems capable of remedying those shortcomings.\r\nLEDs based on perovskite materials have emerged as promising candidates for next-generation lighting technologies, yet efficiencies from high-energy-emitting materials have remained quite low. This challenge raises our fundamental research question: can the simple, scalable fabrication and high performance of perovskite LEDs be translated into the UV? Doing so would have tremendous impacts on light-emitting technology. We propose to investigate a wide range of perovskite material compositions, guided by theoretical modeling. By relating the underlying material properties to their emissive performance, we will establish design rules for UV material fabrication. We will design electrical contacts to enable charge injection into these materials, controlling the materials within the LED to ensure effective performance. Finally, we will understand the stability of these materials to ensure long-lasting performance towards real impact in a wide range of exciting fields, evidenced with real-world tests. \r\nWe will build a successful world-class scientific workforce at all career levels through the creation of teaching, mentoring, and outreach programs. The PI will develop a brand-new education series to provide students with hands-on experience at the intersection of photonics, materials, and applications, and will host a local teacher each summer for a hands-on research experience, building connections with the local community and utilizing those teachers as conduits to create long-term engagement programs and partners. Finally, long-term recruitment and culture-building efforts will foster the continued community of the PI\u2019s research group, leading to a more successful and supportive research environment.\r\n\r\nTechnical Description:\r\nUltraviolet light from wide-bandgap (WBG) semiconductor devices is a crucial wavelength range for our society, with important applications ranging from advanced manufacturing to sterilization and purification. Yet modern UV LEDs are complex and expensive to fabricate, and do not have sufficient efficiency far into the UV. We will examine new classes of perovskite and double perovskite materials for their UV-emissive properties, with emissive targets set by improvements on state-of-the-art materials and competitiveness with traditional WBG emitters. Utilizing a model-guided, combinatorial fabrication approach, we will understand the underlying chemistry, materials science, and device physics to enable robust UV emission with simple fabrication. We will identify the key role of charge transport layers to elucidate their role in emissive performance and stability. Finally, we will investigate the roles that material composition, device design, and external conditions have on stability to identify and eliminate the degradation mechanisms limiting devices, and measure the resulting materials for their efficacy in real-world conditions. By bringing new materials, fabrication techniques, and device structures into the fold, this work holds the potential to open new avenues for WBG materials and devices. These learnings will be directly applicable not only to the UV LED field, but to LEDs, lasers, photovoltaics, and broader fields of WBG devices such as power electronics and energy, providing a platform of both fundamental science and technological application to support wide-ranging research throughout the PI's career.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Daniel",
+   "pi_last_name": "Congreve",
+   "pi_mid_init": "N",
+   "pi_sufx_name": "",
+   "pi_full_name": "Daniel N Congreve",
+   "pi_email_addr": "congreve@stanford.edu",
+   "nsf_id": "000934006",
+   "pi_start_date": "2026-04-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Stanford University",
+  "inst_street_address": "450 JANE STANFORD WAY",
+  "inst_street_address_2": "",
+  "inst_city_name": "STANFORD",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "6507232300",
+  "inst_zip_code": "943052004",
+  "inst_country_name": "United States",
+  "cong_dist_code": "16",
+  "st_cong_dist_code": "CA16",
+  "org_lgl_bus_name": "THE LELAND STANFORD JUNIOR UNIVERSITY",
+  "org_prnt_uei_num": "EHZJU5ZHP968",
+  "org_uei_num": "HJD6G4D6TJY5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Stanford University",
+  "perf_str_addr": "450 JANE STANFORD WAY",
+  "perf_city_name": "STANFORD",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "943052004",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "16",
+  "perf_st_cong_dist": "CA16",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "151700",
+   "pgm_ele_name": "EPMQD: Electronic, Photonic, M"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "106Z",
+   "pgm_ref_txt": "Microelectronics and Semiconductors"
+  },
+  {
+   "pgm_ref_code": "8037",
+   "pgm_ref_txt": "Advanced Manufacturing"
+  },
+  {
+   "pgm_ref_code": "8038",
+   "pgm_ref_txt": "Biotechnology"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 550000.0
+  }
+ ],
+ "por": null
+}

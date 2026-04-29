@@ -1,0 +1,142 @@
+{
+ "awd_id": "2620474",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "EAGER: Distributed Research Experiences for Undergraduates in Artificial Intelligence",
+ "cfda_num": "47.070",
+ "org_code": "05010000",
+ "po_phone": "7032925336",
+ "po_email": "ddasilva@nsf.gov",
+ "po_sign_block_name": "Dilma Da Silva",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2028-03-31",
+ "tot_intn_awd_amt": 400000.0,
+ "awd_amount": 400000.0,
+ "awd_min_amd_letter_date": "2026-03-26",
+ "awd_max_amd_letter_date": "2026-03-26",
+ "awd_abstract_narration": "The Computing Research Association (CRA) will establish Distributed Research Experiences for Undergraduates in Artificial Intelligence (DREU-AI), a nationally coordinated program that provides undergraduate students with mentored research experiences in artificial intelligence. Artificial intelligence (AI) is rapidly becoming foundational to scientific discovery, engineering, healthcare, and many sectors of the national economy. Continued progress in AI depends not only on advances in algorithms and computing infrastructure, but also on developing a workforce capable of integrating machine learning, data science, and domain expertise to address complex real-world problems. However, many undergraduate students have limited access to research opportunities in AI, particularly at institutions without active AI research groups. By providing structured research placements and professional development opportunities, the program aims to strengthen pathways into AI research and contribute to the development of a skilled and innovative AI workforce.\r\n\r\nThe project focuses on three main goals. First, the program will provide undergraduate students with full-time summer research experiences in artificial intelligence through placements in research groups across the United States. Students will work with research mentors on projects spanning areas such as machine learning, trustworthy and interpretable AI, AI for science and engineering, multimodal modeling, and AI systems. Second, the program will create a coordinated national cohort through shared research discussions, milestone checkpoints, and professional development activities that support students in developing research skills and preparing for graduate study. Third, the program will establish a structured mentoring and evaluation framework that supports research mentors, aligns student research milestones across institutions, and enables systematic assessment of program outcomes. The program builds on the proven Distributed Research Experiences for Undergraduates model developed by CRA. Through centralized coordination, rigorous mentoring practices, and national recruitment, the project will enable increased participation in AI research and strengthen the nation\u2019s artificial intelligence workforce.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Soha",
+   "pi_last_name": "Hassoun",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Soha Hassoun",
+   "pi_email_addr": "soha.hassoun@tufts.edu",
+   "nsf_id": "000319481",
+   "pi_start_date": "2026-03-26",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Nancy",
+   "pi_last_name": "Amato",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Nancy M Amato",
+   "pi_email_addr": "namato@illinois.edu",
+   "nsf_id": "000430397",
+   "pi_start_date": "2026-03-26",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Jeffrey",
+   "pi_last_name": "Forbes",
+   "pi_mid_init": "R",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jeffrey R Forbes",
+   "pi_email_addr": "jforbes@cra.org",
+   "nsf_id": "000199804",
+   "pi_start_date": "2026-03-26",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Odest",
+   "pi_last_name": "Jenkins",
+   "pi_mid_init": "C",
+   "pi_sufx_name": "",
+   "pi_full_name": "Odest C Jenkins",
+   "pi_email_addr": "ocj@umich.edu",
+   "nsf_id": "000059675",
+   "pi_start_date": "2026-03-26",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Computing Research Association",
+  "inst_street_address": "1828 L ST NW",
+  "inst_street_address_2": "STE 800",
+  "inst_city_name": "WASHINGTON",
+  "inst_state_code": "DC",
+  "inst_state_name": "District of Columbia",
+  "inst_phone_num": "2022662949",
+  "inst_zip_code": "200365104",
+  "inst_country_name": "United States",
+  "cong_dist_code": "00",
+  "st_cong_dist_code": "DC00",
+  "org_lgl_bus_name": "COMPUTING RESEARCH ASSOCIATION INC",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "GL8EKK2U5YE9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Computing Research Association",
+  "perf_str_addr": "1828 L ST NW",
+  "perf_city_name": "WASHINGTON",
+  "perf_st_code": "DC",
+  "perf_st_name": "District of Columbia",
+  "perf_zip_code": "200365104",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "00",
+  "perf_st_cong_dist": "DC00",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "354Y00",
+   "pgm_ele_name": "CER-ComputingEducationResearch"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "093Z",
+   "pgm_ref_txt": "AI Education/Workforce Develop"
+  },
+  {
+   "pgm_ref_code": "7916",
+   "pgm_ref_txt": "EAGER"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 400000.0
+  }
+ ],
+ "por": null
+}

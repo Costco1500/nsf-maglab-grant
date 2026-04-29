@@ -1,0 +1,118 @@
+{
+ "awd_id": "2548476",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "REU Site: Trustworthy AI and Security for Intelligent Vehicles and Transportation Systems",
+ "cfda_num": "47.070",
+ "org_code": "05010000",
+ "po_phone": "7032928104",
+ "po_email": "shabagch@nsf.gov",
+ "po_sign_block_name": "Sharmistha Bagchi-Sen",
+ "awd_eff_date": "2026-05-15",
+ "awd_exp_date": "2029-04-30",
+ "tot_intn_awd_amt": 415000.0,
+ "awd_amount": 415000.0,
+ "awd_min_amd_letter_date": "2026-04-14",
+ "awd_max_amd_letter_date": "2026-04-14",
+ "awd_abstract_narration": "This project offers a renewed Research Experiences for Undergraduates (REU) Site at The University of Alabama (UA) focused on trustworthy artificial intelligence (AI) and cybersecurity for intelligent vehicles and transportation systems. Intelligent transportation technologies are rapidly transforming mobility by improving safety, efficiency, and accessibility; however, they also introduce new vulnerabilities related to adversarial AI, insecure communication, and human interaction with automation. The project's novelties are the integration of AI, cybersecurity, and human factors research within a unified undergraduate research environment centered on real world transportation systems. The project's broader significance and importance are in advancing secure and trustworthy mobility systems while preparing a skilled workforce capable of addressing emerging challenges posed by automation and connectivity in intelligent vehicles and transportation systems.\r\n\r\nThe project engages undergraduate students from multiple disciplines, such as computer science, transportation systems engineering, and psychology in multidisciplinary research on trustworthy AI and cybersecurity for intelligent vehicles and transportation systems. Students participate in hands-on research using advanced experimental platforms, including driving simulators, sensing systems, and AI tools, while receiving structured mentoring and professional development. All recruitment, outreach, and participation activities are open to all eligible U.S. students. The project introduces practical innovations and mechanisms to address security, resilience, and trust challenges in intelligent transportation systems, including secure and resilient navigation, robust AI-driven decision-making under adversarial conditions, and enhanced human-AI interaction for safer mobility. Expected outcomes include new algorithms, datasets, and prototype systems that enhance the resilience and safety of intelligent transportation systems, along with dissemination through publications, open educational resources, and outreach activities that broaden awareness and engagement in AI and cybersecurity.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Ahmad",
+   "pi_last_name": "Alsharif",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ahmad Alsharif",
+   "pi_email_addr": "ahmad.alsharif@ua.edu",
+   "nsf_id": "000811388",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "MIZANUR",
+   "pi_last_name": "RAHMAN",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "MIZANUR RAHMAN",
+   "pi_email_addr": "mizan.rahman@ua.edu",
+   "nsf_id": "000836374",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Alabama Tuscaloosa",
+  "inst_street_address": "801 UNIVERSITY BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "TUSCALOOSA",
+  "inst_state_code": "AL",
+  "inst_state_name": "Alabama",
+  "inst_phone_num": "2053485152",
+  "inst_zip_code": "35401",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "AL07",
+  "org_lgl_bus_name": "UNIVERSITY OF ALABAMA",
+  "org_prnt_uei_num": "GRXEUMHZY2C3",
+  "org_uei_num": "RCNJEHZ83EV6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Alabama Tuscaloosa",
+  "perf_str_addr": "801 UNIVERSITY BLVD",
+  "perf_city_name": "TUSCALOOSA",
+  "perf_st_code": "AL",
+  "perf_st_name": "Alabama",
+  "perf_zip_code": "35401",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "AL07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "113900",
+   "pgm_ele_name": "RSCH EXPER FOR UNDERGRAD SITES"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  },
+  {
+   "pgm_ref_code": "9250",
+   "pgm_ref_txt": "REU SITE-Res Exp for Ugrd Site"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 415000.0
+  }
+ ],
+ "por": null
+}

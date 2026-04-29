@@ -1,0 +1,118 @@
+{
+ "awd_id": "2542721",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Learning Quantum States: Robustness, Noise, and Novel Algorithms",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032927049",
+ "po_email": "ebehrman@nsf.gov",
+ "po_sign_block_name": "Elizabeth Behrman",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 721412.0,
+ "awd_amount": 413253.0,
+ "awd_min_amd_letter_date": "2026-03-30",
+ "awd_max_amd_letter_date": "2026-03-30",
+ "awd_abstract_narration": "In the coming decades, quantum computing is expected to expand the frontiers of scientific computing by enabling computational tasks that are otherwise difficult to perform. A fundamental task in this area is learning the properties of quantum states, with applications to verifying quantum devices, developing quantum algorithms, ensuring the security of quantum communication, and probing the foundations of quantum mechanics. However, quantum systems are highly sensitive to noise, making it difficult to build reliable quantum computers in practice. This project develops new methods for learning quantum states that remain reliable even in the presence of noise. Understanding how to mitigate noise is essential for designing scalable, fault-tolerant quantum hardware and enabling reliable implementation of advanced quantum algorithms. This project will also support the education and training of students and contribute to educational activities, including summer camps and lecture materials, that help prepare the future quantum information workforce. By advancing fundamental research and education in quantum information science, this work will contribute to the continued development of quantum technologies.\r\n\r\nThis project develops new theoretical frameworks and algorithms for learning quantum states in practical settings. The research will design and analyze algorithms that are robust to noise and data fluctuations and characterize their performance and limitations. It will develop methods for classifying quantum states, analyzing their behavior in noisy environments, and exploring their applications. The project will also develop methods for learning quantum states from their preparation devices, with an emphasis on identifying when such tasks can be performed optimally. These approaches combine techniques from quantum information theory and optimization to produce algorithms with provable performance guarantees and practical applicability. These results will deepen understanding of quantum state learning and inform the design of efficient and reliable quantum algorithms suitable for use on real quantum hardware.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Jamie",
+   "pi_last_name": "Sikora",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jamie Sikora",
+   "pi_email_addr": "sikora@vt.edu",
+   "nsf_id": "000981628",
+   "pi_start_date": "2026-03-30",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Virginia Polytechnic Institute and State University",
+  "inst_street_address": "300 TURNER ST NW",
+  "inst_street_address_2": "STE 4200",
+  "inst_city_name": "BLACKSBURG",
+  "inst_state_code": "VA",
+  "inst_state_name": "Virginia",
+  "inst_phone_num": "5402315281",
+  "inst_zip_code": "240603359",
+  "inst_country_name": "United States",
+  "cong_dist_code": "09",
+  "st_cong_dist_code": "VA09",
+  "org_lgl_bus_name": "VIRGINIA POLYTECHNIC INSTITUTE & STATE UNIVERSITY",
+  "org_prnt_uei_num": "M515A1DKXAN8",
+  "org_uei_num": "QDE5UHE5XD16"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Virginia Polytechnic Institute and State University",
+  "perf_str_addr": "620 Drillfield Drive",
+  "perf_city_name": "BLACKSBURG",
+  "perf_st_code": "VA",
+  "perf_st_name": "Virginia",
+  "perf_zip_code": "240611050",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "09",
+  "perf_st_cong_dist": "VA09",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "089Y00",
+   "pgm_ele_name": "FET-Fndtns of Emerging Tech"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7928",
+   "pgm_ref_txt": "QUANTUM COMPUTING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 413253.0
+  }
+ ],
+ "por": null
+}

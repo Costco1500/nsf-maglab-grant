@@ -1,0 +1,93 @@
+{
+ "awd_id": "2552860",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Flexibility and Rigidity in Dynamics and Geometry",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032922595",
+ "po_email": "mbocea@nsf.gov",
+ "po_sign_block_name": "Marian Bocea",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-06-30",
+ "tot_intn_awd_amt": 200377.0,
+ "awd_amount": 30373.0,
+ "awd_min_amd_letter_date": "2025-11-19",
+ "awd_max_amd_letter_date": "2025-11-19",
+ "awd_abstract_narration": "The field of dynamical systems aims to understand how mathematical systems change over time according to a set of rules. It is an active and growing area of mathematical research that is vital in its own right, and has profound interactions with many other fields.  Dynamical systems can model a variety of phenomena, from the motion of the human heart to the spread of disease within a population.  Since systems often demonstrate chaotic behavior, it is natural to study them through the lens of their underlying geometric structure and dynamical invariants.  By studying flexibility and rigidity phenomena in dynamics, the PI will investigate various relationships between these invariants and structural properties, thereby revealing new features of smooth dynamical systems and the geometry of manifolds.  Thus, structural aspects of dynamical systems will be clarified with the goal of making the tools of dynamics more readily applicable in other areas of mathematics, as well as other scientific fields.  As part of the proposed project, the PI aims to involve undergraduate and graduate students in exploring the behavior of some low-dimensional systems with computer experiments in the context of flexibility and rigidity.\r\n\r\nThe main goals of the project split into two distinct directions. First, the PI will develop techniques to construct uniformly hyperbolic systems, such as geodesic flows on negatively curved manifolds and Anosov volume-preserving diffeomorphisms, in a fixed class with a particular collection of invariants such as entropies and Lyapunov exponents. Concurrently, the PI will determine the natural restrictions on those invariants in a fixed class and search for relations that imply new instances of dynamical and/or geometric rigidity. The second main goal is to produce natural measures that encode dynamical behavior and have good statistical properties in new cases with a focus on non-conformal repellers and geodesic flows on CAT(0) spaces.  This project is jointly funded by the Analysis Program of the Division of Mathematical Sciences and the Established Program to Stimulate Competitive Research (EPSCoR).\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Alena",
+   "pi_last_name": "Erchenko",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Alena Erchenko",
+   "pi_email_addr": "erchenko@uoregon.edu",
+   "nsf_id": "000788414",
+   "pi_start_date": "2025-11-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Oregon Eugene",
+  "inst_street_address": "1776 E 13TH AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "EUGENE",
+  "inst_state_code": "OR",
+  "inst_state_name": "Oregon",
+  "inst_phone_num": "5413465131",
+  "inst_zip_code": "974031905",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "OR04",
+  "org_lgl_bus_name": "UNIVERSITY OF OREGON",
+  "org_prnt_uei_num": "Z3FGN9MF92U2",
+  "org_uei_num": "Z3FGN9MF92U2"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Oregon Eugene",
+  "perf_str_addr": "1776 E 13TH AVE",
+  "perf_city_name": "EUGENE",
+  "perf_st_code": "OR",
+  "perf_st_name": "Oregon",
+  "perf_zip_code": "974031905",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "OR04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "128100",
+   "pgm_ele_name": "ANALYSIS PROGRAM"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 30373.0
+  }
+ ],
+ "por": null
+}

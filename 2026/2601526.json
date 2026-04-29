@@ -1,0 +1,122 @@
+{
+ "awd_id": "2601526",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: CNS Core: Small: Privacy by Memory Design",
+ "cfda_num": "47.041, 47.070",
+ "org_code": "05050000",
+ "po_phone": "7032924360",
+ "po_email": "grpeters@nsf.gov",
+ "po_sign_block_name": "Greg Peterson",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2026-11-30",
+ "tot_intn_awd_amt": 300000.0,
+ "awd_amount": 560043.0,
+ "awd_min_amd_letter_date": "2025-12-04",
+ "awd_max_amd_letter_date": "2025-12-04",
+ "awd_abstract_narration": "Differential privacy (DP) has been widely accepted as the de facto technique for protecting data privacy. Despite the decade-long research efforts on DP, there still exists a critical research problem that has been largely overlooked, that is all existing DP studies are grounded on the hypothesis that software can easily and faithfully sample and add noises from a probability distribution. However, this hypothesis is being constantly challenged by recent findings about its privacy violation and by the growing demand of privacy protection in low-end devices that may lack high-level software libraries. Hence, this project's innovative research angle is to realize DP mechanisms directly on embedded memories, which are ubiquitous in modern electronic devices. On the technical front, the developed innovation has the following merits. (1) It frees host devices from dedicated software and accomplishes the vision of \"privacy by design\"; (2) It concurrently improves manifold system performance such as power efficiency, privacy, and chip overhead; (3) The developed technique is primitive, generic, and scalable to every electronic device.\r\n\r\nThis project will also create profound impact on our society, economy, and workforce development. Specifically, the developed technique will be transformative to numerous sensitive applications (e.g., surveillance and sensing) and critical infrastructures (e.g., Internet of Things devices). It will potentially increase the U.S. chip vendors' revenue and competitiveness by adding privacy-preserving functionality to their chips, protect taxpayers' and enterprises' sensitive data, safeguard national security, and help the U.S. out-compete global competitors in cybersecurity. Moreover, this project will help PIs to update existing curricula, engage students for research training, and promote community outreach through existing successful programs such as the NSF-funded RET site in Mobile, Alabama.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CNS",
+ "org_div_long_name": "Division Of Computer and Network Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Na",
+   "pi_last_name": "Gong",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Na Gong",
+   "pi_email_addr": "ngong@ua.edu",
+   "nsf_id": "000653450",
+   "pi_start_date": "2025-12-04",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Alabama Tuscaloosa",
+  "inst_street_address": "801 UNIVERSITY BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "TUSCALOOSA",
+  "inst_state_code": "AL",
+  "inst_state_name": "Alabama",
+  "inst_phone_num": "2053485152",
+  "inst_zip_code": "35401",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "AL07",
+  "org_lgl_bus_name": "UNIVERSITY OF ALABAMA",
+  "org_prnt_uei_num": "GRXEUMHZY2C3",
+  "org_uei_num": "RCNJEHZ83EV6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Alabama Tuscaloosa",
+  "perf_str_addr": "801 UNIVERSITY BLVD",
+  "perf_city_name": "TUSCALOOSA",
+  "perf_st_code": "AL",
+  "perf_st_name": "Alabama",
+  "perf_zip_code": "35401",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "AL07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "171400",
+   "pgm_ele_name": "Special Projects - CNS"
+  },
+  {
+   "pgm_ele_code": "138500",
+   "pgm_ele_name": "SSA-Special Studies & Analysis"
+  },
+  {
+   "pgm_ele_code": "735400",
+   "pgm_ele_name": "CSR-Computer Systems Research"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7354",
+   "pgm_ref_txt": "COMPUTER SYSTEMS"
+  },
+  {
+   "pgm_ref_code": "9102",
+   "pgm_ref_txt": "WOMEN, MINORITY, DISABLED, NEC"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002223DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2022,
+   "fund_oblg_amt": 234044.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 325999.0
+  }
+ ],
+ "por": null
+}

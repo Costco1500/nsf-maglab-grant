@@ -1,0 +1,154 @@
+{
+ "awd_id": "2611071",
+ "agcy_id": "NSF",
+ "tran_type": "CoopAgrmnt",
+ "awd_istr_txt": "Cooperative Agreement",
+ "awd_titl_txt": "RII Track 2 FEC: Building Research Infrastructure and Workforce in Edge Artificial Intelligence",
+ "cfda_num": "47.083",
+ "org_code": "01060100",
+ "po_phone": "7032927916",
+ "po_email": "bjmccall@nsf.gov",
+ "po_sign_block_name": "Benjamin J. McCall",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2026-09-30",
+ "tot_intn_awd_amt": 6000000.0,
+ "awd_amount": 2587276.0,
+ "awd_min_amd_letter_date": "2026-01-08",
+ "awd_max_amd_letter_date": "2026-04-10",
+ "awd_abstract_narration": "Using Artificial Intelligence (AI) currently requires access to the internet and very large and complex remote computers for making decisions and predictions. This causes long delays and privacy and security concerns. The latest techniques in AI, known as \u201cEdge AI\u201d, avoid these problems by collecting and analyzing data directly on cameras, smart phones, and wearable devices. However, Edge AI is still in its infancy and there are several important technical problems that need to be solved. This Research Infrastructure Improvement Track-2 Focused EPSCoR Collaborations (RII Track-2 FEC) award is a collaboration between six universities (including two minority-serving institutions) and several private-sector partners in Alabama, Arkansas, and North Dakota. As a test of the project's new technology, the project team will build a smart wearable device to predict the onset of diabetes by monitoring a patient's own breath without the need for a doctor to interpret the results. It will provide research training opportunities for advanced college students and will also train high-school teachers in lessons to educate their own students in the principles of Edge AI to seed the future US workforce in these essential concepts for tomorrow\u2019s world.\r\n\r\nThe goal of this RII Track-2 FEC award is to develop integrated research infrastructure and workforce in Edge AI. Fundamental contributions and technical innovations to be developed by the team include: (i) light-weight AI-empowered reasoning and machine learning algorithms for edge platforms; (ii) a new Application-Specific Integrated Circuits (ASIC) design methodology to enable AI ASICs with ultra-low power, reconfigurability, and short development cycles; (iii) a sensor device platform for Edge AI based on novel functionalized nano-scaled sensing materials with nano-3D printing techniques; and (iv) an Edge AI device platform exploiting the previous advances to meet the requirements of different use cases. Based on the developed infrastructure, targeting the use case of diabetes care, the team will design, prototype, and test a low-cost smart wearable device for personalized diabetes management. The developed wearable diabetes device will enable significant cost reduction and high power efficiency compared to existing techniques. The leading institution is the University of South Alabama; the collaborating institutions are North Dakota State University, the University of Arkansas, the University of North Dakota, Alabama A&M University, and Nueta Hidatsa Sahnish College. The team will work closely with multiple industry partners to adopt and adapt the developed Edge AI infrastructure in different use cases. Research outcomes of this project will accelerate the development of Edge AI and will increase the competitiveness of the United States in AI. Also, this project will integrate research, education, and workforce development in order to provide effective training at multiple levels. The project will develop an Education-to-Workforce Pipeline from high school to undergraduate, graduate, Post-Doctoral training, junior faculty, and industry practitioners.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "O/D",
+ "org_dir_long_name": "Office Of The Director",
+ "div_abbr": "OIA",
+ "org_div_long_name": "OIA-Office of Integrative Activities",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Na",
+   "pi_last_name": "Gong",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Na Gong",
+   "pi_email_addr": "ngong@ua.edu",
+   "nsf_id": "000653450",
+   "pi_start_date": "2026-01-08",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Jia",
+   "pi_last_name": "Di",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jia Di",
+   "pi_email_addr": "jdi@uark.edu",
+   "nsf_id": "000482627",
+   "pi_start_date": "2026-04-10",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Juan",
+   "pi_last_name": "Li",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Juan Li",
+   "pi_email_addr": "j.li@ndsu.edu",
+   "nsf_id": "000519731",
+   "pi_start_date": "2026-04-10",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Jinhui",
+   "pi_last_name": "Wang",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jinhui Wang",
+   "pi_email_addr": "jwang231@ua.edu",
+   "nsf_id": "000681604",
+   "pi_start_date": "2026-04-10",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Danling",
+   "pi_last_name": "Wang",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Danling Wang",
+   "pi_email_addr": "danling.wang@ndsu.edu",
+   "nsf_id": "000745068",
+   "pi_start_date": "2026-04-10",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Alabama Tuscaloosa",
+  "inst_street_address": "801 UNIVERSITY BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "TUSCALOOSA",
+  "inst_state_code": "AL",
+  "inst_state_name": "Alabama",
+  "inst_phone_num": "2053485152",
+  "inst_zip_code": "35401",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "AL07",
+  "org_lgl_bus_name": "UNIVERSITY OF ALABAMA",
+  "org_prnt_uei_num": "GRXEUMHZY2C3",
+  "org_uei_num": "RCNJEHZ83EV6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Alabama Tuscaloosa",
+  "perf_str_addr": "801 UNIVERSITY BLVD",
+  "perf_city_name": "TUSCALOOSA",
+  "perf_st_code": "AL",
+  "perf_st_name": "Alabama",
+  "perf_zip_code": "35401",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "AL07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "194Y00",
+   "pgm_ele_name": "EPSCoR RII: Focused EPSCoR Col"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "7715",
+   "pgm_ref_txt": "BROADENING PARTICIPATION"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 2587276.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,93 @@
+{
+ "awd_id": "2555549",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: ERASE-PFAS: Thermal Regeneration of PFAS-laden Granular Activated Carbon presents an Opportunity to Break the Forever PFAS Cycle",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927858",
+ "po_email": "cjiang@nsf.gov",
+ "po_sign_block_name": "Sunny  Jiang",
+ "awd_eff_date": "2025-11-15",
+ "awd_exp_date": "2027-02-28",
+ "tot_intn_awd_amt": 250000.0,
+ "awd_amount": 110124.0,
+ "awd_min_amd_letter_date": "2025-11-21",
+ "awd_max_amd_letter_date": "2025-11-21",
+ "awd_abstract_narration": "Per- and polyfluoroalkyl substances (PFAS) are fluorinated organic chemicals that have emerged as priority pollutants during the last two decades due to increasing concerns about their persistence, stability, and toxicity as they accumulate in the environment. The detection of PFAS in drinking water has raised significant concerns about their impact on human health. PFAS are difficult to degrade and destroy using conventional water treatment oxidants (e.g., chlorine, ozone, and hydrogen peroxide) due to their strong C-F covalent bonds and C-F bond polarization which causes steric hindrance to chemical attack. Sorption onto granular activated carbon (GAC) filter beds has emerged as the most efficient and cost-effective process from removing PFAS from contaminated drinking water sources. However, spent PFAS-laden GAC filter beds need to be disposed of or regenerated to enable their reuse. The overarching goal of this project is to investigate the viability of thermal regeneration as an efficient and cost-effective process to enable the reuse of PFAS-laden GAC filter beds while catalyzing the degradation and destruction of the sorbed PFAS contaminants. To advance this goal, the Principal Investigators (PIs) propose to test the hypothesis that the abundance of highly mobile electrons on the graphitic surface of activated carbon will catalyze the thermolysis and subsequent degradation of sorbed PFAS molecules from spent GAC filter beds. The successful completion of this research will benefit society through the generation of new fundamental knowledge to advance the utilization of GAC as an efficient and cost-effective sorbent for the treatment of PFAS contaminated drinking water sources. Additional benefits to society will be accomplished through education and training including the mentoring of one graduate and one undergraduate student at the University of Maine and one graduate and one undergraduate student at the University of Nevada, Reno.\r\n\r\nGranular activated carbon (GAC) has been demonstrated in the field and at scale to be the most efficient and cost-effective sorbent from removing PFAS contaminants from drinking water sources including pretreated surface water and groundwater. Thermal regeneration is an established process for the regeneration of spent PFAS-laden GAC beds. However, a fundamental understanding of the mechanisms of PFAS degradation, transformations, and destruction during the thermal regeneration of spent GAC filter beds has remained elusive. The goal of this project is to advance the fundamental understanding of PFAS degradation, transformations, and destruction during the thermal regeneration of PFAS-laden GAC beds under relevant process and field conditions. The specific objectives of the research are to:  1) Investigate the effect of thermal regeneration on the physicochemical properties of commercially available and well-characterized GAC PFAS sorbent candidates; 2) Evaluate  the impacts of heating rate, regeneration temperature, gaseous atmosphere, and reactivation agents on PFAS degradation/transformations and GAC regeneration efficiency; 3) Assess the impact of GAC pore structure and surface chemistry on the extent and rate of PFAS thermolysis; and 4) Characterize and unravel the desorption, decomposition, and mineralization pathways of sorbed PFAS  during the thermal regeneration of PFAS-laden GAC beds. The successful completion of this project has the potential for transformative impact through the generation of fundamental knowledge and performance data to advance the implementation of GAC sorption as an efficient, cost-effective, and sustainable process for the treatment of PFAS contaminated drinking water sources. To implement the educational and outreach goals of this project, the Principal Investigators (PIs) plan to integrate the findings from this research into existing undergraduate/graduate courses at the University of Maine and the University of Nevada, Reno. In addition, the PIs propose to leverage existing programs at their respective institutions to host a \u201cGirls Scouts\u201d outreach program to teach basic concepts of environmental engineering and water treatment to K-3 grade students.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Onur",
+   "pi_last_name": "Apul",
+   "pi_mid_init": "G",
+   "pi_sufx_name": "",
+   "pi_full_name": "Onur G Apul",
+   "pi_email_addr": "oga5061@psu.edu",
+   "nsf_id": "000758858",
+   "pi_start_date": "2025-11-21",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Pennsylvania State Univ University Park",
+  "inst_street_address": "201 OLD MAIN",
+  "inst_street_address_2": "",
+  "inst_city_name": "UNIVERSITY PARK",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "8148651372",
+  "inst_zip_code": "16802",
+  "inst_country_name": "United States",
+  "cong_dist_code": "15",
+  "st_cong_dist_code": "PA15",
+  "org_lgl_bus_name": "THE PENNSYLVANIA STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NPM2J7MSCF61"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Pennsylvania State Univ University Park",
+  "perf_str_addr": "201 OLD MAIN",
+  "perf_city_name": "UNIVERSITY PARK",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "168021503",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "15",
+  "perf_st_cong_dist": "PA15",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "144000",
+   "pgm_ele_name": "EnvE-Environmental Engineering"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "4081XXXXDB",
+   "fund_name": "NSF TRUST FUND",
+   "fund_symb_id": "048960"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2022,
+   "fund_oblg_amt": 110124.0
+  }
+ ],
+ "por": null
+}

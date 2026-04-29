@@ -1,0 +1,117 @@
+{
+ "awd_id": "2535915",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Simulating fluid dynamics using hybrid quantum-classical devices",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927030",
+ "po_email": "rjoslin@nsf.gov",
+ "po_sign_block_name": "Ron Joslin",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2029-01-31",
+ "tot_intn_awd_amt": 543305.0,
+ "awd_amount": 543305.0,
+ "awd_min_amd_letter_date": "2026-01-29",
+ "awd_max_amd_letter_date": "2026-01-29",
+ "awd_abstract_narration": "As famously stated by the Nobel laureate Richard Feynman: \u201c\u2026turbulence is the most important unsolved problem of classical physics\u2026.\u201d This statement is still true today despite more than a century of research devoted to turbulence. The complicated structure of turbulent flow at small and large scales makes analysis of turbulence notoriously difficult.  This proposal explores whether quantum mechanics can provide an effective framework for addressing this classical problem. The project will adapt two methods \u2013 tensor networks and analog quantum simulators - that have been used in quantum mechanics for use in computational fluid dynamics.  A variety of challenging turbulent flows will be simulated, and results will be compared with those obtained using classical computational methods.  The research will be integrated with education and industrial collaborations to help establish a self-sustaining ecosystem to accelerate the development of quantum technologies to solve classical problems.\r\n\r\nTo leverage hybrid quantum-classical computing for addressing the complex problem of turbulence, the research will proceed along two parallel directions. First, tensor network methods will be implemented to classically simulate flows as governed by the Navier-Stokes and Fickian-Fourier reaction-convection-diffusion equations. When the classical computational complexity becomes prohibitive, the tensor networks will be uploaded to digital quantum computers, where variational quantum algorithms will be utilized. Second, an analog quantum solver based on the Koopman-von Neumann formalism will be developed to encode nonlinear partial differential equations into interacting bosonic systems. The solution of these equations will be extracted from measurements of the bosonic degrees of freedom. This approach is promising for solving the Navier-Stokes equations. Simulations of reacting flows spanning a broad range of Reynolds, P\u00e9clet, Mach, and Damk\u00f6ler numbers will be conducted. The extent to which the hybrid methods yield quantum advantage will be systematically assessed.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Juan",
+   "pi_last_name": "Mendoza Arenas",
+   "pi_mid_init": "J",
+   "pi_sufx_name": "",
+   "pi_full_name": "Juan J Mendoza Arenas",
+   "pi_email_addr": "jum151@pitt.edu",
+   "nsf_id": "000987077",
+   "pi_start_date": "2026-01-29",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Peyman",
+   "pi_last_name": "Givi",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Peyman Givi",
+   "pi_email_addr": "peg10@pitt.edu",
+   "nsf_id": "000391018",
+   "pi_start_date": "2026-01-29",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Junyu",
+   "pi_last_name": "Liu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Junyu Liu",
+   "pi_email_addr": "junyuliu@pitt.edu",
+   "nsf_id": "0000A19YJ",
+   "pi_start_date": "2026-01-29",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Pittsburgh",
+  "inst_street_address": "4200 FIFTH AVENUE",
+  "inst_street_address_2": "",
+  "inst_city_name": "PITTSBURGH",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "4126247400",
+  "inst_zip_code": "152600001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "12",
+  "st_cong_dist_code": "PA12",
+  "org_lgl_bus_name": "UNIVERSITY OF PITTSBURGH - OF THE COMMONWEALTH SYSTEM OF HIGHER EDUCATION",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "MKAGLD59JRL1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Pittsburgh",
+  "perf_str_addr": "4200 FIFTH AVENUE",
+  "perf_city_name": "PITTSBURGH",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "152600001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "12",
+  "perf_st_cong_dist": "PA12",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "144300",
+   "pgm_ele_name": "FD-Fluid Dynamics"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 543305.0
+  }
+ ],
+ "por": null
+}

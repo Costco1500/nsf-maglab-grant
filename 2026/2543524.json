@@ -1,0 +1,122 @@
+{
+ "awd_id": "2543524",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER:Toward Generative Cinematography with Controllable Video Synthesis",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032924768",
+ "po_email": "jyang@nsf.gov",
+ "po_sign_block_name": "Jie Yang",
+ "awd_eff_date": "2026-08-01",
+ "awd_exp_date": "2031-07-31",
+ "tot_intn_awd_amt": 562245.0,
+ "awd_amount": 325054.0,
+ "awd_min_amd_letter_date": "2026-03-31",
+ "awd_max_amd_letter_date": "2026-03-31",
+ "awd_abstract_narration": "Video is rapidly becoming the dominant medium for communication, education, and entertainment, yet creating high-quality video content remains costly and technically demanding. Current artificial intelligence models can generate impressive videos from text descriptions, but they operate as black-boxes, offering users little control over the content, motion or camera perspective. This project aims to develop a new paradigm for controllable video generation by unlocking the rich but hidden capabilities embedded within powerful pre-trained video generation models without requiring any additional training or curated data. The resulting framework will give users director-like control over visual content, motion, and camera dynamics and will make powerful creative technologies broadly accessible. Integrated education and outreach activities will broaden understanding of generative artificial intelligence across audiences from elementary school students to creative industry professionals.\r\n\r\nThe research is organized into three interconnected thrusts. Thrust 1 establishes a foundational understanding of text-to-video models by investigating how their internal mechanisms, including noise, attention, and positional embeddings influence generation. Thrust 2 builds on these insights to develop training-free methods for controlling content, motion, and camera viewpoints. Thrust 3 integrates these capabilities into a multi-agent collaboration framework that autonomously reasons, plans, and iteratively refines video synthesis, with built-in self-repair capabilities. The project will produce open-source tools, datasets, and interactive demonstrations, contributing both theoretical understanding of latent representations in video diffusion models and practical advances toward generative cinematography as a universally accessible medium.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Pinar",
+   "pi_last_name": "Yanardag Delul",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Pinar Yanardag Delul",
+   "pi_email_addr": "pinary@vt.edu",
+   "nsf_id": "0000A0D7T",
+   "pi_start_date": "2026-03-31",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Virginia Polytechnic Institute and State University",
+  "inst_street_address": "300 TURNER ST NW",
+  "inst_street_address_2": "STE 4200",
+  "inst_city_name": "BLACKSBURG",
+  "inst_state_code": "VA",
+  "inst_state_name": "Virginia",
+  "inst_phone_num": "5402315281",
+  "inst_zip_code": "240603359",
+  "inst_country_name": "United States",
+  "cong_dist_code": "09",
+  "st_cong_dist_code": "VA09",
+  "org_lgl_bus_name": "VIRGINIA POLYTECHNIC INSTITUTE & STATE UNIVERSITY",
+  "org_prnt_uei_num": "M515A1DKXAN8",
+  "org_uei_num": "QDE5UHE5XD16"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Virginia Polytechnic Institute and State University",
+  "perf_str_addr": "620 Drillfield Drive",
+  "perf_city_name": "BLACKSBURG",
+  "perf_st_code": "VA",
+  "perf_st_name": "Virginia",
+  "perf_zip_code": "240603359",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "09",
+  "perf_st_cong_dist": "VA09",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "749500",
+   "pgm_ele_name": "Robust Intelligence"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7495",
+   "pgm_ref_txt": "ROBUST INTELLIGENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 325054.0
+  }
+ ],
+ "por": null
+}

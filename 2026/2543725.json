@@ -1,0 +1,122 @@
+{
+ "awd_id": "2543725",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: A Full-Stack Science of AI Reliability: Robust Models and Tractable Collaboration",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032924286",
+ "po_email": "yduan@nsf.gov",
+ "po_sign_block_name": "Andy Duan",
+ "awd_eff_date": "2026-06-01",
+ "awd_exp_date": "2031-05-31",
+ "tot_intn_awd_amt": 600000.0,
+ "awd_amount": 354579.0,
+ "awd_min_amd_letter_date": "2026-04-19",
+ "awd_max_amd_letter_date": "2026-04-19",
+ "awd_abstract_narration": "Artificial intelligence (AI) systems increasingly assist with decisions in areas such as, medicine, science, and education, but they still make simple reasoning mistakes. Thus, they can be unreliable in high-stakes settings. This project develops a science of AI reliability by identifying why these systems fail and by designing principled methods to make them more dependable, both on their own and when working with humans. The project's novelties are a unified framework that connects model-level robustness to human-AI collaboration, grounded in controlled mathematical environments that isolate real-world failure modes while remaining tractable for rigorous analysis. The approach bridges theory with targeted experimentation to produce insights that transfer to full-scale systems. The project's broader significance and importance are providing scientific foundations for safer deployment of AI in critical applications such as medical diagnosis and producing open-source evaluation tools for the research community. In addition to its technical objectives, this project extends its impact through expanding the Learning Theory Alliance mentorship program, promoting research with minimal computational resources, and developing new graduate and undergraduate courses.\r\n\r\nAt the model level, the research characterizes why transformers, the backbone of modern AI systems, learn brittle shortcuts rather than robust algorithms and develops principled interventions in training data, training algorithms, and inference to make reasoning reliable by design. These include representative training sets that teach robust algorithmic behavior, sample-efficient methods for multi-step reasoning, and formal safeguards against adversarial manipulation. At the interaction level, the research develops a theory of human-AI collaboration under complementary information and imperfect alignment. The resulting protocols are auditable, grounded in verifiable conditions such as calibration, and enable humans and AI to combine information and achieve near-optimal outcomes even when the system is not perfectly aligned. Reliable collaboration requires reliable internal reasoning, and failures in collaboration reveal new requirements for model-level reliability. Across both directions, controlled test environments produce precise predictions validated on real benchmarks. This work strengthens the scientific basis for deploying AI safely where the cost of failure is high.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Surbhi",
+   "pi_last_name": "Goel",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Surbhi Goel",
+   "pi_email_addr": "surbhig@cis.upenn.edu",
+   "nsf_id": "000903330",
+   "pi_start_date": "2026-04-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Pennsylvania",
+  "inst_street_address": "3451 WALNUT ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "PHILADELPHIA",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "2158987293",
+  "inst_zip_code": "191046205",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "PA03",
+  "org_lgl_bus_name": "TRUSTEES OF THE UNIVERSITY OF PENNSYLVANIA, THE",
+  "org_prnt_uei_num": "GM1XX56LEP58",
+  "org_uei_num": "GM1XX56LEP58"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Pennsylvania",
+  "perf_str_addr": "Amy Gutmann Hall, 623",
+  "perf_city_name": "PHILADELPHIA",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "191042850",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "PA03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "749500",
+   "pgm_ele_name": "Robust Intelligence"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7495",
+   "pgm_ref_txt": "ROBUST INTELLIGENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 354579.0
+  }
+ ],
+ "por": null
+}

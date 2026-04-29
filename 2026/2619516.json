@@ -1,0 +1,154 @@
+{
+ "awd_id": "2619516",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Hybrid Surface Coating Toward Corrosion-Controlled Magnesium-Based Implants",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032924644",
+ "po_email": "dsavin@nsf.gov",
+ "po_sign_block_name": "Daniel Savin",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2029-06-30",
+ "tot_intn_awd_amt": 556776.0,
+ "awd_amount": 161565.0,
+ "awd_min_amd_letter_date": "2026-03-13",
+ "awd_max_amd_letter_date": "2026-04-16",
+ "awd_abstract_narration": "NON-TECHNICAL SUMMARY\r\n\r\nThere is an increasing incidence of bone fractures in the United States, which is caused in part by an aging population. The global market for fracture fixation devices (e.g., medical implants) is expected to reach $13.6 billion by 2027, growing at a compound annual growth rate of 6.1% over that time. This Faculty Early Career Development (CAREER) award addresses a significant healthcare challenge by enhancing the clinical feasibility of biodegradable magnesium-based metallic implants. The utilization of biodegradable implants in biomedical applications, including vascular stents and small bone fixation devices, presents an innovative alternative to the currently employed permanent metallic implants. These permanent metallic implants often entail significant complications and may necessitate surgical intervention. Although biodegradable magnesium-based implants hold promise, their rapid degradation undermines their efficacy before the completion of the healing process. This project introduces innovative hybrid coatings, combining different coating methods and materials, to mitigate degradation and allow the controlled release of bioactive agents. By investigating how bioactive agents interact with coated magnesium, the project aims to understand degradation inhibition mechanisms and modulate degradation rates. Additionally, a computational model will be developed to predict degradation and agent release, bridging theory and experiment. The significance of this research lies in its potential to revolutionize patient-specific biomedical implants by tailoring the degradation rates and hence the lifespan of an implant. Successful outcomes may lead to the improvement of a variety of implants including orthopedic, facial, oral, and more, benefiting patients with personalized needs. This project aligns with the NSF's mission by advancing science, promoting health, and contributing to national welfare. Recognizing the underrepresentation of certain groups, the project includes a community-based mentoring program that aims to expose underserved Hispanic children in Chattanooga and the Southeast Tennessee Area to STEM through hands-on activities, fostering engagement and civic involvement. The PI also plans to work with the Society of Women Engineers at the university to introduce female high school students to biomedical engineering research, encouraging their participation in STEM fields. Moreover, a graduate course on \"Manufacturing of Biomaterials\" will be developed, enriching education and nurturing future professionals.\r\n\r\nTECHNICAL SUMMARY\r\n\r\nThis research project addresses the challenge of rapid degradation in magnesium-based biomedical implants, hindering their clinical impact. By employing hybrid coating systems, particularly plasma electrolytic oxidation (PEO) coupled with the sol-gel coating method, the project aims to control degradation rates and enhance bioactive agent release for smart biomaterials. This research project will address gaps in understanding the mechanisms behind enhanced corrosion resistance of coated magnesium implants and the effective regulation of bioactive agent release during prolonged implantation periods. Two primary objectives guide the investigation: Objective #1 focuses on understanding the interaction of bioactive agents with the porous surface of PEO-coated magnesium substrates, elucidating their role as corrosion inhibitors through microstructural evolution and electrochemical corrosion mechanisms. Objective #2 involves the development of a versatile numerical model based on a physical modeling approach to predict degradation rates and bioactive agent release from magnesium substrates coated with hybrid PEO-based and multiple layers of hydroxyapatite (HA) sol-gel coatings. One outcome of the project is the possibility of depositing thin (< 100 nm) subsequent coating layers. That enables the establishment of a clear relationship between the deposited coating layers and degradation rates. This understanding is crucial for ensuring a time-certain commencement of the implant\u2019s degradation, a vital aspect for patient-specific implant applications. The interdisciplinary approach combines expertise in biomaterials processing, corrosion science, and numerical modeling. The anticipated outcomes hold the potential to integrate magnesium as a biodegradable metal technology in clinical settings, particularly for patient-specific devices in orthopedic and craniomaxillofacial applications. The educational objective of the project is to (1) develop a new community-based mentoring program for Hispanic children ages 11 to 18, (2) organize talks, presentations, and live demonstrations aiming at recruiting more female research students, and (3) develop a graduate interdisciplinary course on the topic of \u201cManufacturing of Biomaterials\u201d. These educational activities will offer STEM exposure, social engagement, career development, and advising, particularly for Hispanic and female students in Chattanooga and the Southeast Tennessee Area.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Hamdy",
+   "pi_last_name": "Ibrahim",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Hamdy Ibrahim",
+   "pi_email_addr": "hamdy.m.elsayed@gmail.com",
+   "nsf_id": "000819102",
+   "pi_start_date": "2026-03-13",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Kennesaw State University Research and Service Foundation",
+  "inst_street_address": "1000 CHASTAIN RD NW",
+  "inst_street_address_2": "",
+  "inst_city_name": "KENNESAW",
+  "inst_state_code": "GA",
+  "inst_state_name": "Georgia",
+  "inst_phone_num": "4705786381",
+  "inst_zip_code": "301445588",
+  "inst_country_name": "United States",
+  "cong_dist_code": "11",
+  "st_cong_dist_code": "GA11",
+  "org_lgl_bus_name": "KENNESAW STATE UNIVERSITY RESEARCH AND SERVICE FOUNDATION, INC",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "G8DZHNRKWTN3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Kennesaw State University Research and Service Foundation",
+  "perf_str_addr": "1000 CHASTAIN RD NW",
+  "perf_city_name": "KENNESAW",
+  "perf_st_code": "GA",
+  "perf_st_name": "Georgia",
+  "perf_zip_code": "301445588",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "11",
+  "perf_st_cong_dist": "GA11",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "762300",
+   "pgm_ele_name": "BIOMATERIALS PROGRAM"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "094Z",
+   "pgm_ref_txt": "Materials Data"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "1711",
+   "pgm_ref_txt": "MATERIALS EDUCATION AND RESEARCH"
+  },
+  {
+   "pgm_ref_code": "7237",
+   "pgm_ref_txt": "NANO NON-SOLIC SCI & ENG AWD"
+  },
+  {
+   "pgm_ref_code": "7573",
+   "pgm_ref_txt": "BIO-RELATED MATERIALS RESEARCH"
+  },
+  {
+   "pgm_ref_code": "8614",
+   "pgm_ref_txt": "Nanomaterials"
+  },
+  {
+   "pgm_ref_code": "9177",
+   "pgm_ref_txt": "ELEMENTARY/SECONDARY EDUCATION"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002526DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002829DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002728DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2025,
+   "fund_oblg_amt": 48399.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 113166.0
+  }
+ ],
+ "por": null
+}

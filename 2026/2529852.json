@@ -1,0 +1,117 @@
+{
+ "awd_id": "2529852",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Advancing Coherent and Incoherent Scatter Radar Observations and Understanding of the Equatorial Ionosphere",
+ "cfda_num": "47.050",
+ "org_code": "06020000",
+ "po_phone": "7032928963",
+ "po_email": "sraizada@nsf.gov",
+ "po_sign_block_name": "Shikha Raizada",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 540000.0,
+ "awd_amount": 540000.0,
+ "awd_min_amd_letter_date": "2026-04-07",
+ "awd_max_amd_letter_date": "2026-04-07",
+ "awd_abstract_narration": "The ionosphere is a region of the space near-Earth (geospace) environment characterized by free ions and electrons produced, in most part, by solar photoionization. Studies of the ionosphere are motivated by a need to better understand (a) the role of fundamental physical processes responsible for ionospheric variability caused by different drivers, (b) impacts of ionospheric variability on radio signals used by civilian and military applications (e.g., GPS, over-the-horizon radars). Ionospheric variability is an important component of space weather. This project will advance the current understanding of ionospheric variability utilizing existing and new measurements made by a radar system that is deployed at the Jicamarca Radio Observatory. The observatory is located at the magnetic equator where severe ionospheric disturbances originate before extending to low and mid latitudes. Improved understanding of ionospheric variability will enhance the reliability of communication, navigation, and remote sensing systems, support space weather prediction, and contribute to national security and workforce development.\r\n\r\nThe project will advance understanding of ionospheric irregularities observed over a wide range of scale sizes and referred to as equatorial spread F (ESF). More specifically, it will advance understanding of the behavior of late-night and post-midnight ESF irregularities and their response to different geospace conditions. The project will create and utilize two-dimensional Ultra-High Frequency (UHF) radar observations of ESF made by a 14-panel version of the Advanced Modular Incoherent Scatter Radar system (AMISR-14) over a wide range of geophysical conditions. The project will also utilize collocated equatorial drift measurements made by a new medium power mode of the Jicamarca Very High Frequency (VHF) incoherent scatter radar. The project will also investigate the derivation of ionospheric parameters (e.g., electron density, electron and ion temperature) from incoherent scatter radar measurements made by AMISR-14.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "AGS",
+ "org_div_long_name": "Division of Atmospheric and Geospace Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Fabiano",
+   "pi_last_name": "da Silveira Rodrigues",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Fabiano da Silveira Rodrigues",
+   "pi_email_addr": "fabiano@utdallas.edu",
+   "nsf_id": "000524403",
+   "pi_start_date": "2026-04-07",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Josemaria",
+   "pi_last_name": "Gomez Socola",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Josemaria Gomez Socola",
+   "pi_email_addr": "Josemaria.GomezSocola@utdallas.edu",
+   "nsf_id": "0000A4BK8",
+   "pi_start_date": "2026-04-07",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Marcos",
+   "pi_last_name": "Inonan Moran",
+   "pi_mid_init": "J",
+   "pi_sufx_name": "",
+   "pi_full_name": "Marcos J Inonan Moran",
+   "pi_email_addr": "marcos.inonan@utdallas.edu",
+   "nsf_id": "0000A4C7D",
+   "pi_start_date": "2026-04-07",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Texas at Dallas",
+  "inst_street_address": "800 WEST CAMPBELL RD.",
+  "inst_street_address_2": "SP2.25",
+  "inst_city_name": "RICHARDSON",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "9728832313",
+  "inst_zip_code": "750803021",
+  "inst_country_name": "United States",
+  "cong_dist_code": "24",
+  "st_cong_dist_code": "TX24",
+  "org_lgl_bus_name": "UNIVERSITY OF TEXAS AT DALLAS",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "EJCVPNN1WFS5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Texas at Dallas",
+  "perf_str_addr": "800 WEST CAMPBELL RD.",
+  "perf_city_name": "RICHARDSON",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "750803021",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "24",
+  "perf_st_cong_dist": "TX24",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "152100",
+   "pgm_ele_name": "AERONOMY"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 540000.0
+  }
+ ],
+ "por": null
+}

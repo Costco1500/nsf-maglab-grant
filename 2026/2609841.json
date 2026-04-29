@@ -1,0 +1,93 @@
+{
+ "awd_id": "2609841",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "LEAPS: MPS Four dimensions from two in symplectic topology and dynamics",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032924885",
+ "po_email": "tbartosz@nsf.gov",
+ "po_sign_block_name": "Tomek Bartoszynski",
+ "awd_eff_date": "2025-12-15",
+ "awd_exp_date": "2026-08-31",
+ "tot_intn_awd_amt": 156571.0,
+ "awd_amount": 126819.0,
+ "awd_min_amd_letter_date": "2025-12-22",
+ "awd_max_amd_letter_date": "2025-12-22",
+ "awd_abstract_narration": "Our universe (space-time) has an underlying mathematical structure called a four-dimensional manifold, and yet surprisingly, we understand very little about the geometry of four-dimensional spaces. Topology studies the fundamental properties of space that remain unchanged even when the structure is continuously bent and deformed, while dynamics studies the self-mappings of the space that preserve a given structure. Initially formulated from the equations of Hamiltonian mechanics, symplectic structures have grown into an important abstract mathematical topic that is particularly powerful for studying four-dimensional spaces. This project focuses on understanding the topology and dynamics of four-dimensional manifolds with a symplectic structure, using cutting-edge tools to make novel advances. In addition, the PI will organize a variety of outreach activities and engage in mentoring programs for undergraduate and graduate students, especially among underrepresented minority students. The investigator also plans to hold career preparation workshops, increasing the participation of underrepresented groups in STEM and enhancing the research environment at his institution.\r\n\r\nThe investigator will study how the properties of four-manifolds and their symmetries are encoded by two-dimensional information. The primary goal is to explore whether results about braids and Dehn twists along Lagrangian spheres can be extended to more general four-manifolds while comparing the Diff and Symp groups in dimension four. Further goals include comparing the symplectic and K\u00e4hler cones, solving the isotopy problem of certain Lagrangian submanifolds and symplectic surfaces, and exploring the dynamical properties of symplectic maps. The project will employ various mathematical tools to study symplectic 4-manifolds and surfaces: surgery on Lefschetz fibrations, Gromov-Witten theory, almost complex inflation, and family Seiberg-Witten invariants.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Jun",
+   "pi_last_name": "Li",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jun Li",
+   "pi_email_addr": "lijungeometry@gmail.com",
+   "nsf_id": "000814094",
+   "pi_start_date": "2025-12-22",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "The University Corporation, Northridge",
+  "inst_street_address": "18111 NORDHOFF ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "NORTHRIDGE",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "8186771403",
+  "inst_zip_code": "913300001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "32",
+  "st_cong_dist_code": "CA32",
+  "org_lgl_bus_name": "THE UNIVERSITY CORPORATION",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "LAGNHMC58DF3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "California State University, Northridge",
+  "perf_str_addr": "18111 NORDHOFF ST",
+  "perf_city_name": "NORTHRIDGE",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "913300001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "32",
+  "perf_st_cong_dist": "CA32",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "217Y00",
+   "pgm_ele_name": "LEAPS-MPS"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 126819.0
+  }
+ ],
+ "por": null
+}

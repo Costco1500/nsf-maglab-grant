@@ -1,0 +1,126 @@
+{
+ "awd_id": "2543986",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Rethinking Human-AI Interaction to Strengthen Human Critical and Creative Thinking",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032922971",
+ "po_email": "sroberts@nsf.gov",
+ "po_sign_block_name": "Scott Robertson",
+ "awd_eff_date": "2026-06-15",
+ "awd_exp_date": "2031-05-31",
+ "tot_intn_awd_amt": 573936.0,
+ "awd_amount": 361264.0,
+ "awd_min_amd_letter_date": "2026-04-21",
+ "awd_max_amd_letter_date": "2026-04-21",
+ "awd_abstract_narration": "Artificial Intelligence (AI) based assistants and agents are rapidly becoming part of how people write, code, study, and make decisions. While these tools offer unprecedented gains in productivity, they also introduce a growing risk: as people rely on AI assistants to generate ideas and solutions, they may gradually lose creative ownership and reduce their critical evaluation of suggestions. Over time, this shift can weaken independent reasoning and steer users toward conventional ideas rather than novel ones. As AI becomes deeply integrated into education and industry, it is essential that these systems be designed to strengthen, rather than erode, human creativity and critical thinking. This project addresses that challenge by investigating how people think when collaborating with AI assistants and by envisioning new forms of human-AI interaction that preserve and enhance human cognitive agency. The outcomes will guide the design of future AI systems that empower users to lead creative efforts and reason critically in an AI-augmented world. \r\n\r\nThe project begins with empirical studies examining how users engage in critical and creative thinking while working with AI assistants on writing and programming tasks. Using established cognitive frameworks, the research team will analyze user behaviors, interaction patterns, and time allocation to identify where current AI interfaces create barriers or support deeper reasoning. These findings will inform the development of four novel interaction paradigms: structured deliberation that makes assumptions and evidence explicit, productive friction that introduces reflection at key moments, parallel co-thinking that supports simultaneous human and AI reasoning, and distributed cognitive roles that allocate subtasks transparently while preserving human oversight. To explore how these paradigms can be realized in practice, the project will develop and test prototype interfaces that examine alternative interaction and interface design strategies. These prototypes will be evaluated through controlled experiments and real-world field studies across domains and expertise levels. The project will produce validated design principles, open-source tools, and educational resources that advance the science of human-AI collaboration and support the development of a resilient, critically engaged STEM workforce.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Souti",
+   "pi_last_name": "Chattopadhyay",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Souti Chattopadhyay",
+   "pi_email_addr": "schattop@usc.edu",
+   "nsf_id": "000925095",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Southern California",
+  "inst_street_address": "3720 S FLOWER ST FL 3",
+  "inst_street_address_2": "",
+  "inst_city_name": "LOS ANGELES",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "2137407762",
+  "inst_zip_code": "90033",
+  "inst_country_name": "United States",
+  "cong_dist_code": "34",
+  "st_cong_dist_code": "CA34",
+  "org_lgl_bus_name": "UNIVERSITY OF SOUTHERN CALIFORNIA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "G88KLJR3KYT5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Southern California",
+  "perf_str_addr": "941 Bloom Walk",
+  "perf_city_name": "LOS ANGELES",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "900890134",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "37",
+  "perf_st_cong_dist": "CA37",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "736700",
+   "pgm_ele_name": "HCC-Human-Centered Computing"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7367",
+   "pgm_ref_txt": "Cyber-Human Systems"
+  },
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 361264.0
+  }
+ ],
+ "por": null
+}

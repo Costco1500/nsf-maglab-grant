@@ -1,0 +1,126 @@
+{
+ "awd_id": "2543683",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Towards Interactive Sensor-Driven Tools for Exploring, Replicating, and Sharing Material Recipes",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032928832",
+ "po_email": "dcosley@nsf.gov",
+ "po_sign_block_name": "Dan Cosley",
+ "awd_eff_date": "2026-06-01",
+ "awd_exp_date": "2031-05-31",
+ "tot_intn_awd_amt": 549205.0,
+ "awd_amount": 321890.0,
+ "awd_min_amd_letter_date": "2026-04-19",
+ "awd_max_amd_letter_date": "2026-04-19",
+ "awd_abstract_narration": "Many everyday materials change their behavior as they are mixed, prepared, or processed. These include materials such as inks, gels, pastes, slurries, emulsions, and suspensions, which appear in activities ranging from crafting and food preparation to advanced manufacturing. Small differences in preparation can determine whether a material spreads smoothly, holds its shape, or fails during use. People who work with these materials often rely on trial and error to adjust mixtures, timing, and preparation steps. Important practical knowledge about these processes is rarely documented, which makes it difficult for others to reproduce successful results or learn from failed attempts. This project develops tools that help people observe, measure, and share how these materials behave during preparation and use. By making these processes easier to study and communicate, the project supports learning, experimentation, and collaboration in hands on making. The work expands opportunities for students, educators, and community makers to engage with science and engineering through practical experimentation with materials, strengthening training in advanced manufacturing, creative technologies, and material development.\r\n\r\nThis project develops a sensing and data platform for studying viscous materials used in fabrication and experimental making practices. The platform centers on a low-cost rheometer that measures the resistance of materials as a small sample is drawn into and expelled from a tube while a pressure sensor records the resulting signals. These measurements provide information about how a material resists flow. Computational analysis of these signals allows materials to be compared, grouped, and tracked as they change during preparation processes such as mixing, setting, or curing. The project will develop tools that organize these measurements into interactive maps of material behavior. A browser extension will connect these measurements to existing online recipe repositories, allowing users to annotate preparation steps with sensor data and document both successful and failed experiments. The project will also support the creation of a shared reference collection of materials. Laboratory studies and deployments in maker communities will examine how these tools help users diagnose material problems, refine preparation methods, and reproduce experimental recipes. Educational activities will integrate the sensing tools and platform into university courses, maker workshops, and community programs.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Cesar",
+   "pi_last_name": "Torres",
+   "pi_mid_init": "A",
+   "pi_sufx_name": "Jr",
+   "pi_full_name": "Cesar A Torres",
+   "pi_email_addr": "cearto@uta.edu",
+   "nsf_id": "000828832",
+   "pi_start_date": "2026-04-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Texas at Arlington",
+  "inst_street_address": "701 S NEDDERMAN DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "ARLINGTON",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "8172722105",
+  "inst_zip_code": "760199800",
+  "inst_country_name": "United States",
+  "cong_dist_code": "25",
+  "st_cong_dist_code": "TX25",
+  "org_lgl_bus_name": "UNIVERSITY OF TEXAS AT ARLINGTON",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "LMLUKUPJJ9N3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Texas at Arlington",
+  "perf_str_addr": "701 S NEDDERMAN DR",
+  "perf_city_name": "ARLINGTON",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "760199800",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "25",
+  "perf_st_cong_dist": "TX25",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "736700",
+   "pgm_ele_name": "HCC-Human-Centered Computing"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7367",
+   "pgm_ref_txt": "Cyber-Human Systems"
+  },
+  {
+   "pgm_ref_code": "8037",
+   "pgm_ref_txt": "Advanced Manufacturing"
+  },
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 321890.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,118 @@
+{
+ "awd_id": "2542485",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Solving the Quantum Many-Body Problem in Moire Materials with Quantum Geometry & Tensor Networks",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032924940",
+ "po_email": "mkukla@nsf.gov",
+ "po_sign_block_name": "Maija Kukla",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2031-01-31",
+ "tot_intn_awd_amt": 600000.0,
+ "awd_amount": 360000.0,
+ "awd_min_amd_letter_date": "2025-12-31",
+ "awd_max_amd_letter_date": "2025-12-31",
+ "awd_abstract_narration": "NONTECHNICAL SUMMARY\r\n\r\nSo-called \"emergent\" behavior occurs when a large number of particles act together in concert to produce phenomena that are not possible with individual particles. A fascinating example occurs in quantum mechanical systems with a large number of electrons, such as semiconductors. Each electron carries one unit of electric charge and cannot be split. However, under certain conditions, quantum effects conspire to produce emergent particles called \u201canyons\u201d that each carry a fraction of an electric charge. This striking phenomenon provides a potential platform to build a stable quantum memory, a key component of scalable quantum computers.\r\n\r\nTraditionally, these fractional charges were observed only under large magnetic fields, but recent experiments in two-dimensional systems called moir\u00e9 materials have finally found them without magnetic fields. A fundamental scientific goal is to understand how, why, and in which materials these emergent fractional charges appear. To tackle these questions, the PI and research team will develop both new computational methods and new mathematical tools. On the computational side, these systems are at the outer limit of what current techniques can handle. The PI has previously developed a specialized computational technique to study fractional charges using \"tensor networks\" (which are related to but distinct from neural networks). By applying this technique in tandem with other theoretical descriptions of the system, the research team will investigate questions such as whether these phenomena can be stabilized at higher temperatures and predict materials where emergence might appear.\r\n\r\nA key component of this research will be training and advancing capabilities in the quantum sciences. The PI will develop a \u201cquantum tutorial\u201d, a workshop on quantum computation at the University of California, San Diego, to educate the next generation quantum workforce. This tutorial will introduce quantum computing to advanced undergraduates, preparing them for research, or opening the door to industry work in the quantum sciences. Furthermore, a significant product of this work will be open-source scientific codes for studying two dimensional materials. These efforts will connect frontier research with broader educational priorities to help cultivate a quantum-aware workforce.\r\n\r\n\r\nTECHNICAL SUMMARY\r\n\r\nMoir\u00e9 materials are a class of quantum materials composed of two-dimensional layers with a relative twist angle between them. By adjusting the twist angle, one can tune electronic interactions from weak to extremely strong, a regime where experiments have observed unconventional superconductors, incommensurate valley-density waves, and long-sought-after zero-field fractional quantum Hall states. The promise of such applications is hindered by the extreme difficulty of solving the many-body problem in moir\u00e9 materials, as the quasi-long-range interactions and large number of fermion flavors place put them into an extremely difficult regime with intricate phase competition.\r\n\r\nThe proposed research will systematically tackle the quantum many-body problem in moir\u00e9 materials using both theoretical and computational approaches. The first will use the holomorphic geometry of \u201cvortexable\u201d or \u201cideal\u201d bands to find new classes of exact ground states with topological order. Second, the research team will further develop advanced tensor network methods specifically designed for moir\u00e9 materials. These complementary methods will then be applied to study the phase competition in realistic models of moir\u00e9 materials, including the interplay between conventional symmetry breaking and emergent phases such as fractional quantum anomalous hall effects.\r\n\r\nA key component of this research will be training and advancing capabilities in the quantum sciences. The PI will develop a \u201cquantum tutorial\u201d, a workshop on quantum computation at the University of California, San Diego, to educate the next generation quantum workforce. This tutorial will introduce quantum computing to advanced undergraduates, preparing them for research, or opening the door to industry work in the quantum sciences. Furthermore, a significant product of this work will be open-source scientific codes for studying two dimensional materials. These efforts will connect frontier research with broader educational priorities to help cultivate a quantum-aware workforce.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Daniel",
+   "pi_last_name": "Parker",
+   "pi_mid_init": "E",
+   "pi_sufx_name": "",
+   "pi_full_name": "Daniel E Parker",
+   "pi_email_addr": "danielericparker@ucsd.edu",
+   "nsf_id": "0000A20Z7",
+   "pi_start_date": "2025-12-31",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-San Diego",
+  "inst_street_address": "9500 GILMAN DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "LA JOLLA",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "8585344896",
+  "inst_zip_code": "920930021",
+  "inst_country_name": "United States",
+  "cong_dist_code": "50",
+  "st_cong_dist_code": "CA50",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA, SAN DIEGO",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "UYTTZT6G9DT1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "The Regents of the Univ. of Calif., U.C. San Diego",
+  "perf_str_addr": "9500 GILMAN DR",
+  "perf_city_name": "LA JOLLA",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "920930319",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "50",
+  "perf_st_cong_dist": "CA50",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "176500",
+   "pgm_ele_name": "CONDENSED MATTER & MAT THEORY"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 360000.0
+  }
+ ],
+ "por": null
+}

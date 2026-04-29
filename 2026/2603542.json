@@ -1,0 +1,98 @@
+{
+ "awd_id": "2603542",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Cascade Topology Seminar",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032927972",
+ "po_email": "plimafil@nsf.gov",
+ "po_sign_block_name": "Paulo Lima Filho",
+ "awd_eff_date": "2026-03-15",
+ "awd_exp_date": "2027-02-28",
+ "tot_intn_awd_amt": 17000.0,
+ "awd_amount": 17000.0,
+ "awd_min_amd_letter_date": "2026-03-10",
+ "awd_max_amd_letter_date": "2026-03-10",
+ "awd_abstract_narration": "The Cascade Topology Seminar (CTS) will meet for its 69th edition on May 30-31, 2026, at Portland State University, Portland, Oregon. The CTS is a semi-annual meeting of researchers and students with interests in topology in the greater Cascades region. Apart from bringing together the regional topology community in a welcoming and intimate setting, the CTS also connects them with selected invited speakers from outside the region. The scientific focus of CTS is being expanded from low dimensional and algebraic topology now to add the emerging subfield of applied topology. This will engender new developments in all three areas. The direct impact of CTS is in supporting the regional community to learn the latest developments in topology and to interact with leading researchers from within and outside the region. The broader scientific community as well as the general public will learn about CTS through its web page as well as the short professional interaction videos that will be shared widely.\r\n \r\nThe CTS will provide\u00a0junior researchers (graduate students and postdoctoral scholars in particular) with opportunities to share recent work and seek feedback from experts in a welcoming setting. With the expansion of its scope to include applied topology, such interactions will lead to the discovery of new results that are, or are combinations, of theoretical, computational, or applied flavors. The widespread sharing and access of the CTS web page will help popularize the focus areas. Furthermore, the early career participants will create short (2\u20133 minutes long) videos of informal interactions with the senior researchers at CTS discussing their work or other topics of professional interest. Apart from popularizing CTS, these videos will have a significant impact on developing a strong and supportive research community.\r\n \r\nCTS web page: https://sites.google.com/view/cascadetopologyseminar/.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Bala",
+   "pi_last_name": "Krishnamoorthy",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Bala Krishnamoorthy",
+   "pi_email_addr": "bkrishna@math.wsu.edu",
+   "nsf_id": "000252191",
+   "pi_start_date": "2026-03-10",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Washington State University",
+  "inst_street_address": "240 FRENCH ADMINISTRATION BLDG",
+  "inst_street_address_2": "",
+  "inst_city_name": "PULLMAN",
+  "inst_state_code": "WA",
+  "inst_state_name": "Washington",
+  "inst_phone_num": "5093359661",
+  "inst_zip_code": "991640001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "WA05",
+  "org_lgl_bus_name": "WASHINGTON STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "XRJSGX384TD6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Washington State University",
+  "perf_str_addr": "14204 NE Salmon Creek Ave",
+  "perf_city_name": "Vancouver",
+  "perf_st_code": "WA",
+  "perf_st_name": "Washington",
+  "perf_zip_code": "986869600",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "WA03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126700",
+   "pgm_ele_name": "TOPOLOGY"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 17000.0
+  }
+ ],
+ "por": null
+}

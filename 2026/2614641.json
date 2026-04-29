@@ -1,0 +1,98 @@
+{
+ "awd_id": "2614641",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Trailblazer Engineering Impact Award Workshop",
+ "cfda_num": "47.041",
+ "org_code": "07040000",
+ "po_phone": "7032927470",
+ "po_email": "grorrer@nsf.gov",
+ "po_sign_block_name": "Gregory Rorrer",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2027-03-31",
+ "tot_intn_awd_amt": 55000.0,
+ "awd_amount": 55000.0,
+ "awd_min_amd_letter_date": "2026-03-20",
+ "awd_max_amd_letter_date": "2026-03-20",
+ "awd_abstract_narration": "This award will support a workshop to bring together principal investigators supported by NSF Trailblazer Engineering Impact Award program, also known as NSF Trailblazer.  The principal investigators are thought leaders on topics ranging from biotech and robotics \u2013 areas of national need that are important for U.S. leadership in high technology.  Over the two-day event, the principal investigators will brainstorm future research directions in high technology areas important for the U.S.  The workshop will also include students of principal investigators and involve them in the visioning process.   These discussions will promote a culture of creativity and risk-taking that align with the NSF mission to advance U.S.  leadership in science and engineering.\r\n\r\nThe Trailblazer Engineering Impact Award (NSF Trailblazer) Workshop will bring together current awardees of the NSF Trailblazer program for two days of structured dialogue and collaboration. The workshop will provide a dedicated forum for sharing transformative research directions, exchanging lessons learned, and exploring convergence opportunities across diverse engineering domains that address national research needs in emerging technologies, particularly in diverse areas of bioengineering, hazards & resilience, quantum science & computing, semiconductors, and robotics.  Through presentations, interactive sessions, and collaborative activities, participants will collectively articulate emerging themes and future research visions aligned with the goals of the NSF Trailblazer program.  By amplifying communication and collaboration within this unique community, the event will accelerate the translation of bold ideas into impactful directions and inform future priorities for transformative engineering. Outputs such as a collaboratively authored perspective document and recorded sessions will extend the reach of these discussions, promoting a culture of creativity and risk-taking that aligns with the NSF mission to advance U.S.  leadership in science and engineering.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "EFMA",
+ "org_div_long_name": "Office of Emerging Frontiers in Research and Innovation (EFRI)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Yun",
+   "pi_last_name": "Chen",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Yun Chen",
+   "pi_email_addr": "lgriff33@jh.edu",
+   "nsf_id": "000753688",
+   "pi_start_date": "2026-03-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Johns Hopkins University",
+  "inst_street_address": "3400 N CHARLES ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "BALTIMORE",
+  "inst_state_code": "MD",
+  "inst_state_name": "Maryland",
+  "inst_phone_num": "4439971898",
+  "inst_zip_code": "212182608",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "MD07",
+  "org_lgl_bus_name": "THE JOHNS HOPKINS UNIVERSITY",
+  "org_prnt_uei_num": "GS4PNKTRNKL3",
+  "org_uei_num": "FTMTDMBR29C7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Johns Hopkins University",
+  "perf_str_addr": "3400 N CHARLES ST",
+  "perf_city_name": "BALTIMORE",
+  "perf_st_code": "MD",
+  "perf_st_name": "Maryland",
+  "perf_zip_code": "212182608",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "MD07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "763300",
+   "pgm_ele_name": "EFRI Research Projects"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7633",
+   "pgm_ref_txt": "EFRI RESEARCH PROJECTS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 55000.0
+  }
+ ],
+ "por": null
+}

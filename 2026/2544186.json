@@ -1,0 +1,138 @@
+{
+ "awd_id": "2544186",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: A Dynamical Systems Framework for Systemic Inflammatory Response",
+ "cfda_num": "47.049",
+ "org_code": "03010000",
+ "po_phone": "7032924666",
+ "po_email": "kblagoev@nsf.gov",
+ "po_sign_block_name": "Krastan Blagoev",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 1125000.0,
+ "awd_amount": 675000.0,
+ "awd_min_amd_letter_date": "2026-02-26",
+ "awd_max_amd_letter_date": "2026-02-26",
+ "awd_abstract_narration": "Systemic inflammatory responses are dramatic immune flares that can be triggered by causes such as infection and surgical trauma. These inflammatory responses can be lethal. The goal of this project is to develop a mathematical framework to describe these responses, using a combination of experiments in a model biological system (zebrafish) and novel Artificial Intelligence (AI) and Machine Learning (ML) tools. This project will use methods from genomics to trace the organism\u2019s immune response and develop computational tools to simulate these responses and design interventions to alter their course. This work contributes to biotechnology via development of high-throughput quantitative genomics methods. The project will also develop new computational tools that contribute to the integration of AI with traditional analytical methods in physics and biology. The project has broader impacts on researchers in adjacent fields, including the biomedical research community. The investigators will also engage in educational initiatives that strengthen the future scientific workforce, especially at the expanding interfaces of physics, computational sciences, and biology.\r\n\r\nSystemic inflammatory responses are dramatic, organism-wide immune flares, characterized by high levels of immune signaling proteins (\u201ccytokine storms\u201d) and infiltration of immune cells into tissues and organs. A unifying feature of these responses is that they are driven by interactions within the immune system itself, as opposed to external stimuli. It remains a major challenge to understand how these apparent runaway responses emerge from interacting components. While immunologists have long discussed immune states, we lack concrete characterizations of the phase space. Thus, many fundamental questions remain open: to what extent are responses canalized onto predictable paths? What variables control key tipping points to runaway responses?\r\n\r\nThe project will combine theory with experiments in larval zebrafish to develop a dynamical systems framework for systemic inflammatory response in this tractable model system. In Aim 1, the investigators will perform high-throughput RNA sequencing-based measurements to map phase portraits of systemic inflammatory responses. In Aim 2, the investigators will use machine learning to model the responses and test interventions in silico. In Aim 3, the investigators will use live imaging zebrafish to trace response dynamics and test model predictions. This project will yield the first measurements of the basins and attractors governing the behavior of systemic inflammatory responses and provide a predictive mathematical framework for altering the course of these responses.\r\n\r\nThis project integrates broader impacts in both research and education. The project will provide proof-of-principle for a dynamical systems framework that enables prediction and manipulation of systemic inflammatory responses. This framework can be applied by researchers in adjacent fields, including the biomedical research community, to human disease, ultimately improving societal well-being. The investigators will also broaden and strengthen participation in the physics major at the collegiate level via two initiatives: developing collaborative learning sections for the University of Chicago Honors Introductory Physics sequence and integrating physics of living systems problems into our first-year curriculum. These initiatives will strengthen retention and training for physics students in our physics major and introduce students to the power of physics for biological systems.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "PHY",
+ "org_div_long_name": "Division Of Physics",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Elizabeth",
+   "pi_last_name": "Jerison",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Elizabeth Jerison",
+   "pi_email_addr": "ejerison@uchicago.edu",
+   "nsf_id": "000680215",
+   "pi_start_date": "2026-02-26",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Chicago",
+  "inst_street_address": "5801 S ELLIS AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "CHICAGO",
+  "inst_state_code": "IL",
+  "inst_state_name": "Illinois",
+  "inst_phone_num": "7737028669",
+  "inst_zip_code": "606375418",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "IL01",
+  "org_lgl_bus_name": "UNIVERSITY OF CHICAGO",
+  "org_prnt_uei_num": "ZUE9HKT2CLC9",
+  "org_uei_num": "ZUE9HKT2CLC9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Chicago",
+  "perf_str_addr": "5801 S ELLIS AVE",
+  "perf_city_name": "CHICAGO",
+  "perf_st_code": "IL",
+  "perf_st_name": "Illinois",
+  "perf_zip_code": "606375418",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "IL01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "724600",
+   "pgm_ele_name": "PHYSICS OF LIVING SYSTEMS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "079Z",
+   "pgm_ref_txt": "Machine Learning Theory"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "1051",
+   "pgm_ref_txt": "BIOLOGICAL PHYSICS"
+  },
+  {
+   "pgm_ref_code": "7237",
+   "pgm_ref_txt": "NANO NON-SOLIC SCI & ENG AWD"
+  },
+  {
+   "pgm_ref_code": "7334",
+   "pgm_ref_txt": "MATHEMATICAL BIOLOGY"
+  },
+  {
+   "pgm_ref_code": "9183",
+   "pgm_ref_txt": "GENERAL FOUNDATIONS OF BIOTECHNOLOGY"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 675000.0
+  }
+ ],
+ "por": null
+}

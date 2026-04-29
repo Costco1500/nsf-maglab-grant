@@ -1,0 +1,102 @@
+{
+ "awd_id": "2531889",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "EPSCoR Research Fellows: NSF: Identifying Active Microorganisms During Permafrost Thaw Using Quantitative Stable Isotope Probing",
+ "cfda_num": "47.083",
+ "org_code": "01060100",
+ "po_phone": "7032925164",
+ "po_email": "andjohns@nsf.gov",
+ "po_sign_block_name": "Andrea Johnson",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2028-04-30",
+ "tot_intn_awd_amt": 299972.0,
+ "awd_amount": 299972.0,
+ "awd_min_amd_letter_date": "2026-03-31",
+ "awd_max_amd_letter_date": "2026-03-31",
+ "awd_abstract_narration": "This Research Infrastructure Improvement (RII) EPSCoR Research Fellows project provides a fellowship to an Assistant Professor and training for a graduate student at the University of Alaska Fairbanks. This work is conducted in collaboration with Dr. Schwartz at Northern Arizona University. Through the fellowship, the PI will develop molecular biology tools to study microorganisms in permafrost that become active upon thaw. Permafrost, soil that has remained frozen for at least two consecutive years, stores twice as much carbon as the atmosphere. These frozen soils also contain microorganisms with very low or no activity, but when thawed, their activity and ability to use previously frozen carbon remain unknown. The methods developed will enable the PI to identify these microorganisms and assess their activity following thaw events. In addition, this project will train STEM graduate and undergraduate researchers and help to better understand permafrost-affected landscapes, which are experiencing rapid changes with unknown biological and ecosystem impacts.\r\n\r\nThis project will develop and apply quantitative stable isotope probing methods to assess active microbial populations in thawing permafrost using amplicon- and metagenome-based techniques. Specifically, the research will use quantitative stable isotope probing to 1) develop methods for identifying active microbial populations in permafrost, 2) characterize the composition of active microbial populations in permafrost from samples across a range of ages and 3) explore methods for quantifying the metabolic potential of permafrost bacterial populations. Understanding the diversity and activity of these microbial communities after thaw events will help address the knowledge gaps of these important arctic and boreal ecosystems. This project will enhance research capacity at the University of Alaska Fairbanks and support the training of graduate and undergraduate students through hands-on research and workshops. In addition to studying permafrost thaw, the methods developed will also be used to investigate microbial communities and their activity following other disturbances, such as wildfires.This project is supported by the EPSCoR Research Infrastructure Improvement Program: EPSCoR Research Fellows, which supports early- and mid-career investigators in eligible jurisdictions to develop collaborations at the nation\u2019s private, government or academic research institutions.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "O/D",
+ "org_dir_long_name": "Office Of The Director",
+ "div_abbr": "OIA",
+ "org_div_long_name": "OIA-Office of Integrative Activities",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Mario",
+   "pi_last_name": "Muscarella",
+   "pi_mid_init": "E",
+   "pi_sufx_name": "",
+   "pi_full_name": "Mario E Muscarella",
+   "pi_email_addr": "memuscarella@alaska.edu",
+   "nsf_id": "000653389",
+   "pi_start_date": "2026-03-31",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Alaska Fairbanks Campus",
+  "inst_street_address": "2145 N TANANA LOOP",
+  "inst_street_address_2": "",
+  "inst_city_name": "FAIRBANKS",
+  "inst_state_code": "AK",
+  "inst_state_name": "Alaska",
+  "inst_phone_num": "9074747301",
+  "inst_zip_code": "99775",
+  "inst_country_name": "United States",
+  "cong_dist_code": "00",
+  "st_cong_dist_code": "AK00",
+  "org_lgl_bus_name": "UNIVERSITY OF ALASKA FAIRBANKS",
+  "org_prnt_uei_num": "KNP1HA2B9BF8",
+  "org_uei_num": "FDLEQSJ8FF63"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Northern Arizona University",
+  "perf_str_addr": "1900 S Knoles Dr.",
+  "perf_city_name": "Flagstaff",
+  "perf_st_code": "AZ",
+  "perf_st_name": "Arizona",
+  "perf_zip_code": "860110164",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "AZ02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "196Y00",
+   "pgm_ele_name": "EPSCoR RII: EPSCoR Research Fe"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "8038",
+   "pgm_ref_txt": "Biotechnology"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 299972.0
+  }
+ ],
+ "por": null
+}

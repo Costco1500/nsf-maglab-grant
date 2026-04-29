@@ -1,0 +1,98 @@
+{
+ "awd_id": "2605570",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "RAPID: Wildfire-induced changes to fluvial hydraulics and geomorphology in the Grand Canyon",
+ "cfda_num": "47.050",
+ "org_code": "06030000",
+ "po_phone": "7032922425",
+ "po_email": "jlawrenc@nsf.gov",
+ "po_sign_block_name": "Justin Lawrence",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2026-07-31",
+ "tot_intn_awd_amt": 43659.0,
+ "awd_amount": 43659.0,
+ "awd_min_amd_letter_date": "2026-01-16",
+ "awd_max_amd_letter_date": "2026-01-16",
+ "awd_abstract_narration": "The 2025 Dragon Bravo Fire burned more than 580 square kilometers of watersheds in the Grand Canyon. As a result, large volumes of coarse sediment may be delivered to the Colorado River over the coming years. The burned areas are now highly susceptible to post-fire flash floods and debris flows. Upon reaching the river, the materials moved by these events can form debris fans that constrict the river channel, generate rapids, and reorganize sediment storage. Such changes in the nature of the river threaten infrastructure, river navigability, and visitor and boater safety in the Grand Canyon corridor. The increased likelihood of debris-flows creates a unique opportunity to investigate high-energy flow dynamics in a natural, rapidly evolving setting. The knowledge gained from this project will help improve prediction and inform decision-making in fire-affected landscapes. It will support assessment of navigation hazards, sediment impacts, and infrastructure vulnerability. The project activities will include outreach and data-sharing with local stakeholders and hands-on scientific training for students. \r\n\r\nDespite their strong influence on river morphodynamics, the hydraulics of fan-rapid complexes are seldom quantified at the spatial and temporal resolution needed to understand how sudden sediment inputs reorganize flow. The Dragon Bravo Fire provides an opportunity to establish detailed hydraulic and geomorphic baselines and examine how channel constriction, high-energy flow, and sediment delivery shape rapidly varied flow profiles in confined canyon systems. This project will advance a theory-driven understanding of rapid morphology and undular hydraulic jumps by linking debris-fan geometry, specific energy distribution, and free-surface wave fields along the Colorado River. By evaluating how constriction, hydraulic roughness, slope, and coherent flow structure govern the emergence and wavelength of stationary waves, the project will test whether surface-wave patterns reliably diagnose underlying hydraulic states in steep rivers. These insights will clarify how extreme sediment inputs reshape rapids, sediment routing, and energy gradients, strengthening both fundamental hydraulic theory and applied river management capabilities.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "EAR",
+ "org_div_long_name": "Division Of Earth Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Daniel",
+   "pi_last_name": "White",
+   "pi_mid_init": "C",
+   "pi_sufx_name": "",
+   "pi_full_name": "Daniel C White",
+   "pi_email_addr": "danny.white@colostate.edu",
+   "nsf_id": "000896400",
+   "pi_start_date": "2026-01-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Colorado State University",
+  "inst_street_address": "601 S HOWES ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "FORT COLLINS",
+  "inst_state_code": "CO",
+  "inst_state_name": "Colorado",
+  "inst_phone_num": "9704916355",
+  "inst_zip_code": "80521",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "CO02",
+  "org_lgl_bus_name": "COLORADO STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "LT9CXX8L19G1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Colorado State University",
+  "perf_str_addr": "601 S HOWES ST",
+  "perf_city_name": "FORT COLLINS",
+  "perf_st_code": "CO",
+  "perf_st_name": "Colorado",
+  "perf_zip_code": "805212807",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "CO02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "333Y00",
+   "pgm_ele_name": "WaLCZ-Water, Land, & Crit Zone"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7914",
+   "pgm_ref_txt": "RAPID"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 43659.0
+  }
+ ],
+ "por": null
+}

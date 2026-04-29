@@ -1,0 +1,118 @@
+{
+ "awd_id": "2609868",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Support for Broadening Student Participation in the Mechanical Vibration and Noise (VIB) Track at the 2026 ASME IDETC Conferences; Houston, Texas; 23-26 August 2026",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7032922576",
+ "po_email": "mcanova@nsf.gov",
+ "po_sign_block_name": "Marcello Canova",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2027-03-31",
+ "tot_intn_awd_amt": 25000.0,
+ "awd_amount": 25000.0,
+ "awd_min_amd_letter_date": "2026-01-29",
+ "awd_max_amd_letter_date": "2026-01-29",
+ "awd_abstract_narration": "This grant fosters excellence and promotes student engagement in the fields of Dynamics, Vibration, and Acoustics by supporting participation in the 38th Conference on Mechanical Vibration and Noise (Technical Track VIB), part of the 2026 ASME International Design Engineering Technical Conferences (IDETC 2026), to be held 23\u201326 August 2026 in Houston, Texas. VIB is a leading technical conference covering a wide spectrum of experimental, analytical, and computational research in dynamics, vibration, and sound/acoustics engineering. Key topics include nonlinear dynamics and control of smart structures, contact dynamics, data-driven and machine learning techniques in vibration and dynamics, industrial applications, acoustic metamaterials, energy harvesting, and vibration measurement and signal processing. The conference fosters the exchange of ideas and information among engineers and researchers within the vibration and acoustics community.\r\n\r\nThe primary objective of this grant is to broaden participation and strengthen the academic and professional development of K\u201312 students, undergraduate and graduate students, and postdoctoral scholars through targeted student-focused activities at VIB 2026. This objective will be achieved through four complementary activities. First, a K\u201312 outreach workshop will introduce high school students in the host city to foundational concepts in sound and vibration through hands-on demonstrations and researcher-led instruction. Second, travel support for students and postdoctoral scholars will reduce financial barriers to participation and enable early-career researchers to engage with peers and senior experts, fostering a vibrant and inclusive research community. Third, the grant will support Best Student Paper Awards that recognize outstanding student contributions in dynamics and acoustics and incentivize high-quality research. Finally, an industry\u2013academia careers panel will provide guidance on career pathways across academia, industry, and government, linking academic research with practical engineering applications and equipping participants with insights for successful professional transitions. Through these activities, the grant strengthens technical preparation, promotes scholarly excellence, and enhances professional networking opportunities for early-career participants. Expanding access to VIB 2026 is expected to support long-term integration of students into the vibration and acoustics community and contribute to the development of a technically skilled and competent future workforce.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Mohammad",
+   "pi_last_name": "Bukhari",
+   "pi_mid_init": "A",
+   "pi_sufx_name": "",
+   "pi_full_name": "Mohammad A Bukhari",
+   "pi_email_addr": "bukhari@wayne.edu",
+   "nsf_id": "000984286",
+   "pi_start_date": "2026-01-29",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Wayne State University",
+  "inst_street_address": "5700 CASS AVE STE 4900",
+  "inst_street_address_2": "",
+  "inst_city_name": "DETROIT",
+  "inst_state_code": "MI",
+  "inst_state_name": "Michigan",
+  "inst_phone_num": "3135772424",
+  "inst_zip_code": "482023692",
+  "inst_country_name": "United States",
+  "cong_dist_code": "13",
+  "st_cong_dist_code": "MI13",
+  "org_lgl_bus_name": "WAYNE STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "M6K6NTJ2MNE5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Wayne State University",
+  "perf_str_addr": "5700 CASS AVE STE 4900",
+  "perf_city_name": "DETROIT",
+  "perf_st_code": "MI",
+  "perf_st_name": "Michigan",
+  "perf_zip_code": "482023692",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "13",
+  "perf_st_cong_dist": "MI13",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "756900",
+   "pgm_ele_name": "Dynamics, Control and System D"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "034E",
+   "pgm_ref_txt": "Dynamical systems"
+  },
+  {
+   "pgm_ref_code": "036E",
+   "pgm_ref_txt": "CIVIL INFRASTRUCTURE"
+  },
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  },
+  {
+   "pgm_ref_code": "8024",
+   "pgm_ref_txt": "Complex Systems"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 25000.0
+  }
+ ],
+ "por": null
+}

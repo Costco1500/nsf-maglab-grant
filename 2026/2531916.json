@@ -1,0 +1,114 @@
+{
+ "awd_id": "2531916",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Cross-Cutting Improvements: Infrastructure for Creating and Sharing FAIR  Scientific Research Metadata via MEDFORD",
+ "cfda_num": "47.070",
+ "org_code": "05090000",
+ "po_phone": "7032924278",
+ "po_email": "plsmith@nsf.gov",
+ "po_sign_block_name": "Plato Smith",
+ "awd_eff_date": "2026-03-15",
+ "awd_exp_date": "2029-02-28",
+ "tot_intn_awd_amt": 307921.0,
+ "awd_amount": 307921.0,
+ "awd_min_amd_letter_date": "2026-03-13",
+ "awd_max_amd_letter_date": "2026-03-13",
+ "awd_abstract_narration": "Many researchers across a myriad of scientific domains generate and analyze data. In order to make this data reproducible and reusable, it is important to also include metadata describing the context for the data. However, most current schemas for reading and writing metadata are optimized for machine use rather than directly accessible to citizens or scientists who are not expert programmers or data technicians. This project involves developing a toolset and a language, MEDFORD, that provides an easy and accessible structured approach for researchers who are not expert programmers to create metadata in a form that is easily human readable and writable. This metadata is then structured enough to be easily translated into popular metadata standards and included in databases that are FAIR (Findable, Accessible, Interoperable, and Reusable). The MEDFORD language and supporting toolbox will be tested for usability with scientists, students, and members of the general public across several scientific domains, including marine biologists studying coral reefs, and biologists studying the animal hosts of tick-borne diseases.\r\n\r\nThe involvement of scientific experts in the collection and analysis of the metadata than accompanies the complex scientific data is crucial; however, many of the recommended practices and processes focused on making these data FAIR (findable, accessible, interoperable, and reusable), as well as replicable and reproducible, can be cumbersome and difficult to implement, particularly for users that are not experts in computer science. This project posits that increasing the widespread community adoption of processes around efficient, robust, trustworthy, and FAIR data and metadata will require a new focus on making these data easily human-readable, writable, and correctable, in addition to all the valuable past effort that continues to go into making them easy for machines and database systems to ingest, validate, and parse. Thus it is focusing on a critical but under-served piece of the problem of frictionless FAIR data and metadata collection for science. The proposed solution involves inserting an intermediate layer between unstructured human annotation and existing machine-parsable metadata standards - the MEDFORD language and parser. Further development of the MEDFORD language will be informed by principled user studies in scientific communities with different needs.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "OAC",
+ "org_div_long_name": "Office of Advanced Cyberinfrastructure (OAC)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Noah",
+   "pi_last_name": "Daniels",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Noah M Daniels",
+   "pi_email_addr": "noah_daniels@uri.edu",
+   "nsf_id": "000632321",
+   "pi_start_date": "2026-03-13",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Shaun",
+   "pi_last_name": "Wallace",
+   "pi_mid_init": "A",
+   "pi_sufx_name": "",
+   "pi_full_name": "Shaun A Wallace",
+   "pi_email_addr": "shaun.wallace@uri.edu",
+   "nsf_id": "000973051",
+   "pi_start_date": "2026-03-13",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Rhode Island",
+  "inst_street_address": "75 LOWER COLLEGE RD RM 103",
+  "inst_street_address_2": "",
+  "inst_city_name": "KINGSTON",
+  "inst_state_code": "RI",
+  "inst_state_name": "Rhode Island",
+  "inst_phone_num": "4018742635",
+  "inst_zip_code": "028811974",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "RI02",
+  "org_lgl_bus_name": "UNIVERSITY OF RHODE ISLAND",
+  "org_prnt_uei_num": "NSA8T7PLC9K3",
+  "org_uei_num": "CJDNG9D14MW7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Rhode Island",
+  "perf_str_addr": "75 LOWER COLLEGE RD RM 103",
+  "perf_city_name": "KINGSTON",
+  "perf_st_code": "RI",
+  "perf_st_name": "Rhode Island",
+  "perf_zip_code": "028811974",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "RI02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "741400",
+   "pgm_ele_name": "NSF Public Access Initiative"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "158Z",
+   "pgm_ref_txt": "Translational Research"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 307921.0
+  }
+ ],
+ "por": null
+}

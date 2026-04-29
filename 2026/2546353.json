@@ -1,0 +1,98 @@
+{
+ "awd_id": "2546353",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Thematic Month Around the Langlands Program",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032922271",
+ "po_email": "asalerno@nsf.gov",
+ "po_sign_block_name": "Adriana Salerno",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2027-02-28",
+ "tot_intn_awd_amt": 20000.0,
+ "awd_amount": 20000.0,
+ "awd_min_amd_letter_date": "2026-02-19",
+ "awd_max_amd_letter_date": "2026-02-19",
+ "awd_abstract_narration": "The award supports U.S.-based graduate students and postdocs to attend and participate in the international conferences and winter school as part of the Thematic Month \u201cAround the Langlands Program\u201d in January-February 2026, at the Centre International de Rencontres Math\u00e9matiques (CIRM) Luminy, France. The Langlands Program is a deep and ambitious framework that connects seemingly distant areas of mathematics, primarily number theory, representation theory, algebraic geometry, differential geometry, harmonic analysis etc. The main goal of this thematic month will be to bring together leading experts in the various aspects of the Langlands program, as well as young students and early-career researchers, in order to take a fresh look at recent developments, to introduce students to its main challenges, and to strengthen ties between different mathematical communities that share similar interests.\r\n \r\nNamed after the Canadian mathematician Robert Langlands, who proposed the original ideas in a letter to Andr\u00e9 Weil in 1967, the Langlands Program aims to establish a far-reaching web of conjectures that relate Galois representations (arising from number theory) with automorphic forms (which come from harmonic analysis). The Program has grown rapidly over the past few decades, and nowadays, there are various manifestations of what is called the Langlands correspondence, ranging from global versions relating global Galois groups to automorphic forms, to local (p-adic and ell-adic) versions relating local Galois groups to representation theory, as well as geometric versions of the Langlands correspondence. A large part of this picture remains conjectural, and it is one of the greatest challenges of the mathematical community to understand what lies behind this phenomenon. The Thematic Month will have weekly themes, as follows: (1) Winter School on Galois representations and automorphic forms; (2) Geometric representation theory in the Langlands program; (3) p-adic aspects of the Langlands program; (4) Geometrization of the local Langlands correspondence; and (5) Relative Langlands and Arithmetic. More information can be found at the program website https://conferences.cirm-math.fr/3498.html.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Yujie",
+   "pi_last_name": "Xu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Yujie Xu",
+   "pi_email_addr": "yx2835@columbia.edu",
+   "nsf_id": "000865890",
+   "pi_start_date": "2026-02-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Columbia University",
+  "inst_street_address": "615 W 131ST ST",
+  "inst_street_address_2": "MC 8741",
+  "inst_city_name": "NEW YORK",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "2128546851",
+  "inst_zip_code": "100277922",
+  "inst_country_name": "United States",
+  "cong_dist_code": "13",
+  "st_cong_dist_code": "NY13",
+  "org_lgl_bus_name": "THE TRUSTEES OF COLUMBIA UNIVERSITY IN THE CITY OF NEW YORK",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "F4N1QNPB95M4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Columbia University",
+  "perf_str_addr": "615 W 131ST ST",
+  "perf_city_name": "NEW YORK",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "100277922",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "13",
+  "perf_st_cong_dist": "NY13",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126400",
+   "pgm_ele_name": "ALGEBRA,NUMBER THEORY,AND COM"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 20000.0
+  }
+ ],
+ "por": null
+}

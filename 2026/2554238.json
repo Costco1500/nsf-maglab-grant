@@ -1,0 +1,122 @@
+{
+ "awd_id": "2554238",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "Belmont Forum Collaborative Research: RETRACE-ResilienceS to Climate Risks: Lessons from Arctic and Pacific Communities",
+ "cfda_num": "47.050",
+ "org_code": "06010000",
+ "po_phone": "7032922250",
+ "po_email": "muhle@nsf.gov",
+ "po_sign_block_name": "Maria Uhle",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-08-31",
+ "tot_intn_awd_amt": 369376.0,
+ "awd_amount": 369376.0,
+ "awd_min_amd_letter_date": "2025-12-10",
+ "awd_max_amd_letter_date": "2025-12-10",
+ "awd_abstract_narration": "This award provides support to U.S. researchers participating in a project competitively selected by a 55-country initiative on global environmental change research through the Belmont Forum.  The Belmont Forum is a consortium of research funding organizations focused on support for transdisciplinary approaches to global environmental change challenges and opportunities.  It aims to accelerate delivery of the international research most urgently needed to remove critical barriers to sustainability by aligning and mobilizing international resources. Each partner country provides funding for their researchers within a consortium to alleviate the need for funds to cross international borders. This approach facilitates effective leveraging of national resources to support excellent research on topics of global relevance best tackled through a multinational approach, recognizing that global challenges need global solutions. This award provides support for the U.S. researchers to cooperate in consortia that consist of partners from at least three of the participating countries.  The teams will develop transdisciplinary and convergent research approaches on cultural heritage and environmental change, foster collaboration among the research community across several regions, and contribute to knowledge advances at the global level.\r\n\r\nThe project intersects participatory action research, science co-construction, and transdisciplinarity. The RETRACE project will enable communities to identify and strengthen unique resilience levers, enhancing understanding and response to environmental risks through the integration of traditional knowledge and scientific insights.  The approach will bridge the gap between theoretical resilience science and the actual experiences of community resilience, by synthesizing local narratives with scientific research, making resilience strategies more understandable and accessible to both communities and policymakers. A significant output of the project is the development of a spatial decision-support system, combining qualitative and quantitative data to aid decision-making. The project outcomes will offer a model for other vulnerable communities, providing a framework to understand and strengthen resilience in various settings.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "RISE",
+ "org_div_long_name": "Integrative and Collaborative Education and Research (ICER)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Guangqing",
+   "pi_last_name": "Chi",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Guangqing Chi",
+   "pi_email_addr": "chig@iu.edu",
+   "nsf_id": "000537874",
+   "pi_start_date": "2025-12-10",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Indiana University",
+  "inst_street_address": "107 S INDIANA AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "BLOOMINGTON",
+  "inst_state_code": "IN",
+  "inst_state_name": "Indiana",
+  "inst_phone_num": "3172783473",
+  "inst_zip_code": "474057000",
+  "inst_country_name": "United States",
+  "cong_dist_code": "09",
+  "st_cong_dist_code": "IN09",
+  "org_lgl_bus_name": "TRUSTEES OF INDIANA UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "YH86RTW2YVJ4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "",
+  "perf_str_addr": "",
+  "perf_city_name": "",
+  "perf_st_code": "",
+  "perf_st_name": "RI REQUIRED",
+  "perf_zip_code": "",
+  "perf_ctry_code": "",
+  "perf_cong_dist": "",
+  "perf_st_cong_dist": "",
+  "perf_ctry_name": "RI REQUIRED",
+  "perf_ctry_flag": "0"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "722200",
+   "pgm_ele_name": "XC-Crosscutting Activities Pro"
+  },
+  {
+   "pgm_ele_code": "731300",
+   "pgm_ele_name": "Intl Global Change Res & Coord"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7313",
+   "pgm_ref_txt": "REGIONAL INST FOR GLOBAL CHANG"
+  },
+  {
+   "pgm_ref_code": "EGCH",
+   "pgm_ref_txt": "ENVIRONMENT AND GLOBAL CHANGE"
+  },
+  {
+   "pgm_ref_code": "1679",
+   "pgm_ref_txt": "INTERNATIONAL COORDINATION ACT"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002526DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 212469.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2025,
+   "fund_oblg_amt": 156907.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,93 @@
+{
+ "awd_id": "2603320",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Rational Design and Fundamental Understanding of Multimodal Amyloid Probes",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032922191",
+ "po_email": "asimonia@nsf.gov",
+ "po_sign_block_name": "Aleksandr Simonian",
+ "awd_eff_date": "2025-12-01",
+ "awd_exp_date": "2026-10-31",
+ "tot_intn_awd_amt": 361996.0,
+ "awd_amount": 153759.0,
+ "awd_min_amd_letter_date": "2025-12-11",
+ "awd_max_amd_letter_date": "2025-12-11",
+ "awd_abstract_narration": "The hallmark of many debilitating diseases, such as Alzeimer\u2019s disease (AD) and type II diabetes (T2D), is the presence of abnormal masses/aggregates of proteins termed \u201camyloids\u201d. These amyloids, in which composition is disease dependent, are generally considered to be ideal markers for disease diagnosis and therapeutic intervention. Unfortunately, existing probes are limited in that they are only able to detect the presence of a single targeted amyloid protein. This project will develop a new class of generic, multiple-mode, multi-target amyloid probes that will detect a wide variety of proteins associated with different amyloid diseases. Design principles for the multimodal probes can be transformed to numerous molecular-recognition applications for targeted drug therapy, biomarker detection, and disease diagnostics (e.g., cancers and COVID-19). The proposed multi-disciplinary research activities will provide diverse training for students at all levels, especially from underrepresented and low-income families. The students will develop knowledge and skills in data mining, molecular simulations, neuroscience, and lab-on-chip techniques in close relation to public health problems. Finally, the integrated educational and research activities will enrich the curriculum of the Corrosion Engineering program at the University of Akron.\r\n\r\nThe overall objectives of this project are to (1) fully explore, identify, and engineer \u2013 with both data-driven simulations and experiments \u2013 a new family of AIE@\u03b2Ps (an aggregation-induced emission (AIE) molecule conjugated with small \u03b2-sheet-forming peptides (\u03b2Ps)) probes capable of early and enhanced detection of multiple pathological aggregates and co-aggregates formed by the same and different amyloid proteins, which co-exist in human body fluids across different amyloid diseases and (2) conduct fundamental sequence-structure-recognition studies on these multi-mode, multiple-target AIE@\u03b2Ps probes. The AIE molecule targets the aggregated amyloids and avoids the aggregation-induced quenching, while \u03b2Ps target the \u03b2-structures of amyloid aggregates via specific \u03b2-sheet interactions. The project\u2019s objectives will be achieved via three tasks: (1) develop a machine-learning model, combined with molecular simulations and biophysical experiments, to screen, identify, and validate a library of \u03b2Ps capable of self-assembling into \u03b2-sheet structures and cross-interacting with both A\u03b2 (associated with AD) and hIAPP (associated with T2D); (2) design and synthesize a series of AIE@\u03b2Ps probes to detect A\u03b2, hIAPP, and hybrid A\u03b2-hIAPP species at different aggregation states for demonstrating \u201cconformational-specific, sequence-independent\u201d mechanisms via synergetic AIE- and \u03b2Ps-induced binding modes; and (3) transform AIE@\u03b2Ps probes into different amyloid sensors via surface immobilization by controlling their packing structures, densities, and patterns of AIE@\u03b2Ps. In parallel, multiscale molecular simulations will be conducted to study the structures, dynamics, and interactions of \u03b2Ps and AIE@\u03b2Ps with amyloid aggregates in solution and on surfaces, which will be correlated with amyloid recognition mechanisms of AIE@\u03b2Ps by experiments. If successful, this work will provide new design principles and sensor systems for early amyloid detection beyond few available today.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Jie",
+   "pi_last_name": "Zheng",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jie Zheng",
+   "pi_email_addr": "jie.zheng@utsa.edu",
+   "nsf_id": "000407548",
+   "pi_start_date": "2025-12-11",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Texas at San Antonio",
+  "inst_street_address": "1 UTSA CIR",
+  "inst_street_address_2": "",
+  "inst_city_name": "SAN ANTONIO",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "2104584340",
+  "inst_zip_code": "782491644",
+  "inst_country_name": "United States",
+  "cong_dist_code": "20",
+  "st_cong_dist_code": "TX20",
+  "org_lgl_bus_name": "THE UNIVERSITY OF TEXAS AT SAN ANTONIO",
+  "org_prnt_uei_num": "X5NKD2NFF2V3",
+  "org_uei_num": "U44ZMVYU52U6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Texas at San Antonio",
+  "perf_str_addr": "1 UTSA CIR",
+  "perf_city_name": "SAN ANTONIO",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "782491644",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "20",
+  "perf_st_cong_dist": "TX20",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "790900",
+   "pgm_ele_name": "BIOSENS-Biosensing"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002122DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2021,
+   "fund_oblg_amt": 153759.0
+  }
+ ],
+ "por": null
+}

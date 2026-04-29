@@ -1,0 +1,110 @@
+{
+ "awd_id": "2621189",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Lag-time thermochronology as a possible proxy for changes in erosion rates over the Paleocene-Eocene Thermal Maximum, Tremp-Graus Basin, Spain",
+ "cfda_num": "47.050",
+ "org_code": "06030000",
+ "po_phone": "7032924725",
+ "po_email": "jwynn@nsf.gov",
+ "po_sign_block_name": "Jonathan G Wynn",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2026-10-31",
+ "tot_intn_awd_amt": 219167.0,
+ "awd_amount": 45100.0,
+ "awd_min_amd_letter_date": "2026-04-01",
+ "awd_max_amd_letter_date": "2026-04-01",
+ "awd_abstract_narration": "The global climate is rapidly warming as a function of elevated green-house gas emissions. Earth\u2019s climate has fluctuated between periods of warming and cooling across it\u2019s ~4.5-billion-year history. One prominent period of past global warming that is similar to what we are observing today is the Paleocene-Eocene Thermal Maximum (PETM, ~56 million years ago) \u2013 where Earth\u2019s climate warmed, and then cooled rapidly over a ~200,000 year interval. The PETM is an excellent archive of how the Earth-system can reduce excess carbon dioxide from the atmosphere through feedbacks with the landscape. The most prominent Earth-system way to remove atmospheric carbon dioxide is through carbon dioxide-enriched rain causing weathering and erosion of magnesium and calcium bearing rocks, which form carbonate minerals and can be stored in sedimentary rocks. However, our understanding of how efficient this process is to remove carbon dioxide is limited by how difficult it is to assess erosion across these specific paleoclimate excursions. This project applies thermochronology (radiometric dating of minerals which record timing of erosion) to a PETM archive in the Tremp-Graus basin in Spain in order to quantify shift in erosion across a prominent period of global warming. Results from this study will provide quantifiable estimates on how Earth\u2019s landscapes react to global warming, and how these changes cycle carbon dioxide out of the atmosphere. This project will develop an interactive Earth-sciences outreach activity, designed for home-schooled students in the state of Oklahoma with a focus on Earth\u2019s climate.\r\n\r\nIncreased silicate weathering and erosion during periods of global warming is an important mechanism of CO2 drawdown, which is required for long-term climate stability. However, quantitative estimates on magnitude and duration of climate-enhanced erosion remain challenging. In the project, the researchers will test if lag-time thermochronology (apatite fission-track and U-Pb dating) is able to resolve shifts in erosion during abrupt paleo-global warming. The project will apply this proxy to the Tremp Graus Paleocene Eocene Thermal Maximum section in northern Spain in order to resolve erosion rates pre-, syn-, and post-PETM carbon isotope excursion. Lag-time thermochronology will be integrated with detrital zircon U-Pb to track provenance changes. From this novel and multi-method proxy approach the researchers will test different hypotheses relating to onset, duration, and cessation of climate-enhanced erosion, quantify magnitude of erosion, and parse out the relative contribution of both tectonic and surface processes.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "EAR",
+ "org_div_long_name": "Division Of Earth Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Gilby",
+   "pi_last_name": "Jepson",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Gilby Jepson",
+   "pi_email_addr": "gjepson@unc.edu",
+   "nsf_id": "000869709",
+   "pi_start_date": "2026-04-01",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of North Carolina at Chapel Hill",
+  "inst_street_address": "104 AIRPORT DR STE 2200",
+  "inst_street_address_2": "",
+  "inst_city_name": "CHAPEL HILL",
+  "inst_state_code": "NC",
+  "inst_state_name": "North Carolina",
+  "inst_phone_num": "9199663411",
+  "inst_zip_code": "275995023",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "NC04",
+  "org_lgl_bus_name": "UNIVERSITY OF NORTH CAROLINA AT CHAPEL HILL",
+  "org_prnt_uei_num": "NEYCH3CVBTR6",
+  "org_uei_num": "D3LHU66KBLD5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of North Carolina at Chapel Hill",
+  "perf_str_addr": "104 AIRPORT DR STE 2200",
+  "perf_city_name": "CHAPEL HILL",
+  "perf_st_code": "NC",
+  "perf_st_name": "North Carolina",
+  "perf_zip_code": "275995023",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "NC04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "225Y00",
+   "pgm_ele_name": "P4CLIMATE"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "4444",
+   "pgm_ref_txt": "INTERDISCIPLINARY PROPOSALS"
+  },
+  {
+   "pgm_ref_code": "5294",
+   "pgm_ref_txt": "USGCRP"
+  },
+  {
+   "pgm_ref_code": "7754",
+   "pgm_ref_txt": "CLIMATE VARIABILITY & CHANGE"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 45100.0
+  }
+ ],
+ "por": null
+}

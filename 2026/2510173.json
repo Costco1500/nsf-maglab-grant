@@ -1,0 +1,114 @@
+{
+ "awd_id": "2510173",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Equipment: MRI: Track 1 Acquisition of a JEOL JEM-120i Transmission Electron Microscope with 3D Tomography for the Central Microscopy Facility at the Marine Biological Laboratory",
+ "cfda_num": "47.074, 47.083",
+ "org_code": "08080000",
+ "po_phone": "7032922330",
+ "po_email": "lcubano@nsf.gov",
+ "po_sign_block_name": "Luis Cubano",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2029-01-31",
+ "tot_intn_awd_amt": 1250907.0,
+ "awd_amount": 1250907.0,
+ "awd_min_amd_letter_date": "2026-02-09",
+ "awd_max_amd_letter_date": "2026-02-09",
+ "awd_abstract_narration": "An award is made to the Marine Biological Laboratory (MBL) in Woods Hole, Massachusetts to enable the acquisition of a transmission electron microscope capable of high-resolution three-dimensional imaging of cells and tissues. This instrument will be housed in the MBL\u2019s Central Microscopy Facility and will greatly amplify the research and discovery potential for both year-round resident scientists and visiting scientists in areas spanning biology, bioengineering, and biomedicine. This instrument will also enable new educational opportunities for undergraduates, graduate students and postdoctoral researchers who participate in MBL\u2019s courses and research training programs. Under this award, an electron microscopy focus group at MBL will train new users in the theory and techniques of electron microscopy and image analysis using a hands-on workshop format. As a microscope of its kind with limited availability in Southeast Massachusetts, this instrument will strengthen research collaborations among the six research institutions in Woods Hole and beyond. Since the MBL attracts visiting scientists and students from across the U.S., this award will support training in advanced imaging technologies and stimulate workforce development in Massachusetts, the Northeast, and nationally.\r\n\r\nElectron microscopy is a critical component of research in basic and applied science. This state-of-the-art microscope will advance research that spans disciplines including neuroscience, cell biology and development, regeneration, and ecology. Specific projects harness the unique adaptations and ultrastructural features of cells and tissues within marine and aquatic animals to understand how neurons develop, communicate, and give rise to complex behaviors; how organisms develop, regenerate, and age; and how environmental stressors impact their physiology. The advanced microscope will expand MBL\u2019s research capabilities and facilitate science that improves Artificial Intelligence models, bioinspired materials, biotechnology, and human health. Education and training in advanced instrument technologies and Artificial Intelligence-assisted image analysis will further strengthen the biotechnology workforce in the U.S.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "DBI",
+ "org_div_long_name": "Division of Biological Infrastructure",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Jennifer",
+   "pi_last_name": "Morgan",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jennifer Morgan",
+   "pi_email_addr": "jmorgan@mbl.edu",
+   "nsf_id": "000664837",
+   "pi_start_date": "2026-02-09",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Louis",
+   "pi_last_name": "Kerr",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Louis M Kerr",
+   "pi_email_addr": "lkerr@mbl.edu",
+   "nsf_id": "000219988",
+   "pi_start_date": "2026-02-09",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Marine Biological Laboratory",
+  "inst_street_address": "7 M B L ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "WOODS HOLE",
+  "inst_state_code": "MA",
+  "inst_state_name": "Massachusetts",
+  "inst_phone_num": "5082897243",
+  "inst_zip_code": "02543",
+  "inst_country_name": "United States",
+  "cong_dist_code": "09",
+  "st_cong_dist_code": "MA09",
+  "org_lgl_bus_name": "THE MARINE BIOLOGICAL LABORATORY",
+  "org_prnt_uei_num": "M2XKLRTA9G44",
+  "org_uei_num": "M2XKLRTA9G44"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Marine Biological Laboratory",
+  "perf_str_addr": "7 M B L ST",
+  "perf_city_name": "WOODS HOLE",
+  "perf_st_code": "MA",
+  "perf_st_name": "Massachusetts",
+  "perf_zip_code": "025431015",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "09",
+  "perf_st_cong_dist": "MA09",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "118900",
+   "pgm_ele_name": "Major Research Instrumentation"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1189",
+   "pgm_ref_txt": "MAJOR RESEARCH INSTRUMENTATION"
+  },
+  {
+   "pgm_ref_code": "8038",
+   "pgm_ref_txt": "Biotechnology"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 1250907.0
+  }
+ ],
+ "por": null
+}

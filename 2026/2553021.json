@@ -1,0 +1,105 @@
+{
+ "awd_id": "2553021",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "BRC-BIO: Looking beyond the calorie: Nutritional ecology in a generalist predator",
+ "cfda_num": "47.074",
+ "org_code": "08080000",
+ "po_phone": "7032924332",
+ "po_email": "cstmary@nsf.gov",
+ "po_sign_block_name": "Colette St. Mary",
+ "awd_eff_date": "2025-12-01",
+ "awd_exp_date": "2026-12-31",
+ "tot_intn_awd_amt": 486171.0,
+ "awd_amount": 360225.0,
+ "awd_min_amd_letter_date": "2025-11-24",
+ "awd_max_amd_letter_date": "2025-11-24",
+ "awd_abstract_narration": "Calories are often treated as the primary unit of nutrition, but a growing body of evidence suggests that the specific nutrient composition of food may be a more important driver of foraging behavior in wildlife. Because nutrient composition varies with environmental conditions, climate change is likely to affect nutrient content of food. For predators, this means that a changing climate could alter the nutrition of their prey, and therefore, what prey they select. However, without baseline knowledge of how nutrients shift in response to changing environmental conditions, it is difficult to make predictions about predator behavior. Songbirds are common predators in many ecosystems that prey on a variety of insects and can easily be captured and observed for behavioral studies. This project will 1) assess macronutrients (protein, carbohydrate, lipid) in prey and identify specific ratios of macronutrients that maximize nestling growth, 2) examine how the nutritional value of prey changes when reared in experimentally manipulated environmental conditions, and 3) examine whether changes in nutrition affect birds\u2019 preference for prey. Because insects are consumed by many animals outside of birds, this work will have conservation implications for a wide range of taxa. The research team will include undergraduate students enrolled in relevant biology courses and paid undergraduate assistants. Students will develop independent projects related to the broader theme and travel to national conferences to present their work.  This research experience will equip participants with skills in laboratory and field work and build students\u2019 confidence to persist in STEM careers. \r\n\r\nUsing a combination of manipulative laboratory experiments and an existing network of 100 Eastern bluebird nest-boxes, the researchers will examine how environmental conditions affect prey nutrient composition and whether these changes impact predator preference. This work will test the use of the nutritional geometric framework: a tool for assessing nutrition by utilizing ratios of nutrients to model how foods are combined to reach multidimensional nutritional targets that maximize organism performance. This framework is useful in modeling how diet changes as different food items change in availability or quality. By measuring the impact of prey macronutrients on nestling development in Objective 1, the researchers will identify multidimensional nutritional targets that maximize growth in nestlings. In Objective 2, these data will be used to test whether the environmental conditions of prey meaningfully impact their nutrient content. Although some studies investigate how nutrients change in response to temperature or diet shifts, very few examine these in combination, even though climate change is predicted to simultaneously affect both. Experiments in Objective 2 manipulating diet and rearing temperature will advance our understanding of how multiple environmental changes interact to determine nutritional value. Finally in Objective 3, researchers will examine bluebird nutritional preferences using field-based choice assays with nutritionally altered insect prey. The experiments in this project will advance basic science of nutritional ecology by examining hypotheses from the nutritional geometric framework and life history theory, the outcomes of which will inform conservation applications.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "DBI",
+ "org_div_long_name": "Division of Biological Infrastructure",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Allison",
+   "pi_last_name": "Cornell",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Allison Cornell",
+   "pi_email_addr": "allison.cornell@richmond.edu",
+   "nsf_id": "000861008",
+   "pi_start_date": "2025-11-24",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Richmond",
+  "inst_street_address": "110 UR DR # 200",
+  "inst_street_address_2": "",
+  "inst_city_name": "RICHMOND",
+  "inst_state_code": "VA",
+  "inst_state_name": "Virginia",
+  "inst_phone_num": "8042898100",
+  "inst_zip_code": "23173",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "VA07",
+  "org_lgl_bus_name": "UNIVERSITY OF RICHMOND",
+  "org_prnt_uei_num": "RL3YF9NM92A3",
+  "org_uei_num": "RL3YF9NM92A3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Richmond",
+  "perf_str_addr": "110 UR DR # 200",
+  "perf_city_name": "RICHMOND",
+  "perf_st_code": "VA",
+  "perf_st_name": "Virginia",
+  "perf_zip_code": "231730008",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "VA07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "202Y00",
+   "pgm_ele_name": "NFE-New Faculty Enhancement"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 333633.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 26592.0
+  }
+ ],
+ "por": null
+}

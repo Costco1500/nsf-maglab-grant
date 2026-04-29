@@ -1,0 +1,122 @@
+{
+ "awd_id": "2542270",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: 3D One-step Heterogeneous Manufacturing for Integrated Circuits (3D OHMIC)",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7032928136",
+ "po_email": "lbian@nsf.gov",
+ "po_sign_block_name": "Linkan Bian",
+ "awd_eff_date": "2026-09-01",
+ "awd_exp_date": "2031-08-31",
+ "tot_intn_awd_amt": 549994.0,
+ "awd_amount": 549994.0,
+ "awd_min_amd_letter_date": "2026-03-17",
+ "awd_max_amd_letter_date": "2026-03-17",
+ "awd_abstract_narration": "Additive manufacturing techniques that use light, such as stereolithography and digital light processing, have transformed the fabrication of complex three-dimensional (3D) structures, enabling advances in biomedical devices, soft robotics, and advanced sensing technologies. Despite this progress, current approaches remain limited by slow printing speeds, restricted material choices, limited resolution, and reliance on complex post-processing, which hinder scalability and practical deployment. This Faculty Early Career Development Program (CAREER) award supports research that seeks to overcome these barriers by developing a new light-based manufacturing approach that directly prints multi-material, multi-scale electronic and photonic structures in a single step. By advancing fundamental understanding of how light interacts with materials to form functional conductors at micro- and sub-micron scales, the award aims to accelerate innovation while reducing material waste, chemical processing, and manufacturing complexity. This research addresses national needs in sustainable and resilient advanced manufacturing, strengthening US leadership in electronics and photonics and enabling rapid translation of scientific discoveries into real-world applications. \r\n\r\nThis research investigates 3D One-step Heterogeneous Manufacturing for Integrated Circuits (3D OHMIC), a custom-built additive manufacturing platform that integrates the high throughput of digital light processing with the sub-micron resolution of stereolithography and femtosecond-laser-based photoreduction to enable one-step fabrication of multi-scale metal\u2013polymer structures. The research aims to establish the fundamental mechanisms of light-assisted metallization by examining photoinduced excitation, transport, and metal-ion reduction in photoreactive resin systems using time-resolved spectroscopy and controlled single-beam experiments, quantifying the roles of wavelength, intensity, and repetition rate in governing metal nucleation, growth, and connectivity. Building on this mechanistic foundation, early-stage metallization dynamics will be investigated to control morphology and suppress undesired aggregation, while tailored sol\u2013gel-based resin chemistries will be developed to couple photopolymerization and photoreduction without unnecessary chemical additives or post-processing. In situ process monitoring, validation, and data-informed feedback are integrated to ensure reproducibility, structural integrity, and electrical performance. The resulting 3D OHMIC framework enables scalable fabrication of 3D circuits, sensors, actuators, and metamaterials, delivering new mechanistic insight, validated fabrication strategies, and open-access educational resources that advance additive manufacturing of electronics and photonics while training students at multiple levels.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "SeungYeon",
+   "pi_last_name": "Kang",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "SeungYeon Kang",
+   "pi_email_addr": "seung_yeon.kang@uconn.edu",
+   "nsf_id": "000844701",
+   "pi_start_date": "2026-03-17",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Connecticut",
+  "inst_street_address": "438 WHITNEY RD EXTENSION UNIT 1133",
+  "inst_street_address_2": "",
+  "inst_city_name": "STORRS",
+  "inst_state_code": "CT",
+  "inst_state_name": "Connecticut",
+  "inst_phone_num": "8604863622",
+  "inst_zip_code": "062699018",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "CT02",
+  "org_lgl_bus_name": "UNIVERSITY OF CONNECTICUT",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "WNTPS995QBM7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Connecticut",
+  "perf_str_addr": "438 WHITNEY RD EXTENSION UNIT 1133",
+  "perf_city_name": "STORRS",
+  "perf_st_code": "CT",
+  "perf_st_name": "Connecticut",
+  "perf_zip_code": "062699018",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "CT02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "088Y00",
+   "pgm_ele_name": "AM-Advanced Manufacturing"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "1467",
+   "pgm_ref_txt": "MATERIALS PROCESSING AND MANFG"
+  },
+  {
+   "pgm_ref_code": "8021",
+   "pgm_ref_txt": "Materials Engineering"
+  },
+  {
+   "pgm_ref_code": "8037",
+   "pgm_ref_txt": "Advanced Manufacturing"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  },
+  {
+   "pgm_ref_code": "MANU",
+   "pgm_ref_txt": "MANUFACTURING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 549994.0
+  }
+ ],
+ "por": null
+}

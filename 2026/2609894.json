@@ -1,0 +1,102 @@
+{
+ "awd_id": "2609894",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Incubation Project for Empirical Evidence to Improve Informed Consent in the Social Sciences",
+ "cfda_num": "47.075",
+ "org_code": "04010000",
+ "po_phone": "7032924207",
+ "po_email": "jborenst@nsf.gov",
+ "po_sign_block_name": "Jason D. Borenstein",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2026-08-31",
+ "tot_intn_awd_amt": 21002.0,
+ "awd_amount": 20063.0,
+ "awd_min_amd_letter_date": "2026-02-05",
+ "awd_max_amd_letter_date": "2026-02-05",
+ "awd_abstract_narration": "Informed consent is a cornerstone of research ethics. However, standard consent procedures often fail to ensure participants understand the content and consequences of their participation in research. This project will extend scientific understanding of informed consent in the social and behavioral sciences by probing participant comprehension of data sharing options and preferences for confidentiality. These issue areas have grown in importance as researchers aim to conduct work that is both ethical and transparent.  This project involves three related activities. First, the development of a scoping review of past research on the topic. Second, an expert workshop to discuss current practices that aim to enhance ethical consent and research trade-offs in consent design decisions. And third, the collection of original data through focus groups with researchers who seek to obtain consent for surveys, as well as interviews with research participants. Findings from this project will inform researcher decision-making with respect to informed consent design choices and contribute to evidence-based recommendations about how to improve standard practices for obtaining consent. Participation in research is essential for the progress of the social and behavioral sciences, and ensuring genuinely informed consent is key to the ethical treatment of participants.  \r\n\r\nThis project seeks to advance scientific understanding of informed consent, focusing on two key issues. First, the project assesses how participants understand confidentiality and data sharing in the informed consent process. Second, it evaluates how participants behave when introduced to various types of content included in the consent script and different modes of obtaining consent. The project begins with a scoping review of prior research on this topic and convening a workshop of experts to identify which issues are most pressing. These activities will inform subsequent original data collection in the United States and abroad. Focus groups will collect enumerator perspectives and recommendations on informed consent processes and gather specific feedback on the informed consent scripts used in cognitive probing interviews. The cognitive interviews will examine how research participants understand and react to content, language, or delivery variations in the informed consent process.\r\n\r\nThis project is funded through the ER2 program by the Directorate for Social, Behavioral and Economic Sciences.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "SBE",
+ "org_dir_long_name": "Directorate for Social, Behavioral and Economic Sciences",
+ "div_abbr": "SMA",
+ "org_div_long_name": "SBE Office of Multidisciplinary Activities",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Hannah",
+   "pi_last_name": "Baron",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Hannah M Baron",
+   "pi_email_addr": "hbaron@xula.edu",
+   "nsf_id": "000801253",
+   "pi_start_date": "2026-02-05",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Xavier University of Louisiana",
+  "inst_street_address": "1 DREXEL DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "NEW ORLEANS",
+  "inst_state_code": "LA",
+  "inst_state_name": "Louisiana",
+  "inst_phone_num": "5045205440",
+  "inst_zip_code": "701251056",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "LA02",
+  "org_lgl_bus_name": "XAVIER UNIVERSITY OF LOUISIANA",
+  "org_prnt_uei_num": "HGAAKCE3A7P7",
+  "org_uei_num": "HGAAKCE3A7P7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "",
+  "perf_str_addr": "",
+  "perf_city_name": "",
+  "perf_st_code": "",
+  "perf_st_name": "RI REQUIRED",
+  "perf_zip_code": "",
+  "perf_ctry_code": "",
+  "perf_cong_dist": "",
+  "perf_st_cong_dist": "",
+  "perf_ctry_name": "RI REQUIRED",
+  "perf_ctry_flag": "0"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "129Y00",
+   "pgm_ele_name": "ER2-Ethical & Responsible Res"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "040Z",
+   "pgm_ref_txt": "Robust and Reliable Science"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 20063.0
+  }
+ ],
+ "por": null
+}

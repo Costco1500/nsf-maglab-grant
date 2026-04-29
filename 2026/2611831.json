@@ -1,0 +1,126 @@
+{
+ "awd_id": "2611831",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Support of US Participation in the Scientific Committee for Antarctic Research (SCAR)",
+ "cfda_num": "47.078",
+ "org_code": "06090300",
+ "po_phone": "7032922319",
+ "po_email": "mdierick@nsf.gov",
+ "po_sign_block_name": "Marion Dierickx",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2027-06-30",
+ "tot_intn_awd_amt": 1178625.0,
+ "awd_amount": 537251.0,
+ "awd_min_amd_letter_date": "2026-01-30",
+ "awd_max_amd_letter_date": "2026-03-10",
+ "awd_abstract_narration": "This program (US-SCAR) supports and strengthens U.S. participation in the Scientific Committee on Antarctic Research (SCAR).  SCAR is an international organization established in 1958 to facilitate international collaborations in Antarctic science, and SCAR serves as an advisor to the Antarctic Treaty System (ATS).  The U.S. is one of 12 founding member countries of SCAR (there are currently 44 members), and Americans have consistently played a strong role in SCAR leadership.  US-SCAR promotes the progress of polar science within the U.S. and the international Antarctic scientific community by facilitating the attendance of U.S. scientists, particularly early career researchers, at the SCAR Open Science Conferences and Symposia on Biology and Earth Sciences.\r\n\r\nThe U.S. National Committee for SCAR is the Polar Research Board (PRB) (US National Academies), and funding for the PRB comes from various government agencies.  The PRB budget does not include funding for US-SCAR activities, however.  This program absorbs a variety of costs associated with U.S. participation in SCAR, including travel to meetings, enhancing outreach capabilities, and establishing a more effective format to ensure maximum US participation in SCAR initiatives.  US-SCAR provides opportunities for U.S. scientists, especially early career researchers, to 1) present their work in an international forum, 2) learn about the most recent findings on all aspects of Antarctic science, 3) establish and strengthen international contacts and collaborations, and 4) be actively involved in the development of new directions and the establishment of new frontiers in the international framework of polar science.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "OPP",
+ "org_div_long_name": "Office of Polar Programs (OPP)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Former Principal Investigator",
+   "pi_first_name": "Deneb",
+   "pi_last_name": "Karentz",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Deneb Karentz",
+   "pi_email_addr": "karentzd@usfca.edu",
+   "nsf_id": "000106859",
+   "pi_start_date": "2026-01-30",
+   "pi_end_date": "2026-03-10"
+  },
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Allan",
+   "pi_last_name": "Weatherwax",
+   "pi_mid_init": "T",
+   "pi_sufx_name": "",
+   "pi_full_name": "Allan T Weatherwax",
+   "pi_email_addr": "wxwax@mit.edu",
+   "nsf_id": "000150595",
+   "pi_start_date": "2026-03-10",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Massachusetts Institute of Technology",
+  "inst_street_address": "77 MASSACHUSETTS AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "CAMBRIDGE",
+  "inst_state_code": "MA",
+  "inst_state_name": "Massachusetts",
+  "inst_phone_num": "6172531000",
+  "inst_zip_code": "021394301",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "MA07",
+  "org_lgl_bus_name": "MASSACHUSETTS INSTITUTE OF TECHNOLOGY",
+  "org_prnt_uei_num": "JDZ5RVF3Y9L9",
+  "org_uei_num": "E2NYLCDML6V1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Massachusetts Institute of Technology",
+  "perf_str_addr": "77 MASSACHUSETTS AVE",
+  "perf_city_name": "CAMBRIDGE",
+  "perf_st_code": "MA",
+  "perf_st_name": "Massachusetts",
+  "perf_zip_code": "021394301",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "MA07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "511100",
+   "pgm_ele_name": "ANT Organisms & Ecosystems"
+  },
+  {
+   "pgm_ele_code": "919900",
+   "pgm_ele_name": "Unallocated Program Costs"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "4444",
+   "pgm_ref_txt": "INTERDISCIPLINARY PROPOSALS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "0100CYXXDB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "0100XXXXDB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2020,
+   "fund_oblg_amt": 487251.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 50000.0
+  }
+ ],
+ "por": null
+}

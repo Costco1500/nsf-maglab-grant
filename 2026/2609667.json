@@ -1,0 +1,98 @@
+{
+ "awd_id": "2609667",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Sustainable Research Pathways for NAIRR: Expanding the NAIRR Community",
+ "cfda_num": "47.070",
+ "org_code": "05090000",
+ "po_phone": "7032927058",
+ "po_email": "sgeva@nsf.gov",
+ "po_sign_block_name": "Sharon Geva",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2028-01-31",
+ "tot_intn_awd_amt": 897758.0,
+ "awd_amount": 897758.0,
+ "awd_min_amd_letter_date": "2026-03-04",
+ "awd_max_amd_letter_date": "2026-03-04",
+ "awd_abstract_narration": "The National Artificial Intelligence Research Resource (NAIRR) Pilot launched in January 2024 to provide a shared national research infrastructure to bridge the gap in access to artificial intelligence (AI) resources for conducting research and training the next generation of researchers. The NAIRR Pilot is designed to spur innovation, increase the pool of talent, improve capacity, and advance safe, secure, and trustworthy AI in research and society. This project presents new ways of cultivating AI talent to address the pressing challenges facing the nation. It is an innovative evidence-based program to expand access to NAIRR Pilot by matching NAIRR researchers with faculty and students who are not currently engaged in the NAIRR Pilot and are from a variety of academic institutions across the U.S. The project enables establishment of research collaborations through a 10-week summer experience followed by presentation of the participants\u2019 results at a national professional society conference.\r\n\r\nThe Sustainable Research Pathways for the NAIRR (SRP-NAIRR) provides pathways to NAIRR resources by matching researchers with existing NAIRR Pilot projects with faculty and students who are new to NAIRR Pilot, to establish research collaborations through a 10-week summer experience followed by the presentation of participants\u2019 results at a national professional society conference. The project builds strong connections among existing NAIRR researchers and new and emerging researchers across the U.S., especially those who do not typically engage in NSF AI research, and widens access to NAIRR Pilot resources by providing training opportunities and building meaningful connections between the researchers. SRP-NAIIR uses evidence-based techniques for recruiting and cultivating talent. SRP-NAIRR focuses on three main ideas: 1) recruiting faculty/student teams and independent students from all kinds of backgrounds and institution types, 2) establishing meaningful collaborations through an iterative and successively more intimate two-way matching process, and 3) catalyzing the development of innovative ecosystems that are welcoming to all.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "OAC",
+ "org_div_long_name": "Office of Advanced Cyberinfrastructure (OAC)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "MaryAnn",
+   "pi_last_name": "Leung",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "MaryAnn Leung",
+   "pi_email_addr": "mleung@shinstitute.org",
+   "nsf_id": "000669535",
+   "pi_start_date": "2026-03-04",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Sustainable Horizons Institute",
+  "inst_street_address": "72651 SPYGLASS LN",
+  "inst_street_address_2": "",
+  "inst_city_name": "PALM DESERT",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "5154508190",
+  "inst_zip_code": "922606763",
+  "inst_country_name": "United States",
+  "cong_dist_code": "41",
+  "st_cong_dist_code": "CA41",
+  "org_lgl_bus_name": "SUSTAINABLE HORIZONS INSTITUTE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "HFFKTQ3KDPC1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Sustainable Horizons Institute",
+  "perf_str_addr": "72651 SPYGLASS LN",
+  "perf_city_name": "PALM DESERT",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "922606763",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "41",
+  "perf_st_cong_dist": "CA41",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "296Y00",
+   "pgm_ele_name": "NAIRR-Nat AI Research Resource"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 897758.0
+  }
+ ],
+ "por": null
+}

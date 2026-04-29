@@ -1,0 +1,130 @@
+{
+ "awd_id": "2601332",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "IUCRC Phase III Clarkson University: Center for Identification Technology Research (CITeR)",
+ "cfda_num": "47.070",
+ "org_code": "05050000",
+ "po_phone": "7032925139",
+ "po_email": "haliu@nsf.gov",
+ "po_sign_block_name": "Hang Liu",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2029-07-31",
+ "tot_intn_awd_amt": 400000.0,
+ "awd_amount": 326547.0,
+ "awd_min_amd_letter_date": "2026-01-28",
+ "awd_max_amd_letter_date": "2026-01-28",
+ "awd_abstract_narration": "The ability to establish, confirm and protect an individual\u2019s identity is essential to the function of our society. Biometrics uses physical measurements of the body to identify an individual. A secure biometric identity and secure processes that use identities allow individuals to function in our growing on-line society with reduced risk of identity theft and fraud. Establishing identity is critical for preventing and detecting crime, terrorism, fraud and human trafficking. Challenges facing the arena of identification include the use of Artificial Intelligence (AI) to create images, videos and recordings as a means to intentionally deceive, and the potential existence of preference within the identity systems. \r\n\r\nIn Phase III, the Center for Identification Technology Research (CITeR) expands impact in generative AI, advanced computing, and digital identity management, along with fair, transparent and explainable biometrics to address challenges that both commercial and government sectors face in today's society. CITeR will conduct research to measure outcomes resulting from approaches to mitigate specialized loss functions in neural network models. Additionally, projects to ensure robust identity systems through comprehensive evaluation of challenge response and liveness methods to prevent replay attacks, as well as methods to recognize natural or synthetically added information will be explored.  Clarkson University will focus research in the areas of spoofing biometrics, liveness to protect systems from spoofing attacks, biometric cryptosystems for protecting biometric templates, longitudinal biometrics in children. \r\n\r\nCITeR plays a critical role in addressing the challenges in the ability to establish, confirm and protect an individual\u2019s identity in today\u2019s modern society. CITeR will support opportunities for sharing and learning through the development of educational videos, STEM outreach efforts for public schools and the continued development and hosting of Challenge Problem workshops for industry and government organizations to address challenges in the problem space. Clarkson University will lead the efforts to establish a micro credential program for biometrics and continue discussion with external organizations to help develop content for a new Certified Biometric Professional (CBP) course.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CNS",
+ "org_div_long_name": "Division Of Computer and Network Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Stephanie",
+   "pi_last_name": "Schuckers",
+   "pi_mid_init": "C",
+   "pi_sufx_name": "",
+   "pi_full_name": "Stephanie C Schuckers",
+   "pi_email_addr": "sschucke@clarkson.edu",
+   "nsf_id": "000388807",
+   "pi_start_date": "2026-01-28",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of North Carolina at Charlotte",
+  "inst_street_address": "9201 UNIVERSITY CITY BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "CHARLOTTE",
+  "inst_state_code": "NC",
+  "inst_state_name": "North Carolina",
+  "inst_phone_num": "7046871888",
+  "inst_zip_code": "282230001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "12",
+  "st_cong_dist_code": "NC12",
+  "org_lgl_bus_name": "UNIVERSITY OF NORTH CAROLINA AT CHARLOTTE",
+  "org_prnt_uei_num": "NEYCH3CVBTR6",
+  "org_uei_num": "JB33DT84JNA5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of North Carolina at Charlotte",
+  "perf_str_addr": "9201 UNIVERSITY CITY BLVD",
+  "perf_city_name": "CHARLOTTE",
+  "perf_st_code": "NC",
+  "perf_st_name": "North Carolina",
+  "perf_zip_code": "282230001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "12",
+  "perf_st_cong_dist": "NC12",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "576100",
+   "pgm_ele_name": "IUCRC-Indust-Univ Coop Res Ctr"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "5761",
+   "pgm_ref_txt": "INDUSTRY/UNIV COOP RES CENTERS"
+  },
+  {
+   "pgm_ref_code": "9102",
+   "pgm_ref_txt": "WOMEN, MINORITY, DISABLED, NEC"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002526RB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002526DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002829DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 80000.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2025,
+   "fund_oblg_amt": 246547.0
+  }
+ ],
+ "por": null
+}

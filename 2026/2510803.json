@@ -1,0 +1,150 @@
+{
+ "awd_id": "2510803",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Equipment: MRI Track 1: Acquisition of a new Cs Sputter Ion Source for the Edwards Accelerator Laboratory at Ohio University",
+ "cfda_num": "47.049, 47.083",
+ "org_code": "03010000",
+ "po_phone": "7032928958",
+ "po_email": "aopper@nsf.gov",
+ "po_sign_block_name": "Allena K. Opper",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2028-03-31",
+ "tot_intn_awd_amt": 392438.0,
+ "awd_amount": 392438.0,
+ "awd_min_amd_letter_date": "2026-03-23",
+ "awd_max_amd_letter_date": "2026-03-23",
+ "awd_abstract_narration": "Intense beams of atomic nuclei are extremely important for studies in fundamental and applied research.  The research conducted at Ohio University's Edwards Accelerator Laboratory (EAL) includes studies of nuclear reactions occurring in stars and astrophysical explosions, the determination of the  structure of atomic nuclei, measurements of nuclear reactions of interest to national security and nuclear energy, and studies of novel materials. This award supports the acquisition of a new ion source that will increase the intensity of most beams by a factor of ten and also improve the operational reliability of the facility. The increased beam intensity will enable new measurements that are not currently possible and will make all of the research program more efficient. The majority of the experiments are performed by Ohio University graduate students, postdocs, and faculty, or students and researchers from other universities and national laboratories. In addition to cutting-edge research, the laboratory is used as teaching lab for undergraduate physics and astronomy majors at Ohio University. All of these users will benefit from the increased capability and reliability of the EAL.\r\n\r\nThe EAL is a facility for low-energy nuclear science measurements with unique capabilities. A 4.5 MV Pelletron tandem accelerator is used to deliver ion beams to target stations for neutron, charged-particle, and gamma-ray measurements. This award will provide a new SNICS II ion source produced by the National Electrostatics Corporation. This new source will provide an order-of-magnitude increase in beam intensity compared to our existing ion source, and will also improve operational reliability. The upgrade will enhance the entire experimental program. The neutron time-of-flight research using proton and deuteron beams will particularly benefit, as these measurements are strongly constrained by the available beam intensity. The increased reliability will provide more efficient operation and improve the experience for graduate and undergraduate students utilizing the EAL.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "PHY",
+ "org_div_long_name": "Division Of Physics",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Carl",
+   "pi_last_name": "Brune",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Carl Brune",
+   "pi_email_addr": "brune@ohio.edu",
+   "nsf_id": "000462753",
+   "pi_start_date": "2026-03-23",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Thomas",
+   "pi_last_name": "Massey",
+   "pi_mid_init": "N",
+   "pi_sufx_name": "",
+   "pi_full_name": "Thomas N Massey",
+   "pi_email_addr": "massey@ohio.edu",
+   "nsf_id": "000437670",
+   "pi_start_date": "2026-03-23",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Alexander",
+   "pi_last_name": "Voinov",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Alexander Voinov",
+   "pi_email_addr": "voinov@ohio.edu",
+   "nsf_id": "000710480",
+   "pi_start_date": "2026-03-23",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Andrea",
+   "pi_last_name": "Richard",
+   "pi_mid_init": "L",
+   "pi_sufx_name": "",
+   "pi_full_name": "Andrea L Richard",
+   "pi_email_addr": "richarda1@ohio.edu",
+   "nsf_id": "000968156",
+   "pi_start_date": "2026-03-23",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Cody",
+   "pi_last_name": "Parker",
+   "pi_mid_init": "E",
+   "pi_sufx_name": "",
+   "pi_full_name": "Cody E Parker",
+   "pi_email_addr": "parkerc1@ohio.edu",
+   "nsf_id": "0000A0S5B",
+   "pi_start_date": "2026-03-23",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Ohio University",
+  "inst_street_address": "1 OHIO UNIVERSITY",
+  "inst_street_address_2": "",
+  "inst_city_name": "ATHENS",
+  "inst_state_code": "OH",
+  "inst_state_name": "Ohio",
+  "inst_phone_num": "7405932857",
+  "inst_zip_code": "457012979",
+  "inst_country_name": "United States",
+  "cong_dist_code": "12",
+  "st_cong_dist_code": "OH12",
+  "org_lgl_bus_name": "OHIO UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "LXHMMWRKN5N8"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Ohio University",
+  "perf_str_addr": "1 OHIO UNIVERSITY",
+  "perf_city_name": "ATHENS",
+  "perf_st_code": "OH",
+  "perf_st_name": "Ohio",
+  "perf_zip_code": "457012979",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "12",
+  "perf_st_cong_dist": "OH12",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "118900",
+   "pgm_ele_name": "Major Research Instrumentation"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1189",
+   "pgm_ref_txt": "MAJOR RESEARCH INSTRUMENTATION"
+  },
+  {
+   "pgm_ref_code": "8608",
+   "pgm_ref_txt": "Nuclear Energy"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 392438.0
+  }
+ ],
+ "por": null
+}

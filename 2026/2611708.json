@@ -1,0 +1,98 @@
+{
+ "awd_id": "2611708",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: 2026 Catalysis Gordon Research Conference and Seminar",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927104",
+ "po_email": "bchandle@nsf.gov",
+ "po_sign_block_name": "Bert Chandler",
+ "awd_eff_date": "2026-03-15",
+ "awd_exp_date": "2027-02-28",
+ "tot_intn_awd_amt": 30000.0,
+ "awd_amount": 30000.0,
+ "awd_min_amd_letter_date": "2026-04-20",
+ "awd_max_amd_letter_date": "2026-04-20",
+ "awd_abstract_narration": "The project supports travel of graduate and post-doctoral students, as well as early-career assistant professors, to attend the 2026 Gordon Research Conference (GRC) and associated Gordon Research Seminar (GRS) on Catalysis (June21-26 and 19-20, 2026, respectively).  The latter is designed specifically to engage and support new entrants (primarily PhD students and post-docs) in the field of catalysis and give them an opportunity to build their professional networks.  NSF support will aid in implementing four key objectives of the meeting: (1) delivering a strong scientific program focused on the meeting theme, \"Shaping the Future of Catalysis: Bridging Fundamentals and Emerging Applications \"; (2) bringing together a broad range of world-class speakers, including junior investigators and senior thought-leaders representing industry, academia, and national labs; (3) promoting cross-disciplinary fertilization of ideas in catalysis and sustainability, by exploring common themes related to alternative energy and renewable feedstocks; and (4) creating a sense of community by promoting interactions between prominent senior investigators in the field and early-career researchers.\r\n\r\nThe meeting will focus on disseminating recent results by a wide variety of scientists.  Topics will explore how precise materials synthesis, advanced characterization techniques, detailed kinetics, and advances in theory (including artificial intelligence and machine learning) combine to create new understanding in catalysis.  This includes applying these insights into national and global challenges in energy security, advanced manufacturing, and the environment. The Catalysis GRS and GRC play important roles in enhancing the development of researchers in early stages of their careers. Beyond the technical aspects, the meeting will directly benefit society by enhancing the knowledge of scientists and educators in catalysis for advancing fundamental insights into catalytic chemistry and developing new catalysis applications, thereby contributing to energy security, chemicals manufacturing, and preserving the quality of the environment for future generations.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Eranda",
+   "pi_last_name": "Nikolla",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Eranda Nikolla",
+   "pi_email_addr": "erandan@umich.edu",
+   "nsf_id": "000612970",
+   "pi_start_date": "2026-04-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Gordon Research Conferences",
+  "inst_street_address": "5586 POST RD UNIT 2",
+  "inst_street_address_2": "",
+  "inst_city_name": "EAST GREENWICH",
+  "inst_state_code": "RI",
+  "inst_state_name": "Rhode Island",
+  "inst_phone_num": "4017834011",
+  "inst_zip_code": "028183454",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "RI02",
+  "org_lgl_bus_name": "GORDON RESEARCH CONFERENCES",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "XL5ANMKWN557"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Gordon Research Conferences",
+  "perf_str_addr": "5586 POST RD UNIT 2",
+  "perf_city_name": "EAST GREENWICH",
+  "perf_st_code": "RI",
+  "perf_st_name": "Rhode Island",
+  "perf_zip_code": "028183454",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "RI02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "140100",
+   "pgm_ele_name": "Catalysis"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 30000.0
+  }
+ ],
+ "por": null
+}

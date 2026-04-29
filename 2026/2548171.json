@@ -1,0 +1,122 @@
+{
+ "awd_id": "2548171",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "REU Site Renewal: Functional Genomics Research for Undergraduates",
+ "cfda_num": "47.074",
+ "org_code": "08080000",
+ "po_phone": "7032928165",
+ "po_email": "asimcox@nsf.gov",
+ "po_sign_block_name": "Amanda Simcox",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2029-04-30",
+ "tot_intn_awd_amt": 465000.0,
+ "awd_amount": 465000.0,
+ "awd_min_amd_letter_date": "2026-04-16",
+ "awd_max_amd_letter_date": "2026-04-16",
+ "awd_abstract_narration": "This REU Site award to The Jackson Laboratory (JAX), located in Bar Harbor, ME, will support the training of 10 undergraduate students for 10 weeks during each summer in 2026-2028. It is anticipated that a total of 30 students from institutions across the United States will be trained in the program to conduct hypothesis-driven research in genetics and functional genomics with JAX research mentors who lead active and collaborative research programs. The program supports student development of highly sought-after computational and data analysis skills. Students will learn how research is conducted, and many will present the results of their work at scientific conferences. Program assessment includes the common BIO REU survey questions and questions adapted from the SURE survey. Students should apply to the REU site using NSF ETAP (Education and Training Application: https://etap.nsf.gov). Students will be tracked after the program in order to determine their career paths. The training students will receive is aligned with the NSF priorities in AI and Biotechnology.\r\n\r\nThe REU Site curriculum includes: an online course and certificate program through JAX-developed Minicourses, in-person coding workshops, a formal journal club, professional development seminars, and workshops on the ethical, legal, and social issues in genetics research including workshops around communicating science to different audiences. The REU cohort will join the JAX Summer Student Program, a Living Learning Community for up to 30 students per year with a well-established structure. Possible student projects are in the areas of computational strategies using genetic data to understand complex genetic systems, fundamental questions in genetics and evolution, how protein glycosylation influences cellular signaling, using modern computer vision tools to connect genetics to tissue structure and organ function, and the genetics of complex traits. Applications are reviewed by a team of professional JAX scientists on the basis of the candidate\u2019s research motivation as well as the candidate\u2019s ability to work independently and yet collaboratively. Researchers inviting students into their labs for the summer make the final student selections.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "DBI",
+ "org_div_long_name": "Division of Biological Infrastructure",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Laura",
+   "pi_last_name": "Muller",
+   "pi_mid_init": "J",
+   "pi_sufx_name": "",
+   "pi_full_name": "Laura J Muller",
+   "pi_email_addr": "laura.muller@jax.org",
+   "nsf_id": "000769859",
+   "pi_start_date": "2026-04-16",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Charles",
+   "pi_last_name": "Wray",
+   "pi_mid_init": "G",
+   "pi_sufx_name": "",
+   "pi_full_name": "Charles G Wray",
+   "pi_email_addr": "charles.wray@jax.org",
+   "nsf_id": "000206301",
+   "pi_start_date": "2026-04-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Jackson Laboratory",
+  "inst_street_address": "600 MAIN ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "BAR HARBOR",
+  "inst_state_code": "ME",
+  "inst_state_name": "Maine",
+  "inst_phone_num": "2072886772",
+  "inst_zip_code": "046091523",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "ME02",
+  "org_lgl_bus_name": "JACKSON LABORATORY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "XR6LMXNKDJJ1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Jackson Laboratory",
+  "perf_str_addr": "600 MAIN ST",
+  "perf_city_name": "BAR HARBOR",
+  "perf_st_code": "ME",
+  "perf_st_name": "Maine",
+  "perf_zip_code": "046091523",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "ME02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "113900",
+   "pgm_ele_name": "RSCH EXPER FOR UNDERGRAD SITES"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "8038",
+   "pgm_ref_txt": "Biotechnology"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  },
+  {
+   "pgm_ref_code": "9250",
+   "pgm_ref_txt": "REU SITE-Res Exp for Ugrd Site"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 465000.0
+  }
+ ],
+ "por": null
+}

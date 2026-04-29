@@ -1,0 +1,106 @@
+{
+ "awd_id": "2542883",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: AI-Native Semantic Communication Networks: Fundamentals and Optimization",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032924568",
+ "po_email": "hdai@nsf.gov",
+ "po_sign_block_name": "Huaiyu Dai",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 600000.0,
+ "awd_amount": 600000.0,
+ "awd_min_amd_letter_date": "2026-04-02",
+ "awd_max_amd_letter_date": "2026-04-02",
+ "awd_abstract_narration": "Current communication systems, that aims to accurately reconstruct a transmitter (TX)\u2019s message at the receiver (RX) without considering message meaning, has served us well for decades. However, their limitations start to become apparent when faced with the challenge of reliably transmitting massive data or meeting extremely stringent transmission requirements of intent-based systems, within which the message intent and its system impact must be considered. Under this knowledge- and reasoning-driven semantic communication (SC) paradigm, TXs and RXs can exploit their common knowledge to proactively anticipate and correct errors, generate content, operate more effectively under intermittent channels, and reduce communication overhead. While SCs was first proposed in 1949, it remained largely unexplored for decades due to a lack of advanced artificial intelligence (AI) techniques (e.g., deep learning), computing resources, and compelling applications. The objective of this project is to design a novel wireless SC framework via developing novel adaptive, generalizable, and reasonable semantic information models in a structured format with data entities and their relationships, as well as jointly optimizing semantic information generation and transmission over resource-constrained wireless networks while considering knowledge of both TX and RX. The project's broader significance and importance are contributing towards transforming a communication problem from a reconstruction problem where the RX is a passive node and the TX takes full control of the transmission and manipulation of the message, into a symmetric system in which the RX can regenerate the original content with instilled capability of reasoning and processing multi-modal data. The project develops a comprehensive educational plan that includes new AI native communication system course materials, and hands-on activities using the designed software tools and testbeds. \r\n\r\nThis research project establishes the fundamental theoretical and practical scientific foundations of SC networks via (i) designing novel semantic information model and generation methods to precisely represent source data, (ii) developing robust and efficient wireless SC systems by jointly optimizing semantic information generation and transmission over a noisy, wireless resource constrained link, and (iii) introducing a novel learning framework for semantic information generation, resource management, and user association. The developed models and methods are tested through an integrative experimental implementation over software simulations, prototype evaluations, and real-world wireless testbeds, coupled with an advanced SC application on mixed reality.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Mingzhe",
+   "pi_last_name": "Chen",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Mingzhe Chen",
+   "pi_email_addr": "mingzhe.chen@miami.edu",
+   "nsf_id": "000918868",
+   "pi_start_date": "2026-04-02",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Miami",
+  "inst_street_address": "1320 SOUTH DIXIE HIGHWAY STE 650",
+  "inst_street_address_2": "",
+  "inst_city_name": "CORAL GABLES",
+  "inst_state_code": "FL",
+  "inst_state_name": "Florida",
+  "inst_phone_num": "3052843924",
+  "inst_zip_code": "331462919",
+  "inst_country_name": "United States",
+  "cong_dist_code": "27",
+  "st_cong_dist_code": "FL27",
+  "org_lgl_bus_name": "UNIVERSITY OF MIAMI",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "RQMFJGDTQ5V3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Miami",
+  "perf_str_addr": "1320 SOUTH DIXIE HIGHWAY STE 650",
+  "perf_city_name": "CORAL GABLES",
+  "perf_st_code": "FL",
+  "perf_st_name": "Florida",
+  "perf_zip_code": "331462919",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "27",
+  "perf_st_cong_dist": "FL27",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "756400",
+   "pgm_ele_name": "CSCS: Circuits and Systems for"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "153E",
+   "pgm_ref_txt": "Wireless comm & sig processing"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 600000.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,106 @@
+{
+ "awd_id": "2543381",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: LLM Watermarking and Beyond: Foundations and Algorithms via Distributional Information Embedding",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032924568",
+ "po_email": "hdai@nsf.gov",
+ "po_sign_block_name": "Huaiyu Dai",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 600000.0,
+ "awd_amount": 600000.0,
+ "awd_min_amd_letter_date": "2026-04-08",
+ "awd_max_amd_letter_date": "2026-04-08",
+ "awd_abstract_narration": "Generative artificial intelligence (AI) now produces text at scale, which creates urgent needs for trustworthy ways to identify and trace AI-generated content. This project advances watermarking, a family of methods that embed a hidden signal into generated text so it can be identified later, while keeping the text useful and natural. A major goal is to enable more reliable attribution than current approaches, including the ability to encode more than a single yes-or-no identifier so that content can be traced to a specific model, system, or authorized use. The project also strengthens resilience against attempts to erase the watermark or to fabricate text that falsely appears watermarked. Outcomes support responsible use of generative AI in research, education, and society by improving tools for protecting intellectual property in datasets, increasing trust in automated reviews and other AI-assisted writing, and supporting secure communication among AI systems. The project\u2019s educational activities develop course modules and training experiences that prepare students to reason about reliability, security, and trade-offs in generative AI, and they broaden participation through mentored research experiences, community engagement, and outreach activities.\r\n\r\nThis project studies how to embed multi-bit information into text during large language model generation while preserving text quality and providing reliability, robustness, and security guarantees. The research frames large language model watermarking as a distributional information embedding problem in which the generation process is shaped so that the resulting text remains high quality yet carries decodable information. Because generated text is produced sequentially rather than as independent samples, the project develops theory and algorithms that explicitly address this dependence and that measure distortion using distribution-based criteria. The research characterizes fundamental trade-offs among detectability, text quality, information rate, robustness to removal, and resistance to spoofing. These results guide the design of efficient, deployable multi-bit watermarking algorithms with provable performance guarantees, along with authentication mechanisms that help distinguish genuine watermarks from adversarial forgeries and help detect removal attempts. The project also develops practical methods that extend beyond basic AI versus human attribution, including dataset intellectual property protection, in-context watermarking for detecting AI-generated reviews, and secure message passing among large language model-based agents.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Yuheng",
+   "pi_last_name": "Bu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Yuheng Bu",
+   "pi_email_addr": "buyuheng@ucsb.edu",
+   "nsf_id": "000936713",
+   "pi_start_date": "2026-04-08",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Santa Barbara",
+  "inst_street_address": "3227 CHEADLE HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "SANTA BARBARA",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "8058934188",
+  "inst_zip_code": "931060001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "24",
+  "st_cong_dist_code": "CA24",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA, SANTA BARBARA",
+  "org_prnt_uei_num": "GH98ZGGP6RR5",
+  "org_uei_num": "G9QBQDH39DF4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California-Santa Barbara",
+  "perf_str_addr": "3227 CHEADLE HALL",
+  "perf_city_name": "SANTA BARBARA",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "931060001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "24",
+  "perf_st_cong_dist": "CA24",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "756400",
+   "pgm_ele_name": "CSCS: Circuits and Systems for"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7936",
+   "pgm_ref_txt": "SIGNAL PROCESSING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 600000.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,146 @@
+{
+ "awd_id": "2554832",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: International Category Theory",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032927972",
+ "po_email": "plimafil@nsf.gov",
+ "po_sign_block_name": "Paulo Lima Filho",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2027-04-30",
+ "tot_intn_awd_amt": 38000.0,
+ "awd_amount": 38000.0,
+ "awd_min_amd_letter_date": "2026-04-03",
+ "awd_max_amd_letter_date": "2026-04-03",
+ "awd_abstract_narration": "The \u201c2026 International Category Theory Conference (CT)\u201d and \u201cDiscoveries and Vistas: Life, the Universe, and Higher Categories (DV)\u201d are tandem conferences scheduled for July 13\u201318 and July 20\u201322, 2026, respectively, at Johns Hopkins University in Baltimore, MD. The events are official satellites of the International Congress of Mathematicians in Philadelphia and will attract top researchers from around the world. CT is part of an annual series, and this is the first time in its several decades old history that it will take place in the United States. These events will both showcase and stimulate cutting-edge research in category theory in the United States. NSF funding will broaden participation by supporting travel for U.S.-based graduate students and early-career researchers.\r\n \r\nBoth conferences will feature invited speakers who will deliver one-hour lectures on their work. CT will also feature submitted participant talks, selected in a competitive process by the scientific committee. DV is shorter and more specialized with invited talks given by a carefully curated selection of excellent international researchers with an explicit focus on higher-dimensional categories. Information about both conferences can be found at ct2026.com\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Emily",
+   "pi_last_name": "Riehl",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Emily Riehl",
+   "pi_email_addr": "eriehl@jhu.edu",
+   "nsf_id": "000572405",
+   "pi_start_date": "2026-04-03",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Philip",
+   "pi_last_name": "Hackney",
+   "pi_mid_init": "J",
+   "pi_sufx_name": "",
+   "pi_full_name": "Philip J Hackney",
+   "pi_email_addr": "hackney@louisiana.edu",
+   "nsf_id": "000605721",
+   "pi_start_date": "2026-04-03",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Angelica",
+   "pi_last_name": "Osorno",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Angelica M Osorno",
+   "pi_email_addr": "aosorno@reed.edu",
+   "nsf_id": "000653791",
+   "pi_start_date": "2026-04-03",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Maria",
+   "pi_last_name": "Sarazola",
+   "pi_mid_init": "E",
+   "pi_sufx_name": "",
+   "pi_full_name": "Maria E Sarazola",
+   "pi_email_addr": "maru@umn.edu",
+   "nsf_id": "000906342",
+   "pi_start_date": "2026-04-03",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Jonathan",
+   "pi_last_name": "Weinberger",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jonathan Weinberger",
+   "pi_email_addr": "jweinberger@chapman.edu",
+   "nsf_id": "0000A0QX2",
+   "pi_start_date": "2026-04-03",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Johns Hopkins University",
+  "inst_street_address": "3400 N CHARLES ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "BALTIMORE",
+  "inst_state_code": "MD",
+  "inst_state_name": "Maryland",
+  "inst_phone_num": "4439971898",
+  "inst_zip_code": "212182608",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "MD07",
+  "org_lgl_bus_name": "THE JOHNS HOPKINS UNIVERSITY",
+  "org_prnt_uei_num": "GS4PNKTRNKL3",
+  "org_uei_num": "FTMTDMBR29C7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Johns Hopkins University",
+  "perf_str_addr": "3400 N CHARLES ST",
+  "perf_city_name": "BALTIMORE",
+  "perf_st_code": "MD",
+  "perf_st_name": "Maryland",
+  "perf_zip_code": "212182608",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "MD07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126700",
+   "pgm_ele_name": "TOPOLOGY"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 38000.0
+  }
+ ],
+ "por": null
+}

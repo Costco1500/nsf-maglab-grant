@@ -1,0 +1,93 @@
+{
+ "awd_id": "2502719",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "PPM - How Is Protein Arginine Methylation Coordinated with Other Modifications to Effect Biological Function",
+ "cfda_num": "47.049",
+ "org_code": "03090000",
+ "po_phone": "7032922048",
+ "po_email": "cachim@nsf.gov",
+ "po_sign_block_name": "Catalina Achim",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2029-01-31",
+ "tot_intn_awd_amt": 830581.0,
+ "awd_amount": 830581.0,
+ "awd_min_amd_letter_date": "2026-01-27",
+ "awd_max_amd_letter_date": "2026-01-27",
+ "awd_abstract_narration": "With this award, the Chemistry of Life Processes Program in the Chemistry Division is funding Dr. Steven Clarke from the University of California, Los Angeles to investigate how organisms enhance their resilience and survival by modifying proteins inside cells.  Proteins are long chains of amino acids that are folded in precise manners to carry out their functions inside cells.  Organisms have also developed ways of modifying specific amino acids to expand \u201cnature\u2019s inventory\u201d of chemical structures in proteins.  These modifications are important for optimizing protein function and organismal survival when placed under stress.  This project is focused on enzymes that catalyze the transfer of simple methyl groups to arginine amino acid residues, with the goal of defining how this chemical modification works in harmony with other modified amino acids to control how genes turn on and off in cells in non-physiologically cold or basic pH conditions.  This project contributes substantially to the training of undergraduate students, graduate students, and postdoctoral scholars, preparing them for independent careers in defining chemical processes within cells and understanding cell survival strategies.  Outreach activities target for training the young Americans who represent the next generations of researchers.  \r\n\r\nThis research project focuses on posttranslational modifications of proteins and specifically characterizes the role of mammalian protein arginine methylation and its relationship with other covalent modifications. The project is centered on the modifications catalyzed by the protein arginine methyltransferase 7 (PRMT7), a unique enzyme in the family PRMT that exclusively forms the monomethyl arginine (MMA) derivative, specifically in R-X-R sequences. PRMT7 is most active under conditions of physiological stress.  However, there is currently a large knowledge gap in understanding the physiological function of MMA, particularly in relationship to other modifications (e.g. phosphorylation) of nearby amino acid residues.   A central question is whether the MMA modification is stable and required for normal protein function or whether it represents a reversible modification that can regulate protein function. The biochemistry of the interactions of PRMT7 and protein kinases need to be studied to distinguish between regulatory roles and structural roles of protein methylation. Histones, the \u201cposter children\u201d in crosstalk among different protein modifications, undergo arginine and lysine methylation, lysine acetylation, lysine ubiquitylation, and serine and threonine phosphorylation. These modifications make up the \u201chistone code\u201d that determines which genes are activated. The interactions of protein arginine methylation with other types of histone modifications need to be defined.  While there is clear evidence for regulatory mechanisms of many protein kinases and other types of modification enzymes, there is little understanding of how the activity of the PRMT enzymes are regulated. PRMT7\u2019s in vitro activity is activated under cellular temperature stress (cold) and pH stress (alkaline) conditions, but nothing is known about PRMT7 regulation in vivo.  Experiments are proposed to identify PRMT7 substrates in living cells and determine their stoichiometry in response to stress conditions. Particular attention is paid to identifying small molecule or protein activators of PRMT7. The results of these studies can distinguish regulatory versus functional roles for protein arginine methylation.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "CHE",
+ "org_div_long_name": "Division Of Chemistry",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Steven",
+   "pi_last_name": "Clarke",
+   "pi_mid_init": "G",
+   "pi_sufx_name": "",
+   "pi_full_name": "Steven G Clarke",
+   "pi_email_addr": "clarke@mbi.ucla.edu",
+   "nsf_id": "000451399",
+   "pi_start_date": "2026-01-27",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Los Angeles",
+  "inst_street_address": "10889 WILSHIRE BLVD STE 700",
+  "inst_street_address_2": "",
+  "inst_city_name": "LOS ANGELES",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "3107940102",
+  "inst_zip_code": "900244200",
+  "inst_country_name": "United States",
+  "cong_dist_code": "36",
+  "st_cong_dist_code": "CA36",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA, LOS ANGELES",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "RN64EPNH8JC6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California-Los Angeles",
+  "perf_str_addr": "640 Boyer Hall",
+  "perf_city_name": "LOS ANGELES",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "900951569",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "36",
+  "perf_st_cong_dist": "CA36",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "688300",
+   "pgm_ele_name": "Chemistry of Life Processes"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 830581.0
+  }
+ ],
+ "por": null
+}

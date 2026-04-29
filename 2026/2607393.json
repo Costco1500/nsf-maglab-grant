@@ -1,0 +1,106 @@
+{
+ "awd_id": "2607393",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: CyberTraining: Implementation: Small: Training AI-skilled and Fairness-aware Research Workforce for Cloud Infrastructure Cybersecurity",
+ "cfda_num": "47.070",
+ "org_code": "05090000",
+ "po_phone": "7032928104",
+ "po_email": "shabagch@nsf.gov",
+ "po_sign_block_name": "Sharmistha Bagchi-Sen",
+ "awd_eff_date": "2025-11-01",
+ "awd_exp_date": "2027-07-31",
+ "tot_intn_awd_amt": 54999.0,
+ "awd_amount": 39646.0,
+ "awd_min_amd_letter_date": "2026-01-09",
+ "awd_max_amd_letter_date": "2026-01-09",
+ "awd_abstract_narration": "The growing dependence of organizations on cloud cyberinfrastructure (CI), coupled with the intrinsic on-demand and elastic nature of the cloud CI, have widened the attack surface and made it an attractive target to rapidly evolving cyber threats. The development of fairness-aware Artificial Intelligence (AI) and machine learning (ML) based security solutions can make cloud CI more resilient and trustworthy. However, a key pillar of a successful secure cloud adoption necessitates scientific research workforce training. This project aims to train the future research workforce to develop and use AI-based cloud CI cybersecurity solutions that are fair, ethical, and unbiased. In addition, the project aims to instill the ability of the workforce to adapt and evolve these AI based cybersecurity solutions for cloud CI to improve their trustworthiness and resiliency, as new adversary models are discovered. \r\n\r\nThe technical innovations of this project address the growing needs for a fairness-aware AI-skilled secure cloud CI research workforce in two-fold. First, the project will develop and integrate seven advanced experiential learning modules, referred to as AI4SecureCI, for secure cloud CI using fair and explainable AI concepts into undergraduate and graduate curriculum, training around 500 diverse participants including faculty and students directly. The developed AI4SecureCI modules will include the concepts of network security, authorization and automated access control, online malware detection, classifying malware threats, adversarial attacks and defenses, bias and fairness, and explainable AI, relevant to cloud CI. These modules will include the (1) lecture materials to provide conceptual knowledge for AI4SecureCI, and (2) hands-on lab exercises to provide practical experience. To support hands-on labs and enable wider adoption of the modules, the team will utilize ready-to-use datasets created from their own cloud CI security research and public security datasets, and free-tier cloud services such as AWS Educate. Second, the project will ensure broader adoption, via student boot-camps and series of faculty workshops of developed advanced AI4SecureCI and computational data-driven methods, into underrepresented groups of CI users and contributors to foster research advancements for evolving cloud CI security threat vectors. The advances made under this project, both in terms of research, modules developed, as well as training material will be made publicly available on a project website. The team will collaborate closely with the NSF ACCESS program to enhance the dissemination of knowledge and expertise within the CI community by incorporating the AI4SecureCI modules into the ACCESS Knowledge Base.\r\n\r\n\"\"\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "OAC",
+ "org_div_long_name": "Office of Advanced Cyberinfrastructure (OAC)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Sheikh Rabiul",
+   "pi_last_name": "Islam",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sheikh Rabiul Islam",
+   "pi_email_addr": "sislam7@albany.edu",
+   "nsf_id": "000830307",
+   "pi_start_date": "2026-01-09",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "SUNY at Albany",
+  "inst_street_address": "1400 WASHINGTON AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "ALBANY",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "5184374974",
+  "inst_zip_code": "122220100",
+  "inst_country_name": "United States",
+  "cong_dist_code": "20",
+  "st_cong_dist_code": "NY20",
+  "org_lgl_bus_name": "RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK, THE",
+  "org_prnt_uei_num": "NHH3T1Z96H29",
+  "org_uei_num": "NHH3T1Z96H29"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University at Albany",
+  "perf_str_addr": "1400 WASHINGTON AVE",
+  "perf_city_name": "ALBANY",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "122220100",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "20",
+  "perf_st_cong_dist": "NY20",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "044Y00",
+   "pgm_ele_name": "CyberTraining - Training-based"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "122Z",
+   "pgm_ref_txt": "CI Training and Professionals"
+  },
+  {
+   "pgm_ref_code": "7361",
+   "pgm_ref_txt": "EDUCATION AND WORKFORCE"
+  },
+  {
+   "pgm_ref_code": "7569",
+   "pgm_ref_txt": "CYBERINFRASTRUCTURE/SCIENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 39646.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,93 @@
+{
+ "awd_id": "2542346",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Modeling the dynamical evolution of automotive three-way catalysts",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927258",
+ "po_email": "rramacha@nsf.gov",
+ "po_sign_block_name": "Rohit Ramachandran",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2029-02-28",
+ "tot_intn_awd_amt": 400000.0,
+ "awd_amount": 400000.0,
+ "awd_min_amd_letter_date": "2026-04-14",
+ "awd_max_amd_letter_date": "2026-04-14",
+ "awd_abstract_narration": "Automobile catalytic converters reduce air pollution. They convert exhaust gases such as carbon monoxide, nitrogen oxides and unburned fuel into carbon dioxide and nitrogen.  This conversion uses three-way catalysts (TWCs).  TWCs contain precious metals such as platinum, palladium, and rhodium on a heat-resistant material. The global supply of precious metals is limited and demand continues to rise. One way to reduce the amount of precious metal is to spread it out as single atoms or tiny clusters.  This also helps increase efficiency because more metal contacts exhaust gases.  The project will model the behavior and performance of these advanced catalysts.  The research will use computer-based tools such as quantum chemistry, molecular dynamics, and machine learning. The project will examine how different preparation methods affect catalyst stability. It will identify conditions that prevent damage over time, such as clumping of metal particles. These insights will help guide the design of more efficient and durable catalytic converters and may also benefit other fields, including corrosion prevention and crystal growth.\r\n\r\nIn collaboration with an experimental expert in three-way catalysts (TWCs), this project will investigate the dynamics and energetics of key processes governing the stability of ceria-supported platinum and rhodium catalysts at low metal loadings, which are relevant to practical catalytic applications. Because high-fidelity quantum chemistry methods are typically restricted to small model systems and picosecond timescales due to their substantial computational cost, this effort will develop robust machine-learned interatomic potentials to enable simulations at experimentally relevant length and time scales. The transformative aspect of this work lies in its ability to simulate catalyst pretreatment and deactivation processes over accelerated timescales, allowing prediction of site distributions following pretreatment and direct comparison of competing deactivation mechanisms. Extensive configurational sampling through molecular dynamics simulations will be used to identify structural motifs and interfacial features that enhance resistance to sintering and other deactivation pathways, with these insights distilled into a general computational protocol for modeling pretreatment effects and advancing the understanding of complex phenomena such as strong metal\u2013support interactions. The research will be integrated with educational initiatives, including summer research experiences and hands-on workshops designed to engage and train high school students in computational materials science.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Shaama",
+   "pi_last_name": "Sharada",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Shaama Sharada",
+   "pi_email_addr": "ssharada@usc.edu",
+   "nsf_id": "000758607",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Southern California",
+  "inst_street_address": "3720 S FLOWER ST FL 3",
+  "inst_street_address_2": "",
+  "inst_city_name": "LOS ANGELES",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "2137407762",
+  "inst_zip_code": "90033",
+  "inst_country_name": "United States",
+  "cong_dist_code": "34",
+  "st_cong_dist_code": "CA34",
+  "org_lgl_bus_name": "UNIVERSITY OF SOUTHERN CALIFORNIA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "G88KLJR3KYT5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Southern California",
+  "perf_str_addr": "3651 Watt Way",
+  "perf_city_name": "Los Angeles",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "900891211",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "37",
+  "perf_st_cong_dist": "CA37",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "140300",
+   "pgm_ele_name": "Proc Sys, Reac Eng & Mol Therm"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 400000.0
+  }
+ ],
+ "por": null
+}

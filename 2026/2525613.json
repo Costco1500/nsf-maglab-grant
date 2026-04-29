@@ -1,0 +1,98 @@
+{
+ "awd_id": "2525613",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Generalizable and Adaptive RF Signal Generative Models for Next-Generation Wireless Communication and Sensing",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032924568",
+ "po_email": "hdai@nsf.gov",
+ "po_sign_block_name": "Huaiyu Dai",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2028-12-31",
+ "tot_intn_awd_amt": 210000.0,
+ "awd_amount": 210000.0,
+ "awd_min_amd_letter_date": "2025-12-16",
+ "awd_max_amd_letter_date": "2025-12-16",
+ "awd_abstract_narration": "This project develops an innovative radio frequency (RF) signal propagation modeling framework to advance next-generation wireless technologies, including Wi-Fi 7 and sixth-generation cellular networks. These technologies enable critical applications in smart cities, precision agriculture, and smart healthcare by supporting efficient wireless communication and sensing tasks such as human activity recognition and environmental monitoring. A key challenge in data-driven wireless systems is the labor-intensive process of collecting large-scale RF signal datasets for training deep learning models. This project addresses that challenge by generating high-fidelity synthetic RF datasets using advanced propagation modeling. These synthetic datasets support improved network planning, resource allocation, and sensing accuracy, ultimately leading to more efficient and scalable wireless infrastructures. The outcomes of this research contribute to societal benefits such as economic development, cost-effective network deployment, and enhanced connectivity in dynamic and infrastructure-limited environments. The project also integrates educational activities at the University of California, Merced and the University of California, Los Angeles, incorporating wireless communications and generative artificial intelligence into undergraduate and graduate curricula. In addition, the research team trains graduate students and postdoctoral scholars to support workforce development in RF modeling and next-generation wireless systems.\r\n\r\nThe research investigates the use of Neural Radiance Fields for RF signal propagation modeling, with the goal of synthesizing received signals at arbitrary transmitter and receiver positions in complex three-dimensional environments. The scientific problem centers on overcoming key limitations of existing models, including high data requirements, computational inefficiencies, and poor adaptability to dynamic scenes and spatial variations. To address these issues, the research team develops a scalable approach that combines Gaussian-distribution-based representations, Graph Neural Network-guided scene modeling, and accelerated neural ray tracing to reduce data needs, training duration, and inference latency. Temporal adaptability is introduced through the use of deformation fields that capture dynamic environmental changes, while spatial generalization allows for applications across varying receiver positions and new environments without extensive retraining. The approach integrates techniques such as multi-head deformation decoders, neural-driven ray tracing, and contextual scene embeddings. The resulting models are evaluated using both simulation and experimental testbeds at UC Merced and UCLA. Evaluation metrics include fidelity of signal reconstruction, computational efficiency, and task performance in key applications such as device localization, activity recognition, network design, and resource allocation for diverse wireless technologies.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Wan",
+   "pi_last_name": "Du",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Wan Du",
+   "pi_email_addr": "wdu3@ucmerced.edu",
+   "nsf_id": "000763884",
+   "pi_start_date": "2025-12-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California - Merced",
+  "inst_street_address": "5200 N LAKE RD",
+  "inst_street_address_2": "",
+  "inst_city_name": "MERCED",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "2092012039",
+  "inst_zip_code": "953435001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "13",
+  "st_cong_dist_code": "CA13",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA, MERCED",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "FFM7VPAG8P92"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California - Merced",
+  "perf_str_addr": "5200 N LAKE RD",
+  "perf_city_name": "MERCED",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "953435001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "13",
+  "perf_st_cong_dist": "CA13",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "756400",
+   "pgm_ele_name": "CSCS: Circuits and Systems for"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "153E",
+   "pgm_ref_txt": "Wireless comm & sig processing"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 210000.0
+  }
+ ],
+ "por": null
+}

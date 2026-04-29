@@ -1,0 +1,93 @@
+{
+ "awd_id": "2618808",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Random structures in high dimensions: Matrices, polynomials and point processes",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032924885",
+ "po_email": "tbartosz@nsf.gov",
+ "po_sign_block_name": "Tomek Bartoszynski",
+ "awd_eff_date": "2026-02-15",
+ "awd_exp_date": "2026-08-31",
+ "tot_intn_awd_amt": 260000.0,
+ "awd_amount": 157770.0,
+ "awd_min_amd_letter_date": "2026-02-27",
+ "awd_max_amd_letter_date": "2026-02-27",
+ "awd_abstract_narration": "The main focus of this project is to identify predictable behavior in large random structures using tools from probability theory, combinatorics, analysis, and theoretical computer science.  Specific examples of models considered consist of those used to model noisy data sets, gases, and other types of spatial data.  Mathematically, the three classes of models that are the primary focus of the project are random matrices, random polynomials, and Gibbs point processes.  The project includes collaboration with graduate students on core problems concerning these three classes of models and mentoring of undergraduate research. \r\n\r\nA common theme to this research on random polynomials and random matrices is the understanding of universality phenomena.  Results of this form are of mathematical interest as well as practical interest, as they show that certain behavior does not depend on the particulars of a given model but only on a small number of general properties of the model.  The work on Gibbs point processes consists of understanding and expanding the uniqueness regime of these models, with results and proposed problems both theoretical as well as algorithmic.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Marcus",
+   "pi_last_name": "Michelen",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Marcus Michelen",
+   "pi_email_addr": "michelen@uic.edu",
+   "nsf_id": "000788479",
+   "pi_start_date": "2026-02-27",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Northwestern University at Chicago",
+  "inst_street_address": "633 CLARK ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "EVANSTON",
+  "inst_state_code": "IL",
+  "inst_state_name": "Illinois",
+  "inst_phone_num": "3125037955",
+  "inst_zip_code": "602080001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "09",
+  "st_cong_dist_code": "IL09",
+  "org_lgl_bus_name": "NORTHWESTERN UNIVERSITY",
+  "org_prnt_uei_num": "KG76WYENL5K1",
+  "org_uei_num": "KG76WYENL5K1"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Northwestern University at Chicago",
+  "perf_str_addr": "633 CLARK ST",
+  "perf_city_name": "EVANSTON",
+  "perf_st_code": "IL",
+  "perf_st_name": "Illinois",
+  "perf_zip_code": "602080001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "09",
+  "perf_st_cong_dist": "IL09",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "126300",
+   "pgm_ele_name": "PROBABILITY"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 157770.0
+  }
+ ],
+ "por": null
+}

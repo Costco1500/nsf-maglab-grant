@@ -1,0 +1,130 @@
+{
+ "awd_id": "2542732",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Supporting Deliberative Discourse and Collaborative Governance in Private Social Media Groups",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032928832",
+ "po_email": "dcosley@nsf.gov",
+ "po_sign_block_name": "Dan Cosley",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2031-03-31",
+ "tot_intn_awd_amt": 700000.0,
+ "awd_amount": 449425.0,
+ "awd_min_amd_letter_date": "2026-04-19",
+ "awd_max_amd_letter_date": "2026-04-19",
+ "awd_abstract_narration": "This project studies how people share information and govern their communities in social media platforms designed for private groups. Many people are moving to platforms designed for small groups that offer strong privacy protections, including encryption and closed group memberships. These groups allow people to share news, coordinate activities, and stay connected with friends, families, and communities. However, these platforms often lack tools that help members set shared rules, resolve disagreements, or manage their communities. Instead, current systems usually rely on centralized decisions made by platforms rather than by the communities themselves. As a result, group administrators often receive little support, while members have few opportunities to participate in shaping the rules that guide their discussions. This project will advance methods for ethically studying these groups and develop new ways to help private groups discuss norms, manage disagreements, and govern themselves more effectively. The project team will also develop public-facing educational videos and conduct workshops with U.S. civil society organizations to broaden the impact of the work.\r\n\r\nThis project develops tools and design approaches that help members of private social media groups support constructive discussion and democratic participation. The research plan includes three main activities. The first activity examines how group administrators and members create and enforce rules in private groups using interviews, surveys, and analysis of online discussions. The second activity uses participatory methods to design tools that help group members collaboratively set shared rules and manage their groups. The third activity explores the design of digital tools, including conversational agents, that encourage people to reflect on diverse viewpoints and engage in constructive discussion online. This activity uses technology probes, focus groups, and controlled evaluations to develop and test low-cost prototypes of tools that help group members engage in reflective and deliberative dialogue. Partnerships with community organizations, combined with sustained student-community collaborations on real-world projects, will widen the space of designs that can be explored and increase the chance the ideas from the project propagate into the world.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Aditya",
+   "pi_last_name": "Vashistha",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Aditya Vashistha",
+   "pi_email_addr": "adityav@cornell.edu",
+   "nsf_id": "000853634",
+   "pi_start_date": "2026-04-19",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Cornell University",
+  "inst_street_address": "341 PINE TREE RD",
+  "inst_street_address_2": "",
+  "inst_city_name": "ITHACA",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "6072555014",
+  "inst_zip_code": "148502820",
+  "inst_country_name": "United States",
+  "cong_dist_code": "19",
+  "st_cong_dist_code": "NY19",
+  "org_lgl_bus_name": "CORNELL UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "G56PUALJ3KT5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Cornell University",
+  "perf_str_addr": "107 Hoy Rd - Gates Hall",
+  "perf_city_name": "ITHACA",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "148502820",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "19",
+  "perf_st_cong_dist": "NY19",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "736700",
+   "pgm_ele_name": "HCC-Human-Centered Computing"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "6194",
+   "pgm_ref_txt": "INDIA"
+  },
+  {
+   "pgm_ref_code": "7367",
+   "pgm_ref_txt": "Cyber-Human Systems"
+  },
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 449425.0
+  }
+ ],
+ "por": null
+}

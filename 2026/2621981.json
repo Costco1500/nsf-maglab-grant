@@ -1,0 +1,122 @@
+{
+ "awd_id": "2621981",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Travel: NSF Student Travel Grant for 2026 New England Hardware Security Day (NEHWS2026)",
+ "cfda_num": "47.070",
+ "org_code": "05050000",
+ "po_phone": "7032920000",
+ "po_email": "qyu@nsf.gov",
+ "po_sign_block_name": "Qiaoyan Yu",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2026-09-30",
+ "tot_intn_awd_amt": 2000.0,
+ "awd_amount": 2000.0,
+ "awd_min_amd_letter_date": "2026-03-27",
+ "awd_max_amd_letter_date": "2026-03-27",
+ "awd_abstract_narration": "The New England Hardware Security (NEHWS) workshop brings together hardware security researchers, industry participants, and students in the New England area, to develop connections and collaborations among research groups from 10 universities.  NEHWS 2026 is the sixth edition of a regional event with international visibility.  There will be a panel hosting international participants to discuss the different views on hardware security validation around the world. AI and quantum computing are two key topics in this edition. For the first time, NEHWS 2026 has partnered with the Journal of Cryptographic Engineering (JCEN) to enable the best submitted work to continue as a special issue. \r\n\r\n\r\nThis grant provides essential student travel support to enable U.S.-based students to attend NEHWS\u201926. Participation in this regional workshop is a critical part of a student's experience, offering opportunities to interact with senior researchers, present their original work, and be exposed to practical industry applications. By removing financial barriers to participation, this student travel grant will strengthen the collaboration among multiple universities in New England area and develop future workforce who will leverage AI and quantum to address the supply chain challenges in microelectronics and cybersecurity.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CNS",
+ "org_div_long_name": "Division Of Computer and Network Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Yingjie",
+   "pi_last_name": "Lao",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Yingjie Lao",
+   "pi_email_addr": "yingjie.lao@tufts.edu",
+   "nsf_id": "000729841",
+   "pi_start_date": "2026-03-27",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Marco",
+   "pi_last_name": "Donato",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Marco Donato",
+   "pi_email_addr": "marco.donato@tufts.edu",
+   "nsf_id": "000829137",
+   "pi_start_date": "2026-03-27",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Tufts University",
+  "inst_street_address": "80 GEORGE ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "MEDFORD",
+  "inst_state_code": "MA",
+  "inst_state_name": "Massachusetts",
+  "inst_phone_num": "6176273696",
+  "inst_zip_code": "021555519",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "MA05",
+  "org_lgl_bus_name": "TRUSTEES OF TUFTS COLLEGE",
+  "org_prnt_uei_num": "WL9FLBRVPJJ7",
+  "org_uei_num": "WL9FLBRVPJJ7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Tufts University",
+  "perf_str_addr": "80 GEORGE ST",
+  "perf_city_name": "MEDFORD",
+  "perf_st_code": "MA",
+  "perf_st_name": "Massachusetts",
+  "perf_zip_code": "021555519",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "MA05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "806000",
+   "pgm_ele_name": "Secure &Trustworthy Cyberspace"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "025Z",
+   "pgm_ref_txt": "SaTC: Secure and Trustworthy Cyberspace"
+  },
+  {
+   "pgm_ref_code": "053Z",
+   "pgm_ref_txt": "Quantum Leap Materials"
+  },
+  {
+   "pgm_ref_code": "157Z",
+   "pgm_ref_txt": "Nat Security, Secure Border & Pub Safety"
+  },
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 2000.0
+  }
+ ],
+ "por": null
+}

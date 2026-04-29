@@ -1,0 +1,102 @@
+{
+ "awd_id": "2547566",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: New to IUSE: EDU DCL: Perceived Costs in Organic Chemistry and the Moderating Effect of Internalization through Writing-to-Learn Activities",
+ "cfda_num": "47.076",
+ "org_code": "11040000",
+ "po_phone": "7032924674",
+ "po_email": "drickey@nsf.gov",
+ "po_sign_block_name": "Dawn Rickey",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-11-30",
+ "tot_intn_awd_amt": 184491.0,
+ "awd_amount": 167816.0,
+ "awd_min_amd_letter_date": "2026-04-01",
+ "awd_max_amd_letter_date": "2026-04-01",
+ "awd_abstract_narration": "This project aims to serve the national interest by implementing and establishing practices to improve student motivation in organic chemistry; a critical STEM discipline often fraught with challenges. By focusing on the concept of perceived costs \u2014 sacrifices and losses students associate with academic tasks \u2014 the study endeavors to develop targeted interventions to empower students and enhance their engagement with the subject matter. Through innovative approaches integrating Situated Expectancy-Value Theory (SEVT) and Self-Determination Theory (SDT), this research seeks to deepen understanding of student motivation and learning processes within the realm of organic chemistry education. This initiative aligns seamlessly with NSF's mission to support transformative projects that advance knowledge and foster educational equity. Moreover, by addressing the multifaceted challenges students encounter in organic chemistry, this project has the potential to yield significant breakthroughs in STEM education, contributing to NSF's broader goal of enhancing diversity and inclusion within the scientific community.\r\n\r\nThe primary goals of this research project are to investigate the impact of perceived costs on student achievement and retention in organic chemistry courses, particularly focusing on historically marginalized student populations. The study will employ a mixed-methods approach, combining qualitative and quantitative analyses to explore the relationship between perceived costs, student motivation, and course outcomes. Additionally, targeted interventions, such as Writing-to-Learn activities, will be implemented and evaluated to assess their effectiveness in mitigating the negative effects of perceived costs and enhancing student engagement and achievement. By leveraging SEVT and SDT frameworks, the research aims to provide a comprehensive understanding of the mechanisms underlying student motivation and learning in organic chemistry education. The findings from this study are expected to inform evidence-based strategies for supporting student success in high-stakes STEM courses and may pave the way for similar interventions in other disciplines. The NSF IUSE: EDU Program supports research and development projects to improve the effectiveness of STEM education for all students. Through the Engaged Student Learning track, the program supports the creation, exploration, and implementation of promising practices and tools.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "EDU",
+ "org_dir_long_name": "Directorate for STEM Education",
+ "div_abbr": "DUE",
+ "org_div_long_name": "Division Of Undergraduate Education",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Guizella",
+   "pi_last_name": "Rocabado",
+   "pi_mid_init": "A",
+   "pi_sufx_name": "",
+   "pi_full_name": "Guizella A Rocabado",
+   "pi_email_addr": "guizella.rocabado@unlv.edu",
+   "nsf_id": "000861802",
+   "pi_start_date": "2026-04-01",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Nevada Las Vegas",
+  "inst_street_address": "4505 S MARYLAND PKWY",
+  "inst_street_address_2": "",
+  "inst_city_name": "LAS VEGAS",
+  "inst_state_code": "NV",
+  "inst_state_name": "Nevada",
+  "inst_phone_num": "7028951357",
+  "inst_zip_code": "891549900",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "NV01",
+  "org_lgl_bus_name": "BOARD OF REGENTS OF NEVADA SYSTEM OF HIGHER EDUCATION",
+  "org_prnt_uei_num": "F995DBS4SRN3",
+  "org_uei_num": "DLUTVJJ15U66"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Nevada Las Vegas",
+  "perf_str_addr": "4505 S MARYLAND PKWY",
+  "perf_city_name": "LAS VEGAS",
+  "perf_st_code": "NV",
+  "perf_st_name": "Nevada",
+  "perf_zip_code": "891549900",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "NV01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "199800",
+   "pgm_ele_name": "IUSE"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "8209",
+   "pgm_ref_txt": "Improv Undergrad STEM Ed(IUSE)"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "04002425DB",
+   "fund_name": "NSF STEM Education",
+   "fund_symb_id": "040106"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 167816.0
+  }
+ ],
+ "por": null
+}

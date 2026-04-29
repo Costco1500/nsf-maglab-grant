@@ -1,0 +1,110 @@
+{
+ "awd_id": "2516558",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: NeTS: Small: Joint Sensing and Communication with Millimeter-Wave Backscatter Tags for Multi-Agent Systems.",
+ "cfda_num": "47.070",
+ "org_code": "05050000",
+ "po_phone": "7032924624",
+ "po_email": "amatta@nsf.gov",
+ "po_sign_block_name": "Abraham Matta",
+ "awd_eff_date": "2025-12-15",
+ "awd_exp_date": "2028-11-30",
+ "tot_intn_awd_amt": 300000.0,
+ "awd_amount": 300000.0,
+ "awd_min_amd_letter_date": "2025-12-12",
+ "awd_max_amd_letter_date": "2025-12-12",
+ "awd_abstract_narration": "The convergence of sensing and communication technologies is becoming increasingly critical in emerging multi-agent systems, such as robot swarms, autonomous vehicles and virtual reality. These systems require both precise spatial awareness for coordination and real-time data exchange for collaborative decision making. However, existing solutions face fundamental limitations. Optical tracking systems are expensive and sensitive to occlusion, while Radio Frequency-based systems struggle to achieve comparable accuracy. Moreover, existing wireless solutions cannot simultaneously deliver the high-precision spatial tracking and high-throughput data exchange needed for real-time coordination in dynamic environments. A unified solution that enables both high-precision tracking and efficient communication remains an open challenge. This project tackles the above problem. Developing such new wireless technology is strategically important for setting the US as the leader in 6G and its applications. The proposed research is interdisciplinary in nature and will have a significant impact on different aspects of the society such as education, smart environment, health, robotics, warehouse automation and emergency response.\r\n\r\nThe goal of this project is to enable precise spatial awareness and real-time sensor data communication using millimeter-wave (mmWave) backscatter technology. To achieve this, it first designs and fabricates novel backscatter tags that overcomes environmental interference and achieves submillimeter position accuracy and sub-degree orientation tracking. Then, to enable communication, it incorporates ultra-low power designs that directly encode analog sensor data into backscatter signals and develops an add-on receiver module for radars that enables data streaming for digital sensors. Finally, the system will be integrated into multi-robot systems performing collaborative perception tasks like 3D object detection and mapping. By combining hardware innovations, advanced algorithms, and system integration, this project provides a robust and energy efficient platform that enables new possibilities in networked multi-agent applications where both precise spatial coordination and real-time data sharing are essential.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CNS",
+ "org_div_long_name": "Division Of Computer and Network Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Mingmin",
+   "pi_last_name": "Zhao",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Mingmin Zhao",
+   "pi_email_addr": "mingminz@cis.upenn.edu",
+   "nsf_id": "000938240",
+   "pi_start_date": "2025-12-12",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Dinesh",
+   "pi_last_name": "Jayaraman",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Dinesh Jayaraman",
+   "pi_email_addr": "dineshj@seas.upenn.edu",
+   "nsf_id": "000822600",
+   "pi_start_date": "2025-12-12",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Pennsylvania",
+  "inst_street_address": "3451 WALNUT ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "PHILADELPHIA",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "2158987293",
+  "inst_zip_code": "191046205",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "PA03",
+  "org_lgl_bus_name": "TRUSTEES OF THE UNIVERSITY OF PENNSYLVANIA, THE",
+  "org_prnt_uei_num": "GM1XX56LEP58",
+  "org_uei_num": "GM1XX56LEP58"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Pennsylvania",
+  "perf_str_addr": "The Moore Building",
+  "perf_city_name": "PHILADELPHIA",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "191046314",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "PA03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "736300",
+   "pgm_ele_name": "Networking Technology and Syst"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7923",
+   "pgm_ref_txt": "SMALL PROJECT"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 300000.0
+  }
+ ],
+ "por": null
+}

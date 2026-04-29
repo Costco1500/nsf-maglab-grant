@@ -1,0 +1,110 @@
+{
+ "awd_id": "2603356",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: Analysis of Partial Differential Equations arising in Physics - A satellite conference of the 2026 International Congress of Mathematicians",
+ "cfda_num": "47.049",
+ "org_code": "03040000",
+ "po_phone": "7032922595",
+ "po_email": "mbocea@nsf.gov",
+ "po_sign_block_name": "Marian Bocea",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2027-04-30",
+ "tot_intn_awd_amt": 22500.0,
+ "awd_amount": 22500.0,
+ "awd_min_amd_letter_date": "2026-04-13",
+ "awd_max_amd_letter_date": "2026-04-13",
+ "awd_abstract_narration": "This award supports participation in the conference \"Analysis of Partial Differential Equations arising in Physics\" held July 13-16, 2026 at Rutgers University in New Brunswick, NJ. The conference is a satellite event for the 2026 International Congress of Mathematicians taking place July 2026 in Philadelphia, PA. By leveraging the excellent research environment of the northeastern United States, the event gathers global experts and early-career researchers to study the equations governing fluid dynamics, general relativity, and quantum mechanics, thereby reinforcing U.S. leadership in mathematical physics and fostering international collaboration. This project promotes the progress of science by creating a forum for specialized communities to share insights, address complex challenges, and support the development of the next generation of researchers in fields critical to our understanding of nature.\r\n \r\nThe goal of the conference is to bring together researchers in general relativity, fluid dynamics, and quantum mechanics who are unified by their use of hyperbolic and dispersive partial differential equations (PDE). While these fields often advance independently, this forum facilitates the cross-pollination of techniques necessary to address fundamental challenges in mathematical physics. The technical scope of the meeting focuses on five key pillars: Asymptotic behavior and the long-term stability of coherent structures like solitons and black holes; Singularity formation and stability in semi-linear and quasi-linear PDE; Rigorous theories of turbulence in fluid and wave equations; Inverse problems and the scattering of waves; and Propagation of randomness and invariant measures for hyperbolic and dispersive differential equations. Information about the conference is available at https://sites.math.rutgers.edu/~mv715/icm26sat.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMS",
+ "org_div_long_name": "Division Of Mathematical Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Maxime",
+   "pi_last_name": "Van de Moortel",
+   "pi_mid_init": "C",
+   "pi_sufx_name": "",
+   "pi_full_name": "Maxime C Van de Moortel",
+   "pi_email_addr": "mv715@rutgers.edu",
+   "nsf_id": "000839355",
+   "pi_start_date": "2026-04-13",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Avraham",
+   "pi_last_name": "Soffer",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Avraham Soffer",
+   "pi_email_addr": "soffer@math.rutgers.edu",
+   "nsf_id": "000452767",
+   "pi_start_date": "2026-04-13",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Rutgers University New Brunswick",
+  "inst_street_address": "3 RUTGERS PLZ",
+  "inst_street_address_2": "",
+  "inst_city_name": "NEW BRUNSWICK",
+  "inst_state_code": "NJ",
+  "inst_state_name": "New Jersey",
+  "inst_phone_num": "8489320150",
+  "inst_zip_code": "089018559",
+  "inst_country_name": "United States",
+  "cong_dist_code": "12",
+  "st_cong_dist_code": "NJ12",
+  "org_lgl_bus_name": "RUTGERS, THE STATE UNIVERSITY",
+  "org_prnt_uei_num": "YHAYMDR5EXX7",
+  "org_uei_num": "M1LVPE5GLSD9"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Rutgers University",
+  "perf_str_addr": "110 Frelinghuysen Road",
+  "perf_city_name": "Piscataway",
+  "perf_st_code": "NJ",
+  "perf_st_name": "New Jersey",
+  "perf_zip_code": "088548019",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "06",
+  "perf_st_cong_dist": "NJ06",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "128100",
+   "pgm_ele_name": "ANALYSIS PROGRAM"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 22500.0
+  }
+ ],
+ "por": null
+}

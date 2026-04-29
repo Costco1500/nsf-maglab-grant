@@ -1,0 +1,93 @@
+{
+ "awd_id": "2611610",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Conference: US Advancing Leadership in Global Networking Standards (US-ALIGNS)",
+ "cfda_num": "47.084",
+ "org_code": "15020000",
+ "po_phone": "7032922828",
+ "po_email": "sjayawee@nsf.gov",
+ "po_sign_block_name": "SUDHARMAN KANKANAMGE JAYAWEERA",
+ "awd_eff_date": "2026-02-15",
+ "awd_exp_date": "2027-01-31",
+ "tot_intn_awd_amt": 50000.0,
+ "awd_amount": 50000.0,
+ "awd_min_amd_letter_date": "2026-02-13",
+ "awd_max_amd_letter_date": "2026-02-13",
+ "awd_abstract_narration": "The United States faces a narrowing window to reestablish leadership in future global networking technology standards - the foundational rules that determine how next-generation communications systems (5G/6G, cloud/edge, AI-driven network management, and critical Internet infrastructure) are built, secured, and deployed. While U.S. innovation remains unmatched, U.S. influence in international networking standards bodies such as International Telecommunications Union (ITU) and Third Generation Partnership Project (3GPP) has weakened. Peer competitors are actively conducting coordination and collaboration to shape standards to favor their industrial policies and intellectual-property portfolios. Without a cohesive national strategy, the United States risks diminished influence over the technical and security foundations of future global internet/communications ecosystem undermining economic competitiveness, technology innovation, and supply chain resilience.\r\nThe proposed Workshop is aimed as a forum for achieving strategic alignment via an all-hands approach among academia, government and the private sector to potentially: 1. Strengthen U.S. presence and influence in standards to compete globally by reducing barriers to market entry; 2. Spur domestic innovation in key supporting industries (cloud, semiconductors, AI infrastructure, telecommunications) through stable, widely adopted standards and encourage greater private-sector R&D investment by providing clearer pathways for commercialization; 3. Incentivize broad, sustained U.S. participation from startups, subject matter experts (SMEs), academia, and open-source communities who currently lack resources but drive much of the innovation shaping next-generation networks; 4. Establish national standards coordination framework that synchronizes R&D priorities, spectrum policy, and procurement with standards development timelines; and 5. Protect and advance U.S. security and economic interests to support secure-by-design architectures, supply chain transparency, interoperability, and resilience.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "TIP",
+ "org_dir_long_name": "Directorate for Technology, Innovation, and Partnerships",
+ "div_abbr": "ITE",
+ "org_div_long_name": "Innovation and Technology Ecosystems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Sumit",
+   "pi_last_name": "Roy",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sumit Roy",
+   "pi_email_addr": "sroy@uw.edu",
+   "nsf_id": "000448952",
+   "pi_start_date": "2026-02-13",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Washington",
+  "inst_street_address": "4333 BROOKLYN AVE NE",
+  "inst_street_address_2": "",
+  "inst_city_name": "SEATTLE",
+  "inst_state_code": "WA",
+  "inst_state_name": "Washington",
+  "inst_phone_num": "2065434043",
+  "inst_zip_code": "981951016",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "WA07",
+  "org_lgl_bus_name": "UNIVERSITY OF WASHINGTON",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "HD1WMN6945W6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Washington",
+  "perf_str_addr": "4333 BROOKLYN AVE NE",
+  "perf_city_name": "SEATTLE",
+  "perf_st_code": "WA",
+  "perf_st_name": "Washington",
+  "perf_zip_code": "981951016",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "WA07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "272Y00",
+   "pgm_ele_name": "TIP-CHIPS KTA-6 Communications"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 50000.0
+  }
+ ],
+ "por": null
+}

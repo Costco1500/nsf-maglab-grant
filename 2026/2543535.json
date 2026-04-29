@@ -1,0 +1,98 @@
+{
+ "awd_id": "2543535",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Unsteady Inertial Flow Dynamics in a Confined Domain Excited by Analytical and Empirical Actuation Patterns",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927030",
+ "po_email": "rjoslin@nsf.gov",
+ "po_sign_block_name": "Ron Joslin",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2031-01-31",
+ "tot_intn_awd_amt": 558713.0,
+ "awd_amount": 558713.0,
+ "awd_min_amd_letter_date": "2026-01-29",
+ "awd_max_amd_letter_date": "2026-01-29",
+ "awd_abstract_narration": "An aneurysm is a bulge in the wall of a blood vessel. Aneurysm rupture is a life-threatening medical emergency and constitutes a significant healthcare burden in the United States. Over the past decades, researchers have discovered that the behavior of blood flow within an aneurysm plays a substantial role in its growth and rupture. This project takes that understanding a step further by studying how human body movements, such as jogging or bicycling, may affect flow inside aneurysms. Results from the study may help medical professionals recommend specific physical exercises for patients to reduce the risk of aneurysm rupture. The experimental approach used in the project will promote interdisciplinary research in fluid dynamics and biomedical engineering. Educational activities will promote hands-on research opportunities for undergraduate students, introduce the field of bioengineering to K-12 students, and develop fluid mechanics lectures for non-engineering students, all aimed at sparking interest in future generations and highlighting the role of engineering in advancing medical innovation.\r\n\r\nThis project aims to answer a fundamental physics question: What is the role of unsteady inertial forces in confined pulsatile flow? The project will employ a novel experimental platform integrating several advanced techniques, including a robotic arm, a physically relevant aneurysm flow phantom, and particle image velocimetry. Programmed motion patterns will drive the robotic arm to mimic human body movements. Simultaneously, a flow measurement system will capture changes in aneurysm flow dynamics resulting from the motion. The project will develop a scaling law that characterizes how movement affects aneurysmal flow and will verify it under realistic conditions. This knowledge could inform personalized exercise guidelines for patients with aneurysms, potentially reducing the risk of rupture.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Zhongwang",
+   "pi_last_name": "Dou",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Zhongwang Dou",
+   "pi_email_addr": "zhongwang.dou@gmail.com",
+   "nsf_id": "000869716",
+   "pi_start_date": "2026-01-29",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Rochester Institute of Tech",
+  "inst_street_address": "1 LOMB MEMORIAL DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "ROCHESTER",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "5854752499",
+  "inst_zip_code": "146235603",
+  "inst_country_name": "United States",
+  "cong_dist_code": "25",
+  "st_cong_dist_code": "NY25",
+  "org_lgl_bus_name": "ROCHESTER INSTITUTE OF TECHNOLOGY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "J6TWTRKC1X14"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Rochester Institute of Tech",
+  "perf_str_addr": "1 LOMB MEMORIAL DR",
+  "perf_city_name": "ROCHESTER",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "146235603",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "25",
+  "perf_st_cong_dist": "NY25",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "144300",
+   "pgm_ele_name": "FD-Fluid Dynamics"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 558713.0
+  }
+ ],
+ "por": null
+}

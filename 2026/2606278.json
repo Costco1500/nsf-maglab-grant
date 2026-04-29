@@ -1,0 +1,126 @@
+{
+ "awd_id": "2606278",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: TUNING QUANTUM STATES OF MAGNETIC TOPOLOGICAL SYSTEMS WITH PRESSURE",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032924644",
+ "po_email": "dsavin@nsf.gov",
+ "po_sign_block_name": "Daniel Savin",
+ "awd_eff_date": "2025-11-01",
+ "awd_exp_date": "2027-05-31",
+ "tot_intn_awd_amt": 596715.0,
+ "awd_amount": 152832.0,
+ "awd_min_amd_letter_date": "2025-12-23",
+ "awd_max_amd_letter_date": "2025-12-23",
+ "awd_abstract_narration": "Non-technical abstract: \r\n\r\nQuantum magnets are promising platforms for quantum computation and future green technologies. As an emerging and dynamically evolving research area, adequate understanding of fundamental physics and design principles of these materials are still lacking. The goal of this project is to use external pressure as a control parameter to reveal complex quantum phases and advance our understanding and control ability of the emergent phases. The studies provide insights to further synthetic efforts of novel quantum materials. The integrated education and outreach activities focus on bridging the gap of STEM workforce education in Alabama by (i) directly training next generation scientists at multi-scale facilities, (ii) enhancing STEM research and education capacity in Alabama through organizing Lecture Series on Modern Synchrotron Techniques and Applications, (iii) contributing to the UAB physics-STEM Teaching and Learning Incubator program to enhance state-wide high school science teacher training, and (iv) promoting awareness in STEM career pathway and interest in scientific discovery in general public and disseminating scientific discoveries to broad audience through volunteering at McWane Science Center. \r\n\r\nTechnical abstract: \r\n\r\nIntrinsic magnetic topological materials exhibit exotic topological quantum phenomena with great potential applications in future quantum computation and spintronics. Using external pressure as a tuning knob, the project targets to experimentally discover novel quantum phenomena, realize ideal magnetic Weyl state in real materials, and unravel the interplay of magnetic structure, crystal symmetry, and topological states in representative magnetic Dirac materials. The research employs a suite of cutting-edge experimental techniques, including the state-of-the-art synchrotron-based spectroscopy, scattering, and diffraction techniques, and lab-based transport and magnetization techniques combining with diamond anvil cell and piezoelectric uniaxial strain cell. The comprehensive experimental results aim to benchmark theoretical models for treatment of interplay of many-body physics and topology. The fundamental understanding of the emergent properties helps to harness the magnetic topological materials for future applications.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Wenli",
+   "pi_last_name": "Bi",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Wenli Bi",
+   "pi_email_addr": "wenlibi@sc.edu",
+   "nsf_id": "000808646",
+   "pi_start_date": "2025-12-23",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of South Carolina at Columbia",
+  "inst_street_address": "1600 HAMPTON ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "COLUMBIA",
+  "inst_state_code": "SC",
+  "inst_state_name": "South Carolina",
+  "inst_phone_num": "8037777093",
+  "inst_zip_code": "292083403",
+  "inst_country_name": "United States",
+  "cong_dist_code": "06",
+  "st_cong_dist_code": "SC06",
+  "org_lgl_bus_name": "UNIVERSITY OF SOUTH CAROLINA",
+  "org_prnt_uei_num": "Q93ZDA59ZAR5",
+  "org_uei_num": "J22LNTMEDP73"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of South Carolina at Columbia",
+  "perf_str_addr": "1600 HAMPTON ST",
+  "perf_city_name": "COLUMBIA",
+  "perf_st_code": "SC",
+  "perf_st_name": "South Carolina",
+  "perf_zip_code": "292083403",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "06",
+  "perf_st_cong_dist": "SC06",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "171000",
+   "pgm_ele_name": "CONDENSED MATTER PHYSICS"
+  },
+  {
+   "pgm_ele_code": "171200",
+   "pgm_ele_name": "DMR SHORT TERM SUPPORT"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  },
+  {
+   "pgm_ref_code": "9232",
+   "pgm_ref_txt": "RES OPPOR AWARDS(ROA) (SUPPLEM"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002526DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 54840.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2025,
+   "fund_oblg_amt": 97992.0
+  }
+ ],
+ "por": null
+}

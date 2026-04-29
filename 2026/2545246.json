@@ -1,0 +1,106 @@
+{
+ "awd_id": "2545246",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: MIM: Learning how mucus shapes and maintains microbiomes",
+ "cfda_num": "47.074",
+ "org_code": "08040000",
+ "po_phone": "7032927265",
+ "po_email": "mrawat@nsf.gov",
+ "po_sign_block_name": "Mamta Rawat",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2027-01-31",
+ "tot_intn_awd_amt": 799999.0,
+ "awd_amount": 554742.0,
+ "awd_min_amd_letter_date": "2025-12-01",
+ "awd_max_amd_letter_date": "2025-12-01",
+ "awd_abstract_narration": "Mucus, the slimy gel that lines all wet surfaces in our bodies, is a key ecological niche for microbiomes: It accommodates an incredible 100 trillion microbes, somehow selecting for helpful microbes while controlling problematic pathogens. Moreover, it does so in disparate organisms ranging from the simplest animals to corals, snails, fish, and frogs. Yet, it is still not known what enables microbial communities to grow and function so effectively inside mucus. New evidence suggests that the sugar-coated molecules that form mucus shape microbiomes through physical, chemical, and nutritive interactions. This hypothesis will be tested by addressing three questions: What properties of mucus do microbes care about? How are microbes structured in mucus -- who is next to whom and why? And, what are the processes by which microbiomes self-organize in mucus? This work combines the distinct and complementary expertise of three scientists specializing in mucus biochemistry, microbiome structure and molecular biology, and the biophysics of microbe-mucus interactions. Understanding how mucus controls microbiomes could yield new strategies for protecting humans from infections, as well as for leveraging beneficial microbes that can help humans and animals thrive in other ways such as by improving food digestion and salt tolerance. The investigators will also develop new citizen science initiatives and demonstrations, integrate research and education, and engage students and teachers to help create a diverse community of researchers and change the perception of mucus from a slimy waste product to a fascinating biomaterial with critical biological functions.\r\n\r\nMucus is a critically important habitat for microbes.  Despite its pivotal importance to human and animal functioning, however, the mechanisms by which mucus interacts with microbiomes are not understood. Indeed, mucus interacts with microbes in two seemingly conflicting ways, maintaining a dense and diverse healthy microbiome while simultaneously clearing and disarming harmful microbes. This research team will unravel this puzzle by investigating the mechanisms underlying this key Rule of Life, with the hypothesis that mucus shapes microbiomes through physical, chemical, and nutritive interactions. To test this hypothesis, the investigators will (I) Evaluate how mucin glycans--the chains of different sugars that decorate mucin proteins-- select for specific microbes in natural communities, (II) Identify the influence of different mucus components on the intricate spatial structure of complex microbial communities, and (III) Determine the mechanisms by which mucus regulates microbial community assembly. By revealing the biochemical and biophysical mechanisms by which mucins influences microbial community structure (both taxonomic and spatial), this work will elucidate the essential role played by mucus as an ecological habitat that supports the growth of beneficial commensal microbes while also preventing the outgrowth of pathogens. The results will also benefit society by informing applications that seek to engineer mucus-inspired materials to control environmental and organismal microbiomes. This work will also inspire new educational and outreach efforts for all ages to improve public awareness of the topic of \u201cmucus and microbiomes\u201d. \r\n\r\nThis project was co-funded by the Division of Materials Research in the Mathematical and Physical Sciences Directorate, and by the Symbiosis, Infection and Immunity group in the Division of Integrative Organismal Systems.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "EF",
+ "org_div_long_name": "Emerging Frontiers",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Sujit",
+   "pi_last_name": "Datta",
+   "pi_mid_init": "S",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sujit S Datta",
+   "pi_email_addr": "ssdatta@princeton.edu",
+   "nsf_id": "000760906",
+   "pi_start_date": "2025-12-01",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "California Institute of Technology",
+  "inst_street_address": "1200 E CALIFORNIA BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "PASADENA",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "6263956219",
+  "inst_zip_code": "911250001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "28",
+  "st_cong_dist_code": "CA28",
+  "org_lgl_bus_name": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "U2JMKHNS5TG4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "California Institute of Technology",
+  "perf_str_addr": "1200 E CALIFORNIA BLVD",
+  "perf_city_name": "PASADENA",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "911250001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "28",
+  "perf_st_cong_dist": "CA28",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "106Y00",
+   "pgm_ele_name": "URoL-Understanding the Rules o"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "068Z",
+   "pgm_ref_txt": "URoL-Understanding Rules of Life"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  },
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002122DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2021,
+   "fund_oblg_amt": 554742.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,106 @@
+{
+ "awd_id": "2548392",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Artificial Intelligence for Biomolecular Structure Prediction and Design",
+ "cfda_num": "47.074",
+ "org_code": "08080000",
+ "po_phone": "7032928165",
+ "po_email": "asimcox@nsf.gov",
+ "po_sign_block_name": "Amanda Simcox",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 584498.0,
+ "awd_amount": 584498.0,
+ "awd_min_amd_letter_date": "2026-04-21",
+ "awd_max_amd_letter_date": "2026-04-21",
+ "awd_abstract_narration": "This REU Site award to Johns Hopkins University, located in Baltimore, MD, will support the training of 12 interns for 10 weeks during each summer from 2026 to 2028. Research is conducted in various labs of the Rosetta Commons located throughout the United States and abroad. It is anticipated that a total of 36 students, primarily from schools with limited research opportunities, will be trained in the program. Students will learn how interdisciplinary, collaborative research is conducted, and all will present their work at scientific conferences. Upon completion of the REU program, students will have gained an understanding of how to investigate biological problems from a structural perspective; experienced computational molecular design including artificial intelligence approaches; acquired a solid foundation in research methodologies in biochemistry, biophysics, computational biology, machine learning, and molecular engineering; gained skills to collaborate with other scientists and engineers in other laboratories globally; and gained a deeper appreciation for the contributions that improved technology in these areas can make to society. The program will be assessed using the SALG URSSA questionnaire through Qualtrics. The NSF ETAP system will be used to register participants (https://www.nsfetap.gov/). Students will be tracked after the program to determine their career paths. The training students will receive is aligned with the NSF priorities in Biotechnology, Quantum Information Science and Artificial Intelligence.\r\n\r\nThe research uses computational methods for prediction of the structure of biomolecules (which underlies their behavior and function) and the design of new biomolecules (important for materials, nanotechnology, and biotechnology). Example research projects include \u201cAntibody engineering by deep learning,\u201d \u201cProtein design using generative methods,\u201d \u201cEnzyme design through quantum active site modeling and diffusive scaffold generation,\u201d and \u201cCracking the human immune repertoire using AI.\u201d The training program consists of a one-week bootcamp where students learn computer coding and structural biology, eight weeks of research in distributed labs (across the US and abroad), and a final week together at the annual Rosetta Conference. One training module includes quantum mechanical approaches for active site design, and one mentor\u2019s research focuses on enzyme design, which can begin from quantum calculations of transition states. During the research period, students will complete an independent research project under the mentorship of a host lab, participate in weekly virtual journal clubs, prepare research proposals, and prepare a poster for presentation at the conference. All participants complete the Responsible Conduct of Research course. REU applications are reviewed and chosen by an admissions committee consisting of Rosetta Commons members at all career levels.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "DBI",
+ "org_div_long_name": "Division of Biological Infrastructure",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Jeffrey",
+   "pi_last_name": "Gray",
+   "pi_mid_init": "J",
+   "pi_sufx_name": "",
+   "pi_full_name": "Jeffrey J Gray",
+   "pi_email_addr": "jgray@jhu.edu",
+   "nsf_id": "000332068",
+   "pi_start_date": "2026-04-21",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Johns Hopkins University",
+  "inst_street_address": "3400 N CHARLES ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "BALTIMORE",
+  "inst_state_code": "MD",
+  "inst_state_name": "Maryland",
+  "inst_phone_num": "4439971898",
+  "inst_zip_code": "212182608",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "MD07",
+  "org_lgl_bus_name": "THE JOHNS HOPKINS UNIVERSITY",
+  "org_prnt_uei_num": "GS4PNKTRNKL3",
+  "org_uei_num": "FTMTDMBR29C7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Johns Hopkins University",
+  "perf_str_addr": "3400 N CHARLES ST",
+  "perf_city_name": "BALTIMORE",
+  "perf_st_code": "MD",
+  "perf_st_name": "Maryland",
+  "perf_zip_code": "212182608",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "MD07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "113900",
+   "pgm_ele_name": "RSCH EXPER FOR UNDERGRAD SITES"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  },
+  {
+   "pgm_ref_code": "9250",
+   "pgm_ref_txt": "REU SITE-Res Exp for Ugrd Site"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 584498.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,122 @@
+{
+ "awd_id": "2541085",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Quantum Cryptography: Towards New Functionalities and Foundations",
+ "cfda_num": "47.070",
+ "org_code": "05020000",
+ "po_phone": "7032927049",
+ "po_email": "ebehrman@nsf.gov",
+ "po_sign_block_name": "Elizabeth Behrman",
+ "awd_eff_date": "2026-09-15",
+ "awd_exp_date": "2031-08-31",
+ "tot_intn_awd_amt": 679721.0,
+ "awd_amount": 389100.0,
+ "awd_min_amd_letter_date": "2026-03-30",
+ "awd_max_amd_letter_date": "2026-03-30",
+ "awd_abstract_narration": "Quantum computers will fundamentally change the landscape of cryptography. On the one hand, they challenge the security of widely deployed encryption schemes by efficiently solving problems such as factoring and discrete logarithms. On the other hand, the ability to process and exchange quantum information opens the possibility of realizing cryptographic functionalities that are entirely unattainable with classical capabilities alone. In recent years, the field has entered a new phase focused on understanding how quantum information and computational hardness can be combined to unlock these new capabilities. Motivated by this shift, the overarching goal of this project is to investigate how uniquely quantum phenomena, such as the no-cloning principle and entanglement, interact with computational hardness to enable new forms of security and verification. These investigations will strengthen our understanding of quantum information as a resource in cryptography and in computation more broadly, and may reveal new connections with complexity theory and algorithms. In parallel, the investigator will develop coursework in quantum computation and cryptography, mentor undergraduate and graduate researchers, and organize outreach activities that introduce high school students to quantum computing.\r\n\r\nThis project will pursue three main directions. First, the investigator will design novel protocols to realize cryptographic functionalities that are unattainable classically, including copy-protection of software, and stronger forms of encryption with unclonable ciphertexts. Second, the investigator will study inherently quantum computational problems that can serve as minimal building blocks for cryptography, with the goal of characterizing the computational assumptions necessary and sufficient for quantum cryptography. Third, the investigator will develop simple and efficiently verifiable protocols for demonstrating quantum advantage using cryptographic techniques, with the goal of reducing the complexity of existing protocols and enabling implementations on near-term devices.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "IIS",
+ "org_div_long_name": "Division of Information & Intelligent Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Andrea Wei",
+   "pi_last_name": "Coladangelo",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Andrea Wei Coladangelo",
+   "pi_email_addr": "coladan@cs.washington.edu",
+   "nsf_id": "000954813",
+   "pi_start_date": "2026-03-30",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Washington",
+  "inst_street_address": "4333 BROOKLYN AVE NE",
+  "inst_street_address_2": "",
+  "inst_city_name": "SEATTLE",
+  "inst_state_code": "WA",
+  "inst_state_name": "Washington",
+  "inst_phone_num": "2065434043",
+  "inst_zip_code": "981951016",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "WA07",
+  "org_lgl_bus_name": "UNIVERSITY OF WASHINGTON",
+  "org_prnt_uei_num": "EJ1MZKTX7GR7",
+  "org_uei_num": "HD1WMN6945W6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Washington",
+  "perf_str_addr": "4333 BROOKLYN AVE NE",
+  "perf_city_name": "SEATTLE",
+  "perf_st_code": "WA",
+  "perf_st_name": "Washington",
+  "perf_zip_code": "981951016",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "WA07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "089Y00",
+   "pgm_ele_name": "FET-Fndtns of Emerging Tech"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "057Z",
+   "pgm_ref_txt": "(QL) Quantum Leap"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7928",
+   "pgm_ref_txt": "QUANTUM COMPUTING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 389100.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,106 @@
+{
+ "awd_id": "2621306",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Travel: NSF Student Travel Grants for VehicleSec '26 and USENIX Security '26",
+ "cfda_num": "47.070",
+ "org_code": "05050000",
+ "po_phone": "7032920000",
+ "po_email": "qyu@nsf.gov",
+ "po_sign_block_name": "Qiaoyan Yu",
+ "awd_eff_date": "2026-06-01",
+ "awd_exp_date": "2027-02-28",
+ "tot_intn_awd_amt": 15000.0,
+ "awd_amount": 15000.0,
+ "awd_min_amd_letter_date": "2026-03-20",
+ "awd_max_amd_letter_date": "2026-03-20",
+ "awd_abstract_narration": "The USENIX Security Symposium and the USENIX Symposium on Vehicle Security and Privacy (VehicleSec) are premier events in computer security, privacy, and usability research, essential for advancing progress in science and engineering. These conferences annually bring together leading researchers and practitioners to share the latest advances in computer systems and network security. The security and privacy of computer systems, networks, mobile devices, and increasingly, connected vehicles and cyber-physical systems, are crucial for national security and public trust in technology. These symposia provide a vital platform for disseminating leading-edge research on topics like systems security, network security, software security, hardware security, and the security of artificial intelligence and autonomous vehicles. By sharing this scientific information, the project directly contributes to the progress of science, the security of the nation's digital infrastructure, and the advancement of reliable, privacy-preserving technologies. \r\n\r\n\r\nThis grant provides essential student travel support to enable U.S.-based graduate students to attend USENIX Security'26 and VehicleSec'26. Participation in these top-tier conferences is a critical part of a student's graduate experience, offering opportunities to interact with senior researchers, present their original work, and be exposed to practical industry applications. This student travel grant program expands opportunities for students, fosters the next generation of security researchers, and supports cybersecurity workforce development.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CNS",
+ "org_div_long_name": "Division Of Computer and Network Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Catherine",
+   "pi_last_name": "Bergman",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Catherine Bergman",
+   "pi_email_addr": "cathy@usenix.org",
+   "nsf_id": "000877733",
+   "pi_start_date": "2026-03-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "USENIX Association",
+  "inst_street_address": "2100 NE TAHUYA BLACKSMITH RD",
+  "inst_street_address_2": "",
+  "inst_city_name": "TAHUYA",
+  "inst_state_code": "WA",
+  "inst_state_name": "Washington",
+  "inst_phone_num": "5105288649",
+  "inst_zip_code": "985889692",
+  "inst_country_name": "United States",
+  "cong_dist_code": "06",
+  "st_cong_dist_code": "WA06",
+  "org_lgl_bus_name": "USENIX ASSOCIATION",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "QJK1RVEY72A6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "USENIX Association",
+  "perf_str_addr": "2100 NE TAHUYA BLACKSMITH RD",
+  "perf_city_name": "TAHUYA",
+  "perf_st_code": "WA",
+  "perf_st_name": "Washington",
+  "perf_zip_code": "985889692",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "06",
+  "perf_st_cong_dist": "WA06",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "806000",
+   "pgm_ele_name": "Secure &Trustworthy Cyberspace"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "025Z",
+   "pgm_ref_txt": "SaTC: Secure and Trustworthy Cyberspace"
+  },
+  {
+   "pgm_ref_code": "157Z",
+   "pgm_ref_txt": "Nat Security, Secure Border & Pub Safety"
+  },
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 15000.0
+  }
+ ],
+ "por": null
+}

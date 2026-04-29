@@ -1,0 +1,130 @@
+{
+ "awd_id": "2610772",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "EAGER: Portfolio-Based Integrated Design for Supply Chain Resilience",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7032927328",
+ "po_email": "harkim@nsf.gov",
+ "po_sign_block_name": "Harrison Kim",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2028-04-30",
+ "tot_intn_awd_amt": 151012.0,
+ "awd_amount": 151012.0,
+ "awd_min_amd_letter_date": "2026-03-31",
+ "awd_max_amd_letter_date": "2026-03-31",
+ "awd_abstract_narration": "Supply chains are being stressed by shocks that can halt production, raise prices, and slow innovation. Companies often respond with approaches that are slow and expensive, and that can leave systems brittle when disruptions arrive early or cascade across tiers. This EArly-concept Grant for Exploratory Research (EAGER) project develops a practical alternative: maintaining large sets of partially-developed product designs alongside partially-qualified suppliers so organizations can pivot faster when something breaks. The work strengthens domestic manufacturing resilience and in doing so supports US competitiveness. The benefits of this work have the potential to impact sectors like automotive, aerospace and electronics. This work will also produce reusable software tools that help engineers and decision-makers evaluate resilience options transparently. \r\n\r\nThe research specifically establishes an optimization-based framework that treats design portfolios and supplier readiness as first-class decision variables that are optimized simultaneously. The team builds mathematical models that balance profitability with two forms of flexibility: (1) keeping multiple product alternatives at different validation levels and (2) enabling supply chain pivots that activate alternate suppliers and substitute designs when disruptions occur. The project uses robust optimization methodologies to compare plans that cannot adapt versus plans that can, quantifying the value of deferred decisions and discrete pivots under plausible disruption scenarios. Methods are evaluated on realistic combinatorial design-and-supply-chain benchmarks (including ground-vehicle-style design spaces), tracking outcomes such as profit, adaptation cost, and time-to-recover/time-to-survive. Expected results include validated formulations, scalable solution strategies, and evidence-based guidance on when and how portfolios of designs and suppliers measurably improve resilience.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Christopher",
+   "pi_last_name": "McComb",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Christopher McComb",
+   "pi_email_addr": "ccm@cmu.edu",
+   "nsf_id": "000767623",
+   "pi_start_date": "2026-03-31",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Peter",
+   "pi_last_name": "Zhang",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Peter Zhang",
+   "pi_email_addr": "pyzhang@cmu.edu",
+   "nsf_id": "000813170",
+   "pi_start_date": "2026-03-31",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Carnegie Mellon University",
+  "inst_street_address": "5000 FORBES AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "PITTSBURGH",
+  "inst_state_code": "PA",
+  "inst_state_name": "Pennsylvania",
+  "inst_phone_num": "4122688746",
+  "inst_zip_code": "152133890",
+  "inst_country_name": "United States",
+  "cong_dist_code": "12",
+  "st_cong_dist_code": "PA12",
+  "org_lgl_bus_name": "CARNEGIE MELLON UNIVERSITY",
+  "org_prnt_uei_num": "EJ96GJK37C27",
+  "org_uei_num": "U3NKNFLNQ613"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Carnegie-Mellon University",
+  "perf_str_addr": "5000 FORBES AVE",
+  "perf_city_name": "PITTSBURGH",
+  "perf_st_code": "PA",
+  "perf_st_name": "Pennsylvania",
+  "perf_zip_code": "152133890",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "12",
+  "perf_st_cong_dist": "PA12",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "006Y00",
+   "pgm_ele_name": "OE Operations Engineering"
+  },
+  {
+   "pgm_ele_code": "072Y00",
+   "pgm_ele_name": "EDSE-Engineering Design and Sy"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "068E",
+   "pgm_ref_txt": "DESIGN THEORY"
+  },
+  {
+   "pgm_ref_code": "073E",
+   "pgm_ref_txt": "OPTIMIZATION & DECISION MAKING"
+  },
+  {
+   "pgm_ref_code": "1464",
+   "pgm_ref_txt": "ENGINEERING DESIGN AND INNOVAT"
+  },
+  {
+   "pgm_ref_code": "5514",
+   "pgm_ref_txt": "OPERATIONS RESEARCH"
+  },
+  {
+   "pgm_ref_code": "7916",
+   "pgm_ref_txt": "EAGER"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 151012.0
+  }
+ ],
+ "por": null
+}

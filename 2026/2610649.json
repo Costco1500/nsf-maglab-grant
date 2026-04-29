@@ -1,0 +1,102 @@
+{
+ "awd_id": "2610649",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: SHF: Small: Reimagining Communication Bottlenecks in GNN Acceleration through Collaborative Locality Enhancement and Compression Co-Design",
+ "cfda_num": "47.070",
+ "org_code": "05010000",
+ "po_phone": "7032927498",
+ "po_email": "achtchel@nsf.gov",
+ "po_sign_block_name": "Almadena Chtchelkanova",
+ "awd_eff_date": "2026-01-01",
+ "awd_exp_date": "2026-09-30",
+ "tot_intn_awd_amt": 300000.0,
+ "awd_amount": 264299.0,
+ "awd_min_amd_letter_date": "2025-12-30",
+ "awd_max_amd_letter_date": "2025-12-30",
+ "awd_abstract_narration": "The digital revolution has generated a vast volume of interconnected data, often represented as graphs, which is pertinent to numerous critical real-world applications. This has led to the increasing prevalence of Graph Neural Networks (GNNs), a technique that extends the benefits of Artificial Intelligence (AI) to graph-based applications. GNNs hold promising potential to significantly impact society, from accelerating drug discovery and preventing supply chain disruptions, to averting cascading power grid failures and identifying misinformation on social media. However, the actualization of such potential is currently impeded by computational inefficiencies caused by the colossal size and intricate nature (such as extreme sparsity and irregularity) of graphs, which pose challenges to the practical deployment of GNNs. This project aims to bridge the gap between the computational efficiency required for GNNs and their current performance, primarily due to the uniquely heavy load of communication required in GNN computation. In addition, the project enriches the educational experience of undergraduate and graduate students in the US by enhancing the quality of AI and system-related courses and outreach activities at the University of Rochester and Indiana University. Successful completion of this research project can unlock the immense potential of GNNs to solve problems in fields of medicine, public infrastructure, and economic development, among many other issues critical to the well-functioning of the republic and the prosperity of its economy. \r\n\r\nThis project aims to develop a revolutionary communication reduction method that organically integrates on-the-fly versatile graph locality enhancement and high-ratio compression through software-hardware co-design. The research is structured around three primary thrusts: (1) The development of an on-the-fly graph locality enhancer via hardware-software co-design, providing significant versatility and additional reductions in communication demands compared to current leading methods. (2) The creation of an efficient lossy compressor that enables high-ratio, error-bounded compression and decompression for graph data, including both graph embedding and topology information. (3) The investigation into methods for effectively combining the graph locality enhancer and graph compressor, allowing them to mutually benefit each other. These strategies together directly address the persistent communication bottlenecks in GNNs and unleash their potential for societal benefits. Moreover, this project aims to resolve the following query: whether a collaborative integration of locality enhancement and data compression, the two most prevalent communication optimization approaches, can provide a ground-breaking solution to general graph problems.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Tong",
+   "pi_last_name": "Geng",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Tong Geng",
+   "pi_email_addr": "tg62@rice.edu",
+   "nsf_id": "000894956",
+   "pi_start_date": "2025-12-30",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "William Marsh Rice University",
+  "inst_street_address": "6100 MAIN ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "HOUSTON",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "7133484820",
+  "inst_zip_code": "77005",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "TX07",
+  "org_lgl_bus_name": "WILLIAM MARSH RICE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "K51LECU1G8N3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "William Marsh Rice University",
+  "perf_str_addr": "6100 MAIN ST",
+  "perf_city_name": "HOUSTON",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "77005",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "TX07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "779800",
+   "pgm_ele_name": "Software & Hardware Foundation"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7923",
+   "pgm_ref_txt": "SMALL PROJECT"
+  },
+  {
+   "pgm_ref_code": "7942",
+   "pgm_ref_txt": "HIGH-PERFORMANCE COMPUTING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 264299.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,130 @@
+{
+ "awd_id": "2622018",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Mechanistic studies of cilium proteins in cell signaling",
+ "cfda_num": "47.074",
+ "org_code": "08090000",
+ "po_phone": "7032924251",
+ "po_email": "partigas@nsf.gov",
+ "po_sign_block_name": "Pablo Artigas",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2026-12-31",
+ "tot_intn_awd_amt": 1371381.0,
+ "awd_amount": 447490.0,
+ "awd_min_amd_letter_date": "2026-03-23",
+ "awd_max_amd_letter_date": "2026-03-23",
+ "awd_abstract_narration": "This award is funded in whole or in part under the American Rescue Plan Act of 2021 (Public Law 117-2).\r\n\r\nMost cells in our body have a primary cilium (a single hair-like projection on their cell surface) that allows them to interact with each other via chemical signals. This ancient and mysterious organelle acts like a radio antenna, allowing cells to receive different information, depending on which kinds of receptors their antenna contains. Gene mutations affecting ciliary signaling have been implicated in a host of diseases that result in the malformation and dysfunction of multiple organs. This project focuses on primary cilia in the developing brain. During brain formation, the progenitor cells that give rise to nerve cells (neurons) coordinate with each other to make sure that specific type of neurons are produced in the correct location at the right time. Surprisingly little is known about which receptors in their primary cilia allow effective communication. This project will document the full catalog of receptors situated in the primary cilia of neural progenitor cells using novel techniques that selectively label cilium proteins with a special tag named biotin, and then identify these marked proteins using mass spectrometry. It will also decipher the mechanisms by which some of these proteins influence developmental decisions. Pilot studies have already identified proteins previously shown to control brain development that are unexpectedly operating in the cilium. Overall, the results of this project will provide novel insights into how neural cell progenitors coordinate to build the brain. They advance our understanding of how brain development works and will also help us to better understand brain developmental disorders. In addition, this project will engage local K-12 students and high school teachers in laboratory research, aiming to inspire a sustained interest in the biological sciences among local youth, as well as implementing an integrated educational program to promote participation and retention of students in biological research. These activities will substantially improve education in life science in the California Central Valley.\r\n\r\nNeural progenitors in the developing brain (also known as Radial Glia, RG) produce all of the brain\u2019s neurons in a time- and space-specific manner. Different neuronal types are generated at distinct developmental stages and in discrete brain regions. This process is highly coordinated via cell signaling sensed by the RG primary cilia. Defects in cilium function lead to ciliopathies, a wide-ranging spectrum of disorders that usually involve brain structural defects. Yet a systematic understanding of RG cilium signaling pathways is lacking. This project will identify new signaling proteins in RG cilia by leveraging a new proximity labeling tool (TurboID) and a novel transgenic mouse model in which TurboID is selectively expressed in the cilium of RG cells. Quantitative proteomic studies with rigorous controls will reveal bona fide cilium proteins operating in discrete brain regions and across different developmental stages. Pilot studies with cilium-targeted TurboID have surprisingly revealed cilium localization of a protein previously reported to regulate neurogenesis through undetermined mechanisms. Preliminary data show that this protein operates in the cilium to regulate Hedgehog signaling, the best-described pathway in the cilium. Investigating the interaction between this new cilium protein and Hedgehog signaling will reveal new regulatory mechanisms in embryonic neurogenesis, and demonstrate how cilium proteomics can help solve standing long-questions in brain development. By systemically unveiling the signaling pathways used by RG cilia with spatiotemporal resolution, this project will also chart new directions for future neurodevelopmental studies.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "IOS",
+ "org_div_long_name": "Division Of Integrative Organismal Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Xuecai",
+   "pi_last_name": "Ge",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Xuecai Ge",
+   "pi_email_addr": "xuecaig@ucr.edu",
+   "nsf_id": "000824448",
+   "pi_start_date": "2026-03-23",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Riverside",
+  "inst_street_address": "200 UNIVERSTY OFC BUILDING",
+  "inst_street_address_2": "",
+  "inst_city_name": "RIVERSIDE",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "9518275535",
+  "inst_zip_code": "92521",
+  "inst_country_name": "United States",
+  "cong_dist_code": "39",
+  "st_cong_dist_code": "CA39",
+  "org_lgl_bus_name": "REGENTS OF THE UNIVERSITY OF CALIFORNIA AT RIVERSIDE",
+  "org_prnt_uei_num": "GH98ZGGP6RR5",
+  "org_uei_num": "MR5QC5FCAVH5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California-Riverside",
+  "perf_str_addr": "200 UNIVERSTY OFC BUILDING",
+  "perf_city_name": "RIVERSIDE",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "92521",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "39",
+  "perf_st_cong_dist": "CA39",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "771200",
+   "pgm_ele_name": "Organization"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "102Z",
+   "pgm_ref_txt": "COVID-Disproportionate Impcts Inst-Indiv"
+  },
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7218",
+   "pgm_ref_txt": "RET SUPP-Res Exp for Tchr Supp"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  },
+  {
+   "pgm_ref_code": "9251",
+   "pgm_ref_txt": "REU SUPP-Res Exp for Ugrd Supp"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002526DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 171385.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2025,
+   "fund_oblg_amt": 276103.0
+  }
+ ],
+ "por": null
+}

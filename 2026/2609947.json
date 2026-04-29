@@ -1,0 +1,98 @@
+{
+ "awd_id": "2609947",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "REU Site: Graph Learning and Network Analysis: from Foundations to Applications (GraLNA)",
+ "cfda_num": "47.070",
+ "org_code": "05010000",
+ "po_phone": "7032920000",
+ "po_email": "amarcus@nsf.gov",
+ "po_sign_block_name": "Andrian Marcus",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2026-12-31",
+ "tot_intn_awd_amt": 371995.0,
+ "awd_amount": 152143.0,
+ "awd_min_amd_letter_date": "2026-01-20",
+ "awd_max_amd_letter_date": "2026-01-20",
+ "awd_abstract_narration": "This project establishes a new Research Experiences for Undergraduates (REU) Site hosted by the Department of Computer Science at UNC Greensboro. Ten students will receive research training each summer in the foundations of graph machine learning and network analysis and their concrete applications in real-life networks. Graphs and networks have become ubiquitous in various scientific disciplines ranging from the Internet of Things, online social networks, brain networks, and molecules to protein-protein interaction networks. Analysis of large-scale networks can bring significant advances to our understanding of complex systems. Existing methods are purely empirical or lack in-depth foundational exploration, thus limited in processing complex graph and network data. This project aims to provide students the opportunity to undertake cutting-edge research in graphs and networks at a major research institute. The research training on Graph Learning and Network Analysis (GraLNA ) will contribute to developing a competitive next-generation network and AI workforce. Through various activities such as orientation workshops, invited lectures, hands-on projects, presentations, demos, and other professional development opportunities, undergraduate students will also enhance their professional skills.\r\n\r\nThe first objective of this GraLNA project is to provide an experience of doing solid research for a diverse group of students especially those from Primarily Undergraduate Institutions. Students will gain an increased proficiency in research skills as well as oral and written communication skills. The second objective is to advance the theoretical understanding of graph learning and optimization, and to also develop new approaches to handling diverse types of complexities in graph and network data. Notable types of complexities include the distributed nature of many real-world graph data, privacy concerns arising from sensitive relationships and interactions encoded in graphs and networks, and specialized network data that involves rich domain knowledge and regulatory constraints. Student participants will engage with research projects centered around distributed graph analysis, federated learning, optimization, private graph analysis, network security, and structural and functional brain network analysis. The third objective of this project is to provide for both student participants and faculty mentors professional training and growth through a series of professional development activities and also provide junior faculty and Ph.D. students mentoring and co-advising experience respectively.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Chunjiang",
+   "pi_last_name": "Zhu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Chunjiang Zhu",
+   "pi_email_addr": "czhu@cs.odu.edu",
+   "nsf_id": "000858894",
+   "pi_start_date": "2026-01-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Old Dominion University Research Foundation",
+  "inst_street_address": "4111 MONARCH WAY STE 204",
+  "inst_street_address_2": "",
+  "inst_city_name": "NORFOLK",
+  "inst_state_code": "VA",
+  "inst_state_name": "Virginia",
+  "inst_phone_num": "7576834293",
+  "inst_zip_code": "23508",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "VA03",
+  "org_lgl_bus_name": "OLD DOMINION UNIVERSITY RESEARCH FOUNDATION",
+  "org_prnt_uei_num": "DSLXBD7UWRV6",
+  "org_uei_num": "DSLXBD7UWRV6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Old Dominion University Research Foundation",
+  "perf_str_addr": "4111 MONARCH WAY STE 204",
+  "perf_city_name": "NORFOLK",
+  "perf_st_code": "VA",
+  "perf_st_name": "Virginia",
+  "perf_zip_code": "23508",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "VA03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "113900",
+   "pgm_ele_name": "RSCH EXPER FOR UNDERGRAD SITES"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9250",
+   "pgm_ref_txt": "REU SITE-Res Exp for Ugrd Site"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 152143.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,98 @@
+{
+ "awd_id": "2540890",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Long-term Cryopreservation of Organs by Electromagnetic Waves-Facilitated Vitrification and Rewarming",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032922390",
+ "po_email": "rbardhan@nsf.gov",
+ "po_sign_block_name": "Rizia Bardhan",
+ "awd_eff_date": "2026-06-01",
+ "awd_exp_date": "2031-05-31",
+ "tot_intn_awd_amt": 548298.0,
+ "awd_amount": 548298.0,
+ "awd_min_amd_letter_date": "2026-02-24",
+ "awd_max_amd_letter_date": "2026-02-24",
+ "awd_abstract_narration": "Many deaths in the U.S. each year are attributed to end-stage organ failure. Organ replacement could prevent many of these deaths.  However, many patients added to transplant waiting lists do not receive organ transplants. There is a shortage of organ donors, and many organs are discarded because they cannot be preserved for more than a few hours.  Long-term preservation requires storage at very low temperatures. Tissue damage can occur during cooling and rewarming because of ice formation among other issues.  An alternative approach is vitrification, which preserves samples in a gel-like state. This CAREER project will develop new technologies for organ vitrification by applying electromagnetic waves to suppress ice formation and avoid thermomechanical stress fractures.  A combination of experimental and theoretical studies will lead to an effective vitrification strategy that overcomes problems associated with preservation at low temperatures.  The CAREER project will provide opportunities for students to participate in the research.  The research team will conduct outreach to K-12 schools, community colleges and local communities in collaboration with the Point Defiance Zoo and Aquarium. These efforts will empower young talent in STEM fields and promote public understanding of challenging problems in biomedical engineering.\r\n\r\nLong-term cryopreservation and biobanking of human organs can address the severe organ shortage crisis in transplantation and save the lives of millions of patients with organ failure each year. Owing to the complexity and large size of most organs, vitrification remains the most promising approach for achieving long-term organ cryopreservation. However, organ vitrification remains an unsolved problem due to grand challenges, including crystallization and devitrification during cooling and rewarming, cytotoxicity associated with highly concentrated vitrification solutions, and thermomechanical stresses that lead to fractures and damage, particularly during rewarming. This CAREER project will overcome longstanding barriers and establish technologies for organ cryopreservation through three objectives: (1) investigating the fundamental quantum physics underlying vitrification which include electromagnetic field interactions, and dielectric polarization and relaxation in multiscale biological systems; (2) advancing technologies that synergistically utilize single-mode electromagnetic resonance and cryoprotective agents to suppress ice formation for vitrification, and (3) integrating the resulting technologies and assessing their effectiveness through vitrification and rewarming of a rabbit kidney model. Outcomes will result in long-term organ preservation that substantially increases the availability of transplant organs and benefits fields including bioconservation, food preservation, and biobanking.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Zhiquan",
+   "pi_last_name": "Shu",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Zhiquan Shu",
+   "pi_email_addr": "zqshu@uw.edu",
+   "nsf_id": "000868479",
+   "pi_start_date": "2026-02-24",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Washington",
+  "inst_street_address": "4333 BROOKLYN AVE NE",
+  "inst_street_address_2": "",
+  "inst_city_name": "SEATTLE",
+  "inst_state_code": "WA",
+  "inst_state_name": "Washington",
+  "inst_phone_num": "2065434043",
+  "inst_zip_code": "981951016",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "WA07",
+  "org_lgl_bus_name": "UNIVERSITY OF WASHINGTON",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "HD1WMN6945W6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Washington Tacoma",
+  "perf_str_addr": "1900 Commerce Street",
+  "perf_city_name": "Tacoma",
+  "perf_st_code": "WA",
+  "perf_st_name": "Washington",
+  "perf_zip_code": "984023112",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "06",
+  "perf_st_cong_dist": "WA06",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "534500",
+   "pgm_ele_name": "Engineering of Biomed Systems"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 548298.0
+  }
+ ],
+ "por": null
+}

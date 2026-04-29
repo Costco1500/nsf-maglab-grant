@@ -1,0 +1,110 @@
+{
+ "awd_id": "2607428",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: Energy Conversion Beyond the First Law of Thermodynamics in Non-Equilibrium Plasmas",
+ "cfda_num": "47.049",
+ "org_code": "03010000",
+ "po_phone": "7032927382",
+ "po_email": "vlukin@nsf.gov",
+ "po_sign_block_name": "Vyacheslav (Slava) Lukin",
+ "awd_eff_date": "2025-12-01",
+ "awd_exp_date": "2026-06-30",
+ "tot_intn_awd_amt": 474996.0,
+ "awd_amount": 286688.0,
+ "awd_min_amd_letter_date": "2025-11-21",
+ "awd_max_amd_letter_date": "2025-11-21",
+ "awd_abstract_narration": "This award supports a collaborative effort at West Virginia University and the University of New Hampshire to study energy conversion in weakly collisional plasmas.  One of the most challenging problems in the study of plasmas - gases hot enough that electrons come apart from the atoms - is understanding how energy is converted between electromagnetic fields and the thermal energy of the plasma, which is the energy associated with random motion of the electrically charged particles.  This is an important problem across many types of plasmas, including plasmas in space and the very hot plasmas that are used in fusion energy development.  These plasmas, where collisions between particles are very rare, are most often far from local thermodynamic equilibrium (LTE), which means that one cannot even define a temperature in the traditional sense. This project builds on a recent result quantifying energy conversion in non-LTE plasmas to perform the first systematic study of the non-LTE energy conversion in weakly collisional plasmas.\r\n\r\nThe project will employ state-of-the-art particle-in-cell (PIC) simulations and satellite data from the Magnetospheric Multiscale (MMS) mission.  Parametric simulations of two-dimensional magnetic reconnection and turbulence will be used to understand the dependence of thermal energy conversion on ambient plasma parameters. Secondary islands and flux ropes will be studied in two-dimensional and three-dimensional magnetic reconnection since they are known to be sites of particle acceleration and non-LTE dynamics. Finally, the theoretical formalism will be generalized to account for energy in both random motion and bulk motion and it will be used to study energy conversion in two-dimensional reconnection and turbulence.  The project will directly contribute to the study of energy conversion in eruptive flares in the solar atmosphere, geomagnetic substorms that produce aurora and space weather impacts, and the heating of the solar wind; it will also set the stage for application in other areas of plasma science, including high energy density and fusion plasmas.  The collaborative award is co-funded by the Plasma Physics program in the Division of Physics and the Magnetospheric Physics program in the Division of Atmospheric and Geospace Sciences.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "PHY",
+ "org_div_long_name": "Division Of Physics",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Paul",
+   "pi_last_name": "Cassak",
+   "pi_mid_init": "A",
+   "pi_sufx_name": "",
+   "pi_full_name": "Paul A Cassak",
+   "pi_email_addr": "pcassak@clemson.edu",
+   "nsf_id": "000514999",
+   "pi_start_date": "2025-11-21",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Clemson University",
+  "inst_street_address": "201 SIKES HALL",
+  "inst_street_address_2": "",
+  "inst_city_name": "CLEMSON",
+  "inst_state_code": "SC",
+  "inst_state_name": "South Carolina",
+  "inst_phone_num": "8646562424",
+  "inst_zip_code": "296340001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "03",
+  "st_cong_dist_code": "SC03",
+  "org_lgl_bus_name": "CLEMSON UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "H2BMNX7DSKU8"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Clemson University",
+  "perf_str_addr": "201 SIKES HALL",
+  "perf_city_name": "CLEMSON",
+  "perf_st_code": "SC",
+  "perf_st_name": "South Carolina",
+  "perf_zip_code": "296340001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "03",
+  "perf_st_cong_dist": "SC03",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "124200",
+   "pgm_ele_name": "PLASMA PHYSICS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "8396",
+   "pgm_ref_txt": "Clean Energy Technology"
+  },
+  {
+   "pgm_ref_code": "8092",
+   "pgm_ref_txt": "Space Weather Research"
+  },
+  {
+   "pgm_ref_code": "160Z",
+   "pgm_ref_txt": "Fusion Enabling Science & Technology"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 286688.0
+  }
+ ],
+ "por": null
+}

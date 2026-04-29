@@ -1,0 +1,93 @@
+{
+ "awd_id": "2534194",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Quantifying the Impact of Cloud-Surface-Coupling on Aerosol-Cloud Interactions over Land",
+ "cfda_num": "47.050",
+ "org_code": "06020000",
+ "po_phone": "7032924715",
+ "po_email": "nanderso@nsf.gov",
+ "po_sign_block_name": "Nicholas Anderson",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2029-02-28",
+ "tot_intn_awd_amt": 799030.0,
+ "awd_amount": 799030.0,
+ "awd_min_amd_letter_date": "2026-02-27",
+ "awd_max_amd_letter_date": "2026-02-27",
+ "awd_abstract_narration": "Small particles in the atmosphere, known as aerosol, play a significant role in cloud and precipitation development.  It has been shown that clouds that have a significant connection to the lowest layer of the atmosphere are more affected by aerosol than clouds that are disconnected.  The research in this award will determine how well that theory holds over different land surface types, such as urban, forested, and coastal regions.  The national importance of this work is related to improving understanding and numerical modeling of clouds and precipitation.  Multiple early-career researchers will be trained, fostering the next generation of scientists. \r\n\r\nThe goal of this award is to improve understanding of aerosol-cloud interactions, and more specifically, their relationship to cloud-surface coupling.  The research team will use data from ground, airborne, and space sensors, combined with machine learning and numerical simulations, to address the primary scientific question:  How does cloud-surface coupling influence aerosol-cloud interactions under varying atmospheric conditions and surface types?\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "GEO",
+ "org_dir_long_name": "Directorate for Geosciences",
+ "div_abbr": "AGS",
+ "org_div_long_name": "Division of Atmospheric and Geospace Sciences",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Zhanqing",
+   "pi_last_name": "Li",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Zhanqing Li",
+   "pi_email_addr": "zli@atmos.umd.edu",
+   "nsf_id": "000234615",
+   "pi_start_date": "2026-02-27",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Maryland, College Park",
+  "inst_street_address": "3112 LEE BUILDING",
+  "inst_street_address_2": "",
+  "inst_city_name": "COLLEGE PARK",
+  "inst_state_code": "MD",
+  "inst_state_name": "Maryland",
+  "inst_phone_num": "3014056269",
+  "inst_zip_code": "207425100",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "MD04",
+  "org_lgl_bus_name": "UNIVERSITY OF MARYLAND, COLLEGE PARK",
+  "org_prnt_uei_num": "NPU8ULVAAS23",
+  "org_uei_num": "NPU8ULVAAS23"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Maryland, College Park",
+  "perf_str_addr": "3112 LEE BUILDING",
+  "perf_city_name": "COLLEGE PARK",
+  "perf_st_code": "MD",
+  "perf_st_name": "Maryland",
+  "perf_zip_code": "207425100",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "MD04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "152500",
+   "pgm_ele_name": "Physical & Dynamic Meteorology"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 799030.0
+  }
+ ],
+ "por": null
+}

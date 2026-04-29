@@ -1,0 +1,93 @@
+{
+ "awd_id": "2545233",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "A Generalizable Platform for Adaptive Control of Complex Biological Systems",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032922390",
+ "po_email": "rbardhan@nsf.gov",
+ "po_sign_block_name": "Rizia Bardhan",
+ "awd_eff_date": "2026-09-01",
+ "awd_exp_date": "2029-08-31",
+ "tot_intn_awd_amt": 400000.0,
+ "awd_amount": 400000.0,
+ "awd_min_amd_letter_date": "2026-01-29",
+ "awd_max_amd_letter_date": "2026-01-29",
+ "awd_abstract_narration": "Researchers who study human diseases or test new drugs often use microfluidic devices that contain embedded cells that mimic the behavior of specific organs.  The usual approach is to make a change in the cells\u2019 environment and observe changes in the health of the cells. This project will expand that approach by finding ways to control the health of the cells as their environment changes.  The project will create an \u201corgan-on-a-controller\u201d system that controls the health and function of human liver cells called hepatocytes. The system will integrate three components: 1) miniature sensors that monitor multiple vital signs of the hepatocytes in real-time, such as protein production and metabolite levels; 2) a computer model that learns how the cells respond to different drugs or nutrients; and 3) an intelligent control system that uses this knowledge to automatically adjust the input to the cells so that a particular cellular health state and function can be achieved. This approach will keep cells healthy and will guide unhealthy cells from a diseased state, such as fatty liver disease, back toward a healthy one. The technology will create a powerful tool that can accelerate the discovery of safer and more effective drugs, advance personalized medicine, reduce the need for animal testing, and provide a deeper understanding of complex chronic diseases. Results will help advance new concepts in biotechnology and advanced biomanufacturing. \r\n\r\nA fundamental gap exists in our ability to dynamically control complex biological systems. Current in vitro microphysiological systems (\u201corgans-on-chips\u201d) are largely open-loop, precluding the active regulation of cellular function based on real-time feedback. This project aims to address this knowledge gap by creating a first-of-its-kind \u201corgan-on-a-controller\u201d platform that integrates multiplexed biosensing, predictive modeling, and adaptive closed-loop control to actively steer cellular function. Using primary human hepatocytes as a biologically relevant model system, this project will design an integrated microfluidic platform for the simultaneous, real-time measurement of key secreted factors and intracellular reporters of transcription factor activity. Our approach will provide a continuous, multi-parameter view of the cellular state with high temporal accuracy. Further, a library of predictive mathematical models (transfer functions) will be developed that describe the dynamic input-output relationships of hepatocytes in response to metabolic and inflammatory stimuli. A sophisticated model predictive control will be implemented and validated to actively maintain hepatocyte homeostasis under inflammatory challenge and steer cells from a disease state toward a healthy phenotype. By closing the loop between sensing and actuation, the platform will be inherently adaptive, learning from cellular responses to account for biological variability and perturbation.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Abhinav",
+   "pi_last_name": "Bhushan",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Abhinav Bhushan",
+   "pi_email_addr": "abhushan@iit.edu",
+   "nsf_id": "000720874",
+   "pi_start_date": "2026-01-29",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Illinois Institute of Technology",
+  "inst_street_address": "10 W 35TH ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "CHICAGO",
+  "inst_state_code": "IL",
+  "inst_state_name": "Illinois",
+  "inst_phone_num": "3125673035",
+  "inst_zip_code": "606163717",
+  "inst_country_name": "United States",
+  "cong_dist_code": "01",
+  "st_cong_dist_code": "IL01",
+  "org_lgl_bus_name": "ILLINOIS INSTITUTE OF TECHNOLOGY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "E2NDENMDUEG8"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Illinois Institute of Technology",
+  "perf_str_addr": "3440 South Dearborn St",
+  "perf_city_name": "Chicago",
+  "perf_st_code": "IL",
+  "perf_st_name": "Illinois",
+  "perf_zip_code": "606165074",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "01",
+  "perf_st_cong_dist": "IL01",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "534500",
+   "pgm_ele_name": "Engineering of Biomed Systems"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 400000.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,114 @@
+{
+ "awd_id": "2548278",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "REU Site: Cybersecurity Research of Unmanned Aerial Vehicles",
+ "cfda_num": "47.070",
+ "org_code": "05010000",
+ "po_phone": "7032928104",
+ "po_email": "shabagch@nsf.gov",
+ "po_sign_block_name": "Sharmistha Bagchi-Sen",
+ "awd_eff_date": "2026-10-01",
+ "awd_exp_date": "2029-09-30",
+ "tot_intn_awd_amt": 449465.0,
+ "awd_amount": 449465.0,
+ "awd_min_amd_letter_date": "2026-04-14",
+ "awd_max_amd_letter_date": "2026-04-14",
+ "awd_abstract_narration": "This award supports a Research Experience for Undergraduates (REU) Site at Embry-Riddle Aeronautical University (ERAU), Daytona Beach, Florida. Each summer, ten motivated undergraduates from universities across the United States participate in a rigorous 10-week Unmanned Aerial Vehicles (UAV) cybersecurity research program. The program combines faculty-mentored research with professional development activities designed to prepare students for careers in cybersecurity and/or graduate school. The project's novelties include vulnerability assessment and the development and testing of new cyber-resilient algorithms to safeguard UAVs. More broadly, the Site advances UAV security research while equipping students with essential research skills through structured faculty mentorships. The training is designed to prepare students with skills and tools to thrive in graduate school and future careers in the cybersecurity field.\r\n\r\nThe REU Site focuses on enhancing UAV security through faculty-guided research projects. Participants investigate cyber-resilient UAV operation and simulations; secure navigation including Global Positioning System (GPS) spoofing detection and mitigation; and AI-based anomaly and intrusion detection. The research process includes systematic literature reviews, hypothesis development, testbed creation for data collection, data processing, technical seminars, and workshops in Artificial Intelligence (AI) and cybersecurity. Throughout the program, students gain valuable experience presenting their findings, with mid-term results showcased at the Daytona Museum of Arts and Sciences (MOAS) and final outcomes at the ERAU Summer Symposium. The key objectives of this Site are: (1) Increase the number of high-quality cybersecurity professionals, (2) Broaden STEM participation by enhancing recruitment efforts for veterans, individuals with diverse socioeconomical backgrounds and under-resources institutions, (3) Inspire and empower undergraduates to confidently pursue graduate degrees, and (4) Provide undergraduates with professional skills for their future careers. By leveraging Embry-Riddle\u2019s state-of-the-art facilities, research labs, and faculty expertise, the program cultivates interest in cybersecurity and develops the research skills of undergraduate students, contributing to cybersecurity education, training, and workforce development.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Laxima",
+   "pi_last_name": "Niure Kandel",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Laxima Niure Kandel",
+   "pi_email_addr": "niurekal@erau.edu",
+   "nsf_id": "000858481",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Mustafa",
+   "pi_last_name": "Akbas",
+   "pi_mid_init": "I",
+   "pi_sufx_name": "",
+   "pi_full_name": "Mustafa I Akbas",
+   "pi_email_addr": "akbasm@erau.edu",
+   "nsf_id": "000746021",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Embry-Riddle Aeronautical University",
+  "inst_street_address": "1 AEROSPACE BLVD",
+  "inst_street_address_2": "",
+  "inst_city_name": "DAYTONA BEACH",
+  "inst_state_code": "FL",
+  "inst_state_name": "Florida",
+  "inst_phone_num": "3862267695",
+  "inst_zip_code": "321143910",
+  "inst_country_name": "United States",
+  "cong_dist_code": "06",
+  "st_cong_dist_code": "FL06",
+  "org_lgl_bus_name": "EMBRY-RIDDLE AERONAUTICAL UNIVERSITY, INC.",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "U5MMBAC9XAM5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Embry-Riddle Aeronautical University",
+  "perf_str_addr": "1 AEROSPACE BLVD",
+  "perf_city_name": "DAYTONA BEACH",
+  "perf_st_code": "FL",
+  "perf_st_name": "Florida",
+  "perf_zip_code": "321143910",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "06",
+  "perf_st_cong_dist": "FL06",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "113900",
+   "pgm_ele_name": "RSCH EXPER FOR UNDERGRAD SITES"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "075Z",
+   "pgm_ref_txt": "Artificial Intelligence (AI)"
+  },
+  {
+   "pgm_ref_code": "9250",
+   "pgm_ref_txt": "REU SITE-Res Exp for Ugrd Site"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 449465.0
+  }
+ ],
+ "por": null
+}

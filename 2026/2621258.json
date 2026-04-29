@@ -1,0 +1,134 @@
+{
+ "awd_id": "2621258",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Evolutionary biomechanics and functional morphology of salamander locomotion",
+ "cfda_num": "47.074",
+ "org_code": "08090000",
+ "po_phone": "7032927380",
+ "po_email": "kdickson@nsf.gov",
+ "po_sign_block_name": "Kathryn Dickson",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2029-06-30",
+ "tot_intn_awd_amt": 1066956.0,
+ "awd_amount": 628049.0,
+ "awd_min_amd_letter_date": "2026-03-26",
+ "awd_max_amd_letter_date": "2026-03-26",
+ "awd_abstract_narration": "How tetrapods, four footed animals, became terrestrial was a pivotal event in vertebrate evolution that set the stage for the diversification of tetrapods thereafter. The locomotor capabilities of early tetrapods are often modeled with extant salamanders since the latter have a generalized tetrapod body plan. Yet, salamanders exhibit tremendous morphological diversity across environments, providing a framework to assess the mechanical requirements for terrestrial locomotion by comparing morphological change across carefully matched evolutionary lineages. The greater effects of gravity may impose biomechanical constraints that preclude certain salamanders from moving on land, but the habitat that salamanders occupy differs between developmental strategies. Metamorphosis involves the development of an animal across two or more distinct life stages but can be biphasic (aquatic larvae to terrestrial adults) or multi-phasic (aquatic larvae to terrestrial juveniles to aquatic adults) whereas direct development remains in one environment. Thus, biomechanical constraints may be stronger in terrestrial direct developers than biphasic metamorphers since the former do not experience an aquatic stage. This project will integrate physiology, engineering, and evolutionary biology to examine how the interplay between habitat preference and developmental strategy affects the relationship between the structure and function of tissues (e.g., bones) and whole-organism performance (e.g., locomotion). Students will receive research training through a new Course-Based Undergraduate Research Experience on Organismal Form and Function and Professional Research Experience for Post-baccalaureates in Biology program. In addition, \u201cSalamander Safaris\u201d will be hosted during Amphibian Week to promote the participation of students in STEM. \r\n\r\nLocomotion places some of the highest physical demands (\u2018loads\u2019) on bones and failure to withstand loads could cause fractures or even death in an animal, yet how bones evolved to support the loads imposed by aquatic vs. terrestrial environments is not well understood. Phylogenetic comparisons of whole-bone mechanics across ecologically diverse species will advance knowledge of how habitat and developmental strategy has shaped the evolutionary morphology of salamander limb bones. Investigators will quantify in vivo bone loading during terrestrial walking through synchronized 3D kinematics and kinetics. Investigators will then apply these loading data to collect the first dynamic measures of limb bone strength by integrating mechanical property testing and 3D digital image correlation. Finally, they will combine these techniques to examine how bone mechanics is affected by water-land and land-water transitions within a lifetime by comparing juveniles and adults from species with different developmental strategies (i.e., direct, biphasic, multiphasic). Bone strength is predicted to be highest in terrestrial direct developers lowest in paedomorphic aquatic salamanders, and intermediate in biphasic metamorphic salamanders. Stronger bones likely assist terrestrial species to withstand internal (muscle) and external (ground reaction forces) loads and then transfer this energy into propulsion. Compared to the femur, the humerus is expected to evolve at faster rates based on the multi-functional role of forelimbs (e.g., digging, reproduction, locomotion) that is likely less constrained compared to hindlimbs whose primary role is for generating propulsion. Findings from this work will contribute new insights into the mechanical requirements of becoming terrestrial.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "IOS",
+ "org_div_long_name": "Division Of Integrative Organismal Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Sandy",
+   "pi_last_name": "Kawano",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sandy M Kawano",
+   "pi_email_addr": "brr3ph@virginia.edu",
+   "nsf_id": "000652349",
+   "pi_start_date": "2026-03-26",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Virginia Main Campus",
+  "inst_street_address": "1001 EMMET ST N",
+  "inst_street_address_2": "",
+  "inst_city_name": "CHARLOTTESVILLE",
+  "inst_state_code": "VA",
+  "inst_state_name": "Virginia",
+  "inst_phone_num": "4349244270",
+  "inst_zip_code": "229034833",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "VA05",
+  "org_lgl_bus_name": "RECTOR & VISITORS OF THE UNIVERSITY OF VIRGINIA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "JJG6HU8PA4S5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Virginia Main Campus",
+  "perf_str_addr": "1001 EMMET ST N",
+  "perf_city_name": "CHARLOTTESVILLE",
+  "perf_st_code": "VA",
+  "perf_st_name": "Virginia",
+  "perf_zip_code": "229034833",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "VA05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "765800",
+   "pgm_ele_name": "Physiol Mechs & Biomechanics"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "9179",
+   "pgm_ref_txt": "GRADUATE INVOLVEMENT"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002829DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002728DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002526DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 130640.0
+  },
+  {
+   "fund_oblg_fiscal_yr": 2025,
+   "fund_oblg_amt": 497409.0
+  }
+ ],
+ "por": null
+}

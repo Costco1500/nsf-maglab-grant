@@ -1,0 +1,93 @@
+{
+ "awd_id": "2601247",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Brave new whorl: Vortex ring impingement on concave surfaces",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927030",
+ "po_email": "rjoslin@nsf.gov",
+ "po_sign_block_name": "Ron Joslin",
+ "awd_eff_date": "2025-12-01",
+ "awd_exp_date": "2026-05-31",
+ "tot_intn_awd_amt": 309956.0,
+ "awd_amount": 31559.0,
+ "awd_min_amd_letter_date": "2025-12-04",
+ "awd_max_amd_letter_date": "2025-12-04",
+ "awd_abstract_narration": "Vortex ring interactions with solid and deformable surfaces abound in nature and engineering flows. This situation is particularly relevant to the problem of replacement speech following a laryngectomy, where unsteady flow exiting a tracheoesophageal prosthesis produces pulsatile vortex rings that impinge on the curved wall of the esophagus. The resultant esophageal pressure field is responsible for successfully producing tracheoesophageal (i.e., replacement) speech. As such, understanding the mechanics that arise as vortex rings impact curved surfaces, in particular the pressure loading that is produced, could lead to improved success rates of replacement speech. This work is also more broadly applicable to both biological and engineering flows, such as cardiac hemodynamics, fluidic energy harvesting, wall-bounded turbulence, etc. The physics of these interactions will be investigated via flow visualization and both two-dimensional and tomographic particle image velocimetry. Acquisition of the velocity fields will enable determination of vorticity topologies, pressure field estimation, and identification of pressure source terms, as well as the resultant wall loading that arises during these interactions. This proposal blends the research efforts with a novel outreach plan to help high-school choral students envision how an interest in artistic expression in voice can lead to a career in science and engineering. \r\n\r\nThe proposed work plan will explore the mechanics of vortex ring-surface interactions with both hemispherical and cylindrical cavities. Flow visualization and particle image velocimetry will be utilized to explore how a primary vortex ring approaching a cavity induces flow on the surface of the cavity, and subsequently causes the flow to separate and roll-up into a secondary vortex ring, and potentially develop azimuthal instabilities. This interaction will be investigated in both axisymmetric (hemispherical) and two-dimensional cavity geometries as a function of cavity radius relative to the primary vortex ring radius. The pressure loading that develops on the concave surface will also be quantified to provide insight into the fluid-structure interaction. The outcomes from this research plan will improve success rates of tracheoesophageal speech. The project will also facilitate the training and education of one graduate and multiple undergraduate students. Finally, the outreach program will inspire high-school students to pursue careers in science and engineering fields, while also providing paid summer research experiences for two of them.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Byron",
+   "pi_last_name": "Erath",
+   "pi_mid_init": "D",
+   "pi_sufx_name": "",
+   "pi_full_name": "Byron D Erath",
+   "pi_email_addr": "bdeeme@rit.edu",
+   "nsf_id": "000641483",
+   "pi_start_date": "2025-12-04",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Rochester Institute of Tech",
+  "inst_street_address": "1 LOMB MEMORIAL DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "ROCHESTER",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "5854752499",
+  "inst_zip_code": "146235603",
+  "inst_country_name": "United States",
+  "cong_dist_code": "25",
+  "st_cong_dist_code": "NY25",
+  "org_lgl_bus_name": "ROCHESTER INSTITUTE OF TECHNOLOGY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "J6TWTRKC1X14"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Rochester Institute of Tech",
+  "perf_str_addr": "1 LOMB MEMORIAL DR",
+  "perf_city_name": "ROCHESTER",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "146235603",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "25",
+  "perf_st_cong_dist": "NY25",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "144300",
+   "pgm_ele_name": "FD-Fluid Dynamics"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002223DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2022,
+   "fund_oblg_amt": 31559.0
+  }
+ ],
+ "por": null
+}

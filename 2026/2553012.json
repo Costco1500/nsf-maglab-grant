@@ -1,0 +1,118 @@
+{
+ "awd_id": "2553012",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "ERI: Vision-Simulation-Driven In-Situ Repair of Recoater Streaks in Laser Powder Bed Fusion",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7032922487",
+ "po_email": "jterpenn@nsf.gov",
+ "po_sign_block_name": "Janis Terpenny",
+ "awd_eff_date": "2026-07-01",
+ "awd_exp_date": "2028-06-30",
+ "tot_intn_awd_amt": 200000.0,
+ "awd_amount": 200000.0,
+ "awd_min_amd_letter_date": "2026-03-31",
+ "awd_max_amd_letter_date": "2026-03-31",
+ "awd_abstract_narration": "This Engineering Research Initiation (ERI) award will strengthen metal additive manufacturing by reducing defect-driven scrap and rework in laser powder bed fusion, a process used to produce geometrically complex metal parts for aerospace, biomedical, and energy systems. A common reason of build failure is the formation of streaks when the powder spreading recoater damages or disturbs. These streaks can trigger porosity and incomplete melting that propagate to later layers, degrading reliability and increasing cost, energy use, and material waste. This project will create a practical, in-process quality-control capability that observes each layer and applies the smallest safe corrective action only where it is needed. By turning layer images into risk-aware interventions, this work will advance the national interest by promoting the progress of metal additive manufacturing, supporting a more resilient industrial base through higher yield and less waste. Results will be integrated into course modules and laboratory exercises that train students in data-centric manufacturing. Outreach with regional manufacturers and community colleges will expand participation in manufacturing education and training and accelerate adoption of modern quality practices. \r\n\r\nThe technical goal of this project is to develop a within-layer detect-predict-decide-act loop that couples perception, modeling, and control under explicit safety and time limits. A lightweight vision model will segment and quantify recoater streaks on each layer in no more than one tenth of a second and will output geometry features with calibrated confidence. A layer-aware digital twin, implemented as a fast hybrid surrogate maps streak features, scan plan, and energy/cooling descriptors to a calibrated porosity-risk map and exposes a what-if interface that scores candidate repairs by predicted risk reduction and time cost. A minimal-intervention controller will then select among a compact action set, such as micro-remelt, selective re-scan, modest power/speed edits, or partial recoat, while enforcing machine and thermal guardrails and defaulting to no action when expected gains are small. Performance will be validated using synchronized layer images, standard machine logs, and micro computed tomography measurements, targeting at least a forty percent reduction in streak-region porosity with no more than a three percent increase in build time. Public releases of datasets, trained models, digital twin packages, baseline decision policies, and deployable repair tools will support replication and technology diffusion across institutions and small manufacturers.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Longfei",
+   "pi_last_name": "Zhou",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Longfei Zhou",
+   "pi_email_addr": "longfei.zhou@unf.edu",
+   "nsf_id": "000993691",
+   "pi_start_date": "2026-03-31",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of North Florida",
+  "inst_street_address": "1 UNF DR",
+  "inst_street_address_2": "",
+  "inst_city_name": "JACKSONVILLE",
+  "inst_state_code": "FL",
+  "inst_state_name": "Florida",
+  "inst_phone_num": "9046202455",
+  "inst_zip_code": "322247699",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "FL05",
+  "org_lgl_bus_name": "UNIVERSITY OF NORTH FLORIDA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "MHM6MGJFANE7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of North Florida",
+  "perf_str_addr": "1 UNF DR",
+  "perf_city_name": "JACKSONVILLE",
+  "perf_st_code": "FL",
+  "perf_st_name": "Florida",
+  "perf_zip_code": "322247699",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "FL05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "229Y00",
+   "pgm_ele_name": "MSI-Manufacturing Systms Integ"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "118E",
+   "pgm_ref_txt": "GRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "1713",
+   "pgm_ref_txt": "WORKFORCE"
+  },
+  {
+   "pgm_ref_code": "8029",
+   "pgm_ref_txt": "Manufacturing"
+  },
+  {
+   "pgm_ref_code": "9148",
+   "pgm_ref_txt": "TOOLS & TECHNOL FOR MANUFACTURING DESIGN"
+  },
+  {
+   "pgm_ref_code": "9178",
+   "pgm_ref_txt": "UNDERGRADUATE EDUCATION"
+  },
+  {
+   "pgm_ref_code": "9264",
+   "pgm_ref_txt": "RESEARCH INITIATION AWARD"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 200000.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,110 @@
+{
+ "awd_id": "2538999",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Configuration Mimetic Osteogenic Peptides by Simulation and Machine Learning",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032922390",
+ "po_email": "rbardhan@nsf.gov",
+ "po_sign_block_name": "Rizia Bardhan",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2029-02-28",
+ "tot_intn_awd_amt": 300000.0,
+ "awd_amount": 300000.0,
+ "awd_min_amd_letter_date": "2026-03-02",
+ "awd_max_amd_letter_date": "2026-03-02",
+ "awd_abstract_narration": "Osteoporosis is a disease that weakens bones and makes them susceptible to fracture.  It affects millions of people in the U.S., especially the elderly.  Bone morphogenetic protein-2 (BMP-2) is a protein that can stimulate bone growth, enhance healing of damaged bone, and reduce pain in osteoporosis patients. However, its use is limited by complications such as bone overgrowth and tumor formation.  An alternative is to use short amino acid chains called peptides that mimic the actions of BMP-2 without its complications.  This project will explore how a peptide\u2019s molecular conformation affects its biological activity. The project will employ machine learning to connect a peptide\u2019s amino acids and molecular conformation with its ability to stimulate bone formation.  The team will produce a database of peptides and their structures and then test them for therapeutic activity and bone regeneration.  The outcomes will help identify effective peptides that can be used safely to treat damaged bone.  The project will also develop an undergraduate course project and a workshop for high school teachers on machine learning in biotechnology. \r\n\r\nThe hypothesis of this proposal is that the orders of magnitude lower osteogenic activity of the knuckle epitope peptide of bone morphogenetic-2 (BMP2-KEP) is rooted in configurational differences between its native state on the protein and its free state. The BMP2-KEP activity is much lower in the free state due to the collapsed state of the peptide structure. This hypothesis will be tested by building an ML-driven Quantitative Structure-Activity Relationships (QSARs) model for discovering new osteogenic peptides using a database of configurational properties of modified knuckle epitope of BMP2-KEP sequences. The sequences are predicted by mesoscale simulation followed by validation of the QSARs by experimental evaluation of the predicted peptides in a biomimetic tissue model to assess osteogenesis and immunogenicity. The project will also deliver the ML-predicted and experimentally tested peptides to mesenchymal stem cells safely and effectively by conjugation to nanogels. The outcomes of this project will advance knowledge of configuration-mimetic peptides and will help understand relations between peptide configuration and biological activity. The project will promote applications of therapeutic peptides that lead to clinical breakthroughs in regeneration of injured tissues and bone.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Esmaiel",
+   "pi_last_name": "Jabbari",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Esmaiel Jabbari",
+   "pi_email_addr": "jabbari@cec.sc.edu",
+   "nsf_id": "000476857",
+   "pi_start_date": "2026-03-02",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Homayoun",
+   "pi_last_name": "Valafar",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Homayoun Valafar",
+   "pi_email_addr": "homayoun@cse.sc.edu",
+   "nsf_id": "000332049",
+   "pi_start_date": "2026-03-02",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of South Carolina at Columbia",
+  "inst_street_address": "1600 HAMPTON ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "COLUMBIA",
+  "inst_state_code": "SC",
+  "inst_state_name": "South Carolina",
+  "inst_phone_num": "8037777093",
+  "inst_zip_code": "292083403",
+  "inst_country_name": "United States",
+  "cong_dist_code": "06",
+  "st_cong_dist_code": "SC06",
+  "org_lgl_bus_name": "UNIVERSITY OF SOUTH CAROLINA",
+  "org_prnt_uei_num": "Q93ZDA59ZAR5",
+  "org_uei_num": "J22LNTMEDP73"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of South Carolina at Columbia",
+  "perf_str_addr": "1600 HAMPTON ST",
+  "perf_city_name": "COLUMBIA",
+  "perf_st_code": "SC",
+  "perf_st_name": "South Carolina",
+  "perf_zip_code": "292083403",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "06",
+  "perf_st_cong_dist": "SC06",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "534500",
+   "pgm_ele_name": "Engineering of Biomed Systems"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 300000.0
+  }
+ ],
+ "por": null
+}

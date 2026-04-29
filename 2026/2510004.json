@@ -1,0 +1,170 @@
+{
+ "awd_id": "2510004",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "MRI: Track 1 Acquisition of PSV QTEC H 3D - Scanning Vibrometer",
+ "cfda_num": "47.041, 47.083",
+ "org_code": "07030000",
+ "po_phone": "7032927732",
+ "po_email": "lsneed@nsf.gov",
+ "po_sign_block_name": "Lesley Sneed",
+ "awd_eff_date": "2026-04-01",
+ "awd_exp_date": "2029-03-31",
+ "tot_intn_awd_amt": 625244.0,
+ "awd_amount": 625244.0,
+ "awd_min_amd_letter_date": "2026-03-16",
+ "awd_max_amd_letter_date": "2026-03-16",
+ "awd_abstract_narration": "Strengthening the nation\u2019s engineering research infrastructure depends on access to modern tools that help scientists and engineers do accurate, high-quality work. This Major Research Instrumentation Program (MRI) grant provides funding for the acquisition of a PSV QTEC H 3D Scanning Vibrometer that will expand North Dakota State University\u2019s research capabilities, support collaboration across disciplines, and help train the next generation of engineers and scientists. This safe, non-contact laser-based instrument allows researchers to precisely measure vibrations and sound in a wide range of systems, from bridges and machines to electronic devices and living organisms. The instrument will support research that improves honey bee health monitoring and agricultural productivity, enhances transportation safety through better assessment of roads and bridges, and contributes to the development of more reliable machines and electronics. It will also enrich STEM education by giving students hands-on experience with advanced research tools. By enabling research that benefits agriculture, industry, infrastructure, and public well-being, this grant helps advance scientific knowledge and supports the nation\u2019s overall welfare.\r\n\r\nThe PSV QTEC H 3D Scanning Vibrometer is a high\u2011precision, full\u2011field vibration measurement system capable of capturing non-contact three\u2011dimensional motion of a structure or living organism up to 25 MHz. Its non\u2011contact laser-based technology eliminates mass\u2011loading effects associated with accelerometers and other traditional sensors, providing true vibration response data and enabling integration of measured geometries into computer\u2011aided engineering models. The grant\u2019s technical goals span multiple disciplines. In entomology, this instrument enables high-fidelity quantification of honey bee vibroacoustic responses, facilitating mechanistic modeling of stress-induced behavioral changes. In mechanical and industrial engineering, this laser vibrometer is employed to resolve full-field structural dynamics, characterize composite material behavior, and analyze noise\u2013vibration\u2013harshness phenomena in rotating machinery and braking systems. In electronics research, the instrument supports precise evaluation of vibration-induced performance degradation in sensitive circuitry under realistic environmental loading. In ergonomics and health sciences, it provides accurate measurement of whole-body and segmental vibration exposure for occupational risk assessment and standards development. In civil and transportation engineering, the instrument delivers high-resolution, non-contact vibration data critical for modal analysis and structural health monitoring of pavements and bridges. Together, these capabilities position the instrument as a core shared resource for advancing experimental research, enabling data-intensive modeling, and strengthening North Dakota State University\u2019s interdisciplinary research in alignment with NSF scientific objectives.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Sulaymon",
+   "pi_last_name": "Eshkabilov",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sulaymon Eshkabilov",
+   "pi_email_addr": "sulaymon.eshkabilov@ndsu.edu",
+   "nsf_id": "000882664",
+   "pi_start_date": "2026-03-16",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Kambiz",
+   "pi_last_name": "Farahmand",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Kambiz Farahmand",
+   "pi_email_addr": "kambiz.farahmand@ndsu.edu",
+   "nsf_id": "000304798",
+   "pi_start_date": "2026-03-16",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Fardad",
+   "pi_last_name": "Azarmi",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Fardad Azarmi",
+   "pi_email_addr": "fardad.azarmi@ndsu.edu",
+   "nsf_id": "000512130",
+   "pi_start_date": "2026-03-16",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Ying",
+   "pi_last_name": "Huang",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Ying Huang",
+   "pi_email_addr": "ying.huang@ndsu.edu",
+   "nsf_id": "000630550",
+   "pi_start_date": "2026-03-16",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Deirdre",
+   "pi_last_name": "Prischmann-Voldseth",
+   "pi_mid_init": "A",
+   "pi_sufx_name": "",
+   "pi_full_name": "Deirdre A Prischmann-Voldseth",
+   "pi_email_addr": "deirdre.prischmann@ndsu.edu",
+   "nsf_id": "000757716",
+   "pi_start_date": "2026-03-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "North Dakota State University Fargo",
+  "inst_street_address": "1340 ADMINISTRATION AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "FARGO",
+  "inst_state_code": "ND",
+  "inst_state_name": "North Dakota",
+  "inst_phone_num": "7012318045",
+  "inst_zip_code": "58105",
+  "inst_country_name": "United States",
+  "cong_dist_code": "00",
+  "st_cong_dist_code": "ND00",
+  "org_lgl_bus_name": "NORTH DAKOTA STATE UNIVERSITY",
+  "org_prnt_uei_num": "EZ4WPGRE1RD5",
+  "org_uei_num": "EZ4WPGRE1RD5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "North Dakota State University Fargo",
+  "perf_str_addr": "1301 12TH AVE N",
+  "perf_city_name": "FARGO",
+  "perf_st_code": "ND",
+  "perf_st_name": "North Dakota",
+  "perf_zip_code": "581086050",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "00",
+  "perf_st_cong_dist": "ND00",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "118900",
+   "pgm_ele_name": "Major Research Instrumentation"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "035E",
+   "pgm_ref_txt": "NOISE, ACOUSTICS, VIBRATIONS"
+  },
+  {
+   "pgm_ref_code": "036E",
+   "pgm_ref_txt": "CIVIL INFRASTRUCTURE"
+  },
+  {
+   "pgm_ref_code": "037E",
+   "pgm_ref_txt": "GEOTECHNICAL ENGINEERING"
+  },
+  {
+   "pgm_ref_code": "039E",
+   "pgm_ref_txt": "STRUCTURAL SYSTEMS"
+  },
+  {
+   "pgm_ref_code": "1189",
+   "pgm_ref_txt": "MAJOR RESEARCH INSTRUMENTATION"
+  },
+  {
+   "pgm_ref_code": "8038",
+   "pgm_ref_txt": "Biotechnology"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 625244.0
+  }
+ ],
+ "por": null
+}

@@ -1,0 +1,102 @@
+{
+ "awd_id": "2554740",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: SHF: Small: RUI: CMOS+X: Honey-ReRAM Enabled 3D Neuromorphic Accelerator",
+ "cfda_num": "47.070",
+ "org_code": "05010000",
+ "po_phone": "7032927843",
+ "po_email": "sabasu@nsf.gov",
+ "po_sign_block_name": "Sankar Basu",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2026-09-30",
+ "tot_intn_awd_amt": 300000.0,
+ "awd_amount": 249255.0,
+ "awd_min_amd_letter_date": "2026-02-11",
+ "awd_max_amd_letter_date": "2026-02-11",
+ "awd_abstract_narration": "Current computing systems are facing significant challenges including extremely high energy demand, tremendous consumption of nonrenewable materials, environmental and health issues by electronic waste, and lack of technologies to improve system performance by integration of complementary metal oxide semiconductor (CMOS) microchips with emerging device technologies (denoted X) \u2013 \u201cCMOS+X\u201d. This project will address these challenges by exploring an innovative technology to integrate CMOS periphery circuits with a novel memory technology - natural organic honey based resistive switching random access memory (honey-ReRAM) for a new brain-inspired neuromorphic computing system. The prototyped \u201cCMOS + honey-ReRAM\u201d computing system is promising to promote high performance, energy efficient, and sustainable in-memory computing capability for many high impact domains such as engineering, social science, national health, and defense. In addition, the proposed education activities offer unique training opportunities for underrepresented researchers including female, African American, and Native American students.\r\n\r\nThis project targets to explore innovations in device fabrication and system integration technologies to optimize honey-ReRAM devices, establish the feasibility of 3D integration of CMOS circuits with honey-ReRAM arrays, and prototype a CMOS + honey-ReRAM enabled neuromorphic accelerator, an essential neural network hardware component for data processing in a vast range of devices in computing and artificial intelligence. The honey-ReRAM will have highly reproducible memory characteristics, thermal stability, long-term reliability, low-cost, as well as being sustainable. The honey ReRAM will also utilize an eco-friendly synthesis process and device manufacture. A novel three-dimensional (3D) architecture and fabrication technology with a formal design flow will be developed to ensure the compatibility of combining CMOS circuitry with honey-ReRAM arrays by a heterogeneous integration on the microchip. Furthermore, this research will provide a solution to the incompatibility problem in the integration between CMOS and X and effectively accelerate the development and application of CMOS+X technologies for system-level improvements in computing.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "CCF",
+ "org_div_long_name": "Division of Computing and Communication Foundations",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Feng",
+   "pi_last_name": "Zhao",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Feng Zhao",
+   "pi_email_addr": "fengzhao@mst.edu",
+   "nsf_id": "000630673",
+   "pi_start_date": "2026-02-11",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Missouri University of Science and Technology",
+  "inst_street_address": "300 W. 12TH STREET",
+  "inst_street_address_2": "202 CENTENNIAL HALL",
+  "inst_city_name": "ROLLA",
+  "inst_state_code": "MO",
+  "inst_state_name": "Missouri",
+  "inst_phone_num": "5733414134",
+  "inst_zip_code": "654091330",
+  "inst_country_name": "United States",
+  "cong_dist_code": "08",
+  "st_cong_dist_code": "MO08",
+  "org_lgl_bus_name": "UNIVERSITY OF MISSOURI SYSTEM",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "Y6MGH342N169"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Missouri University of Science and Technology",
+  "perf_str_addr": "300 W. 12TH STREET",
+  "perf_city_name": "ROLLA",
+  "perf_st_code": "MO",
+  "perf_st_name": "Missouri",
+  "perf_zip_code": "654091330",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "08",
+  "perf_st_cong_dist": "MO08",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "779800",
+   "pgm_ele_name": "Software & Hardware Foundation"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7923",
+   "pgm_ref_txt": "SMALL PROJECT"
+  },
+  {
+   "pgm_ref_code": "7945",
+   "pgm_ref_txt": "DES AUTO FOR MICRO & NANO SYST"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 249255.0
+  }
+ ],
+ "por": null
+}

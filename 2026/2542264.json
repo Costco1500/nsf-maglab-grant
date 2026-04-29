@@ -1,0 +1,102 @@
+{
+ "awd_id": "2542264",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Molecular Design Rules for Self-Reporting Biophotonic Nanoprobes to Elucidate Intracellular Pathways Driving Chronic Pain",
+ "cfda_num": "47.041",
+ "org_code": "07020000",
+ "po_phone": "7032927014",
+ "po_email": "szehnder@nsf.gov",
+ "po_sign_block_name": "Steve Zehnder",
+ "awd_eff_date": "2026-02-15",
+ "awd_exp_date": "2031-01-31",
+ "tot_intn_awd_amt": 579191.0,
+ "awd_amount": 579191.0,
+ "awd_min_amd_letter_date": "2026-02-11",
+ "awd_max_amd_letter_date": "2026-02-11",
+ "awd_abstract_narration": "Chronic pain affects millions of Americans and remains difficult to treat without relying on opioid drugs. To develop more effective pain treatments, scientists need better tools to study pain signals in nerve cells. Recent research suggests that pain signaling occurs at receptors on the surface of neurons and can continue from inside the cell after surface receptors are internalized. Existing tools cannot directly study these internal processes. This CAREER project will develop tiny, light-responsive particles that can enter nerve cells and turn off pain-signaling receptors when illuminated with light. These particles will also emit light, allowing researchers to see where pain signals have been disrupted inside cells. This work will provide new insight into pain biology and may help identify targets for non-opioid pain therapies. The research is integrated with a strong education and outreach program designed to inspire the next generation science and engineering workforce. Overall, this project serves the national interest through biotechnology innovation, workforce development, and progress toward safe and effective health solutions.\r\n\r\nThis CAREER project will develop innovative light-responsive particles to study intracellular pain signaling in sensory neurons. New light-responsive chemistries will be developed that can release bioactive molecules and generate a fluorescent reporter upon illumination. These light-responsive molecules will be combined with internal fluorescent quantum dot standards and incorporated into nanoparticles to create self-reporting probes that function inside living cells. By studying how molecular structure and nanoscale environment affect probe properties, the project will establish rules for designing efficient, self-reporting, light-activated nanoparticles. Beyond pain research, these probes will be broadly applicable tools for cell biology and biomedical research. The probes could be leveraged to identify novel therapeutic targets. In the long term, this work will enable deeper insight into chronic pain mechanisms and accelerate the development of non-opioid therapies.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CBET",
+ "org_div_long_name": "Division of Chemical, Bioengineering, Environmental, and Transport Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Nathalie",
+   "pi_last_name": "Pinkerton",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Nathalie M Pinkerton",
+   "pi_email_addr": "nmp2@nyu.edu",
+   "nsf_id": "000894567",
+   "pi_start_date": "2026-02-11",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "New York University",
+  "inst_street_address": "70 WASHINGTON SQ S FL 11",
+  "inst_street_address_2": "",
+  "inst_city_name": "NEW YORK",
+  "inst_state_code": "NY",
+  "inst_state_name": "New York",
+  "inst_phone_num": "2129982121",
+  "inst_zip_code": "10012",
+  "inst_country_name": "United States",
+  "cong_dist_code": "10",
+  "st_cong_dist_code": "NY10",
+  "org_lgl_bus_name": "NEW YORK UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NX9PXMKW5KW8"
+ },
+ "perf_inst": {
+  "perf_inst_name": "New York University",
+  "perf_str_addr": "70 WASHINGTON SQ S",
+  "perf_city_name": "NEW YORK",
+  "perf_st_code": "NY",
+  "perf_st_name": "New York",
+  "perf_zip_code": "100121019",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "10",
+  "perf_st_cong_dist": "NY10",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "723600",
+   "pgm_ele_name": "BioP-Biophotonics"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7236",
+   "pgm_ref_txt": "BIOPHOTONICS, IMAGING &SENSING"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 579191.0
+  }
+ ],
+ "por": null
+}

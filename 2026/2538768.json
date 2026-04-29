@@ -1,0 +1,98 @@
+{
+ "awd_id": "2538768",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Research and Design of Crisis Readiness and Response",
+ "cfda_num": "47.075",
+ "org_code": "04010000",
+ "po_phone": "7032924973",
+ "po_email": "aajones@nsf.gov",
+ "po_sign_block_name": "Antwan Jones",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2026-09-30",
+ "tot_intn_awd_amt": 100000.0,
+ "awd_amount": 100000.0,
+ "awd_min_amd_letter_date": "2026-01-20",
+ "awd_max_amd_letter_date": "2026-01-20",
+ "awd_abstract_narration": "Hard-to-manage outbreaks of infectious disease are emerging more frequently, and the U.S. requires public health systems that protect populations against the adverse social, economic, political, psychological and physical impacts. This project involves planning for a future academic research center that blends the social and biological sciences with community knowledge to understand and to promote epidemic control strategies that affected communities consider appropriate in terms of core values, feasibility, fairness, and health benefits. Public health experts, a range of social scientists, and community stakeholders will together explore the organizing question, \u201cWhat infrastructure \u2013 including financing, organizations, personnel, processes, and practices \u2013 supports epidemic interventions that address the social norms, cultural values, language needs, economic realities, local knowledge, and active participation of socially vulnerable populations?\u201d\r\n\r\nWith hard-to-manage outbreaks of infectious disease emerging more frequently, the U.S. requires systems that protect populations against adverse social, economic, political, psychological and physical impacts. This project constitutes planning for an academic research center that partners with community stakeholders to advance the understanding, design, and implementation of human-centered infrastructure at the community/public health interface which supports \u201csocially astute\u201d epidemic management. Socially astute describes those epidemic controls that affected communities consider appropriate in terms of core values, feasibility, evenhandedness, and health benefits. The planning activities posit a synthesis between the social and the biological, between problem-solving experts and those who experience the problem in the contexts of their everyday lives. Combining human-centered systems thinking with a community-based participatory research approach, the project asks, \u201cWhat infrastructure \u2013 including social milieu, financing, organizations, personnel, processes, and practices \u2013 underpins epidemic interventions that adequately address the social norms, cultural values, language needs, economic realities, local knowledge, and active participation of socially vulnerable populations?\u201d Objectives for a series of planning workshops and community stakeholder consultations are: (1) develop a systems map for socially astute epidemic management infrastructure, including an over-arching narrative and visual depiction; (2) build a \u201cliving document\u201d research agenda to propel the research center; and (3) draft an organizational management plan that addresses the center\u2019s human capital needs, trajectory of fundamental and use-inspired research, operationalization of community collaboration, and the translation of research into curricula, internships, trainings, and briefings.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "SBE",
+ "org_dir_long_name": "Directorate for Social, Behavioral and Economic Sciences",
+ "div_abbr": "SMA",
+ "org_div_long_name": "SBE Office of Multidisciplinary Activities",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Monica",
+   "pi_last_name": "Schoch-Spana",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Monica Schoch-Spana",
+   "pi_email_addr": "mschoch@jhu.edu",
+   "nsf_id": "000368744",
+   "pi_start_date": "2026-01-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Texas A&M University-San Antonio",
+  "inst_street_address": "1 UNIVERSITY WAY",
+  "inst_street_address_2": "",
+  "inst_city_name": "SAN ANTONIO",
+  "inst_state_code": "TX",
+  "inst_state_name": "Texas",
+  "inst_phone_num": "2107841170",
+  "inst_zip_code": "782243134",
+  "inst_country_name": "United States",
+  "cong_dist_code": "23",
+  "st_cong_dist_code": "TX23",
+  "org_lgl_bus_name": "TEXAS A&M UNIVERSITY-SAN ANTONIO",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "JS4YHZJ695Z3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Texas A&M University-San Antonio",
+  "perf_str_addr": "1 UNIVERSITY WAY",
+  "perf_city_name": "SAN ANTONIO",
+  "perf_st_code": "TX",
+  "perf_st_name": "Texas",
+  "perf_zip_code": "782243134",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "23",
+  "perf_st_cong_dist": "TX23",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "265Y00",
+   "pgm_ele_name": "CRISES-R&I in Sci, Env&Society"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7956",
+   "pgm_ref_txt": "SBE Interdisciplinary Research"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002425DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2024,
+   "fund_oblg_amt": 100000.0
+  }
+ ],
+ "por": null
+}

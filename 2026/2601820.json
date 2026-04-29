@@ -1,0 +1,98 @@
+{
+ "awd_id": "2601820",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Understanding stress focusing in thin solids in the absence of tensile loads",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032924644",
+ "po_email": "dsavin@nsf.gov",
+ "po_sign_block_name": "Daniel Savin",
+ "awd_eff_date": "2025-10-01",
+ "awd_exp_date": "2026-07-31",
+ "tot_intn_awd_amt": 475062.0,
+ "awd_amount": 222580.0,
+ "awd_min_amd_letter_date": "2025-11-24",
+ "awd_max_amd_letter_date": "2025-11-24",
+ "awd_abstract_narration": "Nontechnical Abstract\r\n\r\nThin materials can be bent, twisted, and wrinkled into a multitude of forms. The resulting shapes can be smooth like the undulating edge of a flower, or sharp like the creases and points in a crumpled ball of foil. The goal of this research is to understand when these features turn out to be smooth versus when they are sharp. This deceptively simple question is surprisingly difficult to answer, and it impacts a variety of technologies that rely on thin sheets. This project consists of a suite of model experiments where polymer films are forced into different geometries, forcing them to buckle. Because the project focuses on physical behaviors that should be scale-free, our discoveries should be applicable to material systems ranging from the very small to the very large, from graphene films to food packaging to deployable satellites. The research is coupled to a set of education and outreach projects that target a wide range of audiences. The project will train two PhD students who will work with undergraduates and high school students in the lab. The work will also engage high school teachers from Central New York, who will conduct 6-week summer research internships. \r\n\r\nTechnical Abstract\r\n\r\nDespite the ubiquity of sheets in our everyday lives and their importance to a range of technologies, we nevertheless lack a general predictive framework for when a buckled sheet will have a smooth or sharp character. The overarching goal of the project is to measure, quantify, and predict when an elastic film will form sharp, singular features where stresses and strains spontaneously condense to a small set. The project focuses on situations where there are no applied tensile loads to organize the buckling patterns. One set of experiments will use a stamping setup where a thin sheet is confined in the gap between two curved walls. A second set of experiments will investigate the buckling of an ultrathin spherical cap confined to a liquid bath. The buckling patterns range from smooth concentric circular wrinkles, to smectic domains of parallel wrinkles separated by sharp grain boundaries. The project will characterize the transitions between these morphologies while pursuing a tantalizing link to a polygonalization transition in indented shells. This research lies at the intersections of physics, applied mathematics, and engineering, and the project engages with general themes in condensed matter including singularities, symmetry breaking, and order-disorder transitions.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Joseph",
+   "pi_last_name": "Paulsen",
+   "pi_mid_init": "D",
+   "pi_sufx_name": "",
+   "pi_full_name": "Joseph D Paulsen",
+   "pi_email_addr": "paulse8@stolaf.edu",
+   "nsf_id": "000707029",
+   "pi_start_date": "2025-11-24",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Saint Olaf College",
+  "inst_street_address": "1520 SAINT OLAF AVE",
+  "inst_street_address_2": "",
+  "inst_city_name": "NORTHFIELD",
+  "inst_state_code": "MN",
+  "inst_state_name": "Minnesota",
+  "inst_phone_num": "5077863000",
+  "inst_zip_code": "550571574",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "MN02",
+  "org_lgl_bus_name": "ST. OLAF COLLEGE",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "WDA2A3VKY3A7"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Saint Olaf College",
+  "perf_str_addr": "1520 SAINT OLAF AVE",
+  "perf_city_name": "NORTHFIELD",
+  "perf_st_code": "MN",
+  "perf_st_name": "Minnesota",
+  "perf_zip_code": "550571574",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "MN02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "171000",
+   "pgm_ele_name": "CONDENSED MATTER PHYSICS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "054Z",
+   "pgm_ref_txt": "(MGI) Materials Genome Initiative"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 222580.0
+  }
+ ],
+ "por": null
+}

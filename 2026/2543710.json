@@ -1,0 +1,118 @@
+{
+ "awd_id": "2543710",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Continuing Grant",
+ "awd_titl_txt": "CAREER: Electronic and optical phenomena in moire materials beyond the flat-band paradigm",
+ "cfda_num": "47.049",
+ "org_code": "03070000",
+ "po_phone": "7032924940",
+ "po_email": "mkukla@nsf.gov",
+ "po_sign_block_name": "Maija Kukla",
+ "awd_eff_date": "2026-06-01",
+ "awd_exp_date": "2031-05-31",
+ "tot_intn_awd_amt": 597737.0,
+ "awd_amount": 360000.0,
+ "awd_min_amd_letter_date": "2025-12-22",
+ "awd_max_amd_letter_date": "2025-12-22",
+ "awd_abstract_narration": "NONTECHNICAL SUMMARY\r\n\r\nImagine materials that look like tiny, patterned quilts at the atomic scale; these are called moir\u00e9 materials. Their unique structure creates energy conditions (called flat bands) where electrons move slowly and thus interact strongly with one another. In turn, these interactions can lead to surprising phenomena, from new forms of superconductivity to unexpected optical effects with potential for fundamental technological advancements.\r\n\r\nThis project looks beyond the flat-band approaches to explore other unique features of moir\u00e9 materials, such as their multilayer structure and structural patterns. The research focuses on exploring three main directions: i) Plasmonics in moir\u00e9 materials. Plasmons are formed by the synchronized motion of electrons that can carry energy at very high speeds, opening possibilities for ultrafast electronics and communication; ii) Interaction of these moir\u00e9 materials with light, aiming to develop fundamental principles for better solar-cell design and new tools to probe hidden quantum properties of materials; iii) Developing a theory of superconductivity for these moir\u00e9 systems by comparing superconducting behaviors in different multilayer systems.\r\n\r\nAlongside the research activity, this project includes an education component designed to broadly improve visibility, accessibility, and participation in the field of condensed matter. The education plan also includes a significant component dedicated to addressing stuttering in academia, aimed at increasing student participation and educational attainment levels. The main initiatives of the plan are: i) to develop a series of do-at-home experiments emphasizing condensed matter principles, ii) to develop a series of undergraduate-friendly events at the National High Magnetic Field Laboratory that will demonstrate the breadth of condensed matter research and help stimulate undergraduate student participation in research, and iii) to compile videos and resources that include examples of role models in academia who stutter and techniques for dealing with stuttering.\r\n\r\n\r\nTECHNICAL SUMMARY:\r\n\r\nA central feature of moir\u00e9 systems are the flat electronic bands that promote electron-electron correlations. In addition to the flat bands, however, moir\u00e9 materials possess other characteristics, such as the multilayer structure or the presence of a superlattice, with implications that go beyond flat-band formation. The project\u2019s overarching intellectual goal is to outline a path to transforming the understanding of moir\u00e9 materials beyond the conventional paradigm of flat bands promoting interaction effects.\r\n\r\nThe research plan is organized into three thrusts: i) Plasmonics and electron response under high electric fields in moir\u00e9 materials, which will focus on the exploration of moir\u00e9 plasmonics, with emphasis on the role of superlattices and correlated effects; introduce a theoretical framework to describe plasmon bands; and propose a new scheme for launching 2D plasmons. ii) Nonlinear optical phenomena in moir\u00e9 materials: This thrust will develop design principles to optimize photovoltaic response and provide theoretical foundations for demonstrating how optical probes can directly probe quantum textures of many-body states. iii) Multilayer moir\u00e9 graphene as an analog of the \u201cisotope effect\u201d: One of the key outstanding questions in the moir\u00e9 graphene field is the nature of the pairing mechanism. The PI will study alternating twisted multilayer graphene systems as a function of layer number to identify the pairing mechanism and formulate testable predictions for future experiments.\r\n\r\nAlongside the research activity, this project includes an education component designed to broadly improve visibility, accessibility, and participation in the field of condensed matter. The education plan also includes a significant component dedicated to addressing stuttering in academia, aimed at increasing student participation and educational attainment levels. The main initiatives of the plan are: i) to develop a series of do-at-home experiments emphasizing condensed matter principles, ii) to develop a series of undergraduate-friendly events at the National High Magnetic Field Laboratory that will demonstrate the breadth of condensed matter research and help stimulate undergraduate student participation in research, and iii) to compile videos and resources that include examples of role models in academia who stutter and techniques for dealing with stuttering.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "DMR",
+ "org_div_long_name": "Division Of Materials Research",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Cyprian",
+   "pi_last_name": "Lewandowski",
+   "pi_mid_init": "K",
+   "pi_sufx_name": "",
+   "pi_full_name": "Cyprian K Lewandowski",
+   "pi_email_addr": "clewandowski@fsu.edu",
+   "nsf_id": "000926853",
+   "pi_start_date": "2025-12-22",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Florida State University",
+  "inst_street_address": "874 TRADITIONS WAY",
+  "inst_street_address_2": "",
+  "inst_city_name": "TALLAHASSEE",
+  "inst_state_code": "FL",
+  "inst_state_name": "Florida",
+  "inst_phone_num": "8506445260",
+  "inst_zip_code": "323060001",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "FL02",
+  "org_lgl_bus_name": "FLORIDA STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "JF2BLNN4PJC3"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Florida State University",
+  "perf_str_addr": "874 TRADITIONS WAY",
+  "perf_city_name": "TALLAHASSEE",
+  "perf_st_code": "FL",
+  "perf_st_name": "Florida",
+  "perf_zip_code": "323060001",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "FL02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "176500",
+   "pgm_ele_name": "CONDENSED MATTER & MAT THEORY"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "7203",
+   "pgm_ref_txt": "QUANTUM INFORMATION SCIENCE"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002930DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  },
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01003031DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 360000.0
+  }
+ ],
+ "por": null
+}

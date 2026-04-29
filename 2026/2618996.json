@@ -1,0 +1,93 @@
+{
+ "awd_id": "2618996",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Collaborative Research: BoCP-Implementation: Testing Evolutionary Models of Biotic Survival and Recovery from the Permo-Triassic Mass Extinction and Climate Crisis",
+ "cfda_num": "47.074",
+ "org_code": "08010000",
+ "po_phone": "7032925361",
+ "po_email": "mherron@nsf.gov",
+ "po_sign_block_name": "Matthew Herron",
+ "awd_eff_date": "2026-02-01",
+ "awd_exp_date": "2026-12-31",
+ "tot_intn_awd_amt": 328756.0,
+ "awd_amount": 180504.0,
+ "awd_min_amd_letter_date": "2026-02-26",
+ "awd_max_amd_letter_date": "2026-02-26",
+ "awd_abstract_narration": "The Permo-Triassic mass extinction (PTME, ca. 251.9 million years ago) was the most catastrophic of the \u201cBig Five\u201d mass extinctions in Earth\u2019s history. Massive volcanic events likely triggered a runaway greenhouse, resulting in the loss of about 85-90% of species globally. Studies over the last 20 years agree that modern species loss rivals the PTME, making it a significant and underutilized \u201cdeep time\u201d study system that connects environmental change to functional biodiversity. While past studies have focused on the external causes of the extinction, this research will investigate ecosystem recovery from the PTME in South Africa\u2019s Karoo Basin. Awareness of which species and ecosystems were more vulnerable or resilient to climate warming in the past is essential to guide conservation management by predicting long-term biotic responses to future environmental change.\r\n\r\nThis research will comprise a multidisciplinary geochronologic and paleontological study of South Africa\u2019s main Karoo Basin. We will assemble a stratigraphic database of fossil vertebrate occurrences and investigate the timing of vertebrate extinction and recovery relative to the geologic timescale, and we will test whether pulsed shifts in ecological diversity correlate to distinct climate events (e.g., the Early Triassic hyperthermal). To achieve these goals, we will 1) Synthesize geochronologic age controls and identify the precise position of the Permo-Triassic boundary in the Karoo Basin; 2) Identify shifts in ecomorphological and body size disparity within a novel high resolution stratigraphic framework; 3) Elucidate the influence of higher-level factors such as community structure on vertebrate diversity during the Early Triassic climate crisis; 4) Emphasize public outreach through educational theater in local South African languages (Puppet Planet), capacity-building, permanent archiving of physical specimens and digital data for future study (Virtual Field Trips, museum exhibit upgrades), and strengthening international collaborations between the USA and South Africa. Our collaborative research and outreach initiatives will raise awareness of the impacts of extreme environmental instability on vertebrate functional diversity and size evolution over time, with great value not only for understanding the PTME, but also conservation efforts in our modern biodiversity crisis.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "DEB",
+ "org_div_long_name": "Division Of Environmental Biology",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Adam",
+   "pi_last_name": "Huttenlocker",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Adam Huttenlocker",
+   "pi_email_addr": "ahuttenlocker@westernu.edu",
+   "nsf_id": "000717276",
+   "pi_start_date": "2026-02-26",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Western University of Health Sciences",
+  "inst_street_address": "309 E 2ND ST",
+  "inst_street_address_2": "",
+  "inst_city_name": "POMONA",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "9094697040",
+  "inst_zip_code": "91766",
+  "inst_country_name": "United States",
+  "cong_dist_code": "38",
+  "st_cong_dist_code": "CA38",
+  "org_lgl_bus_name": "WESTERN UNIVERSITY OF HEALTH SCIENCES",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "NFFLPSHMNJN4"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Western University of Health Sciences",
+  "perf_str_addr": "309 East Second ST",
+  "perf_city_name": "POMONA",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "91766",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "38",
+  "perf_st_cong_dist": "CA38",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "199Y00",
+   "pgm_ele_name": "BOCP-Biodiv on Changing Planet"
+  }
+ ],
+ "pgm_ref": null,
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002324DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2023,
+   "fund_oblg_amt": 180504.0
+  }
+ ],
+ "por": null
+}

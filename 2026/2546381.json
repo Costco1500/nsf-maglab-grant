@@ -1,0 +1,114 @@
+{
+ "awd_id": "2546381",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "BIOPODE - Biomechanics, Integrative Ocean Physiology, and Organismal Development and Evolution",
+ "cfda_num": "47.074",
+ "org_code": "08080000",
+ "po_phone": "7032924152",
+ "po_email": "mpilgrim@nsf.gov",
+ "po_sign_block_name": "Melissa A. Pilgrim",
+ "awd_eff_date": "2026-06-01",
+ "awd_exp_date": "2029-05-31",
+ "tot_intn_awd_amt": 613254.0,
+ "awd_amount": 613254.0,
+ "awd_min_amd_letter_date": "2026-04-16",
+ "awd_max_amd_letter_date": "2026-04-16",
+ "awd_abstract_narration": "The BIOPODE (Biomechanics, Integrative Ocean Physiology, and Organismal Development and Evolution) REU Site award to the University of Washington, located at Friday Harbor Marine Laboratories (FHL) in Friday Harbor, WA, will support the training of 15 students for 8 weeks during the summers of 2026\u20132028. FHL is a world-class marine research station in Washington's San Juan Islands, where students live and work alongside a community of scientists and engineers. The BIOPODE REU site immerses undergraduate students in hands-on, mentored research at the intersection of biology, engineering, oceanography, and environmental science. This interdisciplinary approach reflects the real-world complexity of modern scientific challenges and prepares students for careers and graduate study across STEM fields. The program has a strong track record: over 80% of alumni have presented at national conferences, and more than 60% of graduates have gone on to graduate school. Students will learn how research is conducted and how to present their work to a broad audience. Assessment of the program will be conducted through pre- and post-program surveys, tracking of student outcomes, and mentor evaluations. Students should apply to the REU site using NSF ETAP (Education and Training Application: https://etap.nsf.gov). The training students will receive is aligned with NSF priorities in Biotechnology.\r\n\r\nThe intellectual focus of the BIOPODE REU site spans marine ecology, developmental biology, comparative physiology, biomechanics, and bioinspired engineering, areas where FHL has historical strengths and a mentor pool of over 50 faculty from 11 departments, including Biology, Oceanography, Mechanical Engineering, Civil Engineering, and Fisheries and Aquatic Sciences to name a few, and 30 institutions. Each student is paired one-on-one with a mentor who has an active, externally funded research program, and engages in the full research pipeline from experimental design through data analysis and public presentation. Professional development workshops cover scientific communication, career pathways, and research ethics. A parallel program supports faculty in designing effective independent projects with undergraduates. Students contribute to open-access data repositories and deposit their papers into the UW Library system, maximizing the reach of their work. By training students to interact and communicate across disciplinary boundaries, BIOPODE builds the interdisciplinary workforce needed to address complex challenges in marine science, renewable energy, and environmental resilience.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "BIO",
+ "org_dir_long_name": "Directorate for Biological Sciences",
+ "div_abbr": "DBI",
+ "org_div_long_name": "Division of Biological Infrastructure",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Adam",
+   "pi_last_name": "Summers",
+   "pi_mid_init": "P",
+   "pi_sufx_name": "",
+   "pi_full_name": "Adam P Summers",
+   "pi_email_addr": "fishguy@uw.edu",
+   "nsf_id": "000189938",
+   "pi_start_date": "2026-04-16",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Cassandra",
+   "pi_last_name": "Donatelli",
+   "pi_mid_init": "M",
+   "pi_sufx_name": "",
+   "pi_full_name": "Cassandra M Donatelli",
+   "pi_email_addr": "cdonatel@uw.edu",
+   "nsf_id": "000903315",
+   "pi_start_date": "2026-04-16",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Washington",
+  "inst_street_address": "4333 BROOKLYN AVE NE",
+  "inst_street_address_2": "",
+  "inst_city_name": "SEATTLE",
+  "inst_state_code": "WA",
+  "inst_state_name": "Washington",
+  "inst_phone_num": "2065434043",
+  "inst_zip_code": "981951016",
+  "inst_country_name": "United States",
+  "cong_dist_code": "07",
+  "st_cong_dist_code": "WA07",
+  "org_lgl_bus_name": "UNIVERSITY OF WASHINGTON",
+  "org_prnt_uei_num": "EJ1MZKTX7GR7",
+  "org_uei_num": "HD1WMN6945W6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Washington",
+  "perf_str_addr": "4333 BROOKLYN AVE NE",
+  "perf_city_name": "SEATTLE",
+  "perf_st_code": "WA",
+  "perf_st_name": "Washington",
+  "perf_zip_code": "981951016",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "07",
+  "perf_st_cong_dist": "WA07",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "113900",
+   "pgm_ele_name": "RSCH EXPER FOR UNDERGRAD SITES"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "8038",
+   "pgm_ref_txt": "Biotechnology"
+  },
+  {
+   "pgm_ref_code": "9250",
+   "pgm_ref_txt": "REU SITE-Res Exp for Ugrd Site"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 613254.0
+  }
+ ],
+ "por": null
+}

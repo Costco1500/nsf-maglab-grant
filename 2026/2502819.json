@@ -1,0 +1,150 @@
+{
+ "awd_id": "2502819",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Equipment: CC* Storage-Region: RRSNM: Regional Research Storage to Advance Cyberinfrastructure at Institutions in New Mexico",
+ "cfda_num": "47.070",
+ "org_code": "05090000",
+ "po_phone": "7032925184",
+ "po_email": "awapon@nsf.gov",
+ "po_sign_block_name": "Amy Apon",
+ "awd_eff_date": "2026-03-01",
+ "awd_exp_date": "2028-02-29",
+ "tot_intn_awd_amt": 1396785.0,
+ "awd_amount": 1396785.0,
+ "awd_min_amd_letter_date": "2026-02-10",
+ "awd_max_amd_letter_date": "2026-02-10",
+ "awd_abstract_narration": "This project to New Mexico State University strengthens regional cyberinfrastructure by expanding high-performance data storage to support data-intensive and AI-enabled research and education across New Mexico and West Texas. The project enhances the New Mexico State University's high-performance computing environment with scalable, high-throughput storage that serves a broad range of disciplines, including engineering, computer science, agriculture, biology, chemistry, and astronomy. The expanded infrastructure enables researchers and students to efficiently manage, analyze, and share large datasets while reducing reliance on external or commercial cloud resources.\r\n\r\nThe project supports collaboration among multiple two- and four-year institutions by providing shared access to advanced research computing and data storage resources. Coordinated governance, training, and shared operational practices lower barriers to participation in high-performance computing and research data management, particularly for institutions with limited local infrastructure. Integration with national cyberinfrastructure ecosystems and federated data-sharing frameworks further extends data accessibility and enables broader scientific collaboration.\r\n\r\nBeyond infrastructure, the project advances workforce development through hands-on research experiences, training in data management and cybersecurity, and structured mentoring for undergraduate and graduate students. Together, these activities build sustainable regional research computing capacity while strengthening research productivity, educational opportunities, and workforce preparation.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "CSE",
+ "org_dir_long_name": "Directorate for Computer and Information Science and Engineering",
+ "div_abbr": "OAC",
+ "org_div_long_name": "Office of Advanced Cyberinfrastructure (OAC)",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Lizely",
+   "pi_last_name": "Madrigal",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Lizely Madrigal",
+   "pi_email_addr": "lmadriga@nmsu.edu",
+   "nsf_id": "000946210",
+   "pi_start_date": "2026-02-10",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Satyajayant",
+   "pi_last_name": "Misra",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Satyajayant Misra",
+   "pi_email_addr": "misra@cs.nmsu.edu",
+   "nsf_id": "000539819",
+   "pi_start_date": "2026-02-10",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Tanner",
+   "pi_last_name": "Schaub",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Tanner Schaub",
+   "pi_email_addr": "tschaub@nmsu.edu",
+   "nsf_id": "000607428",
+   "pi_start_date": "2026-02-10",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Abdel-Hameed",
+   "pi_last_name": "Badawy",
+   "pi_mid_init": "A",
+   "pi_sufx_name": "",
+   "pi_full_name": "Abdel-Hameed A Badawy",
+   "pi_email_addr": "badawy@nmsu.edu",
+   "nsf_id": "000742939",
+   "pi_start_date": "2026-02-10",
+   "pi_end_date": null
+  },
+  {
+   "pi_role": "Co-Principal Investigator",
+   "pi_first_name": "Gaurav",
+   "pi_last_name": "Panwar",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Gaurav Panwar",
+   "pi_email_addr": "gpanwar@nmsu.edu",
+   "nsf_id": "000977774",
+   "pi_start_date": "2026-02-10",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "New Mexico State University",
+  "inst_street_address": "1050 STEWART ST.",
+  "inst_street_address_2": "",
+  "inst_city_name": "LAS CRUCES",
+  "inst_state_code": "NM",
+  "inst_state_name": "New Mexico",
+  "inst_phone_num": "5756461590",
+  "inst_zip_code": "88003",
+  "inst_country_name": "United States",
+  "cong_dist_code": "02",
+  "st_cong_dist_code": "NM02",
+  "org_lgl_bus_name": "NEW MEXICO STATE UNIVERSITY",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "J3M5GZAT8N85"
+ },
+ "perf_inst": {
+  "perf_inst_name": "New Mexico State University",
+  "perf_str_addr": "1050 STEWART ST.",
+  "perf_city_name": "LAS CRUCES",
+  "perf_st_code": "NM",
+  "perf_st_name": "New Mexico",
+  "perf_zip_code": "88003",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "02",
+  "perf_st_cong_dist": "NM02",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "808000",
+   "pgm_ele_name": "Campus Cyberinfrastructure"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "158Z",
+   "pgm_ref_txt": "Translational Research"
+  },
+  {
+   "pgm_ref_code": "9150",
+   "pgm_ref_txt": "EXP PROG TO STIM COMP RES"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 1396785.0
+  }
+ ],
+ "por": null
+}

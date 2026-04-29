@@ -1,0 +1,106 @@
+{
+ "awd_id": "2541664",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "CAREER: Towards a Framework for Emergent Adaptability in Soft Continuum Robots",
+ "cfda_num": "47.041",
+ "org_code": "07030000",
+ "po_phone": "7032922211",
+ "po_email": "sqidwai@nsf.gov",
+ "po_sign_block_name": "Siddiq Qidwai",
+ "awd_eff_date": "2026-05-01",
+ "awd_exp_date": "2031-04-30",
+ "tot_intn_awd_amt": 650000.0,
+ "awd_amount": 650000.0,
+ "awd_min_amd_letter_date": "2026-04-20",
+ "awd_max_amd_letter_date": "2026-04-20",
+ "awd_abstract_narration": "This Faculty Early Career Development Program (CAREER) project will support the development of contact-aware robots which would leverage touch in intelligent ways. Existing efforts in soft robotics have aimed to limit robot interaction with physical disturbances in the environment for operational efficiency and safety considerations. However, contact-rich tasks such as fruit picking in dense trees will require robots which can appropriately apply and withstand contact with as much adaptability and robustness as humans, all the while remaining safe to be nearby. This project will advance fundamental knowledge and tools of robots designed to work with, instead of against, contact by investigating how passive responses and reactions to touch can be designed in a soft robot arm to do useful tasks, such as avoiding damage, seeking support, and automatically grasping target objects. Soft continuum robots with contact awareness will provide robust and adaptable solutions for domains where labor shortages are growing or where the risk to human workers can be significant, such as healthcare, agriculture, hazardous inspection, and search-and-rescue. The educational activities will leverage soft robot design tools from the research project to develop hands-on kits that use cost effective components to help middle and high school students explore basic engineering and science topics. These kits are expected to deepen students\u2019 knowledge of these topics as well as giving opportunities for graduate student trainees to engage in educational development.\r\n\r\nEcological psychology frames the environment and the agent, such as a soft continuum robot, as a combined system. An agent's behavior emerges from the dynamics of the combined agent and environment system, where the interaction has sufficient information both for adaptive behavior to emerge and for a representation of the environment to be encoded. Within this framing, this project aims to create passive open-loop behaviors, reactive local-loop behaviors, and integrated closed-loop behaviors which can understand and leverage the encoded information of compliant contacts with an environment. To achieve these goals, this project will focus on how pneumatic logic and geometric design variation, supported by physics-informed neural surrogate models, can be used to create design spaces with varying active and reactive contact responses. These responses will then be leveraged by contact-aware planning strategies with combined environment/robot transition dynamics to allow computational intelligence to leverage the designed mechanical intelligence.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "CMMI",
+ "org_div_long_name": "Division of Civil, Mechanical, and Manufacturing Innovation",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Laura",
+   "pi_last_name": "Blumenschein",
+   "pi_mid_init": "H",
+   "pi_sufx_name": "",
+   "pi_full_name": "Laura H Blumenschein",
+   "pi_email_addr": "lhblumen@purdue.edu",
+   "nsf_id": "000852297",
+   "pi_start_date": "2026-04-20",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "Purdue University",
+  "inst_street_address": "2550 NORTHWESTERN AVE # 1100",
+  "inst_street_address_2": "",
+  "inst_city_name": "WEST LAFAYETTE",
+  "inst_state_code": "IN",
+  "inst_state_name": "Indiana",
+  "inst_phone_num": "7654941055",
+  "inst_zip_code": "47906",
+  "inst_country_name": "United States",
+  "cong_dist_code": "04",
+  "st_cong_dist_code": "IN04",
+  "org_lgl_bus_name": "PURDUE UNIVERSITY",
+  "org_prnt_uei_num": "YRXVL4JYCEF5",
+  "org_uei_num": "YRXVL4JYCEF5"
+ },
+ "perf_inst": {
+  "perf_inst_name": "Purdue University",
+  "perf_str_addr": "2550 NORTHWESTERN AVE # 1100",
+  "perf_city_name": "WEST LAFAYETTE",
+  "perf_st_code": "IN",
+  "perf_st_name": "Indiana",
+  "perf_zip_code": "479061332",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "04",
+  "perf_st_cong_dist": "IN04",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "144Y00",
+   "pgm_ele_name": "FRR-Foundationl Rsrch Robotics"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1045",
+   "pgm_ref_txt": "CAREER-Faculty Erly Career Dev"
+  },
+  {
+   "pgm_ref_code": "6840",
+   "pgm_ref_txt": "ROBOTICS"
+  },
+  {
+   "pgm_ref_code": "9102",
+   "pgm_ref_txt": "WOMEN, MINORITY, DISABLED, NEC"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 650000.0
+  }
+ ],
+ "por": null
+}

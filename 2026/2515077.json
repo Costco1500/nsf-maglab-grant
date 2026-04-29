@@ -1,0 +1,110 @@
+{
+ "awd_id": "2515077",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "DFG-NSF Physics: Behavioral Repertoires in An Adaptive, Network-Building, Slime Mold",
+ "cfda_num": "47.049",
+ "org_code": "03010000",
+ "po_phone": "7032924666",
+ "po_email": "kblagoev@nsf.gov",
+ "po_sign_block_name": "Krastan Blagoev",
+ "awd_eff_date": "2025-12-01",
+ "awd_exp_date": "2028-11-30",
+ "tot_intn_awd_amt": 396095.0,
+ "awd_amount": 396095.0,
+ "awd_min_amd_letter_date": "2025-12-01",
+ "awd_max_amd_letter_date": "2025-12-01",
+ "awd_abstract_narration": "Slime molds have inspired and enabled a wide range of biotechnology and bioengineered applications. They are unusual organisms since as a single-celled organism they multinucleate, are capable of movement, memory-like behavior, decision-making, and efficient network formation. Biological highways built by the slime mold Physarum polycephalum experience similar goals and tradeoffs to human-built networks, including needing to efficiently allocate the matter the highways are built from, handling fluctuating levels of traffic, and resisting damage or outages. In building highways and its other behaviors, Physarum shows itself capable of intelligence and memory, while having no central organizing body and only limited ability to transmit information between different parts of the organism. Here, collaborating researchers at UCLA (USA) and TUM (Germany) will work to build experimental and theoretical models of Physarum\u2019s \u2018behavioral space\u2019.  \r\n\r\nThe central hypothesis of this work is that slime mold highways can be reduced to finitely many modes. These modes are derived from physical constraints upon the long-range flows that can be created within the network as well as feedback between flows on the slime mold highways and the bio-motor driven pulsations of the network that create and shape them. The research team will map out Physarum\u2019s behavioral space, relating the modeled flow modes to the biophysical processes that the slime mold uses to piece together its highways, including tube sprouting and pruning, and to the migration of the organism. Because of its size and the speed of its internal flows, Physarum contends with an extreme version of the physical challenges encountered by all single-celled organisms: how to allocate resources and coordinate behaviors across the entire cell. Work to understand its repertoire of intelligent behaviors will have expansive impacts on understanding of the extents to which cell behaviors emerge from biophysical constraints or from choices. Combined with the peculiar charisma of intelligent slime molds, the project creates a rich trove of broader impact activities. These include a workshop to fertilize discussions of multinucleate cell organization across organisms and ecosystems, and a joint US-German Research Experience for Undergraduates (REU) in which each year, three undergraduates from each country collaborate, make integral contributions to the project, and learn key physics skills. Additionally, the team will design and disseminate standards aligned lesson plans for K-12 students on maze-solving, to foster inquiry and curiosity about algorithms and information-use.\r\n\r\nThis collaborative U.S.-German project is supported by the U.S. National Science Foundation (NSF) and the German Research Foundation (DFG), where NSF funds the U.S. investigator and DFG funds the partners in Germany.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "MPS",
+ "org_dir_long_name": "Directorate for Mathematical and Physical Sciences",
+ "div_abbr": "PHY",
+ "org_div_long_name": "Division Of Physics",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Marcus",
+   "pi_last_name": "Roper",
+   "pi_mid_init": "",
+   "pi_sufx_name": "",
+   "pi_full_name": "Marcus Roper",
+   "pi_email_addr": "mroper@math.ucla.edu",
+   "nsf_id": "000597067",
+   "pi_start_date": "2025-12-01",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of California-Los Angeles",
+  "inst_street_address": "10889 WILSHIRE BLVD STE 700",
+  "inst_street_address_2": "",
+  "inst_city_name": "LOS ANGELES",
+  "inst_state_code": "CA",
+  "inst_state_name": "California",
+  "inst_phone_num": "3107940102",
+  "inst_zip_code": "900244200",
+  "inst_country_name": "United States",
+  "cong_dist_code": "36",
+  "st_cong_dist_code": "CA36",
+  "org_lgl_bus_name": "UNIVERSITY OF CALIFORNIA, LOS ANGELES",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "RN64EPNH8JC6"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of California-Los Angeles",
+  "perf_str_addr": "520 Portola Plaza",
+  "perf_city_name": "LOS ANGELES",
+  "perf_st_code": "CA",
+  "perf_st_name": "California",
+  "perf_zip_code": "900951555",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "36",
+  "perf_st_cong_dist": "CA36",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "724600",
+   "pgm_ele_name": "PHYSICS OF LIVING SYSTEMS"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "1051",
+   "pgm_ref_txt": "BIOLOGICAL PHYSICS"
+  },
+  {
+   "pgm_ref_code": "7237",
+   "pgm_ref_txt": "NANO NON-SOLIC SCI & ENG AWD"
+  },
+  {
+   "pgm_ref_code": "7334",
+   "pgm_ref_txt": "MATHEMATICAL BIOLOGY"
+  },
+  {
+   "pgm_ref_code": "9183",
+   "pgm_ref_txt": "GENERAL FOUNDATIONS OF BIOTECHNOLOGY"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 396095.0
+  }
+ ],
+ "por": null
+}

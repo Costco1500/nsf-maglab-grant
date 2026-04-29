@@ -1,0 +1,98 @@
+{
+ "awd_id": "2621410",
+ "agcy_id": "NSF",
+ "tran_type": "Grant",
+ "awd_istr_txt": "Standard Grant",
+ "awd_titl_txt": "Conference: 84th Device Research Conference (DRC 2026)",
+ "cfda_num": "47.041",
+ "org_code": "07010000",
+ "po_phone": "7032925394",
+ "po_email": "rnash@nsf.gov",
+ "po_sign_block_name": "Richard Nash",
+ "awd_eff_date": "2026-04-15",
+ "awd_exp_date": "2027-03-31",
+ "tot_intn_awd_amt": 10000.0,
+ "awd_amount": 10000.0,
+ "awd_min_amd_letter_date": "2026-04-14",
+ "awd_max_amd_letter_date": "2026-04-14",
+ "awd_abstract_narration": "Semiconductor devices are key to all modern technology, and continued innovations are needed to achieve high-performance computing, robust high-speed communications, machine learning, image and video processing, as well as energy-efficient and sustainable power generation and control. For continued U.S. leadership in these important fields, it is critical that the next generation of STEM researchers be trained to address emerging needs for electronic, optoelectronic and quantum devices. Federal investments in the semiconductor manufacturing industry make the training of device engineers even more imperative so we can provide the skilled workforce that will support expansion of domestic chip production. The annual Device Research Conference, which is currently in its 84th year, is the premier forum for innovative and emerging semiconductor devices. The 2026 Device Research Conference (DRC) will be held at the University of Michigan in Ann Arbor. One of the key features of DRC is the balanced participation of students and leading world experts in the field, which provides a unique learning and training opportunity for the student participants. \r\n\r\nIn addition to contributed oral talks and posters, the 2026 DRC will offer a half-day technical short course taught by prominent experts, three plenary sessions and over 40 invited talks by academic and industry leaders, and an evening rump session at which panelists interact with attendees to debate a technical topic of particular current importance. This year, the main session topic will be \u201cEverything Switches: Sorting Fact from Fiction in Future Devices.\u201d The short course will focus on \u201cBest Practices for Reporting on Electronic Devices.\u201d ECCS support for the 2026 DRC will provide student participants with the opportunity to gain exposure to new materials and devices, their basic physics, as well as engineering applications.\r\n\r\nThis award reflects NSF's statutory mission and has been deemed worthy of support through evaluation using the Foundation's intellectual merit and broader impacts review criteria.",
+ "awd_arra_amount": 0.0,
+ "dir_abbr": "ENG",
+ "org_dir_long_name": "Directorate for Engineering",
+ "div_abbr": "ECCS",
+ "org_div_long_name": "Division of Electrical, Communications and Cyber Systems",
+ "awd_agcy_code": "4900",
+ "fund_agcy_code": "4900",
+ "pi": [
+  {
+   "pi_role": "Principal Investigator",
+   "pi_first_name": "Sarah",
+   "pi_last_name": "Swisher",
+   "pi_mid_init": "L",
+   "pi_sufx_name": "",
+   "pi_full_name": "Sarah L Swisher",
+   "pi_email_addr": "sswisher@umn.edu",
+   "nsf_id": "000735258",
+   "pi_start_date": "2026-04-14",
+   "pi_end_date": null
+  }
+ ],
+ "inst": {
+  "inst_name": "University of Minnesota-Twin Cities",
+  "inst_street_address": "2221 UNIVERSITY AVE SE STE 100",
+  "inst_street_address_2": "",
+  "inst_city_name": "MINNEAPOLIS",
+  "inst_state_code": "MN",
+  "inst_state_name": "Minnesota",
+  "inst_phone_num": "6126245599",
+  "inst_zip_code": "554143074",
+  "inst_country_name": "United States",
+  "cong_dist_code": "05",
+  "st_cong_dist_code": "MN05",
+  "org_lgl_bus_name": "REGENTS OF THE UNIVERSITY OF MINNESOTA",
+  "org_prnt_uei_num": "",
+  "org_uei_num": "KABJZBBJ4B54"
+ },
+ "perf_inst": {
+  "perf_inst_name": "University of Minnesota-Twin Cities",
+  "perf_str_addr": "Keller Hall, Room 4-174",
+  "perf_city_name": "MINNEAPOLIS",
+  "perf_st_code": "MN",
+  "perf_st_name": "Minnesota",
+  "perf_zip_code": "554550170",
+  "perf_ctry_code": "US",
+  "perf_cong_dist": "05",
+  "perf_st_cong_dist": "MN05",
+  "perf_ctry_name": "United States",
+  "perf_ctry_flag": "1"
+ },
+ "pgm_ele": [
+  {
+   "pgm_ele_code": "756400",
+   "pgm_ele_name": "CSCS: Circuits and Systems for"
+  }
+ ],
+ "pgm_ref": [
+  {
+   "pgm_ref_code": "7556",
+   "pgm_ref_txt": "CONFERENCE AND WORKSHOPS"
+  }
+ ],
+ "app_fund": [
+  {
+   "app_code": "",
+   "app_name": "",
+   "app_symb_id": "",
+   "fund_code": "01002627DB",
+   "fund_name": "NSF RESEARCH & RELATED ACTIVIT",
+   "fund_symb_id": "040100"
+  }
+ ],
+ "oblg_fy": [
+  {
+   "fund_oblg_fiscal_yr": 2026,
+   "fund_oblg_amt": 10000.0
+  }
+ ],
+ "por": null
+}
